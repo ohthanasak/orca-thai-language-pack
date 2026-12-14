@@ -597,84 +597,352 @@
         "notFound": "ไม่พบรหัสผ่านที่บันทึกไว้ใน {{browser}}",
         "readFailed": "อ่านรหัสผ่านที่บันทึกไว้ของ {{browser}} ไม่ได้",
         "unsupportedBrowser": "เบราว์เซอร์นี้ไม่รองรับบนแพลตฟอร์มนี้"
+      },
+      "vault": {
+        "deleteFailed": "ลบรหัสผ่านที่บันทึกไว้ไม่ได้: {{detail}}",
+        "deleted": "คลังรหัสผ่านนี้ถูกลบแล้ว",
+        "encryptionUnavailable": "ใช้การเข้ารหัสที่ระบบปฏิบัติการรองรับไม่ได้",
+        "saveFailed": "บันทึกรหัสผ่านไม่ได้: {{detail}}",
+        "storageNotReady": "ที่เก็บข้อมูลแบบปลอดภัยยังไม่พร้อม",
+        "unreadable": "มีรหัสผ่านที่บันทึกไว้แต่อ่านไม่ได้",
+        "unsealable": "มีรหัสผ่านที่บันทึกไว้แต่ถอดรหัสบนอุปกรณ์นี้ไม่ได้"
       }
     },
     "toolbar": {
       "annotate": "ใส่คำอธิบายประกอบ",
-      "copyAllNotes": "คัดลอกบันทึกทั้งหมด"
+      "grab": "จับ",
+      "draw": "วาด",
+      "copyAllNotes": "คัดลอกบันทึกทั้งหมด",
+      "clearNotes": "ล้างโน้ต",
+      "resetZoom": "รีเซ็ตการซูม",
+      "resetViewport": "รีเซ็ตขนาด viewport",
+      "stopFitWidth": "หยุดปรับให้พอดีความกว้าง",
+      "findOnPage": "ค้นหาในหน้า",
+      "profile": "โปรไฟล์",
+      "annotateModeWithShortcut": "ใส่คำอธิบาย จับ หรือวาด ({{value0}})",
+      "annotateMode": "ใส่คำอธิบาย จับ หรือวาด"
+    },
+    "loadStall": {
+      "waitingForHost": "กำลังรอ {{host}}…"
     },
     "annotatePalette": {
+      "annotateTooltip": "ใส่คำอธิบาย: แสดงความคิดเห็นบนองค์ประกอบ (A)",
+      "grabTooltip": "จับ: คัดลอกบริบทขององค์ประกอบ (G)",
+      "drawTooltip": "วาด: วาดทับภาพหน้าจอ (D)",
       "positionLeft": "เหลือ",
       "positionRight": "ขวา",
       "positionTop": "ด้านบน",
+      "positionMiddle": "กลาง",
+      "positionBottom": "ล่าง",
+      "label": "เครื่องมือใส่คำอธิบาย",
       "tools": "เครื่องมือ",
       "copy": "คัดลอก",
+      "copyTitle": "คัดลอกองค์ประกอบที่เลือก",
       "copied": "คัดลอกแล้ว",
+      "screenshot": "ภาพหน้าจอ",
+      "screenshotTitle": "คัดลอกภาพหน้าจอขององค์ประกอบที่เลือก",
+      "doneTitle": "เสร็จ (Esc)",
+      "move": "ย้ายแถบเครื่องมือ",
+      "positionValueBothAxes": "{{side}} {{percent}}%, {{vertical}} {{verticalPercent}}%",
+      "annotateTooltipNoKey": "ใส่คำอธิบาย: แสดงความคิดเห็นบนองค์ประกอบ",
+      "grabTooltipNoKey": "จับ: คัดลอกบริบทขององค์ประกอบ",
+      "drawTooltipNoKey": "วาด: วาดทับภาพหน้าจอ",
+      "moveAnywhereTooltip": "ลากหรือใช้ปุ่มลูกศรเพื่อย้าย · ดับเบิลคลิกเพื่อรีเซ็ต · กด {{key}} ค้างไว้เพื่อดูด้านล่าง",
+      "copyMarkup": "คัดลอกภาพวาด",
+      "pickFirst": "เลือกองค์ประกอบก่อน",
+      "moreDrawTools": "เครื่องมือวาดเพิ่มเติม",
+      "showNotes": "แสดงโน้ต",
+      "noteCountOne": "โน้ต 1 รายการ",
       "noteCount": "บันทึก {{count}} รายการ",
+      "drawingDiscarded": "ทิ้งภาพวาดแล้ว",
       "undo": "เลิกทำ",
       "collapseNotes": "ยุบบันทึก",
-      "expandNotes": "ขยายบันทึก"
+      "expandNotes": "ขยายบันทึก",
+      "clearNotes": "ล้างโน้ต",
+      "waitingForPage": "กำลังรอหน้า…",
+      "pageDidNotLoad": "หน้าโหลดไม่สำเร็จ",
+      "discardDrawing": "ทิ้งภาพวาด",
+      "discardDrawingTitle": "ทิ้งภาพวาด (Esc)",
+      "positionCenter": "กึ่งกลาง",
+      "annotateHint": "คลิกองค์ประกอบ · Shift+คลิกเพื่อเลือกหลายรายการ · ↑↓ เลื่อนใน DOM",
+      "annotateHintNoNav": "คลิกองค์ประกอบ · Shift+คลิกเพื่อเลือกหลายรายการ",
+      "grabHint": "คลิกหรือวางเมาส์ · Shift+คลิกเพื่อเลือกหลายรายการ · ↑↓ เลื่อน · C คัดลอก · S ภาพหน้าจอ",
+      "grabHintNoNav": "คลิกหรือวางเมาส์ · Shift+คลิกเพื่อเลือกหลายรายการ · C คัดลอก · S ภาพหน้าจอ"
     },
     "profileCookieClear": {
+      "label": "cookie",
+      "action": "ล้าง cookie…",
+      "rowLocal": "ออกจากระบบทุกเว็บไซต์ใน {{profile}} บนคอมพิวเตอร์นี้",
+      "rowServer": "ออกจากระบบทุกเว็บไซต์ใน {{profile}} บน {{host}} ทั้งในหน้าบนคอมพิวเตอร์นี้และหน้าที่สตรีม",
+      "rowSsh": "ออกจากระบบทุกเว็บไซต์ใน {{profile}} สำหรับ {{host}}",
       "unavailable": "ใช้ไม่ได้กับโปรไฟล์นี้บน host ที่เลือก",
-      "clear": "ล้าง"
+      "confirmTitle": "ล้าง cookie ใน {{profile}} บน {{host}} หรือไม่",
+      "confirmTitleLocal": "ล้าง cookie ใน {{profile}} บนคอมพิวเตอร์นี้หรือไม่",
+      "confirmDescriptionServer": "การดำเนินการนี้จะออกจากระบบทุกเว็บไซต์ในโปรไฟล์นี้ ทั้งในหน้าบนคอมพิวเตอร์นี้และหน้าที่สตรีม โปรไฟล์และ host อื่นยังคงเก็บ cookie ไว้",
+      "confirmDescription": "การดำเนินการนี้จะออกจากระบบทุกเว็บไซต์ในโปรไฟล์นี้ โปรไฟล์และ host อื่นยังคงเก็บ cookie ไว้",
+      "clear": "ล้าง",
+      "cleared": "ล้าง cookie ใน {{profile}} บน {{host}} แล้ว",
+      "clearedLocal": "ล้าง cookie ใน {{profile}} บนคอมพิวเตอร์นี้แล้ว",
+      "failed": "ล้าง cookie ใน {{profile}} บน {{host}} ไม่ได้ ลองอีกครั้ง",
+      "failedLocal": "ล้าง cookie ใน {{profile}} บนคอมพิวเตอร์นี้ไม่ได้ ลองอีกครั้ง",
+      "sshHostOption": "{{host}} (SSH)"
     },
     "grabToast": {
-      "copyFailed": "คัดลอกไม่ได้"
+      "noScreenshot": "ไม่มีภาพหน้าจอ",
+      "hoverReadFailed": "อ่านองค์ประกอบที่วางเมาส์อยู่ไม่ได้",
+      "noHover": "ไม่ได้วางเมาส์บนองค์ประกอบใด",
+      "copyFailed": "คัดลอกไม่ได้",
+      "copiedElements_one": "คัดลอกแล้ว 1 องค์ประกอบ",
+      "copiedElements_other": "คัดลอกแล้ว {{count}} องค์ประกอบ",
+      "cutElements_one": "ตัดแล้ว 1 องค์ประกอบ",
+      "cutElements_other": "ตัดแล้ว {{count}} องค์ประกอบ",
+      "selectedElements_one": "เลือกแล้ว 1 องค์ประกอบ",
+      "selectedElements_other": "เลือกแล้ว {{count}} องค์ประกอบ",
+      "removedElement": "นำออกจากส่วนที่เลือกแล้ว",
+      "selectionLimit": "เลือกได้สูงสุด {{max}} องค์ประกอบต่อครั้ง"
     },
     "passkey": {
       "notice": {
+        "titleWithHost": "{{host}} กำลังรอ passkey",
+        "title": "หน้านี้กำลังรอ passkey",
+        "macosDetail": "ใช้ Touch ID และ iCloud Keychain ในเบราว์เซอร์ของ Orca ไม่ได้",
+        "systemDetail": "ใช้ passkey ของระบบในเบราว์เซอร์ของ Orca ไม่ได้",
+        "cancel": "ยกเลิก passkey",
         "openInBrowser": "เปิดในเบราว์เซอร์"
       }
     },
+    "annotateNav": {
+      "parent": "เลือกองค์ประกอบแม่",
+      "child": "เลือกองค์ประกอบลูก"
+    },
     "annotateSelection": {
-      "clear": "ล้างการเลือก"
+      "label": "องค์ประกอบที่เลือก",
+      "remove": "นำองค์ประกอบ {{index}} ออก",
+      "addMore": "เพิ่มองค์ประกอบอื่น",
+      "annotateCount": "ใส่คำอธิบาย ({{count}})",
+      "copy": "คัดลอกองค์ประกอบที่เลือก",
+      "copyTooltip": "คัดลอกองค์ประกอบที่เลือก ({{mod}}C)",
+      "cut": "ตัดองค์ประกอบที่เลือก",
+      "cutTooltip": "ตัดองค์ประกอบที่เลือก ({{mod}}X)",
+      "clear": "ล้างการเลือก",
+      "multiPlaceholder": "อธิบายสิ่งที่ agent ควรเปลี่ยนในองค์ประกอบทั้ง {{count}} รายการนี้..."
+    },
+    "annotateTray": {
+      "elementCount": "{{count}} องค์ประกอบ"
     },
     "import": {
+      "unavailableInWeb": "นำเข้าข้อมูลเบราว์เซอร์ใน web client ไม่ได้",
+      "menuItem": "นำเข้าข้อมูลเบราว์เซอร์…",
+      "fileImported": "นำเข้า cookie {{count}} รายการจากไฟล์แล้ว",
       "category": {
+        "passwords": "รหัสผ่านที่บันทึกไว้",
+        "cookies": "cookie",
+        "history": "ประวัติการเข้าชม",
         "extensions": "ส่วนขยาย"
       },
       "completeTitle": "นำเข้าเสร็จแล้ว",
       "retry": "ลองอีกครั้ง",
+      "title": "นำเข้าจากเบราว์เซอร์",
+      "subtitle": "เลือกข้อมูลที่จะนำมาใช้ในเบราว์เซอร์ในตัว",
       "fromLabel": "จาก",
+      "noBrowsers": "ไม่พบเบราว์เซอร์ที่รองรับบนอุปกรณ์นี้",
+      "detectingBrowsers": "กำลังค้นหาเบราว์เซอร์ที่ติดตั้งไว้…",
+      "chromiumOnly": "เฉพาะเบราว์เซอร์ Chromium",
+      "fromFile": "ไฟล์ cookie…",
       "importing": "กำลังนำเข้า…",
       "submit": "นำเข้า",
+      "result": {
+        "passwordsCount": "เพิ่มรหัสผ่าน {{count}} รายการ",
+        "cookiesCount": "นำเข้า cookie {{count}} รายการ",
+        "historyCount": "นำเข้าหน้า {{count}} รายการ",
+        "extensionsCount": "ติดตั้งแล้ว {{count}} รายการ",
+        "extensionsAlready": "ติดตั้งไว้แล้ว {{count}} รายการ"
+      },
+      "cookieWarning": {
+        "undecryptable": "ถอดรหัส cookie {{count}} รายการไม่ได้ ลองปิดเบราว์เซอร์หรือนำเข้าไฟล์ cookie",
+        "partitionSkipped": "cookie {{count}} รายการมีพาร์ทิชันเว็บไซต์ที่อ่านไม่ได้",
+        "writeRejected": "เขียน cookie {{count}} รายการลงในเซสชันไม่ได้"
+      },
       "actionShort": "นำเข้า",
+      "completeSubtitle": "สรุปของ {{browser}}",
+      "completeSubtitleGeneric": "ตรวจทานผลการนำเข้าด้านล่าง",
+      "localProfilesOnly": "เฉพาะโปรไฟล์ในเครื่อง",
+      "cookiesHost": "นำเข้าไปยัง {{host}}",
       "status": {
-        "success": "นำเข้าแล้ว"
+        "success": "นำเข้าแล้ว",
+        "warning": "นำเข้าแล้วแต่มีคำเตือน"
+      },
+      "canceled": "ยกเลิกการนำเข้าแล้ว",
+      "closeBrowserFirst": "ตรวจสอบให้แน่ใจว่าปิด {{browser}} สนิทแล้ว",
+      "cookiesAppBound": "cookie {{count}} รายการใช้การเข้ารหัสที่ผูกกับแอปและถอดรหัสไม่ได้",
+      "cookiesKeyringUnavailable": "ถอดรหัส cookie {{count}} รายการไม่ได้เพราะใช้ keyring ของระบบไม่ได้",
+      "cookiesPartitionSkipped": "cookie {{count}} รายการมีพาร์ทิชันเว็บไซต์ที่อ่านไม่ได้และถูกข้าม",
+      "cookiesUndecryptable": "ถอดรหัส cookie {{count}} รายการไม่ได้ ตรวจสอบให้แน่ใจว่าปิดเบราว์เซอร์สนิทแล้ว",
+      "extensions": {
+        "cantImportFromBrowser": "นำเข้าส่วนขยายจาก {{browser}} ไม่ได้",
+        "couldNotReadList": "อ่านรายการส่วนขยายของ {{browser}} ไม่ได้",
+        "importCanceled": "ยกเลิกการนำเข้าแล้ว",
+        "importFailed": "นำเข้าส่วนขยายจาก {{browser}} ไม่ได้",
+        "installCanceled": "ยกเลิกการติดตั้งแล้ว",
+        "manifestV2Unsupported": "ไม่รองรับส่วนขยาย Manifest V2 อีกต่อไป",
+        "onlyChromeWebStore": "นำเข้าได้เฉพาะส่วนขยายจาก Chrome Web Store",
+        "turnedOff": "ส่วนขยายเบราว์เซอร์ถูกปิดในการตั้งค่า"
+      },
+      "historyNotFound": "ไม่พบประวัติการเข้าชมใน {{browser}}",
+      "historyPermissionDenied": "macOS ปฏิเสธการเข้าถึงประวัติของ {{browser}} ให้สิทธิ์ Full Disk Access แก่ Orca ใน System Settings",
+      "historyReadFailed": "อ่านประวัติการเข้าชมของ {{browser}} ไม่ได้",
+      "historyUnsupported": "ไม่รองรับการนำเข้าประวัติการเข้าชมจาก {{browser}}",
+      "passwordsFailed": "นำเข้ารหัสผ่านไม่ได้",
+      "passwordsFailedShort": "นำเข้ารหัสผ่านไม่ได้",
+      "passwordsUndecryptableCsvHint": "ถอดรหัสรหัสผ่านที่บันทึกไว้ {{count}} รายการไม่ได้ ส่งออก CSV จาก {{browser}} เพื่อนำเข้า",
+      "passwordsUnsupportedBrowser": "นำเข้ารหัสผ่านจาก {{browser}} โดยตรงไม่ได้",
+      "sites": {
+        "label": "เว็บไซต์",
+        "all": "ทุกเว็บไซต์",
+        "chosen": "เลือก…",
+        "search": "ค้นหาเว็บไซต์ใน {{browser}}",
+        "searchLabel": "ค้นหาเว็บไซต์",
+        "loading": "กำลังอ่านเว็บไซต์…",
+        "empty": "ไม่มีเว็บไซต์ที่มี cookie ใน {{browser}}",
+        "noMatches": "ไม่มีเว็บไซต์ที่ตรงกัน",
+        "ssoHint": "เว็บไซต์ที่ลงชื่อเข้าใช้ผ่านเว็บไซต์อื่น เช่น Google ต้องเลือกเว็บไซต์นั้นด้วย",
+        "count_one": "เลือกแล้ว {{count}} เว็บไซต์",
+        "count_other": "เลือกแล้ว {{count}} เว็บไซต์",
+        "truncated": "แสดง {{shown}} จาก {{total}} เว็บไซต์ ค้นหาเพื่อดูเพิ่มเติม",
+        "cap": "เลือกได้สูงสุด {{max}} เว็บไซต์",
+        "cookieCount_one": "cookie {{count}} รายการ",
+        "cookieCount_other": "cookie {{count}} รายการ"
       }
+    },
+    "docPreview": {
+      "permissionRequired": "ไฟล์นี้ต้องได้รับสิทธิ์ก่อนจึงจะแสดงตัวอย่างได้"
     },
     "popup": {
       "unknownOrigin": "ไม่ทราบ"
     },
     "signInImport": {
+      "title": "ลงชื่อเข้าใช้ {{site}} ใน {{browser}} อยู่หรือไม่",
+      "detail": "นำเข้า cookie ของ {{site}} จาก {{browser}} ({{profile}}) เพื่อใช้การลงชื่อเข้าใช้นั้นที่นี่ เว็บไซต์อื่นจะคงเดิม",
+      "never": "ไม่ต้องถามสำหรับเว็บไซต์นี้",
       "importing": "กำลังนำเข้า…",
       "retry": "ลองอีกครั้ง",
-      "notNow": "ไว้ทีหลัง"
+      "import": "นำเข้าจาก {{browser}}",
+      "notNow": "ไว้ทีหลัง",
+      "imported_one": "นำเข้า cookie ของ {{site}} {{count}} รายการจาก {{browser}} แล้ว",
+      "imported_other": "นำเข้า cookie ของ {{site}} {{count}} รายการจาก {{browser}} แล้ว",
+      "importedCount_one": "นำเข้า cookie ของ {{site}} {{countLabel}} รายการจาก {{browser}} แล้ว",
+      "importedCount_other": "นำเข้า cookie ของ {{site}} {{countLabel}} รายการจาก {{browser}} แล้ว",
+      "settingLabel": "แนะนำให้นำเข้าการลงชื่อเข้าใช้ในหน้าลงชื่อเข้าใช้",
+      "settingDescription": "เมื่อเปิดหน้าลงชื่อเข้าใช้และเบราว์เซอร์อื่นบนคอมพิวเตอร์นี้มี cookie ของเว็บไซต์นั้นที่ใหม่กว่า ให้เสนอนำเข้าเฉพาะเว็บไซต์นั้น"
     },
     "cookieRefresh": {
+      "errors": {
+        "serverCantRefresh": "อัปเดต Orca บนเซิร์ฟเวอร์นี้เพื่อรีเฟรช cookie ที่นำเข้า"
+      },
       "actionShort": "รีเฟรช",
-      "justNow": "เมื่อสักครู่"
+      "menuItem": "รีเฟรชจาก {{source}}",
+      "rowAllSites": "ทุกเว็บไซต์",
+      "rowSiteCount_one": "{{count}} เว็บไซต์",
+      "rowSiteCount_other": "{{count}} เว็บไซต์",
+      "justNow": "เมื่อสักครู่",
+      "rowRefreshed": "รีเฟรชเมื่อ {{time}}",
+      "rowImported": "นำเข้าเมื่อ {{time}}",
+      "rowSummary": "{{source}} · {{scope}} · {{when}}",
+      "toast": {
+        "refreshed_one": "รีเฟรช {{count}} เว็บไซต์จาก {{source}} แล้ว",
+        "refreshed_other": "รีเฟรช {{count}} เว็บไซต์จาก {{source}} แล้ว",
+        "keptChanged_one": "เก็บ {{count}} เว็บไซต์ที่มีการเปลี่ยนแปลงใน Orca ไว้: {{sites}}",
+        "keptChanged_other": "เก็บ {{count}} เว็บไซต์ที่มีการเปลี่ยนแปลงใน Orca ไว้: {{sites}}",
+        "moreSites": "{{sites}} และอีก {{count}} รายการ",
+        "refreshTheseToo": "รีเฟรชรายการเหล่านี้ด้วย",
+        "upToDate": "เป็นปัจจุบันแล้ว",
+        "sourceMissingTitle": "ไม่พบ {{source}}",
+        "sourceMissingDescription": "เลือกแหล่งที่จะรีเฟรช",
+        "chooseSource": "เลือกแหล่งที่มา…"
+      }
     }
   },
   "editor": {
     "richMarkdown": {
+      "tooLarge": "ไฟล์ใหญ่กว่าขีดจำกัดการแก้ไขแบบ rich {{limit}} แสดงโหมดซอร์สแทน",
       "openAnyway": "เปิดต่อไป"
     },
     "markdownPreview": {
+      "tooLarge": "ไฟล์ใหญ่กว่าขีดจำกัดการแสดงตัวอย่าง {{limit}} เปิดไฟล์เพื่อดูซอร์ส",
+      "tooLargeInDiff": "ไฟล์ใหญ่กว่าขีดจำกัดการแสดงตัวอย่าง {{limit}} สลับเป็นโหมดซอร์สเพื่อดู diff",
+      "blockTooLarge": "บล็อกนี้ใหญ่เกินกว่าจะแสดงผล เปิดมุมมองซอร์สเพื่ออ่าน",
+      "largeNotice": "ตัวอย่างขนาดใหญ่ ใช้มุมมองซอร์สเพื่อคัดลอกเอกสารทั้งหมด ส่งออกเป็น PDF ไม่ได้",
+      "processingFailed": "เอกสารนี้แสดงผลภายในขีดจำกัดการแสดงตัวอย่างไม่ได้ เปิดมุมมองซอร์สเพื่ออ่านไฟล์ทั้งหมด",
       "preparing": "กำลังเตรียมตัวอย่าง…",
-      "searching": "กำลังค้นหา…"
+      "searching": "กำลังค้นหา…",
+      "searchFailed": "ค้นหาไม่เสร็จ ลองอีกครั้ง",
+      "refreshFailed": "อัปเดตตัวอย่างไม่สำเร็จ แสดงเวอร์ชันก่อนหน้า เปิดมุมมองซอร์สเพื่อดูเนื้อหาปัจจุบัน"
     },
+    "fileLoad": {
+      "hostUnresolved": "host ไม่พบ workspace ของไฟล์นี้ อาจถูกนำออกไปแล้ว หรือ host อาจยังไม่รู้จัก ลองอีกครั้ง หรือปิดแท็บนี้จากแถบแท็บ",
+      "remoteTooLarge": "ไฟล์นี้ใหญ่เกินกว่าจะเปิดจาก host ได้",
+      "hostConnecting": "กำลังเชื่อมต่อ host ระยะไกล… จะลองอีกครั้งเมื่อ workspace พร้อม",
+      "hostUnreachable": "เชื่อมต่อ host ระยะไกลไม่ได้ ตรวจสอบการเชื่อมต่อ แล้วลองอีกครั้ง"
+    },
+    "diffTooLarge": {
+      "title": "ไฟล์ใหญ่เกินกว่าจะ diff",
+      "detail": "ไฟล์นี้มีเวอร์ชันหนึ่งที่ใหญ่กว่า 10 MB Orca จึงไม่โหลดมาทำ diff แบบข้อความ",
+      "connectionDetail": "diff นี้ใหญ่เกินกว่าจะเปิดผ่านการเชื่อมต่อระยะไกล"
+    },
+    "pdfExport": {
+      "errors": {
+        "noContent": "ไม่มีเนื้อหาให้ส่งออก",
+        "timedOut": "ส่งออกหมดเวลา"
+      }
+    },
+    "jsonSchemaProblems": "ปัญหาใน JSON",
+    "jsonSchemaProblemsTruncated": "แสดง {{shown}} รายการแรกจาก {{total}}",
     "gitBlame": {
       "uncommitted": "การเปลี่ยนแปลงที่ยังไม่ commit",
-      "openCommitFailed": "โหลด diff ของ commit ไม่สำเร็จ"
+      "openCommitFailed": "โหลด diff ของ commit ไม่สำเร็จ",
+      "statusAriaLabel": "Git blame: {{summary}}",
+      "openCommitHint": "คลิกเพื่อเปิด commit",
+      "statusBarItem": "Git Blame"
     },
     "reloadFromDisk": {
-      "retry": "ลองอีกครั้ง"
+      "tooltipPaused": "โหลดใหม่จากดิสก์ · หยุดโหลดใหม่อัตโนมัติชั่วคราว",
+      "ariaLabelPaused": "โหลดใหม่จากดิสก์ หยุดโหลดใหม่อัตโนมัติชั่วคราว",
+      "noChanges": "ไม่มีการเปลี่ยนแปลงบนดิสก์",
+      "readFailed": "อ่าน {{value0}} ไม่ได้",
+      "retry": "ลองอีกครั้ง",
+      "fileDeleted": "ไฟล์ถูกลบบนดิสก์",
+      "cannotCheckDirty": "เปรียบเทียบกับดิสก์ไม่ได้ขณะที่มีการแก้ไขที่ยังไม่บันทึก",
+      "changedOnDisk": "เปลี่ยนแปลงบนดิสก์",
+      "editsKept": "เก็บการแก้ไขที่ยังไม่บันทึกใน {{value0}} ไว้",
+      "openTab": "เปิดแท็บ",
+      "paletteTitle": "โหลดไฟล์ใหม่จากดิสก์",
+      "paletteDescription": "อ่านไฟล์ที่ใช้งานอยู่จากดิสก์และโหลดใหม่หากมีการเปลี่ยนแปลง",
+      "verbs": {
+        "reloadFile": "โหลดไฟล์ใหม่",
+        "reloadFromDisk": "โหลดใหม่จากดิสก์",
+        "refreshFile": "รีเฟรชไฟล์",
+        "revertFile": "ย้อนไฟล์กลับ"
+      }
+    },
+    "notebook": {
+      "errors": {
+        "closedBeforeKernelStart": "notebook ปิดก่อนที่ kernel จะเริ่มทำงาน",
+        "exitedWithCode": "ออกด้วยรหัส {{code}}",
+        "interpreterDidNotRun": "{{interpreter}} ไม่ได้ทำงานหลังสร้างสภาพแวดล้อม",
+        "stoppedBySignal": "หยุดโดย {{signal}}",
+        "timedOut": "หมดเวลา"
+      }
     }
   },
   "githubChecks": {
-    "retrying": "กำลังลองใหม่…"
+    "retrying": "กำลังลองใหม่…",
+    "logsNotYetAvailable": "ยังไม่มีผลลัพธ์ log",
+    "logsLoadErrorDetails": "โหลด log ไม่ได้ ใช้รีเฟรชเพื่อลองอีกครั้ง",
+    "logsLoadErrorSidebar": "โหลด log ไม่ได้ เปิดดูรายละเอียดทั้งหมด แล้วใช้รีเฟรชเพื่อลองอีกครั้ง",
+    "logsEmpty": "ไม่มีผลลัพธ์ log ส่งกลับมา",
+    "logsNotRequested": "ไม่ได้ขอข้อความบางส่วนของ log โหลดได้สูงสุดห้ารายการจากงานที่ล้มเหลวต่อ check",
+    "noLogExcerpt": "ไม่มีข้อความบางส่วนของ log",
+    "refreshingDetails": "กำลังรีเฟรชรายละเอียด check…"
   },
   "settings": {
     "chat": {
@@ -2766,8 +3034,18 @@
     },
     "web": {
       "WebConnect": {
+        "2cf9e5a294": "ล้างเซิร์ฟเวอร์ที่บันทึกไว้",
+        "4a4c017be1": "ปลายทาง:",
         "27393856e4": "orca://pair?code=...",
-        "cb4d287238": "ชื่อเซิร์ฟเวอร์"
+        "7a566540de": "URL หรือรหัสสำหรับจับคู่",
+        "cb4d287238": "ชื่อเซิร์ฟเวอร์",
+        "3affe7de3a": "วาง URL สำหรับจับคู่จากเซิร์ฟเวอร์ Orca ที่เบราว์เซอร์นี้เข้าถึงได้",
+        "e3bcd082ac": "เชื่อมต่อกับ Orca",
+        "mobileScopeRejected": "QR code นี้ให้สิทธิ์เข้าถึงแบบจำกัด (มือถือ) หากต้องการใช้เว็บแอปเต็มรูปแบบ ให้เปิดลิงก์เข้าถึงผ่านเบราว์เซอร์จาก การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล → แชร์เซิร์ฟเวอร์ Orca นี้ → ลิงก์ใหม่",
+        "replaceSavedServer": "ลิงก์นี้เชื่อมต่อกับเซิร์ฟเวอร์อื่นที่ไม่ใช่ \"{{name}}\" ({{endpoint}}) เชื่อมต่อเฉพาะเมื่อเชื่อถือปลายทางด้านล่าง",
+        "keepSavedServer": "เก็บเซิร์ฟเวอร์ที่บันทึกไว้",
+        "invalidPairingInput": "ป้อน URL หรือรหัสจับคู่ของ Orca ที่ถูกต้อง",
+        "mixedContentWebSocket": "หน้า HTTPS นี้เชื่อมต่อกับเซิร์ฟเวอร์ Orca แบบ ws:// ธรรมดาไม่ได้ เปิด web client ผ่าน HTTP หรือจับคู่กับปลายทาง wss://"
       },
       "webPreloadApi": {
         "aiVaultUnavailableForHost": "ประวัติเซสชันของ agent ใช้กับ host ที่รันงานนี้ไม่ได้"
@@ -17512,6 +17790,7 @@
             "zoom": "ซูม",
             "zoomOut": "ซูมออก",
             "zoomIn": "ซูมเข้า",
+            "resetZoom": "รีเซ็ตการซูม",
             "appearance": "ลักษณะที่ปรากฏ",
             "appearanceLight": "สว่าง",
             "appearanceDark": "มืด"
@@ -17522,6 +17801,7 @@
             "9098b118ab": "หน้า",
             "accessibleNameOpenQuote": "\"",
             "eb98a0971a": "\"",
+            "f3575229df": "จับ",
             "405bb315da": "ไม่มีชื่อ"
           },
           "annotate": {
@@ -26318,6 +26598,13 @@
           "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
           "workspaceMissing": "workspace ไม่มีอยู่แล้ว"
         }
+      }
+    }
+  },
+  "orcaProfiles": {
+    "session": {
+      "errors": {
+        "osEncryptionUnavailable": "ใช้การเข้ารหัสที่ระบบปฏิบัติการรองรับไม่ได้"
       }
     }
   },
