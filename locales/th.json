@@ -26888,67 +26888,329 @@
       "github": {
         "repoUnresolved": "ระบุ owner/repo ของ GitHub สำหรับ repository นี้ไม่ได้",
         "unexpectedResponse": "การตอบกลับจาก GitHub ที่ไม่คาดคิด",
-        "rateLimited": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที"
+        "pullRequestIdUnresolved": "ระบุ ID ของ pull request บน GitHub ไม่ได้",
+        "reviewerRequired": "ป้อนผู้ตรวจทานอย่างน้อยหนึ่งคน",
+        "stackAutoMergeUnsupported": "GitHub ไม่รองรับ auto-merge สำหรับ pull request แบบซ้อน",
+        "autoMergeAlreadyMergeable": "pull request นี้ merge ได้แล้ว ใช้ merge แทน auto-merge",
+        "noFailedChecks": "ไม่มี check ของ GitHub Actions ที่ล้มเหลวให้รันใหม่",
+        "noRerunnableChecks": "ไม่พบ check ที่รันใหม่ได้",
+        "stackMergeInvalidResponse": "GitHub ส่งการตอบกลับการ merge แบบซ้อนที่ไม่ถูกต้องกลับมา",
+        "stackMergePending": "GitHub ยังกำลัง merge ชุดซ้อนนี้ รีเฟรชเพื่อตรวจสอบสถานะ",
+        "rateLimited": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที",
+        "issuePermissionDenied": "ไม่มีสิทธิ์แก้ไข issue นี้ ตรวจสอบขอบเขตของ token GitHub",
+        "issuesDisabled": "issue ถูกปิดใช้ใน repository นี้",
+        "pullRequestPermissionDenied": "ไม่มีสิทธิ์แก้ไข pull request นี้ ตรวจสอบขอบเขตของ token GitHub",
+        "pullRequestNotFound": "ไม่พบ pull request อาจถูกลบไปแล้ว",
+        "pullRequestUpdateFailed": "อัปเดต pull request ไม่สำเร็จ: {{detail}}",
+        "autoMergeEnableFailed": "เปิด auto-merge สำหรับ pull request ไม่สำเร็จ: {{detail}}",
+        "autoMergeDisableFailed": "ปิด auto-merge สำหรับ pull request ไม่สำเร็จ: {{detail}}",
+        "mergeQueueAddFailed": "เพิ่ม pull request ลงในคิว merge ไม่สำเร็จ: {{detail}}",
+        "rerunPermissionDenied": "ไม่มีสิทธิ์รัน check ใหม่ใน repository นี้ ตรวจสอบขอบเขตของ token GitHub",
+        "rerunTargetNotFound": "ไม่พบทรัพยากร GitHub ที่จะรันใหม่ อาจหมดอายุหรือถูกลบไปแล้ว",
+        "rerunRejected": "รัน check ใหม่ไม่ได้ — {{detail}}",
+        "rerunFailed": "รัน check ใหม่ไม่สำเร็จ: {{detail}}"
+      },
+      "gitlab": {
+        "projectUnresolved": "ระบุโปรเจกต์ GitLab สำหรับ repository นี้ไม่ได้",
+        "unexpectedResponse": "การตอบกลับจาก GitLab ที่ไม่คาดคิด",
+        "commentBodyRequired": "ต้องระบุเนื้อหาความคิดเห็น",
+        "discussionIdRequired": "ต้องระบุ ID ของการสนทนา",
+        "readyTitleConflict": "อัปเดตชื่อเรื่องขณะทำเครื่องหมาย merge request ว่าพร้อมไม่ได้",
+        "mergeRequestTitleUnreadable": "อ่านชื่อเรื่องปัจจุบันของ merge request ไม่ได้",
+        "rateLimited": "ถึงขีดจำกัดอัตรา GitLab แล้ว ลองอีกครั้งในอีกไม่กี่นาที",
+        "issuePermissionDenied": "ไม่มีสิทธิ์แก้ไข issue นี้ ตรวจสอบขอบเขตของ token GitLab",
+        "jobLogPermissionDenied": "ไม่มีสิทธิ์อ่าน log ของงานนี้ ตรวจสอบขอบเขตของ token GitLab",
+        "jobProjectNotFound": "ไม่พบโปรเจกต์ GitLab ของงานนี้",
+        "jobLogFailed": "โหลด log ของงานไม่สำเร็จ: {{detail}}"
       }
+    },
+    "startPoint": {
+      "repoNotFound": "ไม่พบ repo",
+      "folderUnsupported": "โหมดโฟลเดอร์ไม่รองรับการสร้าง worktree",
+      "fetchFailed": "fetch {{ref}} ไม่สำเร็จ: {{detail}}",
+      "remoteRefMissing": "ไม่มี ref ระยะไกล {{ref}} หลัง fetch",
+      "github": {
+        "prNotFound": "ไม่พบ PR #{{number}}",
+        "prHeadBranchMissing": "PR #{{number}} ไม่มี head branch",
+        "forkHeadUnresolved": "ระบุ head ของ PR #{{number}} จาก fork หลัง fetch ไม่ได้",
+        "headShaEmpty": "SHA ว่างขณะระบุ head ของ PR #{{number}}"
+      },
+      "gitlab": {
+        "projectNotFound": "ไม่พบโปรเจกต์ GitLab สำหรับ repository นี้",
+        "mrNotFound": "ไม่พบ MR !{{number}}",
+        "mrSourceBranchMissing": "MR !{{number}} ไม่มี source branch",
+        "forkHeadUnresolved": "ระบุ head ของ MR !{{number}} จาก fork หลัง fetch ไม่ได้"
+      }
+    },
+    "bitbucketConnect": {
+      "invalidInput": "ข้อมูลรับรอง Bitbucket ไม่ถูกต้อง",
+      "accessTokenRequired": "ป้อน access token",
+      "emailAndApiTokenRequired": "ป้อนทั้งอีเมลและ API token",
+      "rejected": "Bitbucket ปฏิเสธข้อมูลรับรองนี้ ตรวจสอบอีเมลและ token แล้วลองอีกครั้ง",
+      "unreachable": "เชื่อมต่อ Bitbucket ไม่ได้ ตรวจสอบการเชื่อมต่อหรือ URL ฐานของ API แล้วลองอีกครั้ง"
     }
   },
   "featureWall": {
     "workflows": {
       "workspaces": {
-        "title": "workspace"
+        "title": "workspace",
+        "lede": "Orca แยกแต่ละงานไว้ใน workspace ที่แยกจากกัน เพื่อให้ agent ทำงานพร้อมกันได้"
       },
       "tasks": {
-        "title": "งาน"
+        "title": "งาน",
+        "lede": "เริ่มงานจาก GitHub หรือ Linear ได้โดยตรง"
       },
       "agents": {
-        "title": "agent"
+        "title": "agent",
+        "lede": "รัน agent หลายตัวพร้อมกัน ติดตามความคืบหน้า และให้ระบบอัตโนมัติควบคุม Orca เมื่อเป็นประโยชน์"
+      },
+      "workbench": {
+        "title": "โต๊ะทำงาน",
+        "lede": "นำการตั้งค่า terminal มาไว้ใน Orca แล้วแยกบานหน้าต่างเพื่อให้เซิร์ฟเวอร์ test, log และ agent ทำงานเคียงข้างกัน"
+      },
+      "review": {
+        "title": "review โค้ด",
+        "lede": "ตรวจทานสิ่งที่เปลี่ยนแปลง ให้ความคิดเห็นแบบเจาะจง แล้วส่งกลับให้ agent"
       }
     },
     "steps": {
       "statuses": {
-        "name": "การมองเห็น"
+        "name": "การมองเห็น",
+        "subtitle": "การมองเห็น agent",
+        "description": "รู้ว่า agent ตัวใดกำลังทำงาน รอ ทำงานอยู่ หรือติดขัด"
       },
       "orchestration": {
-        "name": "Orchestration"
+        "name": "Orchestration",
+        "description": "ให้ agent จัดการและประสานงาน workspace ของ Orca เพื่อทำงานที่ใหญ่ขึ้น"
       },
       "usage": {
-        "name": "การใช้งาน"
+        "name": "การใช้งาน",
+        "description": "ดูการใช้งานและขีดจำกัดอัตราในทุกบัญชีที่เชื่อมต่อ เพื่อรู้ว่าควรสลับเมื่อใด"
       },
       "terminal": {
-        "name": "terminal"
+        "name": "terminal",
+        "description": "เห็น agent, test และ log การพัฒนาได้พร้อมกัน"
       },
       "editor": {
-        "name": "ตัวแก้ไข"
+        "name": "ตัวแก้ไข",
+        "description": "ใช้ตัวแก้ไข markdown แบบ Notion เพื่อเขียนโน้ตโดยไม่ต้องออกจาก Orca"
       },
       "browser": {
-        "name": "เบราว์เซอร์"
+        "name": "เบราว์เซอร์",
+        "description": "รันแอปในเบราว์เซอร์ของ Orca ส่งองค์ประกอบ UI ที่เลือกให้ agent และให้ agent โต้ตอบกับหน้าเว็บ"
       },
       "notes": {
-        "name": "โน้ต"
+        "name": "โน้ต",
+        "subtitle": "โน้ตและ diff",
+        "description": "ส่งโน้ต review แบบเจาะจงให้ agent"
+      },
+      "prView": {
+        "name": "check ของ PR",
+        "subtitle": "check และความคิดเห็นของ PR",
+        "description": "ดูสถานะ PR ในแท็บ check"
+      },
+      "ship": {
+        "name": "ส่งงานด้วย AI",
+        "description": "ให้ AI เตรียมร่าง commit และ PR ให้"
       }
     },
     "tiles": {
+      "tile01": {
+        "title": "การ orchestrate workspace แบบขนาน"
+      },
+      "tile02": {
+        "title": "terminal ระดับ Ghostty"
+      },
+      "tile03": {
+        "title": "GitHub และ Linear แบบเนทีฟ"
+      },
+      "tile04": {
+        "title": "agent CLI ที่รองรับ"
+      },
+      "tile05": {
+        "title": "เบราว์เซอร์ในตัว + โหมดออกแบบ"
+      },
+      "tile06": {
+        "title": "workspace ระยะไกล"
+      },
+      "tile07": {
+        "title": "ตัวแก้ไข Monaco ลากไปให้ agent"
+      },
+      "tile08": {
+        "title": "review ในบรรทัด ส่งกลับให้ agent"
+      },
       "tile09": {
         "title": "Orca CLI"
+      },
+      "tile10": {
+        "title": "ใช้คีย์บอร์ดได้เต็มที่"
+      },
+      "tile11": {
+        "title": "รู้การใช้งานและขีดจำกัดอัตรา"
+      },
+      "tile12": {
+        "title": "PDF, รูปภาพ, CSV, Markdown"
       }
+    }
+  },
+  "setupScriptPrompt": {
+    "candidateLabels": {
+      "codexEnvironment": "สภาพแวดล้อม Codex",
+      "packageManager": "ตัวจัดการแพ็กเกจ"
     }
   },
   "emulator": {
     "opening": {
+      "when": "เมื่อเปิด",
+      "description": "ใช้กับแท็บอีมูเลเตอร์ใหม่บนคอมพิวเตอร์นี้ เซสชัน workspace ที่มีอยู่ยังเชื่อมต่ออยู่",
+      "lastUsed": "ใช้ล่าสุด",
       "ask": "ถามทุกครั้ง",
-      "notFound": "ไม่พบ"
+      "specific": "อุปกรณ์ที่ระบุ",
+      "fixed": "อุปกรณ์เริ่มต้น",
+      "fixedDescription": "เลือกอุปกรณ์ที่มีอยู่ หากอุปกรณ์ไม่มีหรือใช้ไม่ได้ จะขอให้เลือกใหม่แทนการเริ่มแพลตฟอร์มอื่น",
+      "choose": "เลือกอุปกรณ์",
+      "notFound": "ไม่พบ",
+      "missing": "อุปกรณ์ที่บันทึกไว้ไม่อยู่บนคอมพิวเตอร์นี้แล้ว เลือกอุปกรณ์อื่น",
+      "unavailable": "runtime ของอุปกรณ์ที่บันทึกไว้ใช้ไม่ได้ เลือกอุปกรณ์อื่นหรือติดตั้ง runtime",
+      "askPrompt": "เลือกอุปกรณ์ที่จะเปิด",
+      "firstUse": "เลือกอุปกรณ์แรก Orca จะจำตัวเลือกที่สำเร็จไว้บนคอมพิวเตอร์นี้",
+      "missingOnServer": "อุปกรณ์ที่บันทึกไว้ไม่อยู่บน {{host}} แล้ว เลือกอุปกรณ์อื่น",
+      "firstUseOnServer": "เลือกอุปกรณ์แรก Orca จะจำตัวเลือกที่สำเร็จไว้บน {{host}}"
+    },
+    "errors": {
+      "disabled": "อีมูเลเตอร์มือถือถูกปิดใช้ในการตั้งค่า",
+      "notAvailable": "อีมูเลเตอร์มือถือใช้ไม่ได้",
+      "noSession": "ไม่มีเซสชันอีมูเลเตอร์ที่ใช้งานอยู่",
+      "noDeviceSpecified": "ไม่ได้ระบุอุปกรณ์อีมูเลเตอร์ เลือกอุปกรณ์เริ่มต้นใน การตั้งค่า > อีมูเลเตอร์มือถือ หรือส่งอุปกรณ์มาด้วย",
+      "workspaceChanged": "workspace เปลี่ยนไประหว่างที่อีมูเลเตอร์กำลังเริ่ม เชื่อมต่ออีมูเลเตอร์อีกครั้ง",
+      "noIosSimulators": "ไม่พบ iOS simulator เพิ่มได้ใน Xcode Settings > Platforms",
+      "simctlUnavailable": "xcrun simctl ใช้ไม่ได้",
+      "simulatorToolsUnavailable": "เครื่องมือ Xcode Simulator ใช้ไม่ได้ ติดตั้ง Xcode แบบเต็ม เปิดหนึ่งครั้ง แล้วเลือกด้วย `sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer`",
+      "requiresMacosXcode": "iOS Simulator ต้องใช้ macOS ที่มี Xcode Command Line Tools",
+      "simulatorNotFound": "ไม่พบ simulator {{udid}} สร้างได้ผ่าน Xcode > Window > Devices and Simulators",
+      "serveSimUnavailable": "serve-sim ใช้ไม่ได้",
+      "serveSimNoEndpoints": "serve-sim ไม่ได้ส่ง endpoint ของสตรีมกลับมา",
+      "serveSimEndpointUnreachable": "serve-sim เริ่มแล้วแต่เชื่อมต่อ endpoint ของสตรีมไม่ได้",
+      "deviceHubInputBlocked": "Device Hub ของ Xcode ควบคุมอินพุตของ simulator นี้อยู่ การแตะและการพิมพ์จึงไปไม่ถึง ออกจาก Device Hub แล้วเชื่อมต่อ simulator อีกครั้ง",
+      "androidSdkMissing": "ไม่พบ Android SDK ติดตั้ง Android Studio และตั้งค่า ANDROID_HOME",
+      "adbUnavailable": "adb ใช้ไม่ได้",
+      "noAndroidDevices": "ไม่พบอุปกรณ์ Android หรือ AVD สร้างได้ใน Android Studio",
+      "androidDeviceNotRunning": "อุปกรณ์ Android \"{{device}}\" ไม่ได้ทำงาน บูตก่อน",
+      "unknownDeviceOrAvd": "\"{{device}}\" ไม่ใช่อุปกรณ์ที่ทำงานอยู่หรือ AVD ที่รู้จัก",
+      "avdBootTimeout": "AVD \"{{avdName}}\" บูตไม่เสร็จทันเวลา",
+      "avdExitedBeforeBoot": "AVD \"{{avdName}}\" หยุดก่อนบูตเสร็จ: {{detail}}",
+      "scrcpyDownloadFailed": "ดาวน์โหลดเซิร์ฟเวอร์ scrcpy ไม่ได้: {{detail}}",
+      "scrcpyServerInvalid": "เซิร์ฟเวอร์ scrcpy ที่ดาวน์โหลดไม่ถูกต้องหรือไม่สมบูรณ์"
+    },
+    "pane": {
+      "listDevicesFailed": "แสดงรายการอุปกรณ์อีมูเลเตอร์ไม่ได้",
+      "noDevices": "ไม่พบอุปกรณ์อีมูเลเตอร์ เพิ่ม iOS Simulator ใน Xcode หรือ Android Virtual Device ใน Android Studio",
+      "startFailed": "เริ่มอีมูเลเตอร์ไม่ได้ ตรวจสอบว่าตั้งค่า Xcode (iOS) หรือ Android Studio (Android) แล้ว จากนั้นลองอุปกรณ์อื่น",
+      "shutdownFailed": "ปิดอีมูเลเตอร์ไม่ได้ ลองอีกครั้ง หรือหยุดจากตัวจัดการอีมูเลเตอร์"
+    },
+    "settings": {
+      "availabilityCheckFailed": "ตรวจสอบความพร้อมของอีมูเลเตอร์ไม่ได้"
     },
     "picker": {
-      "starting": "กำลังเริ่ม"
+      "choose": "เลือกอีมูเลเตอร์",
+      "search": "ค้นหาอุปกรณ์…",
+      "empty": "ไม่มีอุปกรณ์ที่ตรงกัน",
+      "used": "อุปกรณ์ที่ใช้แล้ว",
+      "other": "อุปกรณ์อื่นบนคอมพิวเตอร์นี้",
+      "unavailable": "runtime ที่ใช้ไม่ได้",
+      "runtimeUnavailable": "runtime ใช้ไม่ได้",
+      "starting": "กำลังเริ่ม",
+      "otherOnServer": "อุปกรณ์อื่นบน {{host}}"
+    }
+  },
+  "ephemeralVm": {
+    "errors": {
+      "repoNotFound": "ไม่พบ repo: {{repoId}}",
+      "remoteRepoUnsupported": "recipe ของ VM ชั่วคราวรันบน host เดสก์ท็อปในเครื่องใน v1",
+      "recipeNotFound": "ไม่พบ recipe: {{recipeId}}",
+      "runtimeNotFound": "ไม่รู้จัก runtime ของ VM ชั่วคราว: {{runtimeId}}",
+      "runtimeRepoMissing": "runtime ของ VM ชั่วคราวไม่มี repo id: {{runtimeId}}",
+      "provisionCancelled": "ยกเลิกการจัดเตรียมแล้ว",
+      "startRefUnresolved": "ระบุ ref เริ่มต้นของ provisioned-root ไม่ได้: {{ref}}",
+      "defaultStartRefUnresolved": "ระบุ ref เริ่มต้นของ provisioned-root แบบค่าเริ่มต้นไม่ได้",
+      "recipeExited": "recipe ออกด้วยรหัส {{exitCode}}",
+      "recipeResultMissing": "recipe ไม่ได้สร้างผลลัพธ์ JSON",
+      "recipeResultNotJsonObject": "stdout ของ recipe ต้องเป็นออบเจ็กต์ JSON หนึ่งรายการ",
+      "recipeResultPairingCodeInvalid": "pairingCode ในผลลัพธ์ของ recipe ไม่ใช่รหัสจับคู่ Orca ที่ถูกต้อง",
+      "recipeResultProjectRootNotAbsolute": "projectRoot ในผลลัพธ์ของ recipe ต้องเป็นพาธ runtime แบบสัมบูรณ์",
+      "provisionedRootResultRequired": "recipe แบบ provisioned-root ต้องส่ง schemaVersion 2 พร้อม checkoutMode \"provisioned-root\"",
+      "provisionedRootNotConfigured": "ผลลัพธ์ของ recipe ขอ checkout แบบ provisioned-root แต่ recipe ไม่ได้กำหนดค่าไว้สำหรับแบบนั้น",
+      "destroyExited": "การทำลายออกด้วยรหัส {{exitCode}}",
+      "destroyFailed": "ทำลายไม่สำเร็จ",
+      "destroyDisabled": "การทำลายถูกปิดใช้สำหรับ recipe นี้",
+      "cleanupStopped": "ผู้ใช้หยุดการล้างข้อมูล",
+      "cleanupInterrupted": "การล้างข้อมูลถูกขัดจังหวะ ลองล้างข้อมูลอีกครั้งเพื่อทำต่อ",
+      "sshTargetRemoveFailed": "นำเป้าหมาย SSH ที่ซ่อนอยู่ออกไม่สำเร็จ",
+      "recipeExitedWithoutCode": "recipe ออกด้วยรหัสที่ไม่ทราบ",
+      "destroyExitedWithoutCode": "การทำลายออกด้วยรหัสที่ไม่ทราบ",
+      "suspendExited": "การพักออกด้วยรหัส {{exitCode}}",
+      "suspendExitedWithoutCode": "การพักออกด้วยรหัสที่ไม่ทราบ",
+      "resumeExited": "การทำงานต่อออกด้วยรหัส {{exitCode}}",
+      "resumeExitedWithoutCode": "การทำงานต่อออกด้วยรหัสที่ไม่ทราบ",
+      "recipeTimedOut": "ขั้นตอน {{mode}} ของ recipe ไม่เสร็จภายใน {{timeout}} Orca จึงหยุดไว้ ตรวจสอบเอาต์พุตของ recipe หรือเพิ่ม timeoutSeconds ใน orca.yaml หากต้องใช้เวลานานกว่านี้",
+      "provisionInterrupted": "Orca หยุดขณะกำลังสร้าง VM นี้ ทำลาย VM เพื่อคืนทรัพยากรของผู้ให้บริการ"
     }
   },
   "pet": {
     "importErrors": {
-      "fileUnreadable": "อ่านไฟล์ที่เลือกไม่ได้"
+      "unsupportedFile": "ไฟล์ไม่รองรับ เลือก PNG, APNG, JPG, GIF, WebP หรือ SVG",
+      "fileUnreadable": "อ่านไฟล์ที่เลือกไม่ได้",
+      "notAFile": "พาธที่เลือกไม่ใช่ไฟล์",
+      "fileTooLarge": "ไฟล์ใหญ่เกินไป ({{size}} MB) สูงสุด {{max}} MB",
+      "saveFailed": "บันทึกสัตว์เลี้ยงไม่ได้",
+      "pathUnreadable": "อ่านพาธที่เลือกไม่ได้",
+      "manifestMissing": "ชุดไม่มี pet.json",
+      "manifestInvalid": "pet.json ไม่ถูกต้อง",
+      "manifestSymlink": "pet.json ต้องไม่เป็น symlink",
+      "manifestParseFailed": "pet.json ไม่ถูกต้อง: {{detail}}",
+      "bundleSaveFailed": "บันทึกชุดสัตว์เลี้ยงไม่ได้",
+      "sheetPathNotRelative": "spritesheetPath ต้องเป็นพาธสัมพัทธ์กับชุด",
+      "sheetPathIsRoot": "spritesheetPath ต้องชี้ไปที่ไฟล์ ไม่ใช่รากของชุด",
+      "sheetPathEscapes": "spritesheetPath ออกนอกชุด",
+      "sheetSymlink": "spritesheet ต้องไม่เป็น symlink",
+      "sheetUnsupportedType": "spritesheet ต้องเป็น PNG, APNG, JPG, GIF หรือ WebP",
+      "sheetNotFound": "ไม่พบไฟล์ spritesheet",
+      "sheetNotAFile": "พาธ spritesheet ไม่ใช่ไฟล์",
+      "sheetTooLarge": "spritesheet ใหญ่เกินไป ({{size}} MB)",
+      "sheetSizeLimitExceeded": "spritesheet เกินขีดจำกัดขนาด",
+      "sheetUndecodable": "ถอดรหัสรูปภาพ spritesheet ไม่ได้",
+      "sheetFrameMismatch": "spritesheet {{sheetWidth}}×{{sheetHeight}} ไม่ใช่ผลคูณที่ลงตัวของเฟรม {{frameWidth}}×{{frameHeight}}",
+      "animationRowOutOfRange": "แอนิเมชัน \"{{name}}\" อ้างถึงแถว {{row}} แต่ชีตมี {{rows}} แถว",
+      "animationTooManyFrames": "แอนิเมชัน \"{{name}}\" มี {{frames}} เฟรม แต่ชีตมีเพียง {{columns}} คอลัมน์",
+      "animationDurationMismatch": "แอนิเมชัน \"{{name}}\" ประกาศระยะเวลาเฟรม {{durations}} รายการ แต่มี {{frames}} เฟรม",
+      "defaultAnimationMissing": "defaultAnimation \"{{name}}\" ไม่อยู่ใน animations"
+    },
+    "defaultLabels": {
+      "image": "สัตว์เลี้ยงที่กำหนดเอง",
+      "bundle": "ชุดสัตว์เลี้ยง"
     }
+  },
+  "diffComments": {
+    "lineRangeMeta": "บรรทัด {{start}}-{{end}}",
+    "lineMeta": "บรรทัด {{line}}"
+  },
+  "agentSendTargets": {
+    "disabledReason": {
+      "needsPermission": "agent ต้องการสิทธิ์",
+      "approvalUnseen": "agent อาจกำลังรอการอนุมัติ",
+      "hostUpdateRequired": "อัปเดต Orca บน host นี้เพื่อส่งให้ agent นี้"
+    }
+  },
+  "wslDistroHold": {
+    "terminalStopped": "WSL distro {{distro}} หยุดอยู่ Orca จึงไม่ได้เริ่ม terminal นี้ เริ่ม distro แล้วลองอีกครั้ง",
+    "terminalUnverifiable": "Orca ตรวจสอบไม่ได้ว่า WSL distro {{distro}} ทำงานอยู่หรือไม่ จึงไม่ได้เริ่ม terminal นี้ เริ่ม distro แล้วลองอีกครั้ง"
   },
   "relayedWsl": {
     "errors": {
+      "computerDisconnected": "คอมพิวเตอร์ที่ WSL host นี้ทำงานอยู่ขาดการเชื่อมต่อ",
+      "computerNeedsUpdate": "คอมพิวเตอร์ที่ WSL host นี้ทำงานอยู่ต้องอัปเดต Orca เพื่อเปิดจากที่นี่",
+      "computerNotConnected": "คอมพิวเตอร์ที่ WSL host นี้ทำงานอยู่ไม่ได้เชื่อมต่อ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+      "updateFromHostComputer": "อัปเดต WSL host นี้จาก Orca บนคอมพิวเตอร์ที่ host ทำงานอยู่",
       "machineCantReach": "{{machine}} เชื่อมต่อ host WSL นี้ไม่ได้ในขณะนี้ หากหยุดทำงานอยู่ ให้เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง"
     }
   },
@@ -29051,6 +29313,8 @@
       "createBotToConnect": "สร้าง bot บน {{host}} เพื่อเชื่อมต่อสิ่งนี้",
       "botWorkspaceUnavailable": "ตอนนี้ workspace ของ agent นี้ไม่พร้อมใช้งานที่นี่ จึงเปิดหน้านี้ในนั้นไม่ได้",
       "signIn": {
+        "waitingFirst": "ลงชื่อเข้าใช้ด้วยบัญชี Orca ที่ {{host}} ควรใช้ ในเบราว์เซอร์ของ Orca สำหรับ {{host}} ตรวจสอบว่าหน้าแสดง {{code}}",
+        "waiting": "อนุมัติในเบราว์เซอร์ของ Orca สำหรับ {{host}} ตรวจสอบว่าหน้าแสดง {{code}}",
         "copied": "คัดลอกลิงก์แล้ว",
         "copyLink": "คัดลอกลิงก์",
         "again": "ลงชื่อเข้าใช้ {{host}} อีกครั้ง",
@@ -29165,6 +29429,7 @@
       "homeDetail": "แชตหลัก: แชตหลักของ bot ความจำ ระบบอัตโนมัติ และคำขอจากผู้อื่นจะมาที่นี่",
       "sideDetail": "แชตข้างเคียง: หัวข้อแยกกับ bot นี้",
       "teammateHomeDetail": "แชตหลัก: แชตหลักกับ agent นี้ คำขอและคำตอบของ agent จะมาที่นี่",
+      "personHomeDetail": "หน้าหลักของ {{name}}: แชตหลักกับ agent นี้",
       "homeBanner": "เปิดหน้าของ {{name}}",
       "homeTitle": "แชตหลัก"
     },
@@ -29889,11 +30154,27 @@
   },
   "plugins": {
     "requiredFailures": {
-      "label": "ทีมกำหนดให้ใช้"
+      "toast": "ติดตั้ง plugin ที่จำเป็นไม่ได้",
+      "open": "เปิด plugin",
+      "label": "ทีมกำหนดให้ใช้",
+      "body": "Orca ติดตั้ง {{plugin}} ไม่ได้"
     },
     "frameSaveAs": {
+      "title": "บันทึกไฟล์",
       "allFiles": "ไฟล์ทั้งหมด"
+    },
+    "displayText": {
+      "tb0b38488": "ธีม GitHub สำหรับ Orca",
+      "tb8aa98fc": "ธีมเริ่มต้นของ VS Code สำหรับ Orca",
+      "tfc425a57": "recipe VM ของ Multipass",
+      "t0f9f5503": "ธีม VS Code ของ GitHub เอง: Light Default, Dark Default, Dark Dimmed และรุ่นคอนทราสต์สูง",
+      "t0b4f7e19": "ธีมสีเริ่มต้นของ VS Code ที่พอร์ตอย่างไม่เป็นทางการ: Dark Modern, Light Modern, Dark+ และ Light+",
+      "tc86eed7d": "วงจรชีวิตเริ่มต้นที่ผ่านการตรวจทานแล้วสำหรับ workspace แบบใช้แล้วทิ้งของ Multipass"
     }
+  },
+  "checks": {
+    "gitlabAllowedFailure": "อนุญาตให้ล้มเหลว",
+    "rerunUnsuccessful": "รันใหม่ไม่สำเร็จ"
   },
   "gitGraph": {
     "copyHash": "คัดลอก hash ของ commit",
@@ -29955,12 +30236,61 @@
     "openDiff": "เปิด diff"
   },
   "macosUpdateRequirement": {
-    "dismiss": "เข้าใจแล้ว"
+    "title": "การอัปเดต Orca ต้องใช้ macOS {{macos}} แล้ว",
+    "description": "Orca {{version}} ต้องใช้ macOS {{macos}} ขึ้นไป เวอร์ชันนี้ยังใช้งานได้ แต่จะไม่ได้รับอัปเดตใหม่บน Mac เครื่องนี้",
+    "checking": "กำลังตรวจสอบว่า Mac เครื่องนี้อัปเกรดได้หรือไม่…",
+    "upgradeDescription": "Mac เครื่องนี้อัปเกรดได้ อัปเดต macOS เพื่อรับ Orca ล่าสุด",
+    "unsupportedDescription": "Apple ไม่รองรับ macOS {{macos}} บน Mac เครื่องนี้",
+    "unknownDescription": "ยืนยันการอัปเกรดสำหรับ Mac เครื่องนี้ไม่ได้ คู่มือความเข้ากันได้ของ Apple อาจช่วยได้",
+    "whyTitle": "ทำไมจึงเปลี่ยน",
+    "whyIntro": "เราได้อัปเดตส่วนพื้นฐานของ Orca เช่น Electron และเอนจินเสียงพูดในอุปกรณ์ เพื่อให้ได้:",
+    "whySecurity": "การแก้ไขความปลอดภัยต่อเนื่องจาก Electron และ Chromium",
+    "whyPerformance": "เริ่มต้นเร็วขึ้นและเรียก API เนทีฟได้มีประสิทธิภาพขึ้น",
+    "whySystemApis": "รองรับ API การแจ้งเตือนของ macOS ปัจจุบันและการจัดเก็บใน Keychain อย่างปลอดภัย",
+    "whyRequirement": "ส่วนพื้นฐานที่ใหม่กว่านี้ต้องใช้ macOS {{macos}} ขึ้นไป",
+    "dismiss": "เข้าใจแล้ว",
+    "checkingAction": "กำลังตรวจสอบ Mac…",
+    "updateAction": "วิธีอัปเดต macOS",
+    "discussionAction": "ร่วมการสนทนา",
+    "checkAction": "ตรวจสอบความเข้ากันได้",
+    "settingsStatus": "Orca {{version}} ต้องใช้ macOS {{macos}} ขึ้นไป นี่คือเวอร์ชันล่าสุดสำหรับ Mac เครื่องนี้"
+  },
+  "remoteHostBrowserControl": {
+    "title": "{{host}} กำลังควบคุมแท็บเบราว์เซอร์",
+    "description": "agent บน SSH host นี้เปิดและใช้แท็บเบราว์เซอร์ของ Orca ใน workspace ของ host ได้ แท็บที่ host ควบคุมจะแสดงชื่อ host เปลี่ยนได้ใน การตั้งค่า > SSH",
+    "disallow": "ไม่อนุญาต",
+    "stopped": "{{host}} หยุดควบคุมแท็บเบราว์เซอร์จนกว่า Orca จะรีสตาร์ต",
+    "disallowed": "{{host}} ควบคุมแท็บเบราว์เซอร์ไม่ได้แล้ว เปิดกลับได้ใน การตั้งค่า > SSH",
+    "failed": "หยุด {{host}} ไม่ได้ ปิดการควบคุมเบราว์เซอร์ของ host ใน การตั้งค่า > SSH"
   },
   "speechModelUpdate": {
     "pill": {
+      "updateNotice": "การพิมพ์ด้วยเสียงที่เร็วขึ้นพร้อมติดตั้งแล้ว",
+      "retiredNotice": "การพิมพ์ด้วยเสียงย้ายไปใช้โมเดลเสียงพูดที่เร็วขึ้นแล้ว",
+      "installTooltip": "ดาวน์โหลดครั้งเดียว · {{size}} MB",
+      "downloading": "กำลังตั้งค่าการพิมพ์ด้วยเสียง",
+      "downloadingTooltip": "{{done}} จาก {{size}} MB",
+      "ready": "การพิมพ์ด้วยเสียงพร้อมแล้ว กด <kbd></kbd>",
+      "readyNoShortcut": "การพิมพ์ด้วยเสียงพร้อมแล้ว",
+      "failed": "การดาวน์โหลดหยุดลง ตรวจสอบการเชื่อมต่อ",
       "tryAgain": "ลองอีกครั้ง",
-      "dismiss": "ปิด"
+      "deleteOld": "ลบโมเดลเก่า",
+      "deleteFailed": "ลบ {{model}} ไม่สำเร็จ",
+      "dismiss": "ปิด",
+      "cancelDownload": "ยกเลิกการดาวน์โหลด"
+    }
+  },
+  "renderer": {
+    "lib": {
+      "filePreview": {
+        "remoteFileUnsupported": "เปิดใน Orca Browser ใช้ได้กับไฟล์ในเครื่องเท่านั้น",
+        "twinFileUnsupported": "โปรเจกต์นี้อยู่บน host มากกว่าหนึ่งเครื่อง Orca จึงไม่รู้ว่าจะเปิดสำเนาใด"
+      }
+    }
+  },
+  "nestedImport": {
+    "error": {
+      "notInScan": "ไม่พบ repository ในผลการสแกน repository ที่ซ้อนกัน"
     }
   },
   "usage": {
