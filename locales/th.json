@@ -20430,14 +20430,36 @@
         "details": "รายละเอียด",
         "listLabel": "agent",
         "untitled": "agent ไม่มีชื่อ",
+        "resumedAutomatically": "ดำเนินการต่ออัตโนมัติแล้ว",
+        "changeInSettings": "เปลี่ยนในการตั้งค่า",
+        "dismissAll": "ปิดทั้งหมด",
         "dismiss": "ปิด",
         "retry": "ลองอีกครั้ง",
+        "stateResumed": "ดำเนินการต่อแล้ว",
         "stateNeedsYou": "รอการตอบกลับ",
+        "stateResuming": "กำลังดำเนินการต่อ",
+        "resumingOne": "กำลังดำเนินการ {{name}} ต่อ…",
+        "failedOne": "ดำเนินการ {{name}} ต่อไม่ได้",
+        "failedSome_one": "ดำเนินการต่อไม่สำเร็จ: {{count}}/{{total}}",
+        "failedSome_other": "ดำเนินการต่อไม่สำเร็จ: {{count}}/{{total}}",
+        "resumedOne": "ดำเนินการ {{name}} ต่อแล้ว",
+        "resumedMany_one": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
+        "resumedMany_other": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
         "needYou_one": "{{count}} รายการรอการตอบกลับ",
-        "needYou_other": "{{count}} รายการรอการตอบกลับ"
+        "needYou_other": "{{count}} รายการรอการตอบกลับ",
+        "resumedCount_one": "ดำเนินการต่อแล้ว {{count}}",
+        "resumedCount_other": "ดำเนินการต่อแล้ว {{count}}",
+        "groupNeedsYou_one": "รอการตอบกลับ · {{count}}",
+        "groupNeedsYou_other": "รอการตอบกลับ · {{count}}",
+        "groupResuming_one": "กำลังดำเนินการต่อ · {{count}}",
+        "groupResuming_other": "กำลังดำเนินการต่อ · {{count}}",
+        "groupStopped_one": "หยุดแล้ว · {{count}}",
+        "groupStopped_other": "หยุดแล้ว · {{count}}"
       },
       "RunTargetCombobox": {
-        "wslDistro": "distro WSL"
+        "noWslDistros": "ไม่พบ WSL distro",
+        "wslDistro": "distro WSL",
+        "wslDistroHint": "Linux distro บนพีซีนี้"
       }
     },
     "i18n": {
@@ -20445,16 +20467,81 @@
         "copy": {
           "f0a4b8c2d1": "PR",
           "e9f3a7b1c0": "pull request",
+          "d8e2f6a0b9": "pull request",
           "c7d1e5f9a8": "GitHub",
           "c4e8f1a2b9": "MR",
           "b3d7e0f1a8": "merge request",
+          "a2c6d9e0f7": "merge request",
           "91b5c8d7e6": "GitLab"
         }
       }
     },
     "runtime": {
+      "remoteServerUpdateErrors": {
+        "manualRequired": "ต้องอัปเดตเซิร์ฟเวอร์นี้เองผ่านตัวจัดการบริการ",
+        "notAvailable": "เซิร์ฟเวอร์ไม่รายงานว่ามีอัปเดตแล้ว ตรวจสอบอีกครั้ง",
+        "notDownloaded": "อัปเดตเซิร์ฟเวอร์ยังดาวน์โหลดไม่เสร็จ",
+        "legacyServer": "อัปเดตเซิร์ฟเวอร์นี้เองหนึ่งครั้งเพื่อเปิดใช้การอัปเดตระยะไกล",
+        "updaterTimeout": "หมดเวลารอตัวอัปเดตของเซิร์ฟเวอร์",
+        "requestedVersionUnavailable": "ตัวอัปเดตของเซิร์ฟเวอร์ไม่มี Orca เวอร์ชันที่ขอ",
+        "updateUnavailable": "เซิร์ฟเวอร์ไม่ได้รายงานว่ามีอัปเดต",
+        "downloadIncomplete": "อัปเดตเซิร์ฟเวอร์ดาวน์โหลดไม่เสร็จ",
+        "reconnectTimeout": "เซิร์ฟเวอร์ไม่ได้เชื่อมต่อกลับมาด้วยเวอร์ชันที่อัปเดต",
+        "policyBlocked": "นโยบายการอัปเดตปัจจุบันไม่อนุญาตการอัปเดตเซิร์ฟเวอร์นี้",
+        "serverPolicyBlocked": "นโยบายของผู้ดูแลเซิร์ฟเวอร์นี้ไม่อนุญาตการอัปเดตนี้",
+        "versionMismatch": "อัปเดตเซิร์ฟเวอร์ที่ดาวน์โหลดมีการเปลี่ยนแปลงก่อนติดตั้ง ตรวจสอบอีกครั้งก่อนลองใหม่",
+        "runtimeChanged": "เซิร์ฟเวอร์นี้รีสตาร์ตหลังจากตรวจสอบ ตรวจสอบอีกครั้งก่อนลองใหม่"
+      },
+      "webRuntimeSession": {
+        "remoteHostDisconnected": "workspace ไม่ได้เชื่อมต่อกับ Orca host ระยะไกล",
+        "splitSourceUnpublished": "แยกบานหน้าต่างไม่ได้: terminal ยังไม่เริ่มทำงานบน host",
+        "terminalCreateUnconfirmed": "Orca ยืนยันไม่ได้ว่า terminal ใหม่เปิดบน host แล้ว"
+      },
+      "gitlabJobTraceClient": {
+        "loadFailed": "โหลด log ของงาน GitLab ไม่สำเร็จ",
+        "emptyTrace": "ไม่มี log สำหรับงาน GitLab นี้",
+        "timedOut": "หมดเวลาโหลด log ของงาน GitLab"
+      },
+      "githubCheckDetailsTimeout": {
+        "timedOut": "หมดเวลาโหลดรายละเอียด check"
+      },
+      "gitlabIpcTimeout": {
+        "timedOut": "หมดเวลาติดต่อกับ GitLab"
+      },
       "forgeCredentialTarget": {
+        "unknownHost": "ยังไม่ทราบเครื่องที่เป็นเจ้าของ repository นี้ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
         "thisComputer": "คอมพิวเตอร์นี้"
+      },
+      "remoteTerminal": {
+        "connectionClosed": "การเชื่อมต่อ runtime ระยะไกลปิดแล้ว",
+        "streamClosed": "สตรีม terminal ระยะไกลปิดแล้ว",
+        "streamEnded": "สตรีม terminal ระยะไกลสิ้นสุดแล้ว",
+        "streamStopped": "สตรีม terminal ระยะไกลไม่ตอบสนอง"
+      },
+      "jira": {
+        "currentSprintNeedsUpdate": "อัปเดตเซิร์ฟเวอร์ Orca ระยะไกลเพื่อกรอง issue ของ preset ตาม sprint ปัจจุบัน",
+        "transitionFieldsNeedsUpdate": "อัปเดตเซิร์ฟเวอร์ Orca ระยะไกลเพื่อส่งฟิลด์ที่จำเป็นของการเปลี่ยนสถานะ หรือเปลี่ยนสถานะให้เสร็จใน Jira"
+      },
+      "runtimeGitSyncClient": {
+        "completeMergeNeedsNewerHost": "การทำ merge ให้เสร็จต้องใช้ Orca ที่ใหม่กว่าบน host นี้ อัปเดต Orca บน host นั้น",
+        "continueRebaseNeedsNewerHost": "การทำ rebase ต่อต้องใช้ Orca ที่ใหม่กว่าบน host นี้ อัปเดต Orca บน host นั้น"
+      },
+      "runtimeGitWorkingTreeClient": {
+        "discardStagedNeedsNewerHost": "การทิ้งรายการที่ stage อย่างปลอดภัยต้องใช้ Orca ที่ใหม่กว่าบน host นี้ อัปเดต Orca หรือใช้ Unstage แล้วตรวจทานการเปลี่ยนแปลงก่อนทิ้ง",
+        "resolveConflictNeedsNewerHost": "การแก้ conflict ต้องใช้ Orca ที่ใหม่กว่าบน host นี้ อัปเดต Orca บน host นั้น"
+      },
+      "bitbucket": {
+        "credentialsNeedNewerServer": "อัปเดตเซิร์ฟเวอร์ Orca ระยะไกลเพื่อบันทึกข้อมูลรับรอง Bitbucket ที่นั่น"
+      },
+      "errors": {
+        "hostChangedInFlight": "host เปลี่ยนไประหว่างที่ {{method}} กำลังทำงาน รีเฟรชเพื่อดูว่าทำงานแล้วหรือไม่",
+        "linearFilterUpdateRequired": "ต้องอัปเดต runtime ระยะไกลนี้เพื่อกรอง issue ของ Linear",
+        "quickOpenUpdateRequired": "การค้นหาเปิดด่วนต้องใช้ Orca host ที่จับคู่ไว้ที่ใหม่กว่า อัปเดต host ระยะไกลแล้วเชื่อมต่อใหม่",
+        "remoteDownloadUpdateRequired": "การดาวน์โหลดไฟล์ระยะไกลต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดตเซิร์ฟเวอร์ headless แล้วลองอีกครั้ง"
+      },
+      "repoHooks": {
+        "candidateProvenanceMore": "{{first}} และอีก {{count}} รายการ",
+        "candidateProvenanceTwo": "{{first}} และ {{second}}"
       }
     },
     "ssh": {
@@ -20512,9 +20599,12 @@
     },
     "startup": {
       "webHostUnreachable": {
+        "title": "เชื่อมต่อ Orca host ไม่ได้",
+        "description": "ไม่มีสิ่งใดสูญหาย Orca จะโหลดใหม่เมื่อ host ตอบกลับ และจะไม่บันทึกการเปลี่ยนแปลงจนกว่าจะถึงตอนนั้น",
         "retry": "ลองเดี๋ยวนี้"
       },
       "webPairingRefused": {
+        "title": "Orca ปฏิเสธเบราว์เซอร์นี้",
         "retry": "ลองอีกครั้ง"
       }
     }
@@ -20523,39 +20613,135 @@
     "onboarding": {
       "flow": {
         "stepTooltip": {
+          "agent": "agent เริ่มต้น",
           "theme": "ลักษณะที่ปรากฏ",
+          "windowsTerminal": "Windows Terminal",
           "notifications": "การแจ้งเตือน",
-          "integrations": "การผสานรวม"
+          "integrations": "การผสานรวม",
+          "agentSurface": "แชตหรือ terminal"
         },
         "actions": {
-          "continue": "ดำเนินการต่อ"
+          "addFirstProject": "เพิ่มโปรเจกต์แรก",
+          "continue": "ดำเนินการต่อ",
+          "openingAddProject": "กำลังเปิดเพิ่มโปรเจกต์..."
+        },
+        "agentSurface": {
+          "title": "ต้องการทำงานกับ agent แบบใด",
+          "pickWhereAgentsOpen": "เลือกตำแหน่งที่ agent ใหม่จะเปิด"
+        },
+        "agentChat": {
+          "subtitle": "เลือก agent สำหรับ Chat UI agent ที่ไม่รองรับแชตจะเปิดใน terminal แทน"
+        },
+        "agentTerminal": {
+          "subtitle": "Orca ทำงานกับ agent แบบ CLI ทุกตัว เลือกตัวที่ใช้บ่อยที่สุด"
         }
       },
+      "skipConfirmation": {
+        "keepGoing": "ไม่ ทำต่อ"
+      },
       "theme": {
+        "hints": {
+          "system": "ตามระบบปฏิบัติการ",
+          "dark": "สบายตา",
+          "light": "สว่างและคมชัด"
+        },
         "looks": {
           "activeNow": "ตอนนี้",
           "browsePlugins": "เรียกดู plugin",
+          "browseThemePlugins": "เรียกดู plugin ธีม",
+          "colorMode": "โหมดสี",
+          "darkLook": "ลุคแบบมืด",
+          "darkLooks": "ลุคแบบมืด",
+          "lightLook": "ลุคแบบสว่าง",
+          "lightLooks": "ลุคแบบสว่าง",
           "moreThemes": "ธีมเพิ่มเติม",
+          "next": "ลุคเพิ่มเติม",
+          "orcaDark": "Orca Dark",
+          "orcaLight": "Orca Light",
+          "pluginsHint": "มีธีมเพิ่มเติมในรูปแบบ plugin",
+          "previous": "ลุคก่อนหน้า",
+          "showsWhenDark": "แสดงเมื่อระบบใช้โหมดมืด",
+          "showsWhenLight": "แสดงเมื่อระบบใช้โหมดสว่าง",
+          "slotLabel": "ลุคที่จะแก้ไข",
+          "sourceBuiltIn": "มีในตัว",
+          "sourceCommunity": "ชุดสีของ terminal",
           "themes": "ธีม"
+        },
+        "changeAnyTime": "เปลี่ยนได้ตลอดเวลาในการตั้งค่า"
+      },
+      "integrations": {
+        "capabilities": {
+          "startWorkspaceFromIssue": "เริ่ม workspace จาก issue หรือ pull request ใดก็ได้บน GitHub โดยกรอกชื่อเรื่องและบริบทไว้ให้",
+          "browseIssues": "เรียกดู issue และ pull request ของ GitHub ในมุมมองงานโดยไม่ต้องออกจาก Orca",
+          "reviewStatus": "ดูสถานะ issue สถานะ review และ check ของ CI ในทุก worktree",
+          "managePullRequests": "อ่าน แสดงความคิดเห็น และ merge pull request โดยไม่ต้องออกจาก Orca"
         }
+      },
+      "yoloPermissions": {
+        "overrideDescription": "agent เหล่านี้ยังคงรันคำสั่งและแก้ไขไฟล์ได้โดยไม่ถาม การตั้งค่าของแต่ละตัวจะแทนที่โหมด Yolo",
+        "fullAccessOverride": "{{agent}} ยังมีสิทธิ์เต็ม",
+        "useAgentOwnSettings": "ใช้การตั้งค่าของ {{agent}} เอง",
+        "useOwnSettings": "ใช้การตั้งค่าของตัวเอง",
+        "saveError": "เปลี่ยนสิทธิ์ไม่ได้ ลองอีกครั้ง",
+        "ownSettingsDescription": "ปิด = ใช้การตั้งค่าของ agent แต่ละตัว สิทธิ์ของ agent แต่ละตัวแทนที่สวิตช์นี้ได้"
+      },
+      "agentStep": {
+        "worksInChat": "ใช้ได้ใน Chat UI",
+        "chatAgents": "agent ใน Chat UI",
+        "terminalAgents": "ใช้เป็น agent ใน terminal ได้",
+        "terminalAgentsHint": "ไม่รองรับ Chat UI จึงเปิดใน terminal แทน",
+        "chatAvailable": "ใช้แชตได้",
+        "agentsOpenIn": "agent เปิดใน",
+        "terminalUi": "UI แบบ terminal",
+        "noAgentsForChat": "<em>ไม่พบ agent ใน PATH</em> Chat UI ใช้ได้กับ {{agents}} ติดตั้งหนึ่งตัว หรือดำเนินการต่อแล้วเพิ่ม agent ภายหลัง",
+        "noChatAgentsDetected": "<em>ไม่มี agent ใดที่ใช้ใน Chat UI ได้</em> agent ทั้งหมดจะเปิดใน terminal ดังนั้น terminal จึงเหมาะกว่า",
+        "opensInTerminalFit": "<em>{{agent}} เปิดใน terminal</em> ดังนั้น terminal จึงเหมาะกว่า",
+        "useTerminalInstead": "ใช้ terminal แทน",
+        "terminalTipHow": "แสดงวิธีเริ่ม agent ใน terminal",
+        "terminalTip": "สลับกลับได้ตลอดเวลาใน <em>การตั้งค่า → Chat UI</em> และยังเริ่ม agent ใดก็ได้ใน terminal จากเมนู <em>+</em>",
+        "terminalTipWeb": "สลับกลับได้ตลอดเวลาใน <em>การตั้งค่า → รายการตรวจสอบการเริ่มต้นใช้งาน</em> และยังเริ่ม agent ใดก็ได้ใน terminal จากเมนู <em>+</em>",
+        "terminalTipCaption": "คลิก <em>+</em> ในแถบแท็บ แล้วเลือก agent ที่มีเครื่องหมาย <em>(CLI)</em> หากติดตั้ง CLI ของ agent แชตไว้ ให้วางเมาส์บนแถวนั้นแล้วคลิกไอคอน terminal เพื่อใช้ CLI",
+        "chatTip": "ต้องการแชตด้วยหรือไม่ เปิดได้ตลอดเวลาใน <em>การตั้งค่า → Chat UI</em>",
+        "turnOnChat": "เปิดตอนนี้"
       },
       "agentSurface": {
         "chat": {
           "shortLabel": "แชต",
+          "shortDescription": "ข้อความและ diff ที่แสดงผลแล้ว",
           "label": "Chat UI",
-          "recommended": "แนะนำ"
+          "description": "agent ตอบกลับในแชต พร้อมข้อความและ diff ที่แสดงผลแล้ว",
+          "recommended": "แนะนำ",
+          "terminalFallback": "agent ที่ไม่รองรับแชตจะเปิดใน terminal แทน",
+          "noneDetected": "ไม่มี agent ที่ตรวจพบใดที่ใช้ใน Chat UI ได้"
         },
         "terminal": {
-          "label": "terminal"
+          "shortDescription": "CLI ของ agent แต่ละตัว",
+          "label": "terminal",
+          "description": "CLI ของ agent แต่ละตัว ตรงตามที่เผยแพร่ ใช้ได้กับ agent แบบ CLI ทุกตัว"
+        },
+        "switchNote": "ไม่ใช่ตัวเลือกถาวร สลับได้ตลอดเวลาใน <em>การตั้งค่า → Chat UI</em>",
+        "preview": {
+          "userMessage": "เพิ่มการลองใหม่ให้ fetchUser",
+          "agentMessage": "คำขอที่ล้มเหลวจะลองใหม่สูงสุด 3 ครั้ง",
+          "composerPlaceholder": "ถามต่อ…"
         }
+      },
+      "launchDemo": {
+        "userMessage": "แก้ test การอัปโหลดที่ไม่เสถียร",
+        "agentMessage": "เจอแล้ว ตัวจับเวลาการลองใหม่ไม่ได้ถูก mock",
+        "cliReady": "CLI ของ {{agent}} พร้อมแล้ว"
       }
     },
     "jiraIssueAssigneeField": {
       "label": "ผู้รับผิดชอบ",
-      "automatic": "อัตโนมัติ"
+      "automatic": "อัตโนมัติ",
+      "assignToMe": "มอบหมายให้ฉัน ({{name}})"
     },
     "jiraUserPicker": {
-      "select": "เลือก {{value0}}"
+      "select": "เลือก {{value0}}",
+      "search": "ค้นหาผู้ใช้",
+      "empty": "ไม่พบผู้ใช้",
+      "useKnownId": "ใช้ user ID ที่รู้จัก \"{{value0}}\""
     },
     "native-chat": {
       "install": {
@@ -22352,6 +22538,9 @@
         "settings": "การตั้งค่าการลงชื่อเข้าใช้…",
         "switched": "ตอนนี้ Antigravity ใช้ {{method}}",
         "switchFailed": "Orca เปลี่ยนวิธีที่ Antigravity ลงชื่อเข้าใช้ไม่ได้ ลองอีกครั้ง",
+        "confirmTitle": "สลับไปใช้ {{method}} หรือไม่",
+        "confirmBody": "แชต Antigravity ที่ทำงานบน host นี้จะรีสตาร์ต คำตอบที่กำลังสร้างจะหยุด แต่บทสนทนายังอยู่",
+        "confirm": "สลับ",
         "otherWays": "ลงชื่อเข้าใช้ด้วย API key หรือ gcloud แทนได้",
         "moreOptions": "ตัวเลือกเพิ่มเติม…",
         "useApiKey": "ใช้ Gemini API key",
@@ -22654,11 +22843,40 @@
     },
     "tab": {
       "bar": {
+        "SortableTabContextMenu": {
+          "switchToTerminalView": "ทำต่อใน terminal",
+          "switchToChatView": "ทำต่อในแชต",
+          "allowAutoClose": "อนุญาตให้ปิดอัตโนมัติ",
+          "scrollColorsLeft": "เลื่อนสีไปทางซ้าย",
+          "scrollColorsRight": "เลื่อนสีไปทางขวา"
+        },
         "BrowserTab": {
-          "closeOthers": "ปิดแท็บอื่น"
+          "closeOthers": "ปิดแท็บอื่น",
+          "muteTab": "ปิดเสียงแท็บ",
+          "unmuteTab": "เปิดเสียงแท็บ"
         },
         "EditorFileTabContextMenu": {
           "closeOthers": "ปิดแท็บอื่น"
+        },
+        "CopyTabIdMenuItem": {
+          "copied": "คัดลอก ID แท็บแล้ว",
+          "failed": "คัดลอก ID แท็บไม่ได้",
+          "copy": "คัดลอก ID แท็บ"
+        },
+        "bulkClose": {
+          "others": "ปิดแท็บอื่นหรือไม่",
+          "right": "ปิดแท็บทางขวาหรือไม่",
+          "left": "ปิดแท็บทางซ้ายหรือไม่",
+          "editors": "ปิดแท็บตัวแก้ไขทั้งหมดหรือไม่",
+          "description": "แท็บที่เลือกจะถูกปิด แท็บที่ปักหมุดจะยังเปิดอยู่",
+          "confirm": "ปิดแท็บ"
+        },
+        "chatRename": {
+          "empty": "ชื่อแชตต้องไม่ว่าง",
+          "failed": "เปลี่ยนชื่อแชตนี้ไม่ได้",
+          "hostUnreachable": "Orca ยืนยันไม่ได้ว่า host ของแชตนี้บันทึกชื่อได้ ลองอีกครั้งเมื่อเชื่อมต่อแล้ว",
+          "windowOnly": "เปลี่ยนชื่อเฉพาะในหน้าต่างนี้",
+          "windowOnlyUnavailable": "host นี้บันทึกชื่อแชตไม่ได้ หรือเวอร์ชัน Orca เข้ากันไม่ได้ หน้าต่างและอุปกรณ์อื่นจึงยังใช้ชื่อเดิม"
         }
       }
     },
@@ -22758,28 +22976,83 @@
         }
       },
       "creation": {
+        "worktreeReadyToast": "worktree {{name}} พร้อมแล้ว",
+        "workspaceReadyToast": "workspace {{name}} พร้อมแล้ว",
+        "goToWorktree": "ไปที่ worktree",
         "goToWorkspace": "ไปยัง workspace"
       },
       "delete": {
         "unsavedEdits": {
-          "reopen": "เปิดอีกครั้ง"
+          "closedToast_one": "ปิดไฟล์ที่มีการแก้ไขที่ยังไม่บันทึก {{count}} ไฟล์จาก {{workspace}} แล้ว",
+          "closedToast_other": "ปิดไฟล์ที่มีการแก้ไขที่ยังไม่บันทึก {{count}} ไฟล์จาก {{workspace}} แล้ว",
+          "reopen": "เปิดอีกครั้ง",
+          "reopenFailed": "เปิดไฟล์บางไฟล์อีกครั้งไม่ได้ เปิด workspace แล้วลองเปิดอีกครั้ง"
         }
+      },
+      "atRiskLocalFiles": {
+        "namesWithCount": "{{names}} และอีก {{value0}}",
+        "namesAndMore": "{{names}} และอื่น ๆ"
       }
     },
     "agentSessionContinuation": {
+      "preparingContext": "กำลังเตรียมบริบทแชตที่บันทึกไว้…",
       "handOffToAnotherAgent": "ส่งต่อให้ agent",
+      "untitledSession": "เซสชันปัจจุบัน",
       "agent": "agent",
+      "selectAgent": "เลือก agent",
+      "detectingAgents": "กำลังตรวจหา agent บน host ของ workspace นี้…",
+      "detectionFailed": "ตรวจหา agent บน host ของ workspace นี้ไม่ได้",
       "noAgents": "ไม่พบ agent ที่เปิดใช้งานบนโฮสต์ของ workspace นี้",
+      "onlySourceFamilyDetected": "บน host ของ workspace นี้มีเฉพาะ agent ที่ใช้ขีดจำกัดการใช้งานร่วมกับ {{agent}} เปิดใช้หรือติดตั้ง agent ตัวอื่น",
       "context": "บริบท",
       "starting": "กำลังเริ่ม…",
-      "copyPrompt": "คัดลอก prompt"
+      "noContext": "ไม่มีบริบทของเซสชันให้ทำต่อในเซสชันใหม่",
+      "agentDisabled": "{{agent}} ถูกปิดใช้ในการตั้งค่า agent",
+      "agentUnavailable": "ไม่พบ {{agent}} บน host ของ workspace นี้",
+      "sent": "ส่งบริบทของเซสชันให้ {{agent}} ในเซสชันใหม่แล้ว",
+      "deliveryFailed": "เซสชัน {{agent}} ใหม่เริ่มแล้ว แต่ส่งบริบทไม่ได้",
+      "deliveryUnconfirmed": "Orca ยืนยันไม่ได้ว่า {{agent}} ได้รับบริบทของเซสชันแล้ว ตรวจดูเซสชันใหม่ และวางบริบทเองหากช่องป้อนข้อมูลว่าง",
+      "copyPrompt": "คัดลอก prompt",
+      "launchFailed": "เริ่มเซสชัน {{agent}} ใหม่ไม่ได้",
+      "dialogTitleSentence": "ส่งต่อให้ agent อื่น",
+      "metaWithAgent": "จาก {{agent}} · {{session}} · ต้นฉบับไม่เปลี่ยนแปลง",
+      "meta": "{{session}} · ต้นฉบับไม่เปลี่ยนแปลง",
+      "modeLatestStatus": "สถานะล่าสุด (แนะนำ)",
+      "modeFullTranscript": "บันทึกการสนทนาทั้งหมด",
+      "modeFullCost": "ช้ากว่า และใช้เครดิตแพ็กเกจหรือ API มากกว่า",
+      "startSessionSentence": "เริ่มเซสชัน"
+    },
+    "status": {
+      "bar": {
+        "workspaceSpace": {
+          "otherTopLevelItems": "รายการระดับบนสุดอื่น ({{value0}})"
+        }
+      }
+    },
+    "cmd-j": {
+      "paletteSessionAge": {
+        "minutes": "{{value0}} นาที",
+        "hours": "{{value0}} ชั่วโมง",
+        "days": "{{value0}} วัน",
+        "underOneMinute": "<1 นาที"
+      }
     },
     "terminalPane": {
       "TerminalContextMenu": {
         "copySessionId": "คัดลอก Session ID",
+        "copySessionIdSuccess": "คัดลอก ID เซสชันแล้ว",
+        "copySessionIdError": "คัดลอก ID เซสชันไม่ได้",
+        "copySessionIdUnavailable": "ไม่มี ID เซสชันให้คัดลอก",
         "copyOrcaSessionId": "คัดลอก ID เซสชันของ Orca",
+        "orcaSessionIdTooltip": "ID ของ Orca สำหรับ agent นี้ แยกจาก ID เซสชันของ CLI ของ agent เอง agent ใช้ ID นี้อ้างถึงกันผ่าน Orca",
         "orcaSessionIdCopied": "คัดลอก ID เซสชันของ Orca แล้ว",
         "orcaSessionIdCopyFailed": "คัดลอก ID เซสชันของ Orca ไม่ได้"
+      },
+      "hostFile": {
+        "updateHostForOutsideFiles": "อัปเดต Orca บน {{value0}} เพื่อเปิดไฟล์นอก workspace"
+      },
+      "paste": {
+        "clipboardUnpastable": "วางไฟล์ที่คัดลอกไม่ได้ ลองลากไฟล์ไปที่ terminal"
       }
     },
     "settings": {
@@ -23389,32 +23662,96 @@
         "styleNone": "ไม่มี"
       }
     },
+    "agentChildRow": {
+      "ended": "สิ้นสุดแล้ว"
+    },
+    "jiraIssueTitleField": {
+      "generate": "สร้างชื่อเรื่องจากคำอธิบาย",
+      "stop": "หยุดสร้างชื่อเรื่อง",
+      "canceled": "ยกเลิกการสร้างแล้ว",
+      "webUnavailable": "สร้างชื่อเรื่อง Jira ใน web client ไม่ได้",
+      "hostUpdateRequired": "การสร้างชื่อเรื่อง Jira ต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดต host ของการเชื่อมต่อ Jira แล้วลองอีกครั้ง",
+      "generating": "กำลังสร้างชื่อเรื่อง คลิกเพื่อหยุด",
+      "failed": "สร้างสรุปจากคำอธิบายไม่สำเร็จ"
+    },
     "markdown-callout": {
       "note": "บันทึก",
-      "tip": "เคล็ดลับ"
+      "tip": "เคล็ดลับ",
+      "important": "สำคัญ",
+      "warning": "คำเตือน",
+      "caution": "ข้อควรระวัง"
     },
     "automations": {
       "openIn": "เปิดใน",
       "chat": "แชต",
       "terminal": "terminal",
+      "runChatUnavailable": "ใช้แชตของการรันไม่ได้ แสดง workspace แทน ผลลัพธ์ที่บันทึกไว้ยังอยู่ในรายละเอียดการรัน",
       "runTerminalUnavailable": "terminal ของการรันไม่พร้อมใช้งาน"
     },
+    "agentCombobox": {
+      "clearSelection": "ล้างการเลือก agent",
+      "startInTerminal": "เริ่ม {{value0}} ใน terminal"
+    },
+    "newWorkspace": {
+      "agentOptional": "agent [ไม่บังคับ]",
+      "createDescription": "เลือกโปรเจกต์และชื่อ workspace เลือก agent หากต้องการเริ่ม agent"
+    },
+    "JiraIssueWorkspace": {
+      "pendingChange": "มีการเปลี่ยนแปลง issue อื่นกำลังดำเนินการอยู่"
+    },
     "linearWorkspacePicker": {
-      "empty": "ไม่พบ workspace"
+      "search": "ค้นหา workspace ของ Linear",
+      "empty": "ไม่พบ workspace",
+      "label": "workspace ของ Linear",
+      "all": "workspace ของ Linear ทั้งหมด",
+      "unavailable": "workspace ของ Linear ที่ใช้ไม่ได้"
     },
     "jiraProjectPicker": {
-      "empty": "ไม่พบโปรเจกต์"
+      "search": "ค้นหาโปรเจกต์ Jira",
+      "empty": "ไม่พบโปรเจกต์",
+      "label": "โปรเจกต์ Jira",
+      "all": "โปรเจกต์ Jira ทั้งหมด"
     },
     "RepositoryJiraProjectSection": {
-      "keywordJira": "jira"
+      "saveFailed": "บันทึกโปรเจกต์ Jira เริ่มต้นไม่ได้",
+      "runtimeUpdate": "อัปเดต runtime นี้เพื่อบันทึกโปรเจกต์ Jira เริ่มต้น",
+      "title": "โปรเจกต์ Jira เริ่มต้น",
+      "description": "ใช้โปรเจกต์นี้เป็นค่าเริ่มต้นของตัวเลือก issue ของ Jira และรายการงาน เปลี่ยนได้สำหรับแต่ละ worktree",
+      "none": "ไม่มีโปรเจกต์เริ่มต้น",
+      "connect": "เชื่อมต่อ Jira ในการผสานรวมเพื่อเลือกโปรเจกต์",
+      "keywordJira": "jira",
+      "keywordDefaultProject": "โปรเจกต์เริ่มต้น",
+      "keywordIssuePicker": "ตัวเลือก issue"
     },
     "RepositoryBrowserProfileSection": {
+      "title": "โปรไฟล์เบราว์เซอร์",
+      "description": "แท็บเบราว์เซอร์ใหม่ในโปรเจกต์นี้ รวมถึงแท็บที่ agent เปิด จะใช้โปรไฟล์นี้ ชี้หลายโปรเจกต์ไปที่โปรไฟล์เดียวเพื่อแชร์การลงชื่อเข้าใช้",
+      "keywordProfile": "โปรไฟล์เบราว์เซอร์",
       "keywordCookies": "cookies",
       "keywordSignIn": "sign in ลงชื่อเข้าใช้",
-      "selectLabel": "โปรไฟล์สำหรับแท็บใหม่"
+      "selectLabel": "โปรไฟล์สำหรับแท็บใหม่",
+      "inherit": "การตั้งค่าเบราว์เซอร์ ({{scope}})",
+      "deletedOption": "โปรไฟล์ที่ถูกลบ",
+      "deleted": "โปรไฟล์ที่เลือกไว้สำหรับโปรเจกต์นี้ถูกลบแล้ว แท็บใหม่จึงใช้ตามการตั้งค่าเบราว์เซอร์",
+      "saveFailed": "บันทึกโปรไฟล์เบราว์เซอร์ไม่ได้ Orca บน host ของโปรเจกต์นี้อาจต้องอัปเดต"
     },
     "managed-runtime": {
+      "cancelled": "ยกเลิกการติดตั้งแล้ว",
       "cancelling": "กำลังยกเลิก…",
+      "damaged": "{{agent}} ชุดนี้เสียหาย",
+      "downloadSize": "ดาวน์โหลด {{size}} MB",
+      "downloading": "กำลังดาวน์โหลด {{done}} MB",
+      "downloadingOf": "กำลังดาวน์โหลด {{done}} MB จาก {{total}} MB",
+      "external": "ใช้ {{agent}} ที่ติดตั้งเอง",
+      "externalShort": "ใช้ชุดที่ติดตั้งเอง",
+      "extracting": "กำลังแตกไฟล์ {{agent}}…",
+      "extractingShort": "กำลังแตกไฟล์…",
+      "failed": "ติดตั้งไม่สำเร็จ ลองอีกครั้ง",
+      "cancelFailed": "ยกเลิกการติดตั้งไม่ได้ ลองอีกครั้ง",
+      "install": "ติดตั้ง {{agent}}",
+      "installedByOrca": "ติดตั้งโดย Orca · {{version}}",
+      "notInstalled": "ยังไม่ได้ติดตั้ง",
+      "progress": "ดาวน์โหลด {{agent}}",
       "reinstallShort": "ติดตั้งใหม่",
       "removing": "กำลังนำออก…",
       "verifying": "กำลังตรวจสอบ…",
@@ -24957,6 +25294,7 @@
     "arguments": "อาร์กิวเมนต์",
     "noModels": "ไม่มีโมเดลที่ตรงกับการค้นหา",
     "clearSearch": "ล้างการค้นหา",
+    "installAgent": "ติดตั้ง {{agent}}",
     "agents": "agent",
     "openIn": "เปิดใน",
     "surfaceChat": "แชต",
@@ -28089,6 +28427,7 @@
     }
   },
   "languages": {
+    "builtIn": "มีในตัว",
     "installing": "กำลังติดตั้ง…",
     "current": "ปัจจุบัน",
     "continue": "ดำเนินการต่อ",
@@ -28288,7 +28627,8 @@
     }
   },
   "pullRequestTab": {
-    "openAction": "pull request ที่เปิดอยู่"
+    "openAction": "pull request ที่เปิดอยู่",
+    "title": "pull request"
   },
   "sidebarPill": {
     "avail": "อัปเดต Orca",
