@@ -387,6 +387,7 @@
       "completeTitle": "นำเข้าเสร็จแล้ว",
       "retry": "ลองอีกครั้ง",
       "fromLabel": "จาก",
+      "importing": "กำลังนำเข้า…",
       "submit": "นำเข้า",
       "actionShort": "นำเข้า",
       "status": {
@@ -397,6 +398,7 @@
       "unknownOrigin": "ไม่ทราบ"
     },
     "signInImport": {
+      "importing": "กำลังนำเข้า…",
       "retry": "ลองอีกครั้ง",
       "importAction": "นำเข้า",
       "showDetails": "แสดงรายละเอียด",
@@ -2987,6 +2989,8 @@
         "444865b4a8": "ชื่อเรื่อง",
         "0b6b5646ed": "ยังไม่ได้มอบหมาย",
         "0cc62bd690": "คัดลอก prompt",
+        "38839801e8": "คัดลอก key",
+        "779bb91ee0": "คัดลอก URL",
         "666cfdd835": "ไม่ทราบ",
         "ef21405c6d": "issue ของ Jira",
         "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย"
@@ -3017,6 +3021,7 @@
         "b0eac92d85": "ลองอีกครั้ง",
         "543970c87a": "กิจกรรม",
         "e1e0a9bca9": "เริ่ม workspace",
+        "9a9a884236": "คัดลอก URL",
         "f63ef94ea8": "issue",
         "f6c6381593": "คัดลอก prompt",
         "db3f269d98": "ค้นหาโปรเจกต์",
@@ -3038,6 +3043,7 @@
         "04008e6c46": "เริ่ม workspace",
         "a4fcc57522": "ยังไม่มีความคิดเห็น",
         "fde849b2b6": "ความคิดเห็น",
+        "9dc54172db": "ปิด · Esc",
         "d369841269": "ส่งความคิดเห็น",
         "2fcff829a8": "เพิ่มความคิดเห็น…",
         "6ab35eafd5": "เพิ่มความคิดเห็นไม่สำเร็จ",
@@ -3278,6 +3284,7 @@
         "154b0fa623": "สถานะ",
         "7d08e8be0f": "เริ่ม",
         "af9e877f30": "ไม่มี label",
+        "d6cda23ef1": "สมาชิก",
         "ecbcc83140": "ชื่อโปรเจกต์",
         "6244a02f46": "เปิดใน Linear",
         "b1eaa18ace": "issue",
@@ -3299,6 +3306,7 @@
         "f6fa3c97d0": "ผู้ review",
         "8aba10579d": "ผู้รับผิดชอบ",
         "b797bdd7c3": "ล้างการค้นหา",
+        "4826fd1ad8": "ปิด · Esc",
         "cb98f0350c": "สร้างเมื่อ {{value0}}",
         "585dba2989": "เปิด workspace ที่แนบกับ issue นี้ไม่ได้",
         "534a9c6017": "เปิด workspace ที่แนบกับ pull request นี้ไม่ได้",
@@ -3715,6 +3723,7 @@
             "surfaces": {
               "8bbecb2510": "ไม่มี",
               "1748d3b9af": "label",
+              "65bda65159": "สมาชิก",
               "3fb6473111": "เริ่ม",
               "9ddb58edbd": "สถานะ",
               "bb1405eff8": "เป้าหมายสำคัญ",
@@ -4784,6 +4793,7 @@
           "6a62a0168c": "ไม่พบรายการที่ตรงกัน",
           "35b9a724a0": "พร้อมใช้งาน",
           "allSources": "ทั้งหมด",
+          "closeTooltip": "ปิด · Esc",
           "moreActions": "การดำเนินการอื่น",
           "sharedLinks": "ลิงก์ที่แชร์",
           "retry": "ลองอีกครั้ง"
@@ -4873,6 +4883,7 @@
         },
         "managedInstall": {
           "remove": "นำออก",
+          "scopeGlobal": "ทุกที่",
           "skillEdited": "แก้ไขแล้ว",
           "skillMissing": "ไม่พบ"
         },
@@ -12039,6 +12050,7 @@
             "panel": {
               "content": {
                 "94557d68e2": "ความคิดเห็น",
+                "ba20d1a896": "ตอบกลับ {{value0}}",
                 "c1f6fc006a": "ตอบกลับ",
                 "6cc6eace26": "ลบ",
                 "03ca88f623": "แก้ไข",
@@ -12284,6 +12296,7 @@
           "ad192706e6": "สว่าง",
           "fa7b673ea9": "มืด",
           "827ea7b4a2": "ตามระบบ",
+          "ad19e5c916": "กำลังนำเข้า…",
           "906c4373fe": "settings การตั้งค่า"
         },
         "WindowsTerminalStep": {
@@ -12356,6 +12369,7 @@
           "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไม่สำเร็จ"
         },
         "MobilePageToolbar": {
+          "ad2284a9e2": "ปิด · Esc",
           "c669abcf8f": "ซ่อนจากแถบด้านข้าง"
         },
         "slides": {
@@ -12529,6 +12543,7 @@
             }
           },
           "ConnectIntegrationsList": {
+            "list_end": "และ",
             "list_mid": ","
           },
           "connect": {
@@ -13081,7 +13096,8 @@
           "18763ded26": "กำหนดการ",
           "29baf8f4c2": "แหล่งที่มา",
           "usageUnavailable": "ใช้งานไม่ได้",
-          "precheckNone": "ไม่มี"
+          "precheckNone": "ไม่มี",
+          "runNowStarting": "กำลังเริ่ม…"
         },
         "AutomationEditorDialog": {
           "57b722cbba": "agent",
@@ -13227,6 +13243,9 @@
         }
       },
       "agent": {
+        "AgentCombobox": {
+          "9c6b59fe58": "ตั้งเป็นค่าเริ่มต้น"
+        },
         "AgentSettingsDialog": {
           "50cdb57c03": "จัดการ agent AI ตั้งค่าเริ่มต้น และปรับแต่งคำสั่ง",
           "fc0268e4ed": "agent"
@@ -15793,6 +15812,7 @@
       "handOffToAnotherAgent": "ส่งต่อให้ agent",
       "agent": "agent",
       "context": "บริบท",
+      "starting": "กำลังเริ่ม…",
       "copyPrompt": "คัดลอก prompt"
     },
     "terminalPane": {
@@ -17493,6 +17513,7 @@
     },
     "botEvents": {
       "editInChat": "แก้ไขในแชต",
+      "andMore": "{{names}} และอีก {{count}} รายการ",
       "unnamed": {
         "githubRepo_one": "1 repository",
         "githubRepo_other": "{{count}} repository",
@@ -18216,123 +18237,629 @@
         "refusedOne": "ปฏิเสธ",
         "missedDetail": "เกินช่วงผ่อนผันสำหรับการรันที่พลาดของระบบอัตโนมัติ",
         "unavailable": "ใช้งานไม่ได้",
-        "chat": "แชต"
+        "unverifiable": "ยืนยันไม่ได้",
+        "unverifiableDetail": "ติดต่อคอมพิวเตอร์ของ {{bot}} ไม่ได้",
+        "run": "การรัน #{{number}}",
+        "chat": "แชต",
+        "runIn": "การรัน #{{number}} ใน {{place}}"
+      },
+      "where": {
+        "is": "เป็น {{values}}",
+        "isNot": "ไม่ใช่ {{values}}",
+        "contains": "มี {{values}}",
+        "exists": "มีอยู่",
+        "missing": "ไม่มี",
+        "text": "เนื้อหามีคำว่า “{{text}}”",
+        "subject": "เกี่ยวกับ {{subject}}",
+        "and": "และ"
       },
       "copy": "คัดลอก",
       "url": "URL",
+      "reveal": "แสดง",
+      "copyUrl": "คัดลอก URL",
+      "headerKey": "key ใน header",
+      "copyKey": "คัดลอก key",
       "card": {
-        "title": "Webhook"
+        "title": "Webhook",
+        "starts": "webhook · เริ่ม “{{automation}}”"
       },
+      "theBot": "bot",
+      "fallbackNamed": "webhook “{{automation}}” ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์: การตั้งค่า › bot › {{bot}} › webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอ {{bot}} ที่นี่",
+      "fallback": "webhook นี้ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์ ในการตั้งค่าของ bot ที่ webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอ bot ที่นี่",
+      "copiedNoClear": "ล้างคลิปบอร์ดเมื่อใช้เสร็จ เบราว์เซอร์นี้รับประกันไม่ได้ว่าจะล้างให้",
+      "pausedSignedOut": "{{hooks}} · หยุดชั่วคราวขณะออกจากระบบ",
       "copied": "คัดลอกแล้ว"
     },
     "upNext": {
+      "looked": "สำรวจเมื่อ {{time}}",
+      "lookedYesterday": "สำรวจเมื่อวาน {{time}}",
+      "lookNow": "สำรวจตอนนี้",
       "start": "เริ่ม",
       "dismiss": "ปิด",
       "hostOffline": "คอมพิวเตอร์ของ {{bot}} ออฟไลน์",
-      "title": "คำแนะนำ"
+      "title": "คำแนะนำ",
+      "lookNowRunning": "กำลังสำรวจอยู่แล้ว",
+      "lookNowPaused": "เปิด bot เพื่อสำรวจ",
+      "lookNowFailed": "เริ่มการสำรวจไม่ได้ ลองอีกครั้ง",
+      "startFailed": "คำแนะนำนั้นไม่อยู่ในรายการแล้ว",
+      "newSuggestions_one": "คำแนะนำใหม่ {{count}} รายการ · คลิกเพื่อดู",
+      "newSuggestions_other": "คำแนะนำใหม่ {{count}} รายการ · คลิกเพื่อดู",
+      "newCount": "ใหม่ {{count}} รายการ",
+      "newSuggestions": "คำแนะนำใหม่ {{count}} รายการ · คลิกเพื่อดู",
+      "lookingShort": "กำลังสำรวจ"
     },
     "firstScreen": {
+      "namesMore": "{{names}} และอีก {{count}} รายการ",
       "stepCreate": "สร้าง bot",
-      "tryAgain": "ลองอีกครั้ง"
+      "stepReply": "ข้อความแรก",
+      "notSignedInOnHost": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{host}}",
+      "notSignedInOnBotComputer": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บนคอมพิวเตอร์ที่รัน bot นี้",
+      "notSignedInOnWindows": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน Windows หากลงชื่อเข้าใช้ภายใน WSL ให้สร้าง bot บน host WSL แทน",
+      "notSignedInHere": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บนคอมพิวเตอร์นี้",
+      "projectsReading": "โปรเจกต์: กำลังดูสิ่งที่มีใน Orca…",
+      "projectsDone": "ดูโปรเจกต์แล้ว",
+      "projectsNone": "ยังไม่มีโปรเจกต์ใน Orca",
+      "projectsOne": "พบ 1 โปรเจกต์: {{names}}",
+      "projectsMany": "พบ {{count}} โปรเจกต์: {{names}}",
+      "githubReading": "GitHub: กำลังอ่าน PR ที่เปิดอยู่…",
+      "githubDone": "GitHub: ดูงานแล้ว",
+      "githubOne": "GitHub: มี PR ที่เปิดอยู่ 1 รายการ",
+      "githubMany": "GitHub: มี PR ที่เปิดอยู่ {{count}} รายการ",
+      "linearReading": "Linear: กำลังอ่าน issue ที่เปิดอยู่…",
+      "linearDone": "Linear: ดู issue แล้ว",
+      "linearOne": "Linear: มี issue ที่เปิดอยู่และได้รับมอบหมาย 1 รายการ",
+      "linearMany": "Linear: มี issue ที่เปิดอยู่และได้รับมอบหมาย {{count}} รายการ",
+      "linearMore": "Linear: มี issue ที่เปิดอยู่และได้รับมอบหมาย {{count}}+ รายการ",
+      "workspacesReading": "workspace: กำลังดูว่า agent ทำอะไรอยู่…",
+      "workspacesDone": "ดู workspace แล้ว",
+      "workspacesNone": "ไม่มี workspace ที่มี agent เปิดอยู่",
+      "workspacesOne": "workspace: มี agent เปิดอยู่ 1 รายการ",
+      "workspacesMany": "workspace: มี agent เปิดอยู่ {{count}} รายการ",
+      "toolsReading": "เครื่องมือ: เซิร์ฟเวอร์ MCP…",
+      "toolsDone": "ดูเซิร์ฟเวอร์ MCP แล้ว",
+      "toolsNone": "ยังไม่มีเซิร์ฟเวอร์ MCP",
+      "toolsOne": "เซิร์ฟเวอร์ MCP 1 รายการ: {{names}}",
+      "toolsMany": "เซิร์ฟเวอร์ MCP {{count}} รายการ: {{names}}",
+      "retryFailed": "ลองอีกครั้งไม่ได้ ลองใหม่ในอีกสักครู่",
+      "failed": "ตั้งค่าไม่เสร็จ",
+      "tryAgain": "ลองอีกครั้ง",
+      "subtitle": "bot ใหม่ · ใช้ {{agent}}",
+      "reading": "กำลังทำความรู้จักการตั้งค่า…",
+      "read": "กำลังทำความรู้จักการตั้งค่า"
+    },
+    "lookSteps": {
+      "slackThread": "เธรด Slack",
+      "slackChannel": "channel ของ Slack",
+      "reading": "กำลังอ่าน {{place}}",
+      "read": "อ่าน {{place}} แล้ว",
+      "checking": "กำลังตรวจ {{place}}",
+      "checked": "ตรวจ {{place}} แล้ว",
+      "lookingUp": "กำลังค้นหา {{query}}",
+      "lookedUp": "ค้นหา {{query}} แล้ว",
+      "checkingConnections": "กำลังตรวจการเชื่อมต่อ",
+      "checkedConnections": "ตรวจการเชื่อมต่อแล้ว"
     },
     "waits": {
+      "cancelNamed": "ยกเลิกการรอ {{name}}",
       "noDeadline": "ไม่มีกำหนดเวลา",
       "until": "จนถึง {{time}}"
     },
     "groups": {
+      "needsYou": "· ต้องการการตอบกลับ",
+      "stopCouldNotBeConfirmed": "ยืนยันการหยุดไม่ได้",
+      "useEachBotSNativeSessionForCommands": "ใช้เซสชันของ bot แต่ละตัวสำหรับคำสั่ง",
+      "attachmentsHostTooOld": "{{host}} ต้องอัปเดตเพื่อแนบไฟล์ในแชตกลุ่ม",
+      "attachmentsHostUnreachable": "ติดต่อ {{host}} ไม่ได้ ตรวจว่าออนไลน์และเชื่อมต่ออยู่ แล้วลองอีกครั้ง",
       "loadEarlierMessages": "โหลดข้อความก่อนหน้า",
+      "loadingGroup": "กำลังโหลดกลุ่ม…",
+      "manageMembers": "จัดการสมาชิก",
+      "newGroup": "กลุ่มใหม่",
       "name": "ชื่อ",
       "saving": "กำลังบันทึก…",
+      "allBots": "bot ทั้งหมด",
+      "onlyWhenMentioned": "เฉพาะเมื่อถูกกล่าวถึง",
       "stopValue": "หยุด {{value0}}",
+      "replyToValue": "ตอบกลับ {{value0}}",
+      "manageMembersMenu": "จัดการสมาชิก…",
+      "removingDefault": "การนำ {{name}} ออกจะเปลี่ยน การตอบกลับ เป็น เฉพาะเมื่อถูกกล่าวถึง",
+      "unavailableBot": "bot ที่ใช้ไม่ได้",
+      "allBotsCount": "bot ทั้งหมด · {{count}}",
+      "mentionedCount": "กล่าวถึง {{count}} ตัว",
+      "correctMention": "แก้การกล่าวถึง",
+      "memberRemoved": "นำสมาชิกออกแล้ว",
+      "composerPlaceholder": "ส่งข้อความถึงกลุ่ม @ เพื่อกล่าวถึง bot",
+      "startAConversationWithThisGroupMentionBots": "เริ่มบทสนทนากับกลุ่มนี้ กล่าวถึง bot ด้วย @ชื่อ หรือ @everyone",
+      "repliesValue": "การตอบกลับ: {{value0}}",
+      "repliesPrefix": "การตอบกลับ:",
+      "whoAnswers": "ผู้ที่ตอบข้อความ",
+      "peerAsked": "{{from}} ถาม {{to}}",
+      "peerTold": "{{from}} บอก {{to}}",
+      "peerFollowedUp": "{{bot}} ติดตามผล",
+      "peerReadItems": "{{bot}} อ่านอัปเดตของรายการแล้ว",
+      "handoffsPaused": "หยุดชั่วคราวหลังส่งต่อ {{count}} ครั้ง ตอบกลับเพื่อทำต่อ",
+      "peerReplyRead": "{{reader}} อ่านคำตอบของ {{peer}} แล้ว",
       "deleteTitle": "ลบ {{name}} ไหม",
+      "deleteDescription": "bot ในกลุ่มจะไม่ถูกลบ",
       "deleteConfirm": "ลบกลุ่ม",
+      "deleteGroupMenu": "ลบกลุ่ม…",
       "deleteGroup": "ลบกลุ่ม",
       "create": "สร้าง",
+      "dialogDescription": "bot ในกลุ่มใช้ห้องเดียวกัน",
+      "members": "สมาชิก",
       "you": "ผู้ใช้",
+      "namePlaceholder": "ตั้งชื่อกลุ่ม",
+      "useSuggestion": "ใช้ “{{name}}”",
+      "picked": "เลือก {{count}} ตัว",
+      "filter": "กรอง bot",
+      "pickTwo": "เลือก bot 2 ตัวขึ้นไป",
+      "sameComputer": "bot ในกลุ่มต้องอยู่บนคอมพิวเตอร์เดียวกัน",
+      "pairedComputersOnly": "กลุ่มเพิ่ม bot ได้เฉพาะจากคอมพิวเตอร์ที่จับคู่",
+      "needsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
+      "pickLocalBot": "เลือก bot บนคอมพิวเตอร์นี้",
       "thisComputer": "คอมพิวเตอร์เครื่องนี้",
+      "remoteNeedsChat": "เปิดแชตกับ {{name}} หนึ่งครั้ง แล้วเพิ่มเข้ากลุ่ม",
+      "remoteReplied": "ตอบกลับบน {{computer}}",
+      "remoteNotice": "ไม่ได้ตอบบน {{computer}}",
+      "remoteNotSent": "ไม่ได้ส่งถึง {{computer}}",
+      "remoteUnknown": "ไม่ทราบสถานะการส่ง",
+      "remoteStopped": "หยุดที่นี่",
+      "remoteSending": "กำลังถามบน {{computer}}…",
+      "remoteAsked": "ถามบน {{computer}} แล้ว",
+      "remoteMayAnswer": "อาจยังตอบบน {{computer}}",
+      "remoteShortened": "ย่อแล้ว คำตอบเต็มอยู่บน {{computer}}",
+      "homeUnavailable": "workspace หลักของ “{{name}}” บน {{host}} ใช้ไม่ได้",
+      "createdNotOpened": "สร้าง “{{name}}” แล้ว แต่เปิดไม่ได้",
       "retryOpen": "ลองอีกครั้ง",
+      "nameIt": "ตั้งชื่อกลุ่ม",
+      "suggestTwo": "{{a}} และ {{b}}",
+      "suggestThree": "{{a}}, {{b}} และ {{c}}",
+      "suggestMore": "{{a}}, {{b}} และอีก {{count}} ตัว",
       "tabKey": "แท็บ",
+      "pickOne": "เลือก bot",
+      "newThread": "เธรดใหม่ใน {{name}}",
+      "newThreadHint": "เริ่มใหม่",
+      "newThreadTab": "เธรดใหม่",
       "items": {
-        "filterBot": "บอต"
+        "orNames": "{{names}} หรือ {{last}}",
+        "emptyBotsNeedsYou": "ไม่มีอะไรจาก {{names}} ที่ต้องการการตอบกลับ",
+        "emptyBots": "ไม่มีรายการจาก {{names}}",
+        "emptyTitle": "ยังไม่มีรายการจากกลุ่มนี้",
+        "filterNamed": "กรองรายการ กรองตาม {{filter}}",
+        "filterBot": "บอต",
+        "filterShow": "แสดงรายการจาก",
+        "filterEverywhere": "ทุกที่",
+        "allClearInGroup": "ไม่มีอะไรใน {{group}} ที่ต้องการการตอบกลับ",
+        "showEverywhere": "แสดงทุกที่",
+        "sourceBotSettings": "การตั้งค่า bot"
       },
-      "notStarted": "ยังไม่เริ่ม"
+      "panel": {
+        "membersMore": "สมาชิก: {{names}} และอีก {{count}} ตัว",
+        "membersNamed": "สมาชิก: {{names}}",
+        "settings": "การตั้งค่ากลุ่ม…",
+        "members": "สมาชิก",
+        "membersCount": "สมาชิก {{count}}",
+        "noMembers": "ไม่มี bot ในกลุ่มนี้"
+      },
+      "deliveryUnconfirmed": "ยังไม่ยืนยันการส่ง",
+      "starting": "กำลังเริ่ม…",
+      "notStarted": "ยังไม่เริ่ม",
+      "renameThreadNeedsHostUpdate": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนชื่อเธรด",
+      "claimWindowFailed": "เพิ่มกลุ่มนี้ในหน้าต่างนี้ไม่ได้"
     },
     "google": {
+      "file": {
+        "tooLarge": "ไฟล์นี้ใหญ่เกินกว่าจะเป็นไฟล์แอป Google"
+      },
+      "appAdded": "เพิ่มแอป Google ของทีมแล้ว",
+      "disconnect": {
+        "title": "ยกเลิกการเชื่อมต่อ {{email}} ไหม",
+        "revokeNote": "bot จะหยุดใช้บัญชีนี้ที่นี่ และ Google จะยกเลิกสิทธิ์ของ Orca ทุกที่ที่เคยอนุญาต",
+        "removeNote": "bot จะหยุดใช้บัญชีนี้ที่นี่ การตั้งค่า bot ยังอยู่ จึงเปิดอีกครั้งได้ด้วย เชื่อมต่อ Google",
+        "remove": "นำออกจากคอมพิวเตอร์นี้",
+        "revoke": "นำออกและเพิกถอนที่ Google",
+        "promotes": "{{email}} จะเป็นค่าเริ่มต้น",
+        "removeOneNote": "bot จะหยุดใช้บัญชีนี้ที่นี่"
+      },
       "thisComputer": "คอมพิวเตอร์นี้",
+      "description": "ให้ bot ใช้ Gmail, Calendar และ Drive ในนามของเจ้าของบัญชี การลงชื่อเข้าใช้ Google จะอยู่บน {{host}}",
+      "updateServer": "อัปเดตเซิร์ฟเวอร์นี้เพื่อเชื่อมต่อ Google",
       "retry": "ลองอีกครั้ง",
+      "onFor": "เปิดสำหรับ {{bots}}",
+      "turnOnForBot": "เปิด Google ให้ bot จากตัวเชื่อมต่อของ bot",
       "add": {
+        "title": "เพิ่มบริการ Google",
+        "allOn": "bot ใช้บริการได้ครบทุกบริการแล้ว",
+        "note": "ลงชื่อเข้าใช้อีกครั้งเพื่อให้ bot ใช้ได้ {{have}} จะยังทำงานระหว่างนั้น",
+        "turnOn": "หากตั้งค่าแอป Google ของทีมไว้ ให้เปิดบริการใหม่สำหรับทีม",
+        "openGoogle": "เปิด Google",
+        "signIn": "ลงชื่อเข้าใช้อีกครั้ง สิ่งที่ยังปิดอยู่สำหรับทีมจะมีปุ่ม เปิด",
         "notNow": "ไว้ทีหลัง",
         "signInButton": "ลงชื่อเข้าใช้อีกครั้ง"
       },
+      "signIn": "ลงชื่อเข้าใช้ Google",
+      "shareButton": "แชร์การตั้งค่า",
+      "setUpTime": "ประมาณ 10 นาที",
+      "haveSetupFile": "มีไฟล์การตั้งค่าจากทีมไหม",
+      "importSetupFile": "นำเข้าไฟล์",
       "hostChoice": {
+        "description": "เลือกวิธีที่ {{bot}} ลงชื่อเข้าใช้ Gmail, Calendar และ Drive",
+        "orca": "Orca โฮสต์ให้",
+        "soon": "เร็วๆ นี้",
+        "orcaNote": "ลงชื่อเข้าใช้ด้วย Google",
+        "self": "โฮสต์เอง",
+        "selfNote": "แอป Google ของตัวเอง",
         "continue": "ดำเนินการต่อ"
       },
+      "connectDescription": "ให้ bot เข้าถึง Gmail, Calendar และ Drive การลงชื่อเข้าใช้จะอยู่บน {{host}}",
+      "links": {
+        "homePage": "หน้าหลักของแอปพลิเคชัน",
+        "privacyPolicy": "ลิงก์นโยบายความเป็นส่วนตัวของแอปพลิเคชัน",
+        "authorizedDomain": "โดเมนที่ได้รับอนุญาต",
+        "copy": "คัดลอก {{label}}",
+        "owner": "แอป Google นี้เป็นของเจ้าของบัญชี ลิงก์เหล่านี้เพียงชี้ไปที่ Orca"
+      },
+      "setUp": "ตั้งค่า Google",
+      "setUpOpens": "เปิดแชตของ {{bot}}",
       "createBotToSetUp": "bot ใหม่",
-      "useAnotherSignIn": "ลงชื่อเข้าใช้ด้วย Google"
+      "setDefault": "ตั้งเป็นค่าเริ่มต้น",
+      "accountActions": "การดำเนินการของ {{email}}",
+      "addServiceMenu": "เพิ่มบริการ…",
+      "updateToAdd": "อัปเดต Orca บน {{host}} เพื่อเพิ่มบัญชี Google อื่น",
+      "account": "Google · {{email}}",
+      "accessBlocked": "เจอ ‘Access blocked’ ไหม",
+      "setUpNewApp": "ตั้งค่าแอป Google ใหม่",
+      "useAnother": "ใช้บัญชีอื่น",
+      "useAnotherSignIn": "ลงชื่อเข้าใช้ด้วย Google",
+      "useAnotherSignInDetail": "ใช้แอป Google ปัจจุบัน",
+      "setUpNewAppDetail": "หากแอปปัจจุบันใช้กับบัญชีหรือองค์กรนี้ไม่ได้",
+      "updateToSetUpNewApp": "อัปเดต Orca บน {{host}} เพื่อตั้งค่าแอป Google ใหม่",
+      "picker": {
+        "label": "บัญชี Google",
+        "addAccount": "เพิ่มบัญชีอื่น"
+      },
+      "setup": {
+        "unwatchableDownloads": "Orca เฝ้าดูโฟลเดอร์ Downloads ไม่ได้ ให้เพิ่มไฟล์แทน",
+        "teamFileTooLarge": "ไฟล์นี้ใหญ่เกินกว่าจะเป็นไฟล์แอป Google ของทีม",
+        "stoppedWatching": "หยุดเฝ้าดู Downloads แล้ว"
+      },
+      "callback": {
+        "signedIn": "ลงชื่อเข้าใช้ Google แล้ว",
+        "failed": "ลงชื่อเข้าใช้ Google ไม่ได้",
+        "cancelled": "ยกเลิกการลงชื่อเข้าใช้ Google แล้ว",
+        "returnToFinish": "กลับไปที่ Orca เพื่อทำให้เสร็จ",
+        "notThisSignIn": "ที่อยู่นั้นไม่ได้มาจากการลงชื่อเข้าใช้ Google ที่ Orca เพิ่งเริ่มบนคอมพิวเตอร์นี้ เริ่มใหม่ใน Orca",
+        "refusedAccessDenied": "การลงชื่อเข้าใช้ Google ถูกยกเลิก หรือไม่ได้รับอนุญาตให้เข้าถึง",
+        "refusedAdminPolicy": "ผู้ดูแล Google ขององค์กรบล็อกแอปนี้ ขอให้ผู้ดูแลอนุญาต",
+        "refusedOrgInternal": "แอป Google นี้จำกัดเฉพาะองค์กรของตัวเอง ลงชื่อเข้าใช้ด้วยบัญชีจากองค์กรนั้น",
+        "pasteWholeAddress": "ที่อยู่นั้นไม่ได้มาจากการลงชื่อเข้าใช้ Google ที่ Orca เพิ่งเริ่มบนคอมพิวเตอร์นี้ เริ่มใหม่ใน Orca วางที่อยู่ทั้งหมดจากเบราว์เซอร์",
+        "refusedOther": "Google ปฏิเสธการลงชื่อเข้าใช้ ({{reason}})",
+        "notForThisOrca": "การลงชื่อเข้าใช้นี้ไม่ได้มีไว้สำหรับ Orca นี้ กลับไปที่ Orca แล้วลองอีกครั้ง"
+      }
     },
     "googleSetup": {
       "receipt": {
-        "change": "เปลี่ยน"
+        "change": "เปลี่ยน",
+        "dismissed": "✓ ปิดแล้ว",
+        "imported": "✓ เพิ่มไฟล์ของทีมแล้ว",
+        "signedInAs": "✓ ลงชื่อเข้าใช้เป็น {{email}} แล้ว",
+        "signedIn": "✓ ลงชื่อเข้าใช้แล้ว",
+        "done": "✓ เสร็จแล้ว",
+        "takeOver": "✓ {{bot}} รับช่วงต่อจากตรงนี้",
+        "chose": "✓ เลือก {{what}} แล้ว",
+        "stopped": "การตั้งค่าหยุดลง"
+      },
+      "ended": "การตั้งค่า Google นี้จบแล้ว",
+      "heading": "เชื่อมต่อ Google",
+      "path": {
+        "title": "จะตั้งค่าแบบไหน",
+        "why": "สร้างแอป Google ของตัวเอง การลงชื่อเข้าใช้จึงอยู่บนคอมพิวเตอร์นี้",
+        "doIt": "ทำให้เลย",
+        "guideHere": "แนะนำที่นี่",
+        "guideBrowser": "แนะนำในเบราว์เซอร์",
+        "doItNote": "{{bot}} คลิกให้",
+        "guideHereNote": "คลิกเองใน Orca",
+        "guideBrowserNote": "คลิกเองในเบราว์เซอร์"
+      },
+      "account": {
+        "title": "จะใช้บัญชี Google ใด",
+        "note": "ทุกหน้าของ Google Cloud จะเปิดด้วยบัญชีที่เลือก",
+        "personal": "บัญชีส่วนตัว",
+        "work": "บัญชีงาน"
+      },
+      "services": {
+        "title": "จะใช้บริการ Google ใด",
+        "note": "บริการใดก็ได้ในนี้ช่วยให้หาคนตามชื่อได้ เพิ่มเติมภายหลังได้"
       },
       "continue": "ดำเนินการต่อ",
+      "movedDown": "ต่อด้านล่าง",
+      "connect": {
+        "titleAccount": "ลงชื่อเข้าใช้เพื่อเชื่อมต่อ {{email}}",
+        "title": "ลงชื่อเข้าใช้เพื่อเชื่อมต่อ",
+        "note": "เบราว์เซอร์จะเปิดหน้าลงชื่อเข้าใช้ของ Google การลงชื่อเข้าใช้ Google จะอยู่บนคอมพิวเตอร์นี้",
+        "warning": "Google จะแสดงคำเตือนเพราะแอปนี้เป็นของเจ้าของบัญชีและเพิ่งสร้างใหม่ เลือก Advanced แล้ว Go to Orca และติ๊กทุกช่องในหน้าถัดไป",
+        "noteOnHost": "เบราว์เซอร์จะเปิดหน้าลงชื่อเข้าใช้ของ Google การลงชื่อเข้าใช้ Google จะอยู่บน {{host}}"
+      },
+      "connected": {
+        "heading": "เชื่อมต่อ Google แล้ว",
+        "canUse": "{{bot}} ใช้ {{services}} ได้",
+        "add": "เพิ่มบริการ",
+        "share": "แชร์การตั้งค่า"
+      },
       "progress": {
         "waiting": "รอการตอบกลับ",
         "working": "กำลังทำงาน",
+        "heading": "กำลังตั้งค่า Google",
         "you": "ผู้ใช้"
       },
+      "letMe": "ให้ทำขั้นนี้แทน",
       "step": {
+        "account": "ลงชื่อเข้าใช้ Google",
+        "connect": "เชื่อมต่อและตรวจ",
+        "watching": "กำลังเฝ้าดูหน้า",
+        "headingCount": "ถึงตาผู้ใช้ · {{n}} จาก {{total}}",
         "openInBrowser": "เปิดในเบราว์เซอร์"
       },
+      "takeOver": "รับช่วงต่อจากตรงนี้",
+      "ownerStep": "ขั้นตอน {{step}} จาก 3",
       "otherAccount": "สลับบัญชี",
+      "keyMissed": "ดาวน์โหลด key แล้วแต่ Orca ไม่พบใช่ไหม",
+      "pickHostKey": "เลือกไฟล์ key ที่จะนำเข้า:",
+      "pickKeyHere": "เลือกไฟล์บนคอมพิวเตอร์นี้",
       "action": {
+        "makeNewKey": "สร้าง key ใหม่",
+        "importKey": "นำเข้าไฟล์ key",
+        "allow": "อนุญาต {{services}}",
         "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+        "continueWithout": "ทำต่อโดยไม่ใช้บริการเหล่านั้น",
+        "keep": "คง {{email}} ไว้",
+        "signInAs": "ลงชื่อเข้าใช้เป็น {{email}}",
         "turnOn": "เปิดใช้",
+        "copyForAdmin": "คัดลอกให้ผู้ดูแล",
         "checkAgain": "ตรวจสอบอีกครั้ง",
-        "continue": "ดำเนินการต่อ"
+        "continue": "ดำเนินการต่อ",
+        "startOver": "เริ่มใหม่"
       },
-      "notNow": "ไว้ทีหลัง"
+      "blocker": {
+        "stoppedWhy": "การตั้งค่าหยุดลง: {{reason}}",
+        "stopped": "การตั้งค่าหยุดลง",
+        "paused": "การตั้งค่าหยุดชั่วคราวที่ {{step}} ทุกอย่างจนถึงตอนนี้บันทึกไว้แล้ว",
+        "yourTurn": "ถึงตาผู้ใช้: {{step}}",
+        "noKey": "Orca ต้องใช้ key ของแอปก่อน",
+        "keyGone": "key ของแอปนี้ใช้ไม่ได้แล้ว เพราะถูกนำออกใน Google Cloud",
+        "keyOtherProject": "key ที่บันทึกไว้เป็นของโปรเจกต์ {{keyProject}} ไม่ใช่ {{project}}",
+        "otherAccount": "ลงชื่อเข้าใช้เป็น {{signedIn}} แต่การตั้งค่านี้สำหรับ {{wanted}}",
+        "signedOut": "การลงชื่อเข้าใช้ของ {{email}} สิ้นสุดแล้ว",
+        "needsPermission": "ใกล้เสร็จแล้ว: อนุญาต {{services}} Google จะแสดงช่องสำหรับแต่ละบริการ ให้ติ๊กทั้งหมด",
+        "apiOff": "{{services}} ถูกปิดใน Google Cloud",
+        "adminBlocked": "ผู้ดูแล Google ขององค์กรบล็อก {{services}}",
+        "checkFailed": "Orca ตรวจ {{services}} ไม่ได้"
+      },
+      "notNow": "ไว้ทีหลัง",
+      "importSetupFile": "นำเข้าไฟล์การตั้งค่า"
     },
     "import": {
+      "nudgeOne": "พบ bot ใน {{app}}",
+      "nudgeMany": "พบ bot {{count}} ตัวใน {{app}}",
+      "nudgeActionOne": "ย้ายมา",
+      "nudgeActionMany": "ย้ายมาหนึ่งตัว",
       "nudgeDismiss": "ไม่ต้องแสดงอีก",
+      "updateDraft": "ย้ายสิ่งที่ใหม่จาก {{name}} ใน {{app}} มา",
+      "title": "นำเข้าจากแอปอื่น",
+      "description": "bot ใหม่จะอ่าน bot เดิมแล้วตั้งค่าตัวเอง",
+      "exportDescription": "ขอให้ bot เดิมทำสำเนาของตัวเอง แล้วให้สำเนานั้นกับ bot ใหม่",
+      "importedBefore": "{{bot}} มาจาก bot นี้",
+      "update": "อัปเดต {{bot}}",
       "copyMessage": "คัดลอกข้อความ",
+      "dropHint": "วางที่นี่ หรือ",
+      "chooseFolder": "เลือกโฟลเดอร์…",
+      "replyPlaceholder": "วางคำตอบของ bot หากมี",
+      "importedAs": "เคยนำเข้าเป็น {{bot}}",
+      "defaultProfile": "โปรไฟล์เริ่มต้น",
       "profile": "profile โปรไฟล์",
       "agent": "agent",
+      "noneFoundNote": "ไม่พบ bot ใน OpenClaw (~/.openclaw), Hermes (~/.hermes) หรือ OpenBot",
+      "menu": "นำเข้าจากแอปอื่น…",
+      "exportNotOnServer": "โฟลเดอร์ส่งออกบนคอมพิวเตอร์นี้ยังไปที่ {{host}} ไม่ได้ คัดลอกโฟลเดอร์ไปที่ {{host}} หรือสร้าง bot ที่นี่",
+      "nameAnother": "ตั้งชื่อ bot ใหม่",
       "removePath": "นำ {{name}} ออก",
+      "sendStep": "ส่งข้อความนี้ถึง bot เดิม",
       "copied": "คัดลอกแล้ว",
+      "seeMessage": "ดูข้อความ",
+      "addStep": "เพิ่มโฟลเดอร์ที่ bot สร้าง",
+      "replyLabel": "คำตอบของ bot",
+      "rowDetail": "{{app}} {{kind}}",
+      "titleFrom": "นำเข้าจาก {{source}}",
       "import": "นำเข้า",
+      "importing": "กำลังนำเข้า…",
+      "fromExport": "จากการส่งออก",
       "back": "กลับ"
     },
     "composio": {
+      "connectedAs": "เชื่อมต่อเป็น {{label}}",
       "key": {
+        "label": "Composio API key",
+        "placeholder": "วาง key",
         "checking": "กำลังตรวจสอบ…",
         "replace": "แทนที่ key",
+        "add": "เพิ่ม key",
+        "rejectedLine": "Composio ไม่รับ key ที่บันทึกไว้แล้ว วาง key ใหม่",
+        "line": "Composio key · ลงท้ายด้วย {{hint}}",
         "lineNoHint": "key ของ Composio",
-        "change": "เปลี่ยน"
+        "purpose": "key ของโปรเจกต์ Composio ให้ bot ใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บนคอมพิวเตอร์นี้ bot ไม่เห็น key",
+        "getKey": "รับ key",
+        "change": "เปลี่ยน",
+        "purposeOnHost": "key ของโปรเจกต์ Composio ให้ bot บน {{host}} ใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บน {{host}} bot ไม่เห็น key",
+        "changeKey": "เปลี่ยน key"
       },
       "card": {
+        "heading": "Composio",
+        "step": "ขั้นตอน {{index}} จาก {{total}}",
+        "keyRejectedTitle": "แทนที่ key ของ Composio",
+        "keyTitle": "เพิ่ม key ของ Composio",
+        "keyRejectedNote": "Composio ไม่รับ key ที่บันทึกไว้แล้ว สร้าง key ใหม่ใน Composio ที่ Settings, API Keys",
         "dismiss": "ปิด",
-        "goneHeading": "ต้องตั้งค่า"
+        "keyAdded": "✓ เพิ่ม key แล้ว",
+        "declined": "ปิดแล้ว",
+        "connectTitle": "เชื่อมต่อ {{app}}",
+        "connectNote": "เปิดหน้าลงชื่อเข้าใช้ {{app}} จาก Composio ในเบราว์เซอร์ Composio เก็บการลงชื่อเข้าใช้นี้ ไม่ใช่ Orca",
+        "keyFirst": "เพิ่ม key ของ Composio ก่อน",
+        "connect": "เชื่อมต่อ {{app}}",
+        "readyTitle": "{{bot}} ใช้ {{app}} ได้แล้ว",
+        "readyAs": "เป็น {{label}} Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+        "browse": "เรียกดูแอปเพิ่มเติม",
+        "connectKeyNote": "เปิด Composio เพื่อกรอก API key ของ {{app}} Composio เก็บไว้ ไม่ใช่ Orca",
+        "goneHeading": "ต้องตั้งค่า",
+        "goneTitle": "ตอนนี้ {{bot}} ใช้ {{app}} ไม่ได้",
+        "goneDetail": "ตั้งค่าอีกครั้งจากเครื่องมือของ bot"
       },
+      "connecting": "กำลังรอให้ลงชื่อเข้าใช้ในเบราว์เซอร์ให้เสร็จ",
       "openAgain": "เปิดอีกครั้ง",
+      "custody": "Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+      "signInAgainAs": "ต้องลงชื่อเข้าใช้อีกครั้ง · {{label}}",
+      "signInAgain": "ต้องลงชื่อเข้าใช้อีกครั้ง",
       "reconnect": "เชื่อมต่อใหม่",
+      "disconnectNamed": "ยกเลิกการเชื่อมต่อ {{app}}",
+      "setUpInComposio": "ตั้งค่าใน Composio",
+      "connectNamed": "เชื่อมต่อ {{app}}",
+      "search": "ค้นหาแอปของ Composio",
       "remove": "นำออก",
       "filterAll": "ทั้งหมด",
+      "filterConnected": "เชื่อมต่อแล้ว {{count}}",
+      "signInsUnread": "อ่านการลงชื่อเข้าใช้ของ {{bot}} ไม่ได้ {{error}}",
+      "loading": "กำลังอ่านแอปของ Composio…",
+      "unread": "โหลดแอปของ Composio ไม่ได้ {{error}}",
       "checkAgain": "ตรวจสอบอีกครั้ง",
+      "noMatch": "Composio ไม่มีแอปชื่อ “{{query}}”",
+      "noneConnected": "{{bot}} ยังไม่ได้เชื่อมต่อแอปใด",
       "showMore": "แสดงเพิ่มเติม",
+      "toolName": "แอปของ Composio",
+      "toolPitch": "ใช้ Outlook, Notion, HubSpot และอื่นๆ ผ่านบัญชี Composio",
+      "toolConnected": "เชื่อมต่อแล้ว {{count}} · {{custody}}",
+      "keyRejected": "ไม่รับ key",
+      "keyRejectedRow": "แอป Composio ทั้งหมดของ {{bot}} หยุดชั่วคราวจนกว่าจะแทนที่ key การเชื่อมต่อยังเก็บไว้ที่ Composio",
+      "events": {
+        "title": "ให้ Composio เรียก {{bot}} เมื่อ {{trigger}}",
+        "replaceNote": "โปรเจกต์ Composio ส่งเหตุการณ์ไปยังที่อยู่อื่นอยู่แล้ว การตั้งค่านี้จะส่งมาที่นี่แทน และที่อยู่นั้นจะไม่ได้รับอีก",
+        "replace": "แทนที่และตั้งค่า",
+        "setUp": "ตั้งค่า",
+        "byHand": "ตั้งค่าเอง",
+        "done": "✓ ตั้งค่าแล้ว",
+        "chosenByHand": "กำลังทำใน Composio",
+        "oneAddressNote": "Orca จะเปิด {{trigger}} สำหรับการลงชื่อเข้าใช้นี้ เหตุการณ์ของโปรเจกต์ Composio จะมาที่ Orca ที่ที่อยู่เดียว และส่งต่อไปยัง bot ที่เกี่ยวข้อง"
+      },
+      "removeKey": {
+        "title": "นำ key ของ Composio ออกไหม",
+        "description": "bot จะเสียแอปของ Composio การลงชื่อเข้าใช้แอปยังอยู่ที่ Composio",
+        "alsoEvents": "ปิดเหตุการณ์ของ Composio ด้วย (trigger ของ bot ทุกตัวและที่อยู่รับเหตุการณ์ของโปรเจกต์)"
+      },
+      "setUpSteps": {
+        "developerApp": "สร้างแอปนักพัฒนาบนเว็บไซต์นักพัฒนาของ {{app}} หน้า {{app}} ของ Composio อธิบายวิธีไว้",
+        "authConfig": "ใน Composio เปิด Auth Configs เพิ่มรายการสำหรับ {{app}} แล้ววาง key ของแอปนักพัฒนา",
+        "checkAgain": "กลับมาที่นี่แล้วเลือก ตรวจอีกครั้ง",
+        "title": "{{app}} ต้องตั้งค่าใน Composio หนึ่งครั้ง",
+        "notYet": "Composio ยังไม่มี Auth Config สำหรับ {{app}}",
+        "openAuthConfigs": "เปิด Auth Configs",
+        "guide": "หน้า {{app}}"
+      },
+      "ownDeveloperApp": "ต้องใช้แอปนักพัฒนา {{app}} ของตัวเอง",
+      "openComposio": "เปิด Composio",
+      "footerApps": "{{bot}} เชื่อมต่อแอปของตัวเอง",
+      "readyNoSignIn": "พร้อม · ไม่ต้องลงชื่อเข้าใช้",
+      "apiKeyLine": "{{line}} · ลงชื่อเข้าใช้ด้วย API key",
+      "planLimit": "ถึงขีดจำกัดแผนของ Composio แล้ว",
+      "rateLimit": "Composio กำลังจำกัดการเรียกชั่วคราว",
+      "openUsage": "เปิดการใช้งาน",
+      "noSignInNeeded": "ไม่ต้องลงชื่อเข้าใช้",
       "addTool": "เพิ่ม",
       "checkLimit": "ตรวจสอบอีกครั้ง",
+      "planLimitDetail": "Composio หยุดการเรียกจนกว่าจะขึ้นเดือนใหม่หรือเปลี่ยนแผน",
+      "byHand": {
+        "copy": "คัดลอกที่อยู่ของ {{bot}}",
+        "paste": "ใน Composio เปิดการตั้งค่าของโปรเจกต์ แล้ว Webhooks และวางที่อยู่",
+        "open": "เปิด Composio",
+        "doneNote": "จากนั้น Orca จะเปิด {{trigger}} และบันทึก signing secret ของ Composio"
+      },
+      "disconnectTitle": "ยกเลิกการเชื่อมต่อ {{app}} ไหม",
+      "disconnectNote": "{{bot}} จะใช้ {{app}} ไม่ได้อีก เชื่อมต่อใหม่ได้ทุกเมื่อ",
+      "viaComposio": "ผ่าน Composio",
+      "signedOut": "ออกจากระบบแล้ว · {{via}}",
       "signIn": "ลงชื่อเข้าใช้",
       "signInAgainMenu": "ลงชื่อเข้าใช้อีกครั้ง",
+      "uses": "ใช้งาน",
+      "people": "คน",
+      "peopleNote": "ทุกคนที่ถาม {{bot}} ได้ใช้ได้",
+      "signInLabel": "การลงชื่อเข้าใช้",
+      "signInHeld": "Composio เก็บไว้",
+      "signInOnComposio": "ลงชื่อเข้าใช้ {{app}} ในหน้าของ Composio",
+      "fixKey": "แก้ key",
+      "signInsUnreadShort": "อ่านการลงชื่อเข้าใช้ไม่ได้",
+      "signInsUnreadNote": "Orca ถาม Composio ไม่ได้ว่า {{bot}} ใช้แอปใด",
+      "signInEnded": "การลงชื่อเข้าใช้ถูกปฏิเสธ ล้มเหลว หรือใช้เวลานานเกินไป",
       "tryAgain": "ลองอีกครั้ง"
     },
     "templates": {
+      "browse": "เรียกดูเทมเพลต",
+      "title": "เทมเพลต bot",
+      "blank": "bot เปล่า",
+      "comesWith": "มาพร้อม",
+      "comesWithHelp": "เกี่ยวกับกำหนดเวลาและการตั้งค่าของเทมเพลต",
+      "comesWithNote": "กำหนดเวลาจะปิดอยู่ตอนเริ่ม ระบบอัตโนมัติและตัวเชื่อมต่อจะตั้งค่าในแชตแรกเมื่อเลือก repo หรือ channel แล้ว",
+      "keepSkill": "เพิ่ม skill {{skill}}",
       "stateOff": "ปิด",
+      "stateFirstChat": "แชตแรก",
       "stateNotConnected": "ยังไม่ได้เชื่อมต่อ",
       "needsSetup": "ต้องตั้งค่า",
+      "publisher": "โดย Orca",
+      "official": "เทมเพลตทางการของ Orca",
+      "useTemplate": "ใช้เทมเพลต…",
+      "inItsChat": "ในแชต",
+      "firstChat": "สิ่งที่ทำก่อน",
       "useNamed": "ใช้ {{name}}",
       "use": "ใช้",
+      "noMatch": "ไม่มีเทมเพลตที่ตรงกับ “{{query}}”",
+      "noMatchLine": "เริ่ม bot เปล่าแล้วบอกจุดประสงค์ในแชตแรก",
+      "blankFor": "bot เปล่าสำหรับ “{{query}}”",
       "clearSearch": "ล้างการค้นหา",
+      "closeTooltip": "ปิด · Esc",
+      "fromLink": "จากลิงก์",
+      "search": "ค้นหาเทมเพลต",
+      "aboutTemplate": "เกี่ยวกับ {{name}}",
+      "allTemplates": "เทมเพลตทั้งหมด",
+      "filterCategory": "กรองตามหมวดหมู่",
       "allCategories": "ทั้งหมด",
+      "category": {
+        "coding": "เขียนโค้ด",
+        "releases": "release และ CI",
+        "support": "ซัพพอร์ตและคัดแยก",
+        "planning": "การวางแผนและเอกสาร",
+        "ops": "Ops",
+        "personal": "ผู้ช่วยส่วนตัว"
+      },
+      "paletteLine": "เทมเพลต bot",
+      "pr-review": {
+        "name": "review pull request",
+        "line": "review pull request ที่ถูกขอให้ review และแสดงรายการการเปลี่ยนแปลงที่เสี่ยง",
+        "firstChat": "ถามว่าจะดูแล repo ใด แล้ว review pull request ที่เปิดอยู่ซึ่งรอการ review และโพสต์ผลที่นี่พร้อมไฟล์และบรรทัด จะไม่แสดงความคิดเห็นบน GitHub จนกว่าจะได้รับอนุญาต",
+        "watches": "pull request ที่รอการ review ใน repo ที่เลือก",
+        "does": "review แต่ละรายการและแสดงรายการการเปลี่ยนแปลงที่เสี่ยงและเทสต์ที่ขาด พร้อมไฟล์และบรรทัด",
+        "reports": "ที่นี่ เมื่อมีการขอ review",
+        "example1": "#4121: ตัวนับการลองใหม่ไม่เคยถูกรีเซ็ต การขัดข้องครั้งที่สองจึงหยุดการลองใหม่",
+        "example2": "ไม่มีเทสต์ครอบคลุมเส้นทาง timeout ใหม่",
+        "events": {
+          "review-requested": {
+            "trigger": "เมื่อถูกขอให้ review pull request",
+            "action": "review แล้วโพสต์ที่นี่"
+          }
+        }
+      },
+      "bug-investigation": {
+        "name": "ตรวจสอบบั๊ก",
+        "line": "จำลองบั๊กที่รายงานและหาจุดเริ่มต้น",
+        "firstChat": "ให้รายงานบั๊กหรือลิงก์ issue แล้ว bot จะเริ่ม agent ใน workspace ใหม่ที่จดวิธีจำลองบั๊ก แล้วรายงานสาเหตุ จะเขียนการแก้ไขหลังได้รับความเห็นชอบเท่านั้น",
+        "watches": "รายงานบั๊กที่ส่งให้ และ issue ใน Linear ที่ได้รับมอบหมาย",
+        "does": "จำลองบั๊กใน workspace ใหม่ หาจุดเริ่มต้น และเสนอการแก้ไข",
+        "reports": "ที่นี่ เมื่อจำลองบั๊กได้และพบสาเหตุ"
+      },
       "workspace-cleanup": {
         "name": "การล้าง workspace"
       },
@@ -18370,17 +18897,26 @@
       "copyLink": "คัดลอกลิงก์",
       "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
       "receive": {
+        "fromLink": "จากลิงก์",
         "link": "ลิงก์",
         "continue": "ดำเนินการต่อ"
       },
-      "decline": "ปฏิเสธ"
+      "decline": "ปฏิเสธ",
+      "invite": {
+        "uses": "ใช้งาน"
+      }
     },
     "apps": {
+      "composio": {
+        "searchCaption": "แอปของ Composio"
+      },
       "custom": {
         "name": "กำหนดเอง"
       },
       "back": "กลับ",
+      "viaComposio": "ผ่าน Composio",
       "category": {
+        "coding": "เขียนโค้ด",
         "chat": "แชต",
         "monitoring": "กำลังเฝ้าดู"
       },
@@ -18391,6 +18927,7 @@
       "addedCaption": "เพิ่มแล้ว",
       "chip": {
         "all": "ทั้งหมด",
+        "composio": "Composio",
         "more": "เพิ่มเติม"
       },
       "setUp": "ตั้งค่า"
@@ -18428,12 +18965,16 @@
       "address": "ที่อยู่",
       "checkAgain": "ตรวจสอบอีกครั้ง",
       "needsSignIn": "ต้องลงชื่อเข้าใช้",
+      "people": "คน",
+      "peopleNote": "ทุกคนที่ถาม {{bot}} ได้ใช้ได้",
       "remove": "นำออก",
       "signIn": "ลงชื่อเข้าใช้",
       "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+      "signInLabel": "การลงชื่อเข้าใช้",
       "signInMissing": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
       "signedIn": "ลงชื่อเข้าใช้แล้ว",
       "unconfirmed": "ยังไม่ยืนยัน",
+      "uses": "ใช้งาน",
       "wontStart": "จะไม่เริ่ม",
       "updateHostShort": "อัปเดต Orca บน {{host}}"
     },
@@ -18493,6 +19034,7 @@
       "schedule": "กำหนดการ",
       "whoCanAsk": "ผู้ที่ถามได้",
       "agent": "agent และโมเดล",
+      "crumb": "การตั้งค่า bot",
       "accountChecking": "กำลังตรวจสอบ…",
       "itemsStale": {
         "never": "ไม่เลย"
@@ -18535,6 +19077,7 @@
         "owner": "เจ้าของ"
       },
       "group": {
+        "new": "ใหม่ {{count}} รายการ",
         "showMore": "แสดงเพิ่มอีก {{count}}"
       },
       "link": {
@@ -18590,6 +19133,9 @@
       "continuesAt": "ทำต่อเวลา {{time}}",
       "stoppedCount": "หยุดแล้ว {{count}} รายการ"
     },
+    "failures": {
+      "groupNeedsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้"
+    },
     "teamShare": {
       "thisComputer": "คอมพิวเตอร์นี้",
       "discard": "ละทิ้ง",
@@ -18600,11 +19146,15 @@
       "linkActions": "การดำเนินการกับลิงก์"
     },
     "people": {
+      "tab": "คน",
       "shareButton": "แชร์",
       "back": "กลับ"
     },
     "windowMenu": {
       "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก"
+    },
+    "batchMenu": {
+      "andMore": "{{names}} และอีก {{count}} รายการ"
     },
     "discord": {
       "connection": {
