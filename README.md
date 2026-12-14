@@ -47,6 +47,8 @@ Thai (`th`) UI translation for [Orca](https://github.com/stablyai/orca), package
 
 ## Maintainer workflow
 
+Agents and maintainers: start with [AGENTS.md](AGENTS.md) (branch layout, rules, runbook for a new Orca version); releases follow [RELEASING.md](RELEASING.md).
+
 | Command | What it does |
 | --- | --- |
 | `npm run sync-en [-- --ref <sha\|tag>]` | Fetches Orca's `en.json` (default `main`) plus the protected-copy lists into `source/`, records the commit in `source/en.meta.json`, and keeps the previous snapshot as `source/en.prev.json` (local only, not committed). Uses `gh` if installed, else the GitHub API (`GITHUB_TOKEN` optional). |
