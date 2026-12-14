@@ -25626,29 +25626,143 @@
     "failure": {
       "automaticInstallTerminalBusy": "terminal บางตัวจะสิ้นสุดเมื่อรีสตาร์ต Orca จะลองอีกครั้งในการตรวจหาอัปเดตครั้งถัดไป",
       "macStagingTimeout": "macOS ยังเตรียมการอัปเดตอยู่ หากยังเป็นอยู่ ให้ออกแล้วเปิด Orca อีกครั้ง",
-      "automaticInstallCheckpointFailed": "Orca บันทึกหน้าต่างปัจจุบันก่อนรีสตาร์ตไม่ได้ ลองติดตั้งการอัปเดตอีกครั้ง"
-    }
+      "automaticInstallCheckpointFailed": "Orca บันทึกหน้าต่างปัจจุบันก่อนรีสตาร์ตไม่ได้ ลองติดตั้งการอัปเดตอีกครั้ง",
+      "releaseNotReady": "ยังไม่มีรุ่นที่ใหม่กว่าสำหรับอุปกรณ์นี้ ตรวจสอบอีกครั้งภายหลัง",
+      "updateServerUnreachable": "เชื่อมต่อเซิร์ฟเวอร์อัปเดตไม่ได้ ลองอีกครั้งในอีกไม่กี่นาที",
+      "daemonProtocolDowngrade": "build นี้อาจใช้บริการ terminal ที่เก่ากว่า Orca ชุดนี้ การติดตั้งที่นี่จึงอาจตัด terminal และแชตที่เปิดอยู่ หากยังต้องการใช้ ให้ปิด terminal และแชต ออกจาก Orca แล้วติดตั้งเองจากหน้ารุ่น",
+      "profileStateRollbackRequired": "build นี้เก่ากว่าการจัดเก็บโปรไฟล์ด้วย SQLite ออกจาก Orca แล้วรัน “{{command}}” ของ CLI ปัจจุบันสำหรับแต่ละโปรไฟล์ก่อนติดตั้งเอง",
+      "channelUnsupportedPlatform": "build {{channel}} มีเฉพาะสำหรับ macOS, Windows และ Linux",
+      "unsignedDevChannel": "build {{channel}} ไม่ได้ลงนาม และ build ที่ลงนามนี้ติดตั้งเฉพาะอัปเดตที่ผู้เผยแพร่ของ Orca ลงนาม ดาวน์โหลดตัวติดตั้งจากหน้ารุ่นแล้วรันหนึ่งครั้ง หลังจากนั้นการอัปเดตจะทำงานตามปกติ รวมถึงการกลับไปใช้ Stable",
+      "linuxPackageMissing": "แพ็กเกจที่ดาวน์โหลดไม่อยู่ในแคชอัปเดตแล้ว ดาวน์โหลดอัปเดตอีกครั้ง หรือดาวน์โหลดจากหน้ารุ่นอย่างเป็นทางการ",
+      "linuxPackageNotRegular": "แพ็กเกจที่ดาวน์โหลดไม่ใช่ไฟล์ที่ถูกต้องในแคชอัปเดตแล้ว ดาวน์โหลดอัปเดตอีกครั้ง หรือดาวน์โหลดจากหน้ารุ่นอย่างเป็นทางการ",
+      "linuxPackageHashMismatch": "แพ็กเกจที่ดาวน์โหลดไม่ตรงกับรุ่นที่ตรวจสอบแล้ว Orca จึงไม่ส่งให้ตัวจัดการแพ็กเกจ ดาวน์โหลดอัปเดตอีกครั้ง หรือดาวน์โหลดจากหน้ารุ่นอย่างเป็นทางการ",
+      "linuxPackageReadFailed": "Orca อ่านแพ็กเกจที่ดาวน์โหลดไม่ได้ ดาวน์โหลดอัปเดตอีกครั้ง หรือดาวน์โหลดจากหน้ารุ่นอย่างเป็นทางการ",
+      "linuxPackageNoSudo": "ไม่พบคำสั่ง sudo ในไดเรกทอรีของระบบ Orca จึงสร้างคำสั่งติดตั้งที่ปลอดภัยไม่ได้ แสดงแพ็กเกจแล้วติดตั้งด้วยตัวจัดการแพ็กเกจ",
+      "linuxPackageNoPackageManager": "ไม่พบตัวจัดการแพ็กเกจที่รองรับในไดเรกทอรีของระบบ Orca จึงสร้างคำสั่งติดตั้งที่ปลอดภัยไม่ได้ แสดงแพ็กเกจแล้วติดตั้งด้วยตัวจัดการแพ็กเกจ",
+      "linuxPackageInvalidPath": "แพ็กเกจที่ดาวน์โหลดไม่ได้อยู่ในพาธที่ใช้ได้ Orca จึงสร้างคำสั่งติดตั้งที่ปลอดภัยไม่ได้ แสดงแพ็กเกจแล้วติดตั้งด้วยตัวจัดการแพ็กเกจ",
+      "linuxPackageMarkerUnusable": "Orca ยืนยันรูปแบบแพ็กเกจ Linux ที่ติดตั้งไม่ได้ จึงจะไม่ติดตั้งอัปเดตนี้อัตโนมัติ ดาวน์โหลดอัปเดตจากหน้ารุ่นอย่างเป็นทางการแล้วติดตั้งเอง",
+      "linuxPackageExternallyManaged": "Orca ชุดนี้จัดการโดยตัวจัดการแพ็กเกจของระบบ Orca จึงติดตั้งอัปเดตเองไม่ได้ อัปเดต Orca ผ่าน distribution แทน",
+      "linuxPackageManualInstall": "ออกจาก Orca ก่อนรันคำสั่งติดตั้งแพ็กเกจของระบบ",
+      "linuxPackageMetadataUnusable": "ยืนยันข้อมูลเมตาของแพ็กเกจที่ดาวน์โหลดไม่ได้ ออกจาก Orca ก่อนดาวน์โหลดและติดตั้งอัปเดตจากหน้ารุ่นอย่างเป็นทางการ",
+      "unknownReleaseChannel": "ไม่รู้จักช่องทางรุ่น \"{{channel}}\"",
+      "invalidReleaseTag": "\"{{tag}}\" ไม่ใช่แท็กรุ่นที่ถูกต้อง",
+      "releaseRepoNotFound": "ไม่พบ repository ของรุ่นที่ {{repo}}",
+      "releaseListFailed": "แสดงรายการ build {{channel}} ไม่ได้ (HTTP {{status}})",
+      "releaseListUnreadable": "อ่านรายการรุ่น {{channel}} ไม่ได้",
+      "rateLimitedSoon": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที",
+      "rateLimitedSoonSignedOut": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที หรือรัน `gh auth login` เพื่อให้ Orca ใช้ขีดจำกัดที่สูงกว่าของบัญชี",
+      "rateLimitedInMinute": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณหนึ่งนาที",
+      "rateLimitedInMinuteSignedOut": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณหนึ่งนาที หรือรัน `gh auth login` เพื่อให้ Orca ใช้ขีดจำกัดที่สูงกว่าของบัญชี",
+      "rateLimitedInMinutes_one": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณ {{count}} นาที",
+      "rateLimitedInMinutes_other": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณ {{count}} นาที",
+      "rateLimitedInMinutesSignedOut_one": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณ {{count}} นาที หรือรัน `gh auth login` เพื่อให้ Orca ใช้ขีดจำกัดที่สูงกว่าของบัญชี",
+      "rateLimitedInMinutesSignedOut_other": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกประมาณ {{count}} นาที หรือรัน `gh auth login` เพื่อให้ Orca ใช้ขีดจำกัดที่สูงกว่าของบัญชี",
+      "teamUpdatePolicy": "ทีมเป็นผู้จัดการอัปเดตของ Orca"
+    },
+    "automatic": {
+      "downloading": "กำลังดาวน์โหลด Orca {{version}}…",
+      "installing": "กำลังติดตั้ง Orca {{version}}…",
+      "restarting": "Orca จะรีสตาร์ตอัตโนมัติ"
+    },
+    "emergencyRequired": {
+      "summary": "ต้องใช้ Orca {{version}} รีสตาร์ตเพื่ออัปเดต"
+    },
+    "teamRequired": {
+      "summary": "ทีมกำหนดให้ใช้ Orca {{version}} รีสตาร์ตเพื่ออัปเดต"
+    },
+    "remoteUpdateBusy": "เซิร์ฟเวอร์นี้กำลังอัปเดตอยู่ ตรวจสอบอีกครั้งเมื่อเสร็จ"
   },
   "jira": {
+    "connect": {
+      "scopedTokenGuide": "scoped token ต้องมี read:jira-work, write:jira-work และ read:jira-user เว้นอีเมลว่างไว้เพื่อใช้การยืนยันตัวตนแบบ Bearer",
+      "oldHostGuide": "runtime ระยะไกลนี้ต้องใช้อีเมลและ API token แบบไม่จำกัดขอบเขต อัปเดต runtime ระยะไกลเพื่อใช้ scoped token",
+      "scopedDescription": "ใช้ URL ของไซต์ Jira Cloud และ API token เพื่อเรียกดู issue scoped token ไม่ต้องใส่อีเมล",
+      "optionalEmail": "อีเมล Atlassian (ไม่บังคับสำหรับ scoped token)"
+    },
     "workspace": {
       "startAnother": "เริ่ม workspace ใหม่",
-      "mode": "มี workspace"
+      "empty": "ลิงก์ issue ของ Jira กับ workspace หรือเลือกมุมมองอื่น",
+      "openFailed": "เปิด workspace ที่ลิงก์กับ issue ของ Jira นี้ไม่ได้",
+      "mode": "มี workspace",
+      "search": "ค้นหา issue ที่ลิงก์ไว้",
+      "linkedCount_one": "workspace {{count}} รายการที่ลิงก์กับ {{key}}",
+      "linkedCount_other": "workspace {{count}} รายการที่ลิงก์กับ {{key}}"
     },
     "prompt": {
+      "dialogTitle": "คัดลอก prompt จากเทมเพลต",
       "template": "เทมเพลต",
-      "preview": "ตัวอย่าง"
+      "custom": "เทมเพลตที่กำหนดเอง",
+      "templateText": "ข้อความเทมเพลต",
+      "variables": "ใช้ $jira-issue สำหรับบริบทของ issue และ $other-prompt สำหรับคำสั่งเพิ่มเติม บันทึกไว้บนอุปกรณ์นี้",
+      "other": "คำสั่งเพิ่มเติม (ไม่บังคับ)",
+      "preview": "ตัวอย่าง",
+      "implementation": "เริ่มลงมือพัฒนา",
+      "bug": "ตรวจสอบบั๊ก",
+      "testPlan": "เขียนแผนการทดสอบ",
+      "prSummary": "ร่างสรุป PR"
+    },
+    "copy": {
+      "context": "คัดลอกบริบทของ {{key}}",
+      "actions": "คัดลอกบริบทของ issue"
+    },
+    "savedFilters": {
+      "loadFailed": "โหลดตัวกรอง Jira ที่บันทึกไว้ไม่ได้",
+      "saveFailed": "บันทึกตัวกรอง Jira ไม่ได้"
+    },
+    "statusFilters": {
+      "loadFailed": "โหลดตัวกรองสถานะ Jira ไม่ได้",
+      "saveFailed": "บันทึกตัวกรองสถานะ Jira ไม่ได้",
+      "unavailable": "ยังไม่มีสถานะสำหรับมุมมองนี้",
+      "manualQuery": "ตัวกรองสถานะใช้กับมุมมอง preset ล้างการค้นหาเพื่อใช้ตัวกรอง",
+      "favouriteActive": "ล้างรายการโปรดของ Jira หรือเลือกมุมมอง preset เพื่อใช้ตัวกรองสถานะ",
+      "label": "กรอง issue ของ Jira ตามสถานะ",
+      "clear": "ล้างสถานะ",
+      "jql": "JQL ของตัวกรองสถานะ",
+      "editJql": "แก้ไขเป็น JQL",
+      "catalogHint": "สถานะมาจาก issue ที่โหลดแล้ว ล้างสถานะเพื่อดูสถานะอื่นในมุมมองนี้"
     },
     "transitions": {
+      "changeStatus": "เปลี่ยนสถานะ: {{status}}",
+      "loadError": "โหลดการเปลี่ยนสถานะไม่ได้",
       "retry": "ลองอีกครั้ง",
+      "loading": "กำลังโหลดการเปลี่ยนสถานะ…",
+      "completeInJira": "ทำ “{{name}}” ให้เสร็จใน Jira",
+      "unsupported": "Jira ต้องการฟิลด์ที่ Orca ยังเก็บไม่ได้: {{fields}}",
+      "chooseResolution": "เลือกการแก้ไข",
       "comment": "ความคิดเห็น",
-      "back": "กลับ"
+      "back": "กลับ",
+      "apply": "เปลี่ยนสถานะ",
+      "empty": "ไม่มีการเปลี่ยนสถานะที่ใช้ได้"
     },
     "board": {
+      "currentSprint": "sprint ปัจจุบัน",
+      "viewMode": "มุมมอง Jira",
       "list": "รายการ",
-      "board": "บอร์ด"
+      "board": "บอร์ด",
+      "moveIssue": "ย้าย {{key}}",
+      "moveTitle": "ย้าย {{key}} ไปที่ {{column}}",
+      "moveDescription": "Jira เป็นผู้กำหนดว่าการเปลี่ยนสถานะใดใช้ได้และต้องใช้ฟิลด์ใด",
+      "chooseTransition": "เลือกการเปลี่ยนสถานะ:",
+      "noTransition": "ไม่มีการเปลี่ยนสถานะไปที่ {{column}} สำหรับ {{key}}",
+      "queryTooLong": "query ของ Jira ยาวเกินไป ย่อ query หรือล้างตัวกรอง",
+      "reorderColumn": "จัดลำดับ {{column}} ใหม่",
+      "reorderColumnHint": "issue ในเลนนี้: {{count}} ใช้ปุ่มลูกศรซ้ายและขวาเพื่อย้าย"
     },
     "favourites": {
-      "refresh": "รีเฟรช"
+      "loadFailed": "โหลดรายการโปรดของ Jira ไม่ได้",
+      "clearFailed": "ล้างตัวกรองที่บันทึกไว้ไม่ได้ ลองอีกครั้งหลังโหลดหรือบันทึกเสร็จ",
+      "applyFailed": "ใช้รายการโปรดของ Jira ไม่ได้",
+      "siteMismatch": "เลือกโปรเจกต์จากไซต์ Jira ของรายการโปรด หรือล้างตัวกรองโปรเจกต์",
+      "label": "รายการโปรดของ Jira",
+      "chooseSite": "เลือกไซต์ Jira ที่เชื่อมต่อหนึ่งไซต์เพื่อใช้รายการโปรด",
+      "unsupported": "อัปเดต host ของ Jira เพื่อใช้รายการโปรด",
+      "refresh": "รีเฟรช",
+      "loading": "กำลังโหลดรายการโปรด…",
+      "find": "ค้นหารายการโปรดของ Jira",
+      "empty": "ไม่พบรายการโปรดของ Jira",
+      "truncated": "แสดงรายการโปรดบางรายการไม่ได้ จัดการรายการโปรดใน Jira เพื่อให้รายการแคบลง",
+      "clear": "ล้างรายการโปรดของ Jira",
+      "activeLabel": "รายการโปรดของ Jira: {{name}}"
     }
   },
   "workspaceSpace": {
@@ -25656,31 +25770,220 @@
       "lastActive": "ใช้งานล่าสุด",
       "actions": "การดำเนินการ"
     },
+    "breakdown": {
+      "viewAll": "รายละเอียดโฟลเดอร์"
+    },
     "compact": {
+      "linkedAndUnavailable": "{{value0}} ใน worktree ที่ลิงก์ · {{value1}} ใช้ไม่ได้",
       "linked": "ลิงก์แล้ว",
-      "notScanned": "ไม่ได้สแกน"
+      "linkedAndScannedCount_one": "{{size}} ใน worktree ที่ลิงก์ · {{count}} workspace",
+      "linkedAndScannedCount_other": "{{size}} ใน worktree ที่ลิงก์ · {{count}} workspace",
+      "rescan": "สแกนใหม่",
+      "notScanned": "ไม่ได้สแกน",
+      "scanFailed": "สแกนไม่สำเร็จ"
+    },
+    "savedScan": {
+      "folderDetailsUnavailable": "รายละเอียดโฟลเดอร์ไม่ได้บันทึกไว้กับการสแกนครั้งก่อน รีเฟรชเพื่อตรวจสอบ workspace นี้"
+    },
+    "empty": {
+      "title": "ดูว่าพื้นที่จัดเก็บของ workspace ใช้ไปที่ใด",
+      "description": "สแกน workspace เพื่อเปรียบเทียบขนาด ตรวจสอบโฟลเดอร์ที่ใหญ่ที่สุด และตรวจทานพื้นที่ที่เรียกคืนได้",
+      "scan": "สแกน workspace"
+    },
+    "metric": {
+      "linkedWorktrees": "worktree ที่ลิงก์"
+    },
+    "scan": {
+      "moreErrors": "ข้อผิดพลาดการสแกนอีก {{value0}} รายการ"
+    },
+    "status": {
+      "notManaged": "ไม่ได้จัดการ"
+    },
+    "chart": {
+      "folderSizes": "ขนาดโฟลเดอร์",
+      "clickToZoom": "คลิก workspace เพื่อซูม"
+    },
+    "window": {
+      "errorTitle": "Space พบข้อผิดพลาด",
+      "errorDescription": "ปิดแล้วเปิด Space อีกครั้งเพื่อลองใหม่"
     },
     "changes": {
+      "count": "ไฟล์ที่เปลี่ยนแปลง ({{count}})",
+      "description": "ไฟล์ที่ยังไม่ commit · คลิกไฟล์เพื่อดูการเปลี่ยนแปลงใน Orca",
+      "search": "กรองไฟล์ที่เปลี่ยนแปลง",
+      "conflict": "conflict",
       "staged": "stage แล้ว",
-      "empty": "ไม่พบไฟล์ที่ตรงกัน"
-    }
+      "untracked": "ไม่ได้ติดตาม",
+      "unstaged": "ยังไม่ stage",
+      "empty": "ไม่พบไฟล์ที่ตรงกัน",
+      "unavailable": "เจ้าของ workspace ไม่มีแล้ว",
+      "stale": "ไฟล์นี้ไม่อยู่ในการเปลี่ยนแปลงที่ยังไม่ commit แล้ว รีเฟรช Space เพื่ออัปเดตรายการ",
+      "openFailed": "เปิดการเปลี่ยนแปลงไม่ได้"
+    },
+    "delete": {
+      "pending": "กำลังลบอยู่",
+      "main": "worktree หลักได้รับการป้องกัน",
+      "unmanaged": "Orca ไม่ได้จัดการ workspace นี้แล้ว",
+      "unavailable": "workspace นี้ได้รับการป้องกันหรือใช้ไม่ได้"
+    },
+    "rowActions": "การดำเนินการสำหรับ {{name}}"
   },
   "wslMove": {
-    "repair": {
-      "action": "ซ่อมแซม"
+    "entry": {
+      "hostRow": "ย้ายโปรเจกต์จาก distro นี้…",
+      "projectMenu": "ย้ายไปที่ host {{distro}}…",
+      "hostRowOffer_one": "มี {{count}} โปรเจกต์ที่เปิดไฟล์ของ distro นี้จาก Windows",
+      "hostRowOffer_other": "มี {{count}} โปรเจกต์ที่เปิดไฟล์ของ distro นี้จาก Windows",
+      "hostRowOfferMove": "ย้ายโปรเจกต์…"
     },
+    "blockers": {
+      "title": "ก่อนที่จะย้ายโปรเจกต์เหล่านี้ได้",
+      "inProjects": "ใน {{names}}",
+      "skipOne": "ข้าม {{name}}",
+      "skipMany": "ข้าม {{n}} โปรเจกต์"
+    },
+    "repair": {
+      "action": "ซ่อมแซม",
+      "running": "กำลังซ่อม…",
+      "startFirst": "เริ่มการทำงาน แล้วเลือก ซ่อม อีกครั้ง",
+      "confirm": "การซ่อมจะชี้ worktree เหล่านี้ไปที่พาธ Linux ตอนนี้ ก่อนการย้าย จนกว่าโปรเจกต์นี้จะย้ายไปที่ host {{distro}} Git for Windows และ Orca บนคอมพิวเตอร์นี้จะใช้ worktree เหล่านี้ไม่ได้ และ Git for Windows อาจ prune ระเบียนของ worktree ภายหลัง ตอนนี้ยังไม่มีสิ่งใดถูกลบ",
+      "confirmAction": "ซ่อมเพื่อการย้าย",
+      "gitTooOld": "อัปเดต git ใน {{distro}} เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อม อีกครั้ง",
+      "windowsGitTooOld": "อัปเดต Git for Windows เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อม อีกครั้ง",
+      "blockedTitle": "การซ่อมไม่ได้เปลี่ยนแปลงสิ่งใด",
+      "blockedMissing": "{{path}} (โฟลเดอร์ไม่มีแล้ว)",
+      "blockedUnreadable": "{{path}} (Orca เข้าถึงโฟลเดอร์ไม่ได้)",
+      "blockedOutOfReach": "{{path}} (git นี้เข้าถึงไม่ได้)",
+      "blockedOtherRepo": "{{path}} (โฟลเดอร์มี worktree ของ repository อื่นอยู่แล้ว)",
+      "blockedWindowsGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์ด้วย Git for Windows สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อม อีกครั้ง",
+      "blockedWslGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์จาก WSL สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อม อีกครั้ง",
+      "done": "ซ่อมลิงก์ของ worktree แล้ว",
+      "failed": "Orca ซ่อม worktree เหล่านี้ไม่ได้ ไม่มีสิ่งใดถูกลบ ตรวจสอบด้วย git worktree list แล้วลองอีกครั้ง"
+    },
+    "title": "ย้ายโปรเจกต์ไปที่ host {{distro}}",
+    "loading": "กำลังตรวจสอบโปรเจกต์ใน {{distro}}…",
+    "runningTitle": "กำลังย้ายไปที่ host {{distro}}",
     "preview": {
+      "counts": "โปรเจกต์: {{projects}} · workspace: {{workspaces}} · terminal: {{terminals}} · แชต: {{chats}}",
+      "whyHost": "จากนั้นงานจะทำงานใน Linux ข้างไฟล์ ทำให้ terminal, git และการเปลี่ยนแปลงไฟล์เร็วและเสถียรขึ้น โปรเจกต์ไม่เปลี่ยนแปลง",
+      "whatHappens": "ไฟล์อยู่ที่เดิม terminal รีสตาร์ตในโฟลเดอร์เดิม โดยเก็บเอาต์พุต ประวัติ shell และบทสนทนาของ agent ไว้",
+      "projects": "โปรเจกต์ใน {{distro}}",
       "folderBadge": "โฟลเดอร์",
-      "checkAgain": "ตรวจสอบอีกครั้ง"
+      "notMoving": "ไม่ย้าย",
+      "checking": "กำลังตรวจสอบโปรเจกต์ที่เลือก…",
+      "checkAgain": "ตรวจสอบอีกครั้ง",
+      "moveOne": "ย้าย 1 โปรเจกต์",
+      "moveMany": "ย้าย {{n}} โปรเจกต์",
+      "heldByHost": "อยู่บน host {{distro}} แล้ว",
+      "changed": "ย้ายไปก่อนหน้านี้ แล้วถูกเปลี่ยนที่นี่โดย Orca เวอร์ชันเก่ากว่า จึงไม่ย้ายอีก",
+      "chatsStay": "แชตที่มีอยู่จะอยู่บนคอมพิวเตอร์นี้ แชตใหม่ในโปรเจกต์นี้จะเริ่มบน WSL host",
+      "browserLoginsConflict": "การลงชื่อเข้าใช้ในเบราว์เซอร์จะไม่ย้ายตามไป เพราะโปรไฟล์เบราว์เซอร์ของ host ถูกใช้งานอยู่ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host หลังการย้าย",
+      "browserLoginsNotCarried": "การลงชื่อเข้าใช้ในเบราว์เซอร์จะไม่ย้ายไปที่ host นี้ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host หลังการย้าย"
     },
     "progress": {
-      "cancelling": "กำลังยกเลิก…"
+      "bytes": "{{sent}} จาก {{total}}",
+      "tooLate": "ยกเลิกไม่ทันแล้ว host กำลังสลับอยู่ เปิด Orca ไว้จนกว่าจะเสร็จ",
+      "switching": "ยกเลิกการสลับไม่ได้ เปิด Orca ไว้จนกว่าจะเสร็จ",
+      "readOnly": "โปรเจกต์เหล่านี้เป็นแบบอ่านอย่างเดียวระหว่างย้าย ยกเลิกได้จนกว่าการสลับจะเริ่ม",
+      "cancelUntilSwitch": "ยกเลิกได้จนกว่าการสลับจะเริ่ม",
+      "closeKeepsGoing": "การปิดกล่องโต้ตอบนี้ไม่ได้หยุดการย้าย กล่องโต้ตอบจะเปิดอีกครั้งเมื่อการย้ายสิ้นสุด",
+      "cancelling": "กำลังยกเลิก…",
+      "cancel": "ยกเลิกการย้าย"
     },
     "result": {
-      "review": "กลับไปที่โปรเจกต์"
+      "movedTitle": "ย้ายไปที่ host {{distro}} แล้ว",
+      "resetTitle": "ไม่มีสิ่งใดถูกย้าย",
+      "waitingTitle": "กำลังรอ host {{distro}}",
+      "earlierMoveTitle": "การย้ายก่อนหน้าเสร็จก่อน",
+      "refusedTitle": "ไม่ได้ย้ายโปรเจกต์",
+      "reloadCheckpointRefused": "Orca สำรองไฟล์ที่ยังไม่บันทึกไม่ได้ หน้าต่างจึงไม่โหลดใหม่ ปิดกล่องโต้ตอบนี้ บันทึกหรือปิดไฟล์เหล่านั้น แล้วใช้ โหลดใหม่ตอนนี้ ในประกาศที่ยังเปิดอยู่",
+      "reloadVetoed": "มีบางอย่างทำให้หน้าต่างโหลดใหม่ไม่ได้ ปิดกล่องโต้ตอบนี้ บันทึกงาน แล้วใช้ โหลดใหม่ตอนนี้ ในประกาศที่ยังเปิดอยู่",
+      "reloadFailed": "หน้าต่างไม่ได้โหลดใหม่ ลองอีกครั้ง",
+      "moved": "โหลดหน้าต่างนี้ใหม่เพื่อดูโปรเจกต์ใต้ host {{distro}} Orca จะสำรองไฟล์ที่ยังไม่บันทึกก่อนโหลดใหม่",
+      "automationsPendingOne": "ระบบอัตโนมัติหนึ่งรายการปิดอยู่บน host ชั่วคราว Orca จะขอให้ host เปิดกลับต่อไป",
+      "automationsPendingMany": "ระบบอัตโนมัติ {{n}} รายการปิดอยู่บน host ชั่วคราว Orca จะขอให้ host เปิดกลับต่อไป",
+      "reset": "การย้ายหยุดลงและทุกอย่างถูกคืนกลับแล้ว โปรเจกต์ทำงานบนคอมพิวเตอร์นี้เหมือนเดิม terminal ที่หยุดชั่วคราวจะเริ่มอีกครั้งเมื่อเปิด",
+      "resetReason": "สาเหตุที่หยุด: {{detail}}",
+      "waiting": "การย้ายอาจถึง host {{distro}} แล้ว แต่ host ไม่ตอบสนอง โปรเจกต์เหล่านี้จะเป็นแบบอ่านอย่างเดียวที่นี่จนกว่า host จะตอบ เชื่อมต่อ host ในการตั้งค่า แล้วเปิดกล่องโต้ตอบนี้อีกครั้งและเริ่มการย้าย Orca จะทำการย้ายนี้ให้เสร็จหรือยกเลิกก่อน",
+      "reloading": "กำลังโหลดใหม่…",
+      "reload": "โหลดใหม่ตอนนี้",
+      "review": "กลับไปที่โปรเจกต์",
+      "browserLoginsHostUnknown": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ เพราะ Orca ระบุโปรไฟล์เบราว์เซอร์ของ host ไม่ได้ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
+      "browserLoginsConflict": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ เพราะโปรไฟล์เบราว์เซอร์ของ host ถูกใช้งานอยู่ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
+      "browserLoginsNotCopied": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ไปที่ host ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
+      "droppedForMappedDrives": "ไม่ได้ย้าย เพราะอักษรไดรฟ์ไม่ได้ชี้ไปที่ {{distro}} แล้ว: {{names}} ตรวจสอบไดรฟ์แล้วย้ายอีกครั้ง"
     },
     "runtime": {
-      "label": "runtime ของโปรเจกต์"
+      "label": "runtime ของโปรเจกต์",
+      "description": "โปรเจกต์นี้รันใน {{distro}} ผ่านคอมพิวเตอร์นี้ ย้ายไปที่ host {{distro}} เพื่อรันที่นั่น",
+      "move": "ย้ายโปรเจกต์"
+    },
+    "unfinished": {
+      "one": "ระบบอัตโนมัติหนึ่งรายการที่ย้ายไปที่ host {{distro}} ยังปิดอยู่ Orca จะขอให้ host เปิดกลับต่อไป",
+      "many": "ระบบอัตโนมัติ {{n}} รายการที่ย้ายไปที่ host {{distro}} ยังปิดอยู่ Orca จะขอให้ host เปิดกลับต่อไป"
+    },
+    "refusal": {
+      "previewFailed": "Orca ตรวจสอบโปรเจกต์เหล่านี้ไม่ได้ ลองอีกครั้ง",
+      "startFailed": "Orca ขาดการติดต่อกับการย้าย เปิดกล่องโต้ตอบนี้อีกครั้งเพื่อดูสถานะ",
+      "unavailable": "การย้ายโปรเจกต์ไปที่ WSL host ใช้ไม่ได้ในหน้าต่างนี้",
+      "alreadyRunning": "มีการย้ายเข้า {{distro}} ทำงานอยู่ รอให้เสร็จแล้วลองอีกครั้ง",
+      "undoRunning": "มีโปรเจกต์กำลังย้ายกลับจาก {{distro}} ลองอีกครั้งเมื่อเสร็จ",
+      "alreadyInFlightPreview": "การย้ายของ {{distro}} ยังไม่เสร็จ การเริ่มการย้ายนี้จะทำการย้ายนั้นให้เสร็จหรือยกเลิกในส่วนที่ Orca ทำได้ก่อน",
+      "alreadyInFlight": "การย้ายของ {{distro}} ยังไม่เสร็จ การย้ายนี้จึงไม่เริ่ม เชื่อมต่อ host {{distro}} ไว้แล้วลองอีกครั้งภายหลัง",
+      "nothingNew": "โปรเจกต์เหล่านี้อยู่บน host {{distro}} แล้ว",
+      "destinationChanged": "โปรเจกต์ก่อนหน้าจาก {{distro}} ย้ายไปที่ WSL host อื่น เชื่อมต่อ host นั้นเพื่อย้ายเพิ่ม",
+      "hostUnavailable": "host {{distro}} ไม่ได้เชื่อมต่อ เชื่อมต่อในการตั้งค่าแล้วลองอีกครั้ง",
+      "hostUpdateRequired": "host {{distro}} ใช้ Orca เวอร์ชันเก่ากว่า อัปเดตในการตั้งค่าแล้วลองอีกครั้ง",
+      "hostLaunchUnproven": "เซิร์ฟเวอร์ Orca ใน {{distro}} ใช้ Orca เวอร์ชันนี้แต่รับโปรเจกต์เหล่านี้ไม่ได้ การอัปเดตจึงไม่ช่วย อาจถูกเริ่มนอก WSL host เช่น โดย SSH host นำ host {{distro}} ออกในการตั้งค่า แล้วเพิ่มอีกครั้ง",
+      "hostNotWslLaunched": "เซิร์ฟเวอร์ Orca ใน {{distro}} ไม่ได้เริ่มเป็น WSL host (มักเริ่มโดย SSH host ของ distro นี้) จึงรับโปรเจกต์เหล่านี้ไม่ได้ การอัปเดตไม่ช่วย เลือก รีสตาร์ตเป็น WSL host บน host {{distro}} ในการตั้งค่า แล้วลองอีกครั้ง",
+      "terminalsBlocked": "terminal, agent หรือระบบอัตโนมัติบางตัวในโปรเจกต์เหล่านี้ไม่ว่าง ไม่มีสิ่งใดถูกย้าย",
+      "exportIncomplete": "สถานะที่บันทึกไว้บางส่วนในโปรเจกต์เหล่านี้ยังย้ายไม่ได้ จึงไม่มีสิ่งใดถูกย้าย:",
+      "exportIncompletePreview": "สถานะที่บันทึกไว้บางส่วนในโปรเจกต์เหล่านี้ยังย้ายไม่ได้:",
+      "tooLarge": "โปรเจกต์เหล่านี้มีสถานะที่บันทึกไว้มากเกินกว่าจะย้ายในขั้นตอนเดียว ย้ายโปรเจกต์ทีละน้อยลง",
+      "pauseFailed": "Orca หยุด terminal ในโปรเจกต์เหล่านี้ชั่วคราวไม่ได้ จึงไม่มีสิ่งใดถูกย้าย terminal ที่หยุดชั่วคราวจะเริ่มอีกครั้งเมื่อเปิด ลองอีกครั้ง",
+      "scopeChanged": "มีโปรเจกต์เปลี่ยนแปลงระหว่างเตรียมการย้าย จึงไม่มีสิ่งใดถูกย้าย ตรวจสอบโปรเจกต์แล้วลองอีกครั้ง",
+      "cancelled": "ยกเลิกการย้ายแล้ว ไม่มีสิ่งใดถูกย้าย",
+      "finishedEarlierMove": "Orca ทำการย้ายเข้า {{distro}} ครั้งก่อนให้เสร็จก่อน โหลดหน้าต่างใหม่ แล้วเริ่มการย้ายนี้อีกครั้ง",
+      "mappedDriveUnverifiable": "Orca ตรวจสอบอักษรไดรฟ์ที่บางโปรเจกต์บันทึกไว้ไม่ได้ ตรวจสอบว่าไดรฟ์เชื่อมต่ออยู่ แล้วลองอีกครั้ง",
+      "nothingMovable": "ยังไม่มีโปรเจกต์ใดย้ายไปที่ host {{distro}} ได้ แต่ละรายการบอกสาเหตุไว้"
+    },
+    "step": {
+      "preparing": "กำลังเตรียม",
+      "pausingTerminals": "กำลังหยุด terminal ชั่วคราว",
+      "copying": "กำลังคัดลอก",
+      "switching": "กำลังสลับ",
+      "finishing": "กำลังเสร็จสิ้น"
+    },
+    "blocker": {
+      "agentWorkingOne": "agent กำลังทำงานหรือรอคำตอบ",
+      "agentWorkingMany": "agent {{n}} ตัวกำลังทำงานหรือรอคำตอบ",
+      "processRunningOne": "terminal กำลังรันโปรแกรม",
+      "processRunningMany": "terminal {{n}} ตัวกำลังรันโปรแกรม",
+      "agentNotResumableOne": "agent ไม่สามารถดำเนินการต่อหลังการย้าย",
+      "agentNotResumableMany": "agent {{n}} ตัวไม่สามารถดำเนินการต่อหลังการย้าย",
+      "unverifiableOne": "Orca ตรวจสอบ terminal ไม่ได้ในขณะนี้",
+      "unverifiableMany": "Orca ตรวจสอบ terminal {{n}} ตัวไม่ได้ในขณะนี้",
+      "automationRunningOne": "มีการรันระบบอัตโนมัติอยู่",
+      "automationRunningMany": "มีการรันระบบอัตโนมัติ {{n}} รายการอยู่",
+      "dispatchRunningOne": "มีงานของ agent กำลังดำเนินการ",
+      "dispatchRunningMany": "มีงานของ agent {{n}} รายการกำลังดำเนินการ",
+      "scrollbackTooLargeOne": "terminal มีประวัติเอาต์พุตมากเกินกว่าจะย้าย",
+      "scrollbackTooLargeMany": "terminal {{n}} ตัวมีประวัติเอาต์พุตมากเกินกว่าจะย้าย"
+    },
+    "blockerHint": {
+      "agentWorking": "รอให้เสร็จ หรือหยุดใน terminal แล้วตรวจสอบอีกครั้ง",
+      "processRunning": "หยุดโปรแกรม (เช่น dev server หรือตัวแก้ไข) แล้วตรวจสอบอีกครั้ง",
+      "agentNotResumable": "ออกจาก agent ใน terminal แล้วตรวจสอบอีกครั้ง",
+      "unverifiable": "รอสักครู่แล้วตรวจสอบอีกครั้ง จะไม่มีสิ่งใดถูกหยุดเพื่อให้การย้ายเกิดขึ้น",
+      "wait": "รอให้เสร็จแล้วตรวจสอบอีกครั้ง",
+      "scrollbackTooLarge": "ล้างเอาต์พุตใน terminal เหล่านั้นแล้วตรวจสอบอีกครั้ง"
+    },
+    "scopeRefused": {
+      "windowsDrive": "โฟลเดอร์อยู่บนไดรฟ์ Windows จึงอยู่บนคอมพิวเตอร์นี้",
+      "mixedLocations": "บางโฟลเดอร์อยู่นอก distro นี้ จึงอยู่บนคอมพิวเตอร์นี้",
+      "notLocal": "รันบน host อื่นอยู่แล้ว",
+      "other": "ย้ายไม่ได้",
+      "windowsGitWorktrees": "Git for Windows บันทึก worktree บางตัวไว้ และ git บน WSL host ใช้ระเบียนเหล่านั้นไม่ได้ เลือก ซ่อม เพื่อชี้ไปที่พาธ Linux ระบบจะแจ้งชื่อ worktree ที่ซ่อมไม่ได้"
     },
     "orchestrator": {
       "showTerminal": "แสดง terminal",
@@ -25689,6 +25992,7 @@
       "removeHost": "นำ host ออก…"
     },
     "bridgePrompt": {
+      "label": "ย้ายโปรเจกต์ไปที่ host {{distro}}",
       "notNow": "ไว้ทีหลัง",
       "dontAskAgain": "ไม่ต้องถามอีก"
     },
@@ -25697,6 +26001,9 @@
       "copied": "คัดลอกคำสั่งแล้ว",
       "dismiss": "ปิด",
       "checkAgain": "ตรวจสอบอีกครั้ง"
+    },
+    "offline": {
+      "move": "ย้ายไปที่ host {{distro}}…"
     }
   },
   "onboarding": {
