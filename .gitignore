@@ -3,3 +3,6 @@ node_modules/
 reports/*.json
 reports/screens/
 work/
+source/en.prev.json
+source/en.prev.meta.json
+reports/shared-keys.md

@@ -49,10 +49,10 @@ Thai (`th`) UI translation for [Orca](https://github.com/stablyai/orca), package
 
 | Command | What it does |
 | --- | --- |
-| `npm run sync-en [-- --ref <sha\|tag>]` | Fetches Orca's `en.json` (default `main`) plus the protected-copy lists into `source/`, records the commit in `source/en.meta.json`, and keeps the previous snapshot as `source/en.prev.json`. Uses `gh` if installed, else the GitHub API (`GITHUB_TOKEN` optional). |
+| `npm run sync-en [-- --ref <sha\|tag>]` | Fetches Orca's `en.json` (default `main`) plus the protected-copy lists into `source/`, records the commit in `source/en.meta.json`, and keeps the previous snapshot as `source/en.prev.json` (local only, not committed). Uses `gh` if installed, else the GitHub API (`GITHUB_TOKEN` optional). |
 | `npm run delta` | Compares `en.prev.json` with `en.json` and the pack: **missing**, **stale** (English changed after translation), **removed** keys. Writes `reports/delta.md`. |
 | `npm run check` | Strict check of `locales/th.json` (exit 1 on errors): unknown keys, placeholders, Orca's string policy, protected copy, glossary and style rules, `_one`/`_other` pairs. Prints coverage with Orca's formula; `--untranslated` and `--identical` list gaps; runs `orca plugin validate .` when the CLI is installed (`--no-orca` skips it, `--json` for machine output). |
-| `npm run shared-keys` | Temporary sparse checkout of stablyai/orca; writes `reports/shared-keys.md` (keys used from more than one place, and action/state words). |
+| `npm run shared-keys` | Temporary sparse checkout of stablyai/orca; writes `reports/shared-keys.md`, not committed (keys used from more than one place, and action/state words). |
 | `npm run tm -- export\|apply` | Translation-memory batches for untranslated strings. |
 | `npm run park -- park\|restore` | Moves translations for keys newer than the targeted Orca to `parked/th.json`, and restores them later. |
 | `npm test` | Tests for the checker (`node:test`). |
