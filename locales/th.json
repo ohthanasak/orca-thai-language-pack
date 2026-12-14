@@ -17336,7 +17336,8 @@
     "owner": {
       "orca": "Orca",
       "browser": "เบราว์เซอร์",
-      "agents": "agent"
+      "agents": "agent",
+      "teammates": "เพื่อนร่วมทีม"
     },
     "homeFolder": "โฟลเดอร์หลักของผู้ใช้",
     "moreActions": "การดำเนินการอื่น",
@@ -17567,6 +17568,7 @@
     },
     "botEvents": {
       "editInChat": "แก้ไขในแชต",
+      "you": "ผู้ใช้",
       "andMore": "{{names}} และอีก {{count}} รายการ",
       "unnamed": {
         "githubRepo_one": "1 repository",
@@ -20287,58 +20289,311 @@
       "groupNeedsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
       "groupNameTaken": "{{name}} อยู่ในกลุ่มนี้แล้ว สมาชิกต้องมีชื่อต่างกันเพื่อให้การกล่าวถึงไม่กำกวม",
       "groupPostFromHost": "หากต้องการโพสต์ในกลุ่มที่มี bot บนคอมพิวเตอร์อื่น ให้ใช้ {{host}}",
-      "groupPeerTooOld": "อัปเดต Orca บน {{host}} เพื่อเพิ่ม bot ของเครื่องนั้นในกลุ่ม"
+      "groupPeerTooOld": "อัปเดต Orca บน {{host}} เพื่อเพิ่ม bot ของเครื่องนั้นในกลุ่ม",
+      "attachmentUnreadable": "อ่าน {{name}} ไม่ได้",
+      "attachmentTooLarge": "{{name}} มีขนาดเกิน {{maxMb}} MB",
+      "attachmentUploading": "{{name}} ยังอัปโหลดอยู่",
+      "attachmentExpired": "{{names}}: ไฟล์แนบนี้หมดอายุแล้ว แนบใหม่อีกครั้ง",
+      "commentImagesTooMany": "ความคิดเห็นรับรูปภาพได้สูงสุด {{max}} รูป",
+      "commentImagesTooLarge": "รูปภาพเหล่านี้รวมกัน {{totalMb}} MB ความคิดเห็นรับได้สูงสุด {{maxMb}} MB",
+      "commentImageNotStored": "ความคิดเห็นรับได้เฉพาะรูปภาพที่วางหรือแนบไว้",
+      "commentAttachmentsUnavailable": "ตอนนี้คอมพิวเตอร์นี้รับไฟล์แนบไม่ได้ แสดงความคิดเห็นอีกครั้งในอีกสักครู่",
+      "commentFileNotAbsolute": "{{path}}: ระบุไฟล์ด้วยพาธแบบเต็ม",
+      "commentFilesTooMany": "ความคิดเห็นรับไฟล์ที่ไม่ใช่รูปภาพได้สูงสุด {{max}} ไฟล์",
+      "commentChatDeleted": "แชตของรายการนี้ถูกลบแล้ว จึงแนบไฟล์ที่นี่ไม่ได้",
+      "commentAttachFailed": "แนบไฟล์ไม่ได้ แสดงความคิดเห็นอีกครั้งในอีกสักครู่",
+      "groupImagesTooMany": "ข้อความกลุ่มรับรูปภาพได้สูงสุด {{max}} รูป",
+      "groupImagesTooLarge": "รูปภาพเหล่านี้รวมกัน {{totalMb}} MB ข้อความกลุ่มรับได้สูงสุด {{maxMb}} MB",
+      "groupImageNotStored": "ข้อความกลุ่มรับได้เฉพาะรูปภาพที่วางหรือแนบไว้",
+      "groupAttachmentsUnavailable": "ตอนนี้คอมพิวเตอร์นี้รับไฟล์แนบไม่ได้ ลองส่งอีกครั้งในอีกสักครู่",
+      "groupAttachFailed": "แนบไฟล์ไม่ได้ ลองส่งอีกครั้งในอีกสักครู่",
+      "groupMentionAmbiguous": "แก้การกล่าวถึง bot ที่กำกวมก่อนส่ง",
+      "groupMentionUnavailable": "แก้การกล่าวถึง bot ที่ไม่พร้อมใช้งานหรือกำกวมก่อนส่ง",
+      "groupReplierNotMember": "เลือกสมาชิกปัจจุบันของห้องใน การตอบกลับในห้อง",
+      "groupMailNeverStarted": "อีเมลนี้ไม่เคยเริ่มรอบการทำงาน",
+      "groupRemoteUnreachable": "ติดต่อ {{host}} ไม่ได้ {{detail}}",
+      "groupRemoteUnreachableRetry": "ติดต่อ {{host}} ไม่ได้ {{detail}} โพสต์อีกครั้งเพื่อลองใหม่",
+      "composioKeyCantCreateSessions": "key ของ Composio นี้สร้างเซสชันไม่ได้ ต้องมี {{permission}}",
+      "composioKeyNeedsPermission": "key ของ Composio นี้ขาดสิทธิ์ ต้องมี {{permission}}",
+      "composioKeyMissingPermission": "key ของ Composio นี้ขาดสิทธิ์ที่ Orca ต้องใช้"
+    },
+    "lookAroundEvery": {
+      "every4h": "ทุก 4 ชั่วโมง ตั้งแต่ 08:00 ถึง 20:00",
+      "every2h": "ทุก 2 ชั่วโมง ตั้งแต่ 08:00 ถึง 20:00",
+      "twiceDaily": "วันละสองครั้ง 08:00 และ 13:00",
+      "mornings": "ทุกเช้าเวลา 08:00"
+    },
+    "templateSkills": {
+      "nameWithFolder": "{{name}} ({{folder}})",
+      "prReviewChecklist": "pr-review-checklist",
+      "bugReproduction": "bug-reproduction",
+      "ciFailureTriage": "ci-failure-triage",
+      "releaseReadiness": "release-readiness",
+      "releaseNotesStyle": "release-notes-style",
+      "dependencyUpgrade": "dependency-upgrade",
+      "securityChecklist": "security-checklist",
+      "issueTriage": "issue-triage",
+      "feedbackThemes": "feedback-themes",
+      "statusBrief": "status-brief",
+      "specFormat": "spec-format",
+      "incidentTimeline": "incident-timeline",
+      "workspaceHygiene": "workspace-hygiene",
+      "lines": {
+        "pr-review-checklist": "อ่าน diff เพื่อหาการเปลี่ยนพฤติกรรม เทสต์ที่ขาด และการแก้ไขที่เสี่ยง พร้อมอ้างอิงแต่ละข้อที่พบ",
+        "bug-reproduction": "จดขั้นตอนที่ทำให้เกิดบั๊กอย่างละเอียดก่อนหาสาเหตุ",
+        "ci-failure-triage": "แยก check ที่ไม่เสถียรออกจากความล้มเหลวจริงหรือโครงสร้างพื้นฐานที่เสีย และหา commit ที่เริ่มทำให้เกิดปัญหา",
+        "release-readiness": "สิ่งที่บล็อก release และวิธีแสดงรายการ: check, review และสิ่งที่ยังบล็อกอยู่",
+        "release-notes-style": "บันทึกสำหรับผู้ใช้: ใหม่ แก้ไข เปลี่ยนแปลง ไม่ต้องใส่การ refactor และชื่อในโค้ด",
+        "dependency-upgrade": "อัปเกรดทีละกลุ่ม อ่าน changelog รันเทสต์ หนึ่ง pull request ต่อกลุ่ม",
+        "security-checklist": "secret, injection, การตรวจสอบสิทธิ์ และค่าเริ่มต้นที่ไม่ปลอดภัยที่ควรตรวจหาในการเปลี่ยนแปลง",
+        "issue-triage": "ติด label หารายการซ้ำ และขอรายละเอียดการจำลองที่ขาดในความคิดเห็นเดียว",
+        "feedback-themes": "จัดกลุ่มความคิดเห็นเป็นธีมพร้อมจำนวนและคำพูดอ้างอิงสั้นๆ และลิงก์ issue ที่มีอยู่",
+        "status-brief": "สิ่งที่เปลี่ยน สิ่งที่ถูกบล็อก สิ่งที่ต้องตัดสินใจ: สรุปไม่เกินสิบบรรทัด",
+        "spec-format": "สเปกหนึ่งหน้า: ปัญหา การตัดสินใจ ขอบเขต คำถามที่ยังเปิดอยู่",
+        "incident-timeline": "เก็บไทม์ไลน์พร้อมเวลา แล้วร่างรายงานแบบไม่กล่าวโทษ",
+        "workspace-hygiene": "เมื่อใดที่ workspace เสร็จหรือถูกทิ้งไว้ และสิ่งที่ต้องตรวจก่อนนำออก"
+      }
+    },
+    "notices": {
+      "couldNotFinish": "{{bot}} ทำไม่เสร็จ",
+      "turnEnded": "\"{{automation}}\" จบก่อนทำเสร็จ",
+      "folderMissing": "\"{{automation}}\" เริ่มไม่ได้เพราะไม่มีโฟลเดอร์ของ bot",
+      "sessionRefused": "\"{{automation}}\" เริ่มไม่ได้",
+      "askedYou": "{{bot}} มีคำถาม",
+      "accessAsked": "{{person}} ขอใช้ {{bot}}",
+      "webhookNeedsLook": "webhook ของ {{bot}} ต้องได้รับการตรวจสอบ",
+      "webhookRefusals": "\"{{automation}}\" ปฏิเสธการเรียก {{refused}} ครั้งใน 10 นาทีที่ผ่านมา หากไม่ได้คาดไว้ ให้หยุดชั่วคราว",
+      "webhookHourlyCap": "\"{{automation}}\" ถึงขีดจำกัด {{limit}} ครั้งต่อชั่วโมงแล้ว การเรียกเพิ่มเติมจะรอ หากต้องการหยุด ให้หยุดชั่วคราว"
     },
     "tools": {
+      "signIn": {
+        "notThisSignIn": "ที่อยู่นั้นไม่ได้มาจากการลงชื่อเข้าใช้นี้ วางที่อยู่ของหน้าที่ไปถึง"
+      },
+      "input": {
+        "invalid": "กรอกชื่อเซิร์ฟเวอร์และ URL หรือไฟล์ปฏิบัติการที่ถูกต้อง",
+        "namesRepeat": "ชื่อ header หรือชื่อตัวแปรสภาพแวดล้อมแต่ละรายการต้องไม่ซ้ำกัน",
+        "rowInvalid": "กรอกชื่อและค่าที่ถูกต้องในทุกแถว หรือนำแถวออก"
+      },
+      "paste": {
+        "notConfig": "วาง URL ของเซิร์ฟเวอร์หรือคำสั่งเริ่มต้น หรือกรอกการกำหนดค่าใน แก้ไขรายละเอียด",
+        "badUrl": "ใช้ URL แบบ HTTP หรือ HTTPS ที่ไม่มีข้อมูลรับรองฝังอยู่",
+        "badCommand": "ใช้คำสั่งเริ่มต้นเดียวที่มีเครื่องหมายคำพูดครบคู่ หรือกรอกรายละเอียดเอง ไม่รองรับนิพจน์ของ shell"
+      },
       "signInFailure": {
+        "unsupported": "ยังไม่รองรับแอปนี้",
+        "unavailable": "ติดต่อแอปนี้ไม่ได้ ตรวจสอบที่อยู่แล้วลองอีกครั้ง",
         "noTool": "bot นี้ไม่มีเครื่องมือนั้นแล้ว",
-        "denied": "ไม่ได้รับอนุญาตให้เข้าถึง"
-      }
+        "desktopOnly": "ลงชื่อเข้าใช้จาก Orca บน {{host}}",
+        "denied": "ไม่ได้รับอนุญาตให้เข้าถึง",
+        "expired": "การลงชื่อเข้าใช้หมดอายุแล้ว ลองอีกครั้ง",
+        "couldNotSignIn": "ลงชื่อเข้าใช้ไม่ได้ ลองอีกครั้ง"
+      },
+      "lostLogin": "ไม่มีการลงชื่อเข้าใช้หรือ key ที่บันทึกไว้"
     },
     "teamShare": {
       "thisComputer": "คอมพิวเตอร์นี้",
+      "discardOne": "{{name}} จะไม่ได้รับสิทธิ์เข้าถึง",
+      "discardMany": "บุคคลเหล่านี้จะไม่ได้รับสิทธิ์เข้าถึง",
       "discard": "ละทิ้ง",
-      "keepEditing": "แก้ไขต่อ"
+      "keepEditing": "แก้ไขต่อ",
+      "discardTitleOne": "ทิ้งคำเชิญไหม",
+      "discardTitleMany": "ทิ้งคำเชิญ {{count}} รายการไหม",
+      "shareWithTeammates": "แชร์กับเพื่อนร่วมทีม…",
+      "teammate": "เพื่อนร่วมทีม"
     },
     "sharingPage": {
+      "teammates": "เพื่อนร่วมทีม",
       "add": "เพิ่ม",
-      "linkActions": "การดำเนินการกับลิงก์"
+      "copyLink": "แชร์สำเนา",
+      "createCopyLink": "สร้างลิงก์สำเนา",
+      "anyoneCanCopy": "ทุกคนที่มีลิงก์ทำสำเนาได้",
+      "linkActions": "การดำเนินการกับลิงก์",
+      "changeIncluded": "เปลี่ยนสิ่งที่รวมไว้…",
+      "stopSharing": "หยุดแชร์…",
+      "allYourLinks": "ลิงก์ทั้งหมด",
+      "alreadyUpToDate": "ลิงก์เป็นปัจจุบันแล้ว"
     },
     "people": {
       "tab": "คน",
+      "search": "ค้นหาบุคคล",
+      "youOwner": "ผู้ใช้ · เจ้าของ",
+      "viewTabs": "ดูแท็บ",
+      "removeAccess": "นำสิทธิ์เข้าถึงออก…",
+      "noMatch": "ไม่มีใครตรงกัน",
+      "newSinceLooked": "ใหม่ตั้งแต่ดูครั้งล่าสุด",
+      "emptyNote": "เพื่อนร่วมทีมจะได้ workspace ของตัวเองกับ {{name}} ที่รันบนคอมพิวเตอร์เครื่องนี้ งานของเพื่อนร่วมทีมยังมองเห็นได้",
       "shareButton": "แชร์",
-      "back": "กลับ"
+      "viewing": "กำลังดู workspace ของ {{name}}",
+      "back": "กลับ",
+      "backTip": "กลับ (Esc)"
     },
     "windowMenu": {
-      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก"
+      "busy": "bot กำลังย้ายระหว่างหน้าต่างอยู่แล้ว",
+      "notFound": "bot ไม่พร้อมใช้งานแล้ว",
+      "failed": "เปิด bot ในหน้าต่างใหม่ไม่ได้",
+      "moveBackFailed": "ย้าย bot กลับไปที่หน้าต่างหลักไม่ได้",
+      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก",
+      "openCountInNewWindow_one": "เปิด bot {{count}} ตัวในหน้าต่างใหม่",
+      "openCountInNewWindow_other": "เปิด bot {{count}} ตัวในหน้าต่างใหม่"
     },
     "batchMenu": {
+      "pauseDisabled": "หยุด bot ชั่วคราว",
+      "pauseCount_one": "หยุด bot {{count}} ตัวชั่วคราว",
+      "pauseCount_other": "หยุด bot {{count}} ตัวชั่วคราว",
+      "resumeCount_one": "ทำงาน bot {{count}} ตัวต่อ",
+      "resumeCount_other": "ทำงาน bot {{count}} ตัวต่อ",
+      "markCountRead": "ทำเครื่องหมาย {{count}} รายการว่าอ่านแล้ว",
+      "markCountUnread": "ทำเครื่องหมาย {{count}} รายการว่ายังไม่อ่าน",
+      "deleteDisabled": "ลบ bot…",
+      "deleteCount_one": "ลบ bot {{count}} ตัว…",
+      "deleteCount_other": "ลบ bot {{count}} ตัว…",
+      "deleteTitle_one": "ลบ bot {{count}} ตัวไหม",
+      "deleteTitle_other": "ลบ bot {{count}} ตัวไหม",
+      "deleteDescription": "โฟลเดอร์ยังอยู่บนดิสก์ พร้อม soul และความจำ: {{names}}",
+      "deleteConfirm_one": "ลบ bot {{count}} ตัว",
+      "deleteConfirm_other": "ลบ bot {{count}} ตัว",
       "andMore": "{{names}} และอีก {{count}} รายการ"
     },
     "discord": {
+      "connect": {
+        "linked": "ลิงก์ Discord แล้ว"
+      },
       "connection": {
+        "yourDefaultHere": "ค่าเริ่มต้นที่นี่: {{name}}",
+        "removeSharedNote": "ผู้คนใน {{server}} จะถาม {{name}} ไม่ได้อีก และบุคคลและ role ของ Discord ที่นี่จะถูกล้าง บัญชียังเชื่อมต่ออยู่ใน {{server}} ยกเลิกการเชื่อมต่อได้ที่ การตั้งค่า › Discord หากไม่มีคอมพิวเตอร์เครื่องอื่นใช้",
+        "removeLastNote": "ผู้คนใน {{server}} จะถาม {{name}} ไม่ได้อีก และบุคคลและ role ของ Discord ที่นี่จะถูกล้าง Orca จะยกเลิกการเชื่อมต่อ {{server}} จากบัญชี และยังอยู่ใน Discord หากบัญชี Orca อื่นยังใช้อยู่",
         "removeConfirm": "นำออก",
-        "finishSetup": "ตั้งค่าให้เสร็จ"
+        "disconnectRetryHint": "{{error}} ลองยกเลิกการเชื่อมต่อ {{server}} อีกครั้งได้ที่ การตั้งค่า › Discord",
+        "finishSetup": "ตั้งค่าให้เสร็จ",
+        "unlinked": "ลิงก์บัญชี Discord เพื่อตอบใน {{server}}",
+        "notInstalled": "ยังไม่ได้ติดตั้ง Orca ใน {{server}}",
+        "keptOnOtherComputer": "ยังเชื่อมต่อ {{server}} ไว้ เพราะคอมพิวเตอร์เครื่องอื่นยังใช้อยู่"
+      },
+      "whoCanAsk": {
+        "deletedRole": "role ที่ถูกลบ",
+        "roleTag": "role ของ Discord",
+        "roleNote": "ทุกคนที่มี {{roles}} ใน {{server}} ถาม {{name}} และใช้เครื่องมือของ bot ได้ การอนุมัติยังต้องมาจาก {{owner}}",
+        "addOneRole": "เพิ่ม 1 role",
+        "addSelected": "เพิ่ม {{count}}",
+        "searchIn": "ค้นหา role หรือบุคคลของ Discord ใน {{server}}",
+        "rolesHeading": "role ของ Discord",
+        "peopleIn": "พบใน {{server}}",
+        "add": "เพิ่มบุคคลหรือ role ของ Discord",
+        "noMatch": "ไม่มี role หรือบุคคลที่ตรงกับ “{{query}}”",
+        "noMatchDetail": "เพิ่ม role และบุคคลของ Discord ที่ Orca เคยพบใน {{server}} ได้ คนอื่นจะได้รับคำตอบให้ติดต่อเจ้าของ",
+        "outsiders": "คนอื่นใน {{server}} จะได้รับคำตอบให้ติดต่อเจ้าของ",
+        "needsSetup": "ตั้งค่าให้เสร็จเพื่อลิงก์ Discord และติดตั้ง Orca ใน {{server}} แล้วเลือก role หรือบุคคลที่นี่",
+        "you": "ผู้ใช้"
       },
       "account": {
-        "title": "Discord"
+        "title": "Discord",
+        "descriptionOnHost": "ค่าเริ่มต้นส่วนตัวเมื่อกล่าวถึง @Orca โดยไม่ระบุชื่อบน {{host}}",
+        "description": "ค่าเริ่มต้นส่วนตัวเมื่อกล่าวถึง @Orca โดยไม่ระบุชื่อ แยกตามเซิร์ฟเวอร์และสำหรับข้อความส่วนตัว",
+        "disconnectTitle": "ยกเลิกการเชื่อมต่อ {{server}} ไหม",
+        "disconnectNote": "ยกเลิกการเชื่อมต่อ {{server}} จากบัญชี Orca ตรวจสอบให้แน่ใจว่าไม่มีคอมพิวเตอร์เครื่องอื่นในบัญชียังใช้อยู่ Orca จะยังอยู่ใน Discord หากบัญชี Orca อื่นยังใช้อยู่",
+        "dmAndFallback": "ข้อความส่วนตัวและค่าสำรอง",
+        "linkedAs": "ลิงก์เป็น @{{username}}",
+        "globalDefaultLabel": "ค่าเริ่มต้นสำหรับข้อความส่วนตัวและค่าสำรอง",
+        "noBotsInServer": "ไม่มี bot ในเซิร์ฟเวอร์นี้",
+        "yourDefaultHere": "ค่าเริ่มต้นในเซิร์ฟเวอร์นี้",
+        "serverDefaultLabel": "ค่าเริ่มต้นใน {{server}}",
+        "linkFromApp": "ลิงก์ Discord จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}",
+        "unlinked": "เพิ่ม Discord จากตัวเชื่อมต่อ หรือ การตั้งค่า › บัญชี › บัญชีที่ลิงก์ เพื่อลิงก์บัญชี"
       }
     },
     "telegram": {
       "card": {
         "thisComputer": "คอมพิวเตอร์นี้",
+        "checkPrivacyFailed": "ตรวจสอบโหมดความเป็นส่วนตัวของ Telegram ไม่ได้",
+        "retryFailed": "เริ่ม polling ของ Telegram ใหม่ไม่ได้",
+        "diagnosticsFailed": "ส่งออกข้อมูลวินิจฉัยไม่ได้",
+        "diagnosticsCopied": "คัดลอกข้อมูลวินิจฉัยไปยังคลิปบอร์ดแล้ว",
+        "removeTitle": "นำ {{handle}} ออกไหม",
+        "removeNote": "การนำออกจะหยุดงานใหม่จาก Telegram และล้าง token ออกจาก {{host}} แต่จะไม่ลบ {{handle}} ใน Telegram",
         "removeConfirm": "นำออก",
+        "removeFailed": "นำ bot ของ Telegram ออกไม่ได้",
+        "howToAsk": "ส่งข้อความส่วนตัวถึง <code>{{handle}}</code> หรือกล่าวถึงในกลุ่มหรือหัวข้อฟอรัม ตอบกลับข้อความของ bot เพื่อคุยต่อ",
         "check": "ตรวจหา",
+        "privacyStrip": "ความเป็นส่วนตัวของกลุ่มเปิดอยู่ สำหรับกลุ่ม ให้ปิดใน <code>@BotFather</code> (<code>/setprivacy</code>) หรือตั้ง {{name}} เป็นผู้ดูแลกลุ่ม",
         "retry": "ลองอีกครั้ง",
+        "conflictDetail": "แอปหรือคอมพิวเตอร์อื่นกำลัง polling {{handle}} อยู่ หยุดการเชื่อมต่ออื่นนั้นแล้วลองอีกครั้ง",
         "reconnect": "เชื่อมต่อใหม่",
-        "finishSetup": "ตั้งค่าให้เสร็จ"
+        "tokenRejectedDetail": "Telegram ปฏิเสธ token ของ {{handle}} เชื่อมต่อใหม่เพื่อทำต่อ",
+        "exportDiagnostics": "ส่งออกข้อมูลวินิจฉัย",
+        "removeAction": "นำ {{handle}} ออก…",
+        "listensLocal": "รอรับข้อความขณะที่ {{host}} ไม่ได้อยู่ในโหมดพัก",
+        "listensServer": "รอรับข้อความขณะที่ {{host}} ทำงานอยู่",
+        "installedBy": "ติดตั้งโดย {{owner}}",
+        "conflict": "polling ชนกัน",
+        "tokenRejected": "token ถูกปฏิเสธ",
+        "privacyOn": "ความเป็นส่วนตัวของกลุ่มเปิดอยู่",
+        "finishSetup": "ตั้งค่าให้เสร็จ",
+        "waitingForPairCode": "กำลังรอรหัสจับคู่",
+        "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไปยังคลิปบอร์ดไม่ได้",
+        "setUpAgain": "ตั้งค่าอีกครั้ง",
+        "credentialsUnreadableDetail": "อ่านข้อมูลรับรอง Telegram ที่บันทึกไว้บน {{host}} ไม่ได้ อาจถูกบันทึกโดย Orca อีกชุดหนึ่ง การตั้งค่าอีกครั้งจะแทนที่ bot ของ Telegram ที่บันทึกไว้สำหรับ agent ทั้งหมดที่นี่",
+        "hostStartFailedDetail": "เริ่ม Telegram บน {{host}} ไม่ได้ ตรวจสอบสิทธิ์ของไฟล์หรือเริ่ม Orca ใหม่"
+      },
+      "whoCanAsk": {
+        "loadFailed": "โหลดบุคคลจาก Telegram ไม่ได้ ลองอีกครั้ง",
+        "search": "ค้นหาบุคคลใน Telegram",
+        "heading": "บุคคลใน Telegram",
+        "noMatch": "ไม่มีบุคคลที่ตรงกับ “{{query}}”",
+        "noMatchDetail": "บุคคลที่ {{name}} เคยพบใน Telegram จะแสดงที่นี่ ขอให้บุคคลนั้นส่งข้อความในกลุ่มที่อยู่ร่วมกันหรือข้อความส่วนตัวก่อน",
+        "outsiders": "คนอื่นจะได้รับคำตอบอย่างสุภาพให้ติดต่อเจ้าของ",
+        "notYet": "เชื่อมต่อ Telegram ใหม่เพื่อเพิ่มบุคคล"
       }
     },
     "lark": {
+      "service": {
+        "combined": "Feishu / Lark"
+      },
+      "manual": {
+        "pairingPrompt": "ส่งข้อความนี้เป็นข้อความส่วนตัวถึง {{name}} ใน {{service}} เพื่อให้ Orca รู้ว่าเป็นเจ้าของแอป"
+      },
+      "whoCanAsk": {
+        "searchIn": "ค้นหาบุคคลใน {{org}}",
+        "peopleIn": "บุคคลใน {{org}}",
+        "noMatch": "ไม่มีบุคคลที่ตรงกับ “{{query}}”",
+        "noMatchDetail": "บุคคลที่ {{name}} เคยพบใน {{org}} จะแสดงที่นี่",
+        "outsiders": "คนอื่นใน {{org}} จะได้รับแจ้งว่าถามได้เฉพาะเจ้าของหรือผู้ที่ได้รับเชิญ",
+        "notYet": "เชื่อมต่อ {{service}} ใหม่เพื่อเพิ่มบุคคลจาก {{org}}",
+        "loadFailed": "โหลดบุคคลจาก {{service}} ไม่ได้ ลองอีกครั้ง"
+      },
       "connection": {
+        "diagnosticsCopied": "คัดลอกข้อมูลวินิจฉัยไปยังคลิปบอร์ดแล้ว",
         "removeTitle": "นำ {{name}} ออกจาก {{place}} ไหม",
-        "removeConfirm": "นำออก"
+        "removeNote": "การนำออกจะหยุดงานใหม่จาก {{service}} และล้างข้อมูลรับรองออกจาก {{host}} แต่จะไม่ลบแอปใน {{service}}",
+        "removeConfirm": "นำออก",
+        "howToAsk": "ส่งข้อความส่วนตัวถึง <code>{{name}}</code> หรือกล่าวถึง <code>@{{name}}</code> ในกลุ่มเพื่อเริ่มเธรด ตอบกลับในเธรดเพื่อคุยต่อ",
+        "pendingAdmin": "รอผู้ดูแลอนุมัติ",
+        "pendingAdminDetail": "ผู้ดูแลองค์กรใน {{org}} ต้องอนุมัติสิทธิ์ข้อความกลุ่มก่อน {{name}} จะติดตามการตอบกลับได้โดยไม่ต้องมี <code>@{{name}}</code>",
+        "appSettings": "การตั้งค่าแอป {{service}}",
+        "exportDiagnostics": "ส่งออกข้อมูลวินิจฉัย",
+        "listensLocal": "รอรับข้อความขณะที่ {{host}} ไม่ได้อยู่ในโหมดพัก",
+        "listensServer": "รอรับข้อความขณะที่ {{host}} ทำงานอยู่",
+        "installedBy": "ติดตั้งโดย {{name}}",
+        "pairingNeeded": "ต้องจับคู่",
+        "checkFailed": "ตรวจสอบสถานะการอนุมัติของ {{service}} ไม่ได้",
+        "diagnosticsFailed": "ส่งออกข้อมูลวินิจฉัยของ {{service}} ไม่ได้",
+        "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไปยังคลิปบอร์ดไม่ได้",
+        "removeFailed": "นำ {{service}} ออกไม่ได้ ลองอีกครั้ง",
+        "updateCredentials": "อัปเดตข้อมูลรับรอง",
+        "failedDetail": "{{service}} ปฏิเสธข้อมูลรับรองที่บันทึกไว้ แอปอาจถูกลบหรือ App Secret เปลี่ยนไป",
+        "disconnectedRetrying": "หลุดการเชื่อมต่อ กำลังลองใหม่",
+        "credentialsUnreadableDetail": "อ่านข้อมูลรับรอง {{service}} ที่บันทึกไว้บน {{host}} ไม่ได้ อาจถูกบันทึกโดย Orca อีกชุดหนึ่ง การตั้งค่าอีกครั้งจะแทนที่แอป {{service}} ที่บันทึกไว้สำหรับ agent ทั้งหมดที่นี่",
+        "hostStartFailedDetail": "เริ่ม {{service}} บน {{host}} ไม่ได้ ตรวจสอบสิทธิ์ของไฟล์หรือเริ่ม Orca ใหม่"
       }
+    },
+    "toolOauth": {
+      "callback": {
+        "denied": "ไม่ได้รับอนุญาตให้เข้าถึง ปิดแท็บนี้ได้",
+        "expired": "การลงชื่อเข้าใช้นี้หมดอายุแล้ว เริ่มใหม่ใน Orca"
+      }
+    },
+    "sideChats": "แชตข้างเคียง",
+    "imessage": {
+      "description": "แชตผ่าน iMessage บน Mac"
     }
   },
   "plugins": {
