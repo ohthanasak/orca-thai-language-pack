@@ -15,6 +15,7 @@
     "shared-keys": "node scripts/shared-keys.mjs",
     "validate": "orca plugin validate .",
     "test": "node --test",
-    "tm": "node scripts/tm.mjs"
+    "tm": "node scripts/tm.mjs",
+    "park": "node scripts/park.mjs"
   }
 }

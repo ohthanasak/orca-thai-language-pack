@@ -1,11 +1,11 @@
 {
   "repository": "github.com/stablyai/orca",
   "path": "src/renderer/src/i18n/locales/en.json",
-  "ref": "b08a362fabee0374632b705f58e0ed67d958f8f7",
-  "commit": "b08a362fabee0374632b705f58e0ed67d958f8f7",
-  "commitDate": "2026-12-14T03:45:00Z",
-  "fetchedAt": "2026-12-14T03:49:29.535Z",
-  "entries": 28397,
-  "translatableEntries": 25484,
-  "bytes": 1858980
+  "ref": "v1.4.309",
+  "commit": "6c21a7f1b26fa222553c9dbaffd73342982b6369",
+  "commitDate": "2026-12-13T09:20:19Z",
+  "fetchedAt": "2026-12-14T06:22:38.558Z",
+  "entries": 28073,
+  "translatableEntries": 25203,
+  "bytes": 1832340
 }

@@ -230,35 +230,6 @@
       "keywordShow": "show แสดง",
       "keywordUnhide": "เลิกซ่อน"
     },
-    "windowMarker": {
-      "inAnotherWindow": "อยู่ในหน้าต่างอื่น",
-      "inOtherWindows": "อยู่ในหน้าต่างอื่น",
-      "aggregateNeedsYou": "{{count}} รายการรอการตอบกลับ",
-      "aggregateFailed": "ล้มเหลว {{count}} รายการ",
-      "aggregateWorking": "กำลังทำงาน {{count}}",
-      "aggregateDone": "เสร็จแล้ว {{count}}"
-    },
-    "windowMenu": {
-      "openInNewWindow": "เปิดในหน้าต่างใหม่",
-      "openCountInNewWindow_one": "เปิด {{count}} workspace ในหน้าต่างใหม่",
-      "openCountInNewWindow_other": "เปิด {{count}} workspace ในหน้าต่างใหม่",
-      "openProjectInNewWindow": "เปิดโปรเจกต์ในหน้าต่างใหม่",
-      "moveToWindow": "ย้ายไปยังหน้าต่าง",
-      "showWindow": "แสดงหน้าต่าง",
-      "mainWindow": "หน้าต่างหลัก",
-      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก",
-      "moveCountBackToMainWindow": "ย้าย {{count}} รายการกลับไปหน้าต่างหลัก",
-      "showHostWindow": "{{host}} (แสดงหน้าต่าง)",
-      "moveHostBackToMain": "{{host}} (ย้ายกลับไปหน้าต่างหลัก)",
-      "floatingTerminal": "terminal แบบลอย",
-      "busy": "workspace กำลังย้ายระหว่างหน้าต่างอยู่แล้ว",
-      "archived": "workspace ที่เก็บถาวรแล้วเปิดในหน้าต่างใหม่ไม่ได้",
-      "notFound": "workspace ไม่มีอยู่แล้ว",
-      "failed": "ไม่สามารถย้าย workspace ไปยังหน้าต่างได้",
-      "projectOpenFailed": "เปิดโปรเจกต์ในหน้าต่างใหม่ไม่ได้",
-      "moveBackFailed": "ย้ายโปรเจกต์กลับไปหน้าต่างหลักไม่ได้",
-      "thisComputer": "คอมพิวเตอร์เครื่องนี้"
-    },
     "cardSlot": {
       "needsYouLabel": "รอการตอบกลับ",
       "failedLabel": "turn ล่าสุดล้มเหลว",
@@ -277,25 +248,6 @@
     },
     "agentMarkStack": {
       "summary": "{{agents}} · {{status}}"
-    },
-    "projectWindow": {
-      "searchProject": "ค้นหาใน {{project}}",
-      "settingsOpensInMain": "การตั้งค่า (เปิดในหน้าต่างหลัก)",
-      "emptyWorkspaces": "ไม่มี workspace ใน {{project}}",
-      "markerWindow": "หน้าต่าง {{number}}",
-      "markerOtherWindow": "หน้าต่างอื่น"
-    },
-    "botWindow": {
-      "offlineNotice": "host ออฟไลน์ การดำเนินการจะใช้ไม่ได้จนกว่าจะเชื่อมต่ออีกครั้ง",
-      "offlineBot": "บอตออฟไลน์"
-    },
-    "tabWindow": {
-      "deletedBotFallback": "บอต",
-      "unavailableWorkspaceFallback": "workspace",
-      "workspaceArchived": "เก็บถาวรแล้ว",
-      "botRemoved": "ลบบอตแล้ว",
-      "botUnavailable": "โหลดบอตไม่ได้",
-      "workspaceRemoved": "นำ workspace ต้นทางออกแล้ว"
     }
   },
   "app": {
@@ -414,9 +366,6 @@
     "signInImport": {
       "importing": "กำลังนำเข้า…",
       "retry": "ลองอีกครั้ง",
-      "importAction": "นำเข้า",
-      "showDetails": "แสดงรายละเอียด",
-      "hideDetails": "ซ่อนรายละเอียด",
       "notNow": "ไว้ทีหลัง"
     },
     "cookieRefresh": {
@@ -936,10 +885,7 @@
       "defaultAgentAuto": "อัตโนมัติ",
       "newAgentsTitle": "agent ใหม่",
       "defaultSurfaceServerDescription": "ค่าเริ่มต้นสำหรับ agent ที่ {{host}} เริ่มเอง เช่น จาก CLI หรือ worker ของ orchestration agent ที่เปิดจากคอมพิวเตอร์เครื่องนี้ใช้ตัวเลือกของคอมพิวเตอร์เครื่องนี้",
-      "reasoningEffort": "ระดับการใช้เหตุผล",
-      "search": {
-        "duration": "duration ระยะเวลา"
-      }
+      "reasoningEffort": "ระดับการใช้เหตุผล"
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "symlink",
@@ -1144,9 +1090,7 @@
           "indentation": "indentation การเยื้อง",
           "long_lines": "long lines บรรทัดยาว",
           "about": "about เกี่ยวกับ",
-          "aboutTitle": "เกี่ยวกับ",
-          "nest": "nest ซ้อน",
-          "nonOrca": "non-Orca"
+          "aboutTitle": "เกี่ยวกับ"
         }
       },
       "cli": {
@@ -1598,9 +1542,7 @@
       "keywordCooldown": "cooldown",
       "keywordSecurity": "security ความปลอดภัย",
       "1b4d825e0e": "หน่วงเวลาการอัปเดต",
-      "teamManaged": "ตั้งค่าโดยทีม",
-      "keywordDefer": "defer เลื่อน",
-      "keywordSupplyChain": "supply chain"
+      "teamManaged": "ตั้งค่าโดยทีม"
     },
     "editorFormatOnSave": {
       "description": "จัดรูปแบบข้อความก่อนบันทึกด้วยตนเองและบันทึกอัตโนมัติ กำหนดคำสั่ง formatter ในการตั้งค่า > โปรเจกต์ ปิดไว้เป็นค่าเริ่มต้น",
@@ -1946,8 +1888,7 @@
       "pasteRefused": "ที่อยู่นั้นไม่ได้มาจากการลงชื่อเข้าใช้นี้",
       "workspaces": {
         "title": "workspace",
-        "later": "workspace ที่เพิ่มภายหลัง",
-        "botsHint": "บอตต้องเปิด “{{setting}}” ในการตั้งค่าเครื่องมือของแต่ละบอตด้วย"
+        "later": "workspace ที่เพิ่มภายหลัง"
       },
       "catalog": {
         "noMatch": "ไม่พบเซิร์ฟเวอร์ที่ตรงกับ “{{query}}”",
@@ -2424,13 +2365,7 @@
     "toggleFullScreen": "เปิด/ปิดเต็มหน้าจอ",
     "undo": "เลิกทำ",
     "unhide": "แสดงทั้งหมด",
-    "zoom": "ซูม",
-    "bringAllToFront": "นำทั้งหมดมาไว้ด้านหน้า",
-    "mainWindow": "หน้าต่างหลัก",
-    "moveWorkspaceToNewWindow": "ย้าย workspace ไปหน้าต่างใหม่",
-    "moveTabToNewWindow": "ย้ายแท็บไปหน้าต่างใหม่",
-    "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก",
-    "windowTitleFormat": "{{title}} — Orca"
+    "zoom": "ซูม"
   },
   "tray": {
     "openOrca": "เปิด Orca",
@@ -3247,8 +3182,7 @@
         "chatOpenDismiss": "ปิด",
         "chatOpenRetry": "ลองอีกครั้ง",
         "chatOpenShowDetails": "แสดงรายละเอียด",
-        "chatOpenHideDetails": "ซ่อนรายละเอียด",
-        "permissionDenied": "ไม่ได้รับอนุญาต"
+        "chatOpenHideDetails": "ซ่อนรายละเอียด"
       },
       "ephemeralVmWorktreeCreation": {
         "sparseCheckoutUnsupported": "recipe ที่จัดเตรียม root ไว้ไม่รองรับ sparse checkout",
@@ -3408,7 +3342,6 @@
         "relayedWslHostMachineOffline": "Orca บน {{machine}} ไม่ได้เชื่อมต่ออยู่ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
         "relayedWslHostNeedsUpdate": "อัปเดต Orca ใน host WSL นี้บน {{machine}} เพื่อเปิด agent บน host นั้นจากที่นี่",
         "relayedWslHostStopped": "host WSL นี้หยุดทำงานอยู่ เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง",
-        "relayedWslHostAsleep": "{{distro}} บน {{machine}} อยู่ในโหมดพัก ปลุกเพื่อดำเนินการต่อ",
         "relayedWslHostUnreachable": "{{machine}} เชื่อมต่อ host WSL นี้ไม่ได้ในขณะนี้ หากหยุดทำงานอยู่ ให้เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง"
       },
       "fileOwnerRuntimeTarget": {
@@ -3519,45 +3452,7 @@
           "workspacesFetchFailed": "fetch workspace ไม่สำเร็จ ({{status}})",
           "wslClaudeConfigUnavailable": "config ของ Claude ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
           "wslCodexHomeUnavailable": "ไดเรกทอรี home ของ Codex ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
-          "wslKimiHomeUnavailable": "ไดเรกทอรี home ของ Kimi ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
-          "codexTemporarilyRateLimited": "การใช้งาน Codex ถูกจำกัดอัตราชั่วคราว",
-          "copilotNoLocalSignIn": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI บนคอมพิวเตอร์นี้ — รัน `copilot login` ใน terminal",
-          "copilotNoWslSignIn": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI ใน WSL ({{distro}}) — รัน `copilot login` ที่นั่น",
-          "copilotUnexpectedUsageResponse": "การตอบกลับที่ไม่คาดคิดจาก API การใช้งานของ GitHub Copilot",
-          "copilotCreditsNotReadYet": "พบการลงชื่อเข้าใช้ Copilot CLI แต่ยังอ่านเครดิต AI ไม่ได้ รันคำสั่ง Copilot CLI สักคำสั่ง หรือลงชื่อเข้าใช้บัญชีเดียวกันด้วย `gh auth login`",
-          "grokRefreshCancelled": "ยกเลิกการรีเฟรชการใช้งาน Grok แล้ว",
-          "grokCapabilityCheckFailed": "การตรวจสอบความสามารถของ Grok CLI ล้มเหลว",
-          "grokUsageTimedOut": "คำขอการใช้งาน Grok หมดเวลา",
-          "grokUsageUnparseable": "แยกวิเคราะห์การตอบกลับการใช้งานของ Grok ไม่ได้",
-          "museApiKeySignIn": "ไม่มีข้อมูลการใช้งาน Muse เพราะ Muse ลงชื่อเข้าใช้ด้วย API key ไม่ใช่แพ็กเกจสมาชิก",
-          "museNoAllowance": "ไม่มีข้อมูลการใช้งาน Muse เพราะบัญชีนี้ไม่มีโควตาแพ็กเกจสมาชิก Muse",
-          "museAllowanceNotReported": "ไม่มีข้อมูลการใช้งาน Muse เพราะ Muse ไม่ได้รายงานโควตาแพ็กเกจสมาชิก",
-          "opencodeGoFailedStatus": "คำขอการใช้งาน OpenCode Go ล้มเหลว ({{status}})",
-          "opencodeGoFailedNetwork": "คำขอการใช้งาน OpenCode Go ล้มเหลว (ข้อผิดพลาดเครือข่าย)",
-          "opencodeGoFailedErrorName": "คำขอการใช้งาน OpenCode Go ล้มเหลว ({{errorName}})",
-          "opencodeGoUnparseable": "แยกวิเคราะห์การตอบกลับการใช้งานของ OpenCode Go ไม่ได้",
-          "opencodeGoNoSubscription": "บัญชี OpenCode นี้ไม่มีแพ็กเกจ OpenCode Go สมัครที่ opencode.ai เพื่อดูการใช้งาน Go",
-          "opencodeConsoleSignInRejected": "OpenCode Console ปฏิเสธการลงชื่อเข้าใช้ที่บันทึกไว้ เปิด OpenCode แล้วรัน /connect หรือเพิ่มคีย์ OpenCode Go ในการตั้งค่า",
-          "opencodeGoApiKeyRejected": "API key ของ OpenCode Go ถูกปฏิเสธ รัน /connect ใน OpenCode หรือเปลี่ยนคีย์ในการตั้งค่า",
-          "opencodeGoCancelled": "ยกเลิกคำขอการใช้งาน OpenCode Go แล้ว",
-          "opencodeGoNoCredentials": "ยังไม่ได้กำหนดค่า API key หรือคุกกี้เซสชันของ OpenCode Go",
-          "opencodeCredentialDatabaseUnreadable": "อ่านฐานข้อมูลข้อมูลรับรองของ OpenCode ไม่ได้ จึงไม่ได้ใช้ OPENCODE_API_KEY ซึ่งอาจเป็นคีย์ Zen เพิ่มคีย์ OpenCode Go ในการตั้งค่า หรือลองอีกครั้ง",
-          "antigravityRateLimited": "ไม่มีข้อมูลการใช้งาน Antigravity ในขณะนี้ API ของ Antigravity กำลังจำกัดอัตราบัญชีนี้",
-          "antigravityNotEntitled": "ไม่มีข้อมูลการใช้งาน Antigravity บัญชีนี้ลงชื่อเข้าใช้แล้วแต่ไม่มีสิทธิ์ใช้โควตา Antigravity",
-          "antigravityServerError": "ไม่มีข้อมูลการใช้งาน Antigravity ในขณะนี้ API ของ Antigravity ส่งข้อผิดพลาดของเซิร์ฟเวอร์กลับมา",
-          "antigravityUsageCommandUnsupported": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI เวอร์ชันนี้ตอบ `/usage` เป็น prompt แทนคำสั่ง Orca จึงหยุดถามเพื่อไม่ให้เสียโควตา อัปเดต `agy` แล้วรีสตาร์ต Orca",
-          "antigravityCliStartFailed": "ไม่มีข้อมูลการใช้งาน Antigravity เริ่ม Antigravity CLI ไม่ได้: {{error}}",
-          "antigravityUnsupportedSystemProxy": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซีระบบของ OS ใช้โปรโตคอล (SOCKS4/QUIC) ที่ `agy` ไม่รองรับ กำหนดค่าพร็อกซี HTTP, HTTPS หรือ SOCKS5 ใน การตั้งค่า → ขั้นสูง → เครือข่าย",
-          "antigravityConflictingSystemProxy": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซี PAC ของ OS ส่งปลายทางโควตาและ OAuth ของ Antigravity ผ่านพร็อกซีต่างกัน ซึ่ง `agy` แทนพร้อมกันไม่ได้ กำหนดค่าพร็อกซีเดียวใน การตั้งค่า → ขั้นสูง → เครือข่าย",
-          "antigravityProxyAuthRequired": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซีเครือข่ายต้องยืนยันตัวตน (HTTP 407) กำหนดค่าข้อมูลรับรองพร็อกซีใน การตั้งค่า → ขั้นสูง → เครือข่าย",
-          "antigravityQuotaUnreadable": "ไม่มีข้อมูลการใช้งาน Antigravity CLI อ่านโควตาของบัญชีนี้ไม่ได้",
-          "antigravityAgyReported": "ไม่มีข้อมูลการใช้งาน Antigravity agy รายงานว่า: {{detail}}",
-          "antigravityAgyReportedExit": "ไม่มีข้อมูลการใช้งาน Antigravity agy รายงาน (exit {{code}}): {{detail}}",
-          "antigravityNoQuotaReported": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI ไม่ได้รายงานโควตา",
-          "antigravityNoQuotaReportedExit": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI ไม่ได้รายงานโควตา (exit {{code}})",
-          "antigravitySignedOut": "ไม่มีข้อมูลการใช้งาน Antigravity ลงชื่อเข้าใช้ด้วย `agy` เพื่อรายงานโควตาของบัญชีนี้",
-          "antigravityRefreshCancelled": "ยกเลิกการรีเฟรชการใช้งาน Antigravity แล้ว",
-          "zcodeAccountChanged": "บัญชี ZCode Coding Plan เปลี่ยนไประหว่างรีเฟรช"
+          "wslKimiHomeUnavailable": "ไดเรกทอรี home ของ Kimi ใน WSL ใช้ไม่ได้สำหรับ {{distro}}"
         }
       },
       "workspacePortBrowserOpen": {
@@ -4370,7 +4265,6 @@
         "b15ceb409d": "ค้นหา issue ใน GitHub...",
         "eee4df4c66": "ค้นหา PR ใน GitHub...",
         "e592d99051": "ไซต์ Jira ทั้งหมด",
-        "jiraSiteLabel": "ไซต์ Jira",
         "d09b7631b7": "สลับไซต์ Jira ไม่สำเร็จ",
         "8029e2bd4d": "เลือกทีม Linear หนึ่งทีมเพื่อเปิดใน Linear",
         "609532fae7": "บันทึกแหล่งงานเริ่มต้นไม่สำเร็จ",
@@ -4766,7 +4660,6 @@
               },
               "Comments": {
                 "fd5cccd138": "ความคิดเห็น",
-                "editCommentLabel": "แก้ไขความคิดเห็น",
                 "1c95937c8b": "เขียนความคิดเห็น…",
                 "463d030ae4": "ลบ",
                 "8564f58542": "แก้ไข",
@@ -5157,10 +5050,7 @@
             "title": "ปัญหาของ terminal",
             "errorTitle": "ข้อผิดพลาดของ terminal",
             "copyErrorDetails": "คัดลอกรายละเอียดข้อผิดพลาด",
-            "wslBridgeDistroMissing": "ไฟล์ของโปรเจกต์นี้อยู่ใน distro นั้น หากนำออกไปแล้ว ให้ติดตั้งใหม่หรือนำเข้า หรือนำโปรเจกต์ออกจาก Orca",
-            "ownerUnaskedDaemon": "บริการ terminal รุ่นเก่าอาจยังรัน terminal นี้อยู่ Orca จึงไม่เริ่มอีกชุด ออกจาก Orca แล้วเปิดใหม่เพื่อลองเชื่อมต่อใหม่",
-            "retryStillHeld": "ยังถูกถืออยู่ ออกจาก Orca แล้วเปิดใหม่",
-            "retryRunningElsewhere": "เซสชัน agent นี้ทำงานอยู่ในแท็บอื่นแล้ว"
+            "wslBridgeDistroMissing": "ไฟล์ของโปรเจกต์นี้อยู่ใน distro นั้น หากนำออกไปแล้ว ให้ติดตั้งใหม่หรือนำเข้า หรือนำโปรเจกต์ออกจาก Orca"
           },
           "TerminalProcessExitOverlay": {
             "capacityTitle": "ถึงขีดจำกัดคอนโซลของ Git Bash",
@@ -5457,7 +5347,7 @@
         "bar": {
           "BrowserTab": {
             "6e0bc8f3a8": "เปิดในเบราว์เซอร์",
-            "5d6e89891f": "ทำสำเนา"
+            "5d6e89891f": "ทำสำเนาแท็บ"
           },
           "EditorFileTab": {
             "3da7445c84": "เปลี่ยนชื่อไฟล์ {{value0}}"
@@ -5692,8 +5582,6 @@
             "a95969101f_other": "{{value0}} เครดิต",
             "codexSignInSuccess": "ลงชื่อเข้าใช้ Codex แล้ว",
             "codexSignInError": "ลงชื่อเข้าใช้ Codex ไม่สำเร็จ ลองอีกครั้ง",
-            "codexSignInSuccessOnRuntime": "ลงชื่อเข้าใช้ Codex บน {{runtime}} แล้ว",
-            "codexSignInFailedOnRuntime": "ลงชื่อเข้าใช้ Codex บน {{runtime}} ไม่สำเร็จ",
             "cursorUsageMenu": "การใช้งาน Cursor",
             "hiddenUsageProviders": "และ: {{value0}}",
             "zcodeUsageMenu": "การใช้งาน ZCode",
@@ -6207,11 +6095,7 @@
           "UsageOptionsMenu": {
             "title": "ตัวเลือกการใช้งาน",
             "machine": "เครื่อง",
-            "unreachable": "ติดต่อไม่ได้",
-            "view": "มุมมอง"
-          },
-          "UsageMachineSwitcher": {
-            "localBadge": "ในเครื่อง"
+            "unreachable": "ติดต่อไม่ได้"
           }
         }
       },
@@ -7374,8 +7258,7 @@
           "keepDefaultBranch": "ยกเว้น branch เริ่มต้น",
           "keepDefaultBranchAria": "แสดง branch เริ่มต้นไว้ขณะซ่อน workspace ที่พักอยู่",
           "otherClients": "ซ่อน workspace จาก client อื่น",
-          "otherClientsAria": "ซ่อน workspace ที่สร้างจาก client Orca อื่นบนเซิร์ฟเวอร์ระยะไกลที่แชร์",
-          "poppedOut": "ซ่อน workspace ที่แยกหน้าต่างออกไป"
+          "otherClientsAria": "ซ่อน workspace ที่สร้างจาก client Orca อื่นบนเซิร์ฟเวอร์ระยะไกลที่แชร์"
         },
         "sidebarHostOptions": {
           "3e102f111c": "host ทั้งหมด",
@@ -8412,10 +8295,11 @@
           "b4c9450319": "ไม่มีบัญชี Codex ที่จัดการไว้สำหรับ {{value0}} Orca จะใช้การลงชื่อเข้าใช้ Codex ค่าเริ่มต้นของระบบในสภาพแวดล้อมนั้นจนกว่าจะเพิ่มบัญชีที่นี่",
           "93c47b333a": "ต้องลงชื่อเข้าใช้",
           "f2a265f8c7": "ค่าเริ่มต้นของระบบ",
-          "94d351af4a": "บัญชี AI",
+          "94d351af4a": "บัญชี",
+          "340d6f7a85": "แต่ละบัญชีเก็บบริบทการลงชื่อเข้าใช้ในเครื่องของตัวเองใน Orca การยืนยันตัวตนของบัญชีอยู่บนอุปกรณ์นี้",
           "ef91cfa06b": "Codex",
           "3fe7862418": "ไม่มีบัญชี Claude ที่จัดการไว้สำหรับ {{value0}} Orca จะใช้การลงชื่อเข้าใช้ Claude ค่าเริ่มต้นของระบบในสภาพแวดล้อมนั้นจนกว่าจะเพิ่มบัญชีที่นี่",
-          "fcc4093fc1": "ใช้การลงชื่อเข้าใช้ Codex บน {{value0}}",
+          "fcc4093fc1": "ใช้การลงชื่อเข้าใช้ Codex ปัจจุบันของคุณบน {{value0}}",
           "26ef4b55be": "Claude",
           "2743cdc0af": "อัปเดตบัญชี Claude ไม่สำเร็จ",
           "f921d32606": "อัปเดตบัญชี Claude แล้ว",
@@ -8428,10 +8312,10 @@
           "0b4591ff93": "เลือกสภาพแวดล้อมในเครื่องที่จะตรวจสอบ และตำแหน่งที่จะเพิ่มบัญชี Claude และ Codex ที่จัดการใหม่",
           "0c67a2a1aa": "WSL ใช้ไม่ได้บนเครื่องนี้",
           "2cd197025c": "เลือกว่าจะตรวจสอบและเพิ่มบัญชีผู้ให้บริการใน {{value0}} หรือ WSL",
-          "fd62f37c24": "การลงชื่อเข้าใช้ Codex บน {{value0}} ล้าสมัย",
-          "e4a28e8894": "ลงชื่อเข้าใช้ Codex บน {{value0}} อีกครั้งก่อนเริ่มเซสชันใหม่",
+          "fd62f37c24": "Codex รายงานว่าการลงชื่อเข้าใช้บน {{value0}} นี้ล้าสมัย",
+          "e4a28e8894": "Codex รายงานว่าการลงชื่อเข้าใช้บน {{value0}} ต้องลงชื่อเข้าใช้ใหม่ ลงชื่อเข้าใช้อีกครั้งก่อนเริ่มเซสชัน Codex ใหม่",
           "75ca9b718e": "Codex รายงานว่าบัญชีที่ใช้งานอยู่ต้องลงชื่อเข้าใช้ใหม่ ยืนยันตัวตนอีกครั้งก่อนเริ่มเซสชัน Codex ใหม่",
-          "e05d0ff737": "ใช้การลงชื่อเข้าใช้ Claude บน {{value0}}",
+          "e05d0ff737": "ใช้การลงชื่อเข้าใช้ Claude ปัจจุบันของคุณบน {{value0}}",
           "2f24f244a4": "ต้องมี cookie ของ MiniMax",
           "8e6f0cb1d8": "ไม่ได้บันทึก cookie ของ MiniMax",
           "8d61637a77": "บันทึก cookie ของ MiniMax แล้ว",
@@ -8514,8 +8398,7 @@
           "bd16d363ed": "บัญชี Codex",
           "4d274a02f0": "cookie เซสชันของ OpenCode Go",
           "4d41177f74": "cookie เซสชันของ MiniMax",
-          "109431f707": "workspace id ของ OpenCode Go",
-          "340d6f7a85": "แต่ละบัญชีเก็บบริบทการลงชื่อเข้าใช้ในเครื่องของตัวเองใน Orca การยืนยันตัวตนของบัญชีอยู่บนอุปกรณ์นี้"
+          "109431f707": "workspace id ของ OpenCode Go"
         },
         "AdvancedPane": {
           "40b29e0bf3": "รีสตาร์ต",
@@ -12822,7 +12705,7 @@
           "manageKeys": "จัดการ key",
           "addAccess": "เพิ่มการเข้าถึง",
           "setupSkillTitle": "2. ติดตั้ง skill ของ agent",
-          "setupSkillBody": "agent ใช้ /orca-linear เพื่อคัดแยก issue โพสต์อัปเดต และลิงก์ pull request หรือ merge request",
+          "setupSkillBody": "ให้ coding agent ใช้ /orca-linear สำหรับอ่าน อัปเดต คัดแยก และแนบ pull request หรือ merge request",
           "setupVisibleTitle": "3. แสดง Linear ในงาน",
           "setupVisibleBody": "คง Linear ไว้ในตัวเลือกแหล่งงานและทางลัดของแถบด้านข้าง",
           "setupTitle": "รายการตรวจสอบการตั้งค่า",
@@ -13527,11 +13410,6 @@
           "checking": "กำลังตรวจ {{host}}…",
           "sealedElsewhereForgettable": "บันทึกโดยแอป Orca อื่นบน {{host}} ซึ่งแอปนี้อ่านไม่ได้ เปลี่ยนในแอปนั้น หรือลืมที่นี่",
           "unreadableKey": "Orca บน {{host}} อ่าน key ที่บันทึกไว้ไม่ได้ ให้แทนที่หรือลืม",
-          "checkingNoName": "กำลังตรวจเซิร์ฟเวอร์ระยะไกล…",
-          "outdatedNoName": "อัปเดต Orca บนเซิร์ฟเวอร์ระยะไกลเพื่อบันทึก key นี้ที่นั่น",
-          "unreachableNoName": "เชื่อมต่อเซิร์ฟเวอร์ระยะไกลไม่ได้ จึงไม่ทราบว่ามี key บันทึกไว้ที่นั่นหรือไม่",
-          "sealedElsewhereForgettableNoName": "บันทึกโดยแอป Orca อื่นบนเซิร์ฟเวอร์ระยะไกล ซึ่งแอปนี้อ่านไม่ได้ เปลี่ยนในแอปนั้น หรือลืมที่นี่",
-          "unreadableKeyNoName": "Orca บนเซิร์ฟเวอร์ระยะไกลอ่าน key ที่บันทึกไว้ไม่ได้ ให้แทนที่หรือลืม",
           "miniMaxApiKeyDescription": "วาง API key จากคอนโซล MiniMax → API keys จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน API key มีผลเหนือกว่า cookie"
         },
         "useUsageHostSettings": {
@@ -13845,7 +13723,6 @@
           "balanceDescription": "ยอดเงินเติมล่วงหน้าแบบสดของบัญชี DeepSeek API ที่ลิงก์ไว้",
           "keyDescription": "วาง API key จาก platform.deepseek.com จัดเก็บในเครื่อง เข้ารหัสเมื่อ OS รองรับ และส่งไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
           "keyOnHostDescription": "วาง API key จาก platform.deepseek.com จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
-          "keyOnHostDescriptionNoName": "วาง API key จาก platform.deepseek.com จัดเก็บบนเซิร์ฟเวอร์ระยะไกลและส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
           "keySaved": "บันทึก API key ของ DeepSeek แล้ว",
           "keySaveFailed": "อัปเดต API key ของ DeepSeek ไม่สำเร็จ"
         },
@@ -18040,8 +17917,6 @@
             "minutesAgo": "{{count}} นาทีที่แล้ว",
             "hoursAgo": "{{count}} ชั่วโมงที่แล้ว",
             "daysAgo": "{{count}} วันที่แล้ว",
-            "monthsAgo_one": "{{count}} เดือนที่แล้ว",
-            "monthsAgo_other": "{{count}} เดือนที่แล้ว",
             "yearsAgo": "{{count}} ปีที่แล้ว"
           }
         }
@@ -18618,8 +18493,6 @@
         "answerFirst": "ตอบคำถามหรือการขออนุมัติก่อน",
         "backgroundTasksRunning": "งานเบื้องหลังยังทำงานอยู่",
         "waitForBackgroundTasks": "รอให้งานเบื้องหลังเสร็จ",
-        "workerTaskOpen": "แชตนี้ยังมีงานของ worker ที่เปิดอยู่",
-        "waitForWorkerTask": "ลองอีกครั้งหลังงานนั้นจบ",
         "messagesUnsettled": "ข้อความที่ส่งก่อนหน้ายังไม่ได้รับการยืนยัน",
         "settleEarlierMessage": "รอให้ข้อความก่อนหน้าส่งถึง หรือลองส่งใหม่",
         "queueTooLarge": "มีข้อความรออยู่ในคิวมากเกินไป",
@@ -18841,7 +18714,6 @@
           "xhigh": "สูงพิเศษ",
           "max": "สูงสุด",
           "ultra": "Ultra",
-          "persistent": "ถาวร",
           "standard": "มาตรฐาน"
         },
         "pendingAttachmentLimit": "มีไฟล์แนบรออยู่มากเกินไป เขียนข้อความให้เสร็จก่อนแนบเพิ่ม",
@@ -20191,7 +20063,6 @@
         "notSent": "ไม่ได้ส่ง: {{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
         "notSignedIn": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
         "notSignedInOnAccount": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{account}}",
-        "notSignedInOnHost": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{host}}",
         "switchedAccountNotSignedIn": "Orca สลับแชตนี้ไปที่ {{account}} ซึ่งยังไม่ได้ลงชื่อเข้าใช้",
         "opensAntigravitySettings": "เปิด การตั้งค่า → บัญชี → Antigravity",
         "signIn": "ลงชื่อเข้าใช้",
@@ -20672,10 +20543,6 @@
         "idleCompactionSearchCache": "cache แคช",
         "idleCompactionSearchUsage": "usage การใช้งาน",
         "idleCompactionToggleLabel": "สลับการ compact แชต Claude ที่ว่าง",
-        "claudeArtifactToolTitle": "เครื่องมือ Artifact ของ Claude",
-        "claudeArtifactToolCopy": "ให้ Claude เผยแพร่หน้าไปยัง claude.ai จากแชต เครื่องมือนี้เพิ่มบริบทในทุกคำขอ ซึ่งนับรวมในการใช้งาน Claude มีผลเมื่อ agent ของแชตเริ่มครั้งถัดไป",
-        "claudeArtifactToolSearchArtifacts": "artifacts artifact",
-        "claudeArtifactToolSearchTokens": "tokens",
         "idleStopNever": "ไม่เลย",
         "openedPullRequestsTitle": "pull request ที่เปิด",
         "openedPullRequestsCopy": "แสดง pull request ที่แต่ละรอบเปิด พร้อมชื่อเรื่องและจำนวนบรรทัด ใต้คำตอบ",
@@ -21561,8 +21428,7 @@
         "stackRegistrationUnavailable": "สร้าง pull request แล้ว แต่ stack ของ GitHub ใช้ไม่ได้กับ repository นี้",
         "stackRegistrationFailed": "สร้าง pull request แล้ว แต่ GitHub เพิ่มเข้า stack ไม่ได้ ลองอีกครั้งเพื่อลงทะเบียน stack ให้เสร็จ"
       },
-      "baseHeadTitleRequired": "ต้องระบุ branch ฐาน, branch head และชื่อเรื่อง",
-      "baseAndTitleRequired": "ต้องระบุ branch ฐานและชื่อเรื่อง"
+      "baseHeadTitleRequired": "ต้องระบุ branch ฐาน, branch head และชื่อเรื่อง"
     },
     "variables": {
       "basePrompt": "prompt ในตัวของ Orca สำหรับการดำเนินการนี้ รวมถึงบริบทที่ Orca รวบรวมได้อย่างปลอดภัย",
@@ -21675,10 +21541,7 @@
         "commandTemplateEmptyDictationCleanup": "เทมเพลตคำสั่งสำหรับการเกลาข้อความที่พิมพ์ด้วยเสียงว่างเปล่า",
         "claudeCliCannotRunToolFree": "Claude Code ต้องอัปเดต",
         "dictationCleanupAgentUnsupported": "เลือก agent ที่รองรับสำหรับการเกลาด้วย AI ใน การตั้งค่า -> Voice -> Cleanup agent ที่รองรับ: {{agents}} หรือ Custom command",
-        "agentCannotGenerateDictationCleanup": "agent \"{{agent}}\" ไม่รองรับการเกลาข้อความที่พิมพ์ด้วยเสียง agent ที่รองรับ: {{agents}} หรือ Custom command",
-        "agentAccountPrepareFailed": "เตรียมบัญชี agent ที่เลือกสำหรับการสร้างข้อความ commit ไม่สำเร็จ",
-        "branchNameEmptyAfterSanitization": "ชื่อ branch ที่สร้างว่างเปล่าหลังทำความสะอาด",
-        "dictationReturnedNoText": "{{agent}} ไม่ได้ส่งข้อความกลับมา"
+        "agentCannotGenerateDictationCleanup": "agent \"{{agent}}\" ไม่รองรับการเกลาข้อความที่พิมพ์ด้วยเสียง agent ที่รองรับ: {{agents}} หรือ Custom command"
       },
       "enableSourceControlAi": "เปิด Source Control AI ใน การตั้งค่า -> Git",
       "chooseBaseBranch": "เลือก branch ฐานก่อนสร้าง",
@@ -22010,37 +21873,6 @@
     "addTypedPathCode": "เพิ่ม <path/>"
   },
   "accounts": {
-    "directory": {
-      "selected": "บัญชีปัจจุบัน",
-      "keep": "เซสชันที่กำลังทำงานจะยังใช้บัญชีเดิม",
-      "restart": "เซสชันที่เข้าเกณฑ์จะรีสตาร์ตด้วยบัญชีใหม่ และขัดจังหวะงานที่ทำค้างอยู่",
-      "restartAgy": "เซสชันที่กำลังทำงานจะหยุดงานและรีสตาร์ต เซสชันที่ไม่มีแชตที่บันทึกไว้จะเริ่มแชตใหม่",
-      "multiple": "ใช้งานอยู่ {{value0}}",
-      "usageOnly": "เฉพาะการใช้งาน",
-      "copyClaude": "คัดลอกลิงก์ลงชื่อเข้าใช้ Claude",
-      "search": "ค้นหาผู้ให้บริการและบัญชีทั้งหมด",
-      "refresh": "รีเฟรชการใช้งาน Claude และ Codex",
-      "more": "ผู้ให้บริการเพิ่มเติม",
-      "order": "ลากบัญชีที่บันทึกไว้เพื่อเรียงลำดับความสำคัญ บัญชีที่หยุดชั่วคราวยังสลับไปใช้เองได้",
-      "auto": "ลองบัญชีถัดไปที่เข้าเกณฑ์เมื่อถึงขีดจำกัดการใช้งาน",
-      "switch": "สลับ",
-      "details": "รายละเอียด",
-      "loading": "กำลังโหลดบัญชี…",
-      "retry": "ลองอีกครั้ง",
-      "searchShort": "ค้นหาบัญชี",
-      "settings": "การตั้งค่า {{provider}}",
-      "codexSessions": "เซสชัน Codex ใหม่จะใช้บัญชีที่เลือก เซสชันที่กำลังทำงานจะยังใช้การลงชื่อเข้าใช้เดิม",
-      "include": "รวมในการสลับอัตโนมัติ",
-      "addProvider": "เพิ่มบัญชี {{provider}}",
-      "signInClaude": "ลงชื่อเข้าใช้ด้วย Claude",
-      "autoShort": "สลับอัตโนมัติ",
-      "checkWsl": "กำลังตรวจสอบว่ามี WSL หรือไม่…",
-      "noWsl": "host นี้ไม่มี WSL ให้ใช้",
-      "pending": "ทำการลงชื่อเข้าใช้ปัจจุบันให้เสร็จหรือยกเลิกก่อน",
-      "busy": "รอให้การอัปเดตบัญชีเสร็จก่อน",
-      "signInCodex": "ลงชื่อเข้าใช้ด้วย Codex",
-      "reapply": "ใช้บัญชีอีกครั้ง"
-    },
     "automaticSwitchReason": {
       "noOtherAccount": "{{agent}} ใช้งานจนหมดโควตาแล้ว และมีบัญชี {{agent}} บันทึกไว้เพียงบัญชีเดียว จึงไม่มีบัญชีให้สลับ",
       "allCoolingDown": "บัญชี {{agent}} ที่บันทึกไว้ทั้งหมดใช้จนหมดโควตาแล้ว แชตนี้จะทำต่อเมื่อมีบัญชีใดรีเซ็ต",
@@ -22048,7 +21880,6 @@
       "notSignedIn": "{{agent}} ใช้งานจนหมดโควตาแล้ว บัญชีอื่นต้องลงชื่อเข้าใช้อีกครั้งก่อนที่ Orca จะสลับได้",
       "couldNotCheck": "ตรวจสอบบัญชี {{agent}} อื่นไม่ได้ แชตนี้จึงใช้บัญชีนี้ต่อ",
       "historyCannotMove": "{{agent}} ใช้งานจนหมดโควตาแล้ว แต่แชตนี้ทำต่อด้วยบัญชีอื่นไม่ได้ เริ่มแชตใหม่เพื่อใช้บัญชีอื่น",
-      "staysOnProfile": "แชตนี้ยังใช้ {{from}} แชตใหม่จะใช้ {{to}}",
       "onwardMoved": "{{from}} ยังไม่ได้ลงชื่อเข้าใช้ สลับไปที่ {{to}} แล้ว",
       "onwardStopped": "{{from}} ยังไม่ได้ลงชื่อเข้าใช้ และไม่มีบัญชี {{agent}} อื่นที่พร้อม ลงชื่อเข้าใช้ {{from}} เพื่อทำต่อ"
     },
@@ -22175,7 +22006,7 @@
         "hostAskOther": "เซสชัน Antigravity {{count}} เซสชันยังอยู่บน {{previous}}",
         "strandedOne": "เซสชัน Antigravity 1 เซสชันอาจยังอยู่บน {{previous}} รีสตาร์ตเองเพื่อสลับ",
         "strandedOther": "เซสชัน Antigravity {{count}} เซสชันอาจยังอยู่บน {{previous}} รีสตาร์ตเองเพื่อสลับ",
-        "settingTitle": "terminal Antigravity ที่กำลังทำงาน",
+        "settingTitle": "เมื่อคุณสลับบัญชีขณะที่ agy กำลังทำงานใน terminal",
         "settingDescription": "เซสชันที่ว่างและทำต่อได้จะย้ายโดยอัตโนมัติ เซสชันที่กำลังทำงานหรือไม่มีแชตที่บันทึกไว้จะยังทำงานต่อ พร้อมตัวเลือกให้รีสตาร์ต",
         "unsavedLogin": "การลงชื่อเข้าใช้ agy ก่อนหน้า",
         "freshRestarts_one": "{{count}} เซสชันจะเริ่มบทสนทนาใหม่ เพราะ Orca ไม่รู้ว่าเคยอยู่ในบทสนทนาใด",
@@ -22193,13 +22024,7 @@
         "accountsLoadFailed": "โหลดบัญชี Antigravity ไม่ได้",
         "incompleteAuthConfig": "การตั้งค่าบัญชี Antigravity ยังไม่ครบ เลือกประเภทบัญชีแล้วป้อนโปรเจกต์ Google Cloud และตำแหน่งสำหรับ Gemini Enterprise",
         "missingGcpFields": "ป้อนโปรเจกต์ Google Cloud และตำแหน่ง"
-      },
-      "addWsl": "ลงชื่อเข้าใช้ด้วย agy ใน terminal ของ WSL เพื่อเพิ่มบัญชี",
-      "addPlatform": "ใช้ agy ใน terminal เพื่อลงชื่อเข้าใช้บน host นี้",
-      "addAdc": "host นี้ใช้ gcloud ยกเลิกการตั้งค่า AGY_ADC_AUTH เพื่อเพิ่มบัญชี Google",
-      "addInstall": "ติดตั้ง agy CLI บน host นี้เพื่อเพิ่มบัญชี",
-      "addExpired": "ลงชื่อเข้าใช้บัญชีที่หมดอายุอีกครั้งก่อน",
-      "addCheck": "กำลังตรวจสอบว่าลงชื่อเข้าใช้ Antigravity ได้หรือไม่…"
+      }
     },
     "claude": {
       "added": "เพิ่มบัญชีแล้ว เลือกบัญชีนี้เพื่อใช้กับ Claude ตัวถัดไปที่เริ่ม",
@@ -22207,8 +22032,6 @@
       "systemDefault": "ค่าเริ่มต้นของระบบ",
       "unnamedAccount": "บัญชี Claude",
       "systemDefaultNamed": "ค่าเริ่มต้นของระบบ: {{value0}}",
-      "systemDefaultMissingSignIn": "ไม่พบการลงชื่อเข้าใช้ Claude สำหรับ {{value0}}",
-      "systemDefaultExpiredSignIn": "การลงชื่อเข้าใช้ Claude สำหรับ {{value0}} ต้องลงชื่อเข้าใช้ใหม่",
       "systemDefaultIsSaved": "ค่าเริ่มต้นของระบบลงชื่อเข้าใช้เป็น {{value0}} ซึ่งเป็นบัญชีที่บันทึกไว้ด้วย Orca เวอร์ชันก่อนอาจคัดลอกการลงชื่อเข้าใช้นั้นไปไว้ หากไม่ใช่การลงชื่อเข้าใช้ของผู้ใช้เอง ให้เลือกค่าเริ่มต้นของระบบแล้วรัน claude /login",
       "systemDefaultIsSavedDismiss": "ปิด",
       "signInRequired": "ลงชื่อเข้าใช้อีกครั้งเพื่อใช้บัญชีนี้",
@@ -22229,7 +22052,7 @@
         "listLabel": "เซสชัน Claude ที่จะรีสตาร์ต",
         "session": "เซสชัน Claude",
         "busy": "กำลังทำงาน",
-        "settingTitle": "terminal Claude ที่กำลังทำงาน",
+        "settingTitle": "เมื่อคุณสลับบัญชีขณะที่ Claude กำลังทำงานใน terminal",
         "settingDescription": "เซสชันที่ว่างจะทำต่อบนบัญชีใหม่โดยอัตโนมัติ เซสชันที่กำลังทำงานจะยังทำงานต่อ พร้อมตัวเลือกให้รีสตาร์ต",
         "keyword": {
           "restart": "restart รีสตาร์ต"
@@ -22309,11 +22132,11 @@
       }
     },
     "remoteCodexAddFailed": "เพิ่มบัญชี Codex บน {{value0}} ไม่ได้",
+    "remoteScopeAccountsAddHere": "แสดงบัญชีที่จัดการโดย {{value0}} บัญชีใหม่จะลงชื่อเข้าใช้ที่นั่น และทำต่อให้เสร็จในเบราว์เซอร์ของอุปกรณ์นี้",
     "selection": {
       "claudeRemoteWslDefaultUnavailable": "ยังสลับเลน WSL ของ host นี้กลับไปใช้ค่าเริ่มต้นของระบบจากที่นี่ไม่ได้",
-      "claudeSwitchesHostOnly": "สลับเฉพาะ host เท่านั้น WSL จะยังใช้บัญชี Claude ปัจจุบัน",
       "claudeWslLanesNotReset": "ยังรีเซ็ตบัญชี Claude ใน WSL จากที่นี่ไม่ได้",
-      "codexSystemDefaultIncludingWsl": "ใช้การลงชื่อเข้าใช้ Codex บน {{value0}} รวมถึง WSL",
+      "codexSystemDefaultIncludingWsl": "ใช้การลงชื่อเข้าใช้ Codex ปัจจุบันของคุณบน {{value0}} รวมถึง WSL",
       "systemDefaultIncludingWsl": "{{value0}} · รวมถึง WSL"
     },
     "rename": {
@@ -22330,9 +22153,9 @@
     },
     "search": {
       "noMatches": "ไม่มีบัญชีที่ตรงกับ “{{value0}}”",
+      "resultsStatus": "{{value0}} จาก {{value1}} บัญชี",
       "clear": "ล้างการค้นหา",
-      "clearButton": "ล้าง",
-      "resultsStatus": "{{value0}} จาก {{value1}} บัญชี"
+      "clearButton": "ล้าง"
     },
     "automaticSwitch": {
       "saveFailed": "บันทึกการสลับบัญชีอัตโนมัติไม่ได้",
@@ -22354,8 +22177,7 @@
       "unsupportedSignIn": "การใช้งานจะแสดงเฉพาะการลงชื่อเข้าใช้ด้วย Google",
       "oldAgy": "อัปเดต agy เพื่ออ่านการใช้งานของบัญชีนี้",
       "notReadInactive": "อัปเดตเมื่อบัญชีนี้ใช้งานอยู่"
-    },
-    "remoteScopeAccountsAddHere": "แสดงบัญชีที่จัดการโดย {{value0}} บัญชีใหม่จะลงชื่อเข้าใช้ที่นั่น และทำต่อให้เสร็จในเบราว์เซอร์ของอุปกรณ์นี้"
+    }
   },
   "workspaceDeletion": {
     "branchRefusal": {
@@ -22455,8 +22277,7 @@
         "agentNotRun": "Orca เรียกใช้ agent ตั้งชื่อแชตไม่ได้",
         "noAgentAvailable": "ไม่มี agent ตั้งชื่อแชตที่ทำงานได้ใน workspace นี้",
         "grokFailed": "Grok ตั้งชื่อแชตนี้ไม่ได้ ลองสร้างชื่อใหม่อีกครั้ง",
-        "antigravityFailed": "Antigravity ตั้งชื่อแชตนี้ไม่ได้ ลองสร้างชื่อใหม่อีกครั้ง",
-        "chatNameEmptyAfterSanitization": "ชื่อแชตที่สร้างว่างเปล่าหลังกรองอักขระ"
+        "antigravityFailed": "Antigravity ตั้งชื่อแชตนี้ไม่ได้ ลองสร้างชื่อใหม่อีกครั้ง"
       }
     }
   },
@@ -22559,10 +22380,7 @@
     "homeFolder": "โฟลเดอร์หลักของผู้ใช้",
     "moreActions": "การดำเนินการอื่น",
     "stale": "ค้าง",
-    "teammateTerminal": "terminal",
-    "cleanup": {
-      "workspacesTitle": "workspace"
-    }
+    "teammateTerminal": "terminal"
   },
   "nativeChat": {
     "hiddenCharacters": {
@@ -23637,7 +23455,6 @@
       "stopCouldNotBeConfirmed": "ยืนยันการหยุดไม่ได้",
       "useEachBotSNativeSessionForCommands": "ใช้เซสชันของ bot แต่ละตัวสำหรับคำสั่ง",
       "attachmentsHostTooOld": "{{host}} ต้องอัปเดตเพื่อแนบไฟล์ในแชตกลุ่ม",
-      "attachmentsHostUnreachable": "ติดต่อ {{host}} ไม่ได้ ตรวจว่าออนไลน์และเชื่อมต่ออยู่ แล้วลองอีกครั้ง",
       "loadEarlierMessages": "โหลดข้อความก่อนหน้า",
       "loadingGroup": "กำลังโหลดกลุ่ม…",
       "manageMembers": "จัดการสมาชิก",
@@ -23731,8 +23548,7 @@
       "deliveryUnconfirmed": "ยังไม่ยืนยันการส่ง",
       "starting": "กำลังเริ่ม…",
       "notStarted": "ยังไม่เริ่ม",
-      "renameThreadNeedsHostUpdate": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนชื่อเธรด",
-      "claimWindowFailed": "เพิ่มกลุ่มนี้ในหน้าต่างนี้ไม่ได้"
+      "renameThreadNeedsHostUpdate": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนชื่อเธรด"
     },
     "google": {
       "file": {
@@ -23865,7 +23681,7 @@
         "title": "ลงชื่อเข้าใช้เพื่อเชื่อมต่อ",
         "note": "เบราว์เซอร์จะเปิดหน้าลงชื่อเข้าใช้ของ Google การลงชื่อเข้าใช้ Google จะอยู่บนคอมพิวเตอร์นี้",
         "warning": "Google จะแสดงคำเตือนเพราะแอปนี้เป็นของเจ้าของบัญชีและเพิ่งสร้างใหม่ เลือก Advanced แล้ว Go to Orca และติ๊กทุกช่องในหน้าถัดไป",
-        "noteOnHost": "เบราว์เซอร์จะเปิดหน้าลงชื่อเข้าใช้ของ Google การลงชื่อเข้าใช้ Google จะอยู่บน {{host}}"
+        "noteOnHost": "เบราว์เซอร์ของ Orca สำหรับ {{host}} จะเปิดหน้าลงชื่อเข้าใช้ของ Google การลงชื่อเข้าใช้ Google ของคุณจะอยู่บน {{host}}"
       },
       "connected": {
         "heading": "เชื่อมต่อ Google แล้ว",
@@ -24528,7 +24344,6 @@
       "sortManualDescription": "ลาก bot เพื่อจัดเรียง bot ใหม่จะอยู่ด้านบน",
       "sortSmartDescription": "bot ที่ต้องการการตอบกลับก่อน แล้วเรียงตามกิจกรรมล่าสุด",
       "hidePaused": "ซ่อน bot ที่หยุดชั่วคราว",
-      "hidePoppedOut": "ซ่อน bot ที่แยกหน้าต่างออกไป",
       "hideShared": "ซ่อน agent ที่แชร์",
       "hideSleepingBots": "ซ่อน bot ที่หลับอยู่",
       "hideSleepingBotsAria": "ซ่อน bot ที่ไม่มีอะไรทำงาน ไม่ได้รอการตอบกลับ และไม่มีรายการยังไม่อ่าน",
@@ -25382,8 +25197,6 @@
         "otherLabel": "คำตอบอื่น",
         "otherToBox": "Shift+Enter ตอบในช่องความคิดเห็นเพื่อแนบไฟล์",
         "sendOther": "ส่งคำตอบ",
-        "navigateTip": "นำทาง",
-        "gotIt": "เข้าใจแล้ว",
         "answered": "ตอบแล้ว",
         "answeredCount": "ตอบแล้ว {{count}} จาก {{total}}",
         "answeredSkippedCount": "ตอบแล้ว {{count}} ข้าม {{skipped}}",
@@ -25659,33 +25472,6 @@
       "back": "กลับ",
       "backTip": "กลับ (Esc)"
     },
-    "windowMenu": {
-      "busy": "bot กำลังย้ายระหว่างหน้าต่างอยู่แล้ว",
-      "notFound": "bot ไม่พร้อมใช้งานแล้ว",
-      "failed": "เปิด bot ในหน้าต่างใหม่ไม่ได้",
-      "moveBackFailed": "ย้าย bot กลับไปที่หน้าต่างหลักไม่ได้",
-      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก",
-      "openCountInNewWindow_one": "เปิด bot {{count}} ตัวในหน้าต่างใหม่",
-      "openCountInNewWindow_other": "เปิด bot {{count}} ตัวในหน้าต่างใหม่"
-    },
-    "batchMenu": {
-      "pauseDisabled": "หยุด bot ชั่วคราว",
-      "pauseCount_one": "หยุด bot {{count}} ตัวชั่วคราว",
-      "pauseCount_other": "หยุด bot {{count}} ตัวชั่วคราว",
-      "resumeCount_one": "ทำงาน bot {{count}} ตัวต่อ",
-      "resumeCount_other": "ทำงาน bot {{count}} ตัวต่อ",
-      "markCountRead": "ทำเครื่องหมาย {{count}} รายการว่าอ่านแล้ว",
-      "markCountUnread": "ทำเครื่องหมาย {{count}} รายการว่ายังไม่อ่าน",
-      "deleteDisabled": "ลบ bot…",
-      "deleteCount_one": "ลบ bot {{count}} ตัว…",
-      "deleteCount_other": "ลบ bot {{count}} ตัว…",
-      "deleteTitle_one": "ลบ bot {{count}} ตัวไหม",
-      "deleteTitle_other": "ลบ bot {{count}} ตัวไหม",
-      "deleteDescription": "โฟลเดอร์ยังอยู่บนดิสก์ พร้อม soul และความจำ: {{names}}",
-      "deleteConfirm_one": "ลบ bot {{count}} ตัว",
-      "deleteConfirm_other": "ลบ bot {{count}} ตัว",
-      "andMore": "{{names}} และอีก {{count}} รายการ"
-    },
     "discord": {
       "connect": {
         "linked": "ลิงก์ Discord แล้ว"
@@ -25841,8 +25627,6 @@
     "allBranches": "ทุก branch",
     "chosenBranches": "branch ที่เลือก",
     "searchRefs": "ค้นหา branch และ tag",
-    "moreRefs_one": "branch และ tag อีก {{count}} รายการ",
-    "moreRefs_other": "branch และ tag อีก {{count}} รายการ",
     "oldServer": "Orca เวอร์ชันของเซิร์ฟเวอร์นี้แสดงเฉพาะ branch ปัจจุบัน",
     "copyBranch": "คัดลอกชื่อ branch",
     "switchWorkspace": "สลับไปยัง workspace",
@@ -25944,9 +25728,6 @@
     "browseOnline": "เรียกดู"
   },
   "agentCliUpdate": {
-    "mixed": "ผสม",
-    "loading": "กำลังโหลด…",
-    "unchanged": "ไม่เปลี่ยนแปลง",
     "updating": "กำลังอัปเดต…",
     "tryAgain": "ลองอีกครั้ง",
     "claudeProduct": "Claude Code",
@@ -25963,8 +25744,7 @@
     "cardLabel": "อัปเดต CLI ของ agent",
     "copied": "คัดลอกแล้ว",
     "manualSection": "กำหนดเอง",
-    "retry": "ลองอีกครั้ง",
-    "dismiss": "ปิด"
+    "retry": "ลองอีกครั้ง"
   },
   "backgroundWorkerPaused": {
     "retry": "ลองอีกครั้ง"
@@ -26073,46 +25853,6 @@
         }
       }
     }
-  },
-  "window": {
-    "workspaceHeader": {
-      "moveBack": "ย้ายกลับ",
-      "moveBackToMain": "ย้ายกลับไปหน้าต่างหลัก",
-      "moveBackToProject": "ย้ายกลับไปหน้าต่างโปรเจกต์",
-      "moveBackToBot": "ย้ายกลับไปหน้าต่างบอต"
-    },
-    "tabHeader": {
-      "moveBackTo": "ย้ายกลับไปยัง {{window}}",
-      "showWindow": "แสดง {{window}}"
-    },
-    "split": {
-      "allTabsElsewhere": "แท็บทั้งหมดอยู่ในหน้าต่างอื่น"
-    },
-    "ownership": {
-      "moveFailedTitle": "ไม่สามารถย้าย workspace ไปยังหน้าต่างได้",
-      "reparentedTitle": "ย้าย {{name}} ไปยัง {{window}} พร้อม workspace หลักแล้ว",
-      "moveFailedNoActiveWorkspace": "เลือก workspace ก่อนย้ายไปหน้าต่างใหม่",
-      "moveFailedArchived": "workspace ที่เก็บถาวรแล้วเปิดในหน้าต่างใหม่ไม่ได้"
-    }
-  },
-  "ownership": {
-    "createdElsewhere": {
-      "copyPrompt": "คัดลอก prompt"
-    }
-  },
-  "tabWindow": {
-    "moveToNewWindow": "ย้ายไปหน้าต่างใหม่",
-    "moveToWindow": "ย้ายไปยังหน้าต่าง",
-    "moveGroupToNewWindow": "ย้ายกลุ่มไปหน้าต่างใหม่",
-    "moveGroupToWindow": "ย้ายกลุ่มไปยังหน้าต่าง",
-    "busy": "workspace นี้กำลังย้ายระหว่างหน้าต่างอยู่",
-    "notFound": "แท็บนี้ไม่ได้เปิดอยู่แล้ว",
-    "failed": "ไม่สามารถย้ายไปยังหน้าต่างนั้นได้",
-    "showWindow": "แสดงหน้าต่าง",
-    "moveBack": "ย้ายกลับ",
-    "moveBackFailed": "ไม่สามารถย้ายแท็บกลับได้",
-    "chip_one": "{{count}} แท็บใน {{window}}",
-    "chip_other": "{{count}} แท็บใน {{window}}"
   },
   "sidebarPill": {
     "avail": "อัปเดต Orca",
