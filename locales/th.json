@@ -2549,6 +2549,9 @@
       "WebConnect": {
         "27393856e4": "orca://pair?code=...",
         "cb4d287238": "ชื่อเซิร์ฟเวอร์"
+      },
+      "webPreloadApi": {
+        "aiVaultUnavailableForHost": "ประวัติเซสชันของ agent ใช้กับ host ที่รันงานนี้ไม่ได้"
       }
     },
     "store": {
@@ -3320,7 +3323,7 @@
         "vmChecksFailed": "การตรวจสอบสภาพแวดล้อมล้มเหลว"
       },
       "duplicatePairedServers": {
-        "ambiguousSameServer": "{{value0}} และ {{value1}} เป็นเซิร์ฟเวอร์เดียวกันที่จับคู่ไว้สองครั้ง นำออกหนึ่งรายการใน การตั้งค่า > Remote Orca Servers"
+        "ambiguousSameServer": "{{value0}} และ {{value1}} เป็นเซิร์ฟเวอร์เดียวกันที่จับคู่ไว้สองครั้ง นำออกหนึ่งรายการใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล"
       },
       "bundled": {
         "skill": {
@@ -3619,6 +3622,7 @@
         "1cd25673df": "มือถือ",
         "31e57d1c70": "ใช้เครื่องที่มีอยู่ผ่าน SSH สำหรับไฟล์ terminal, Git และ workspace",
         "40d80bad8a": "Beta",
+        "de0c2907a1": "เซิร์ฟเวอร์ Orca ระยะไกล",
         "b351014180": "สถิติของ Orca รวมถึงการวิเคราะห์ token ของ Claude, Codex, OpenCode, Muse และการใช้งานแพ็กเกจ Grok",
         "d72a58b5b9": "สถิติและการใช้งาน",
         "dcd0d9b74f": "ปุ่มลัดสำหรับการดำเนินการที่ใช้บ่อย",
@@ -5445,7 +5449,9 @@
             "814fb04c43": "กำลังโหลดตัวแก้ไข..."
           },
           "AiVaultSessionDropLayer": {
-            "openSupportedWorkspace": "เปิด workspace ก่อนทำเซสชันต่อ"
+            "openSupportedWorkspace": "เปิด workspace ก่อนทำเซสชันต่อ",
+            "oldPayload": "เซสชันนี้ถูกลากมาจากหน้าต่าง Orca รุ่นเก่า ให้ทำเซสชันต่อจากประวัติเซสชันแทน",
+            "legacyDragCannotRetarget": "เซสชันนี้ถูกลากมาจากหน้าต่าง Orca รุ่นเก่า Orca จึงเปลี่ยนไปใช้บัญชี Codex ที่เลือกไม่ได้ ให้ทำเซสชันต่อจากแผงประวัติเซสชันแทน"
           }
         },
         "bar": {
@@ -6007,9 +6013,9 @@
           },
           "RemoteServerUpdateStatusSegment": {
             "updating": "กำลังอัปเดต {{value0}}/{{value1}}",
-            "updatingTooltip": "กำลังอัปเดต Remote Orca Server",
-            "failedTooltip": "เปิดการอัปเดต Remote Orca Server เพื่อตรวจทานและลองอีกครั้ง",
-            "updatedTooltip": "อัปเดต Remote Orca Server เสร็จแล้ว",
+            "updatingTooltip": "กำลังอัปเดต เซิร์ฟเวอร์ Orca ระยะไกล",
+            "failedTooltip": "เปิดการอัปเดต เซิร์ฟเวอร์ Orca ระยะไกล เพื่อตรวจทานและลองอีกครั้ง",
+            "updatedTooltip": "อัปเดต เซิร์ฟเวอร์ Orca ระยะไกล เสร็จแล้ว",
             "failedCount_one": "อัปเดตเซิร์ฟเวอร์ไม่สำเร็จ {{count}} รายการ",
             "failedCount_other": "อัปเดตเซิร์ฟเวอร์ไม่สำเร็จ {{count}} รายการ",
             "updatedCount_one": "อัปเดตเซิร์ฟเวอร์แล้ว {{count}} รายการ",
@@ -6069,7 +6075,7 @@
             "open_settings": "เปิดการตั้งค่า…",
             "server_replaced": "เซิร์ฟเวอร์อื่น",
             "server_replaced_summary": "host นี้รันเซิร์ฟเวอร์ Orca ตัวอื่น ไม่ใช่ตัวที่คอมพิวเตอร์เครื่องนี้จับคู่ไว้",
-            "server_replaced_explanation": "Orca เชื่อมต่อกับ host ด้วยผู้ใช้ SSH อื่น หรือมีการติดตั้งเซิร์ฟเวอร์ใหม่ ในการตั้งค่า › Remote Orca Servers ให้เปิดเมนู ⋯ ของเซิร์ฟเวอร์นี้แล้วเลือก Forget… จากนั้นเชื่อมต่อ host SSH เพื่อจับคู่กับเซิร์ฟเวอร์ปัจจุบัน"
+            "server_replaced_explanation": "Orca เชื่อมต่อกับ host ด้วยผู้ใช้ SSH อื่น หรือมีการติดตั้งเซิร์ฟเวอร์ใหม่ ในการตั้งค่า › เซิร์ฟเวอร์ Orca ระยะไกล ให้เปิดเมนู ⋯ ของเซิร์ฟเวอร์นี้แล้วเลือก Forget… จากนั้นเชื่อมต่อ host SSH เพื่อจับคู่กับเซิร์ฟเวอร์ปัจจุบัน"
           },
           "NativeChatResumeStatusSegment": {
             "resumingProgressLabel": "กำลังทำต่อ agent {{value0}}/{{value1}}",
@@ -8067,7 +8073,7 @@
           "identityFileFromConfigHint": "ตั้งใจเว้นว่างไว้: Orca ใช้ทุก key ที่ ~/.ssh/config กำหนดให้ {{value0}} พิมพ์ path เพื่อใช้เฉพาะ key นั้น",
           "sshConfigPickerRetry": "ลองอีกครั้ง",
           "sshConfigPickerResolving": "กำลังอ่าน…",
-          "pairingHelpShareComputer": "สร้างได้ที่การตั้งค่า → Remote Orca Servers → Share this computer บนคอมพิวเตอร์อีกเครื่อง",
+          "pairingHelpShareComputer": "สร้างได้ที่การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล → Share this computer บนคอมพิวเตอร์อีกเครื่อง",
           "sshImportSynced_one": "เพิ่ม host {{count}} รายการลงใน Orca แล้ว",
           "sshImportSynced_other": "เพิ่ม host {{count}} รายการลงใน Orca แล้ว",
           "sshConfigPickerInvalidResponse": "การตอบกลับ host ใน SSH config ไม่ถูกต้อง",
@@ -8235,8 +8241,8 @@
           "notConnected": "ยังไม่ได้เชื่อมต่อ",
           "paused": "host WSL ถูกหยุดชั่วคราวในรุ่นนี้ host ที่บันทึกไว้และโปรเจกต์ยังทำงานได้ แต่การเพิ่ม host และการย้ายโปรเจกต์ถูกหยุดชั่วคราว",
           "pausedShort": "การเพิ่ม distro WSL ถูกหยุดชั่วคราวในรุ่นนี้",
-          "turnedOffInServers": "host WSL ถูกปิดในการตั้งค่า → Remote Orca servers",
-          "turnedOffShortInServers": "ปิดอยู่ในการตั้งค่า → Remote Orca servers"
+          "turnedOffInServers": "host WSL ถูกปิดในการตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล",
+          "turnedOffShortInServers": "ปิดอยู่ในการตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล"
         },
         "addRepoWslHostFolderPicker": {
           "otherDistro": "โฟลเดอร์นั้นอยู่ใน {{value0}} ไม่ใช่ {{value1}}",
@@ -12302,8 +12308,8 @@
           "remoteServer": "เซิร์ฟเวอร์ระยะไกล: {{value0}}",
           "remoteServerRateLimit": "โควตา API ของ {{value0}} ดึงจาก CLI บนเซิร์ฟเวอร์ระยะไกลนี้ เลือก host อื่นในเมนู Host ด้านบนของการตั้งค่าเพื่อดูโควตาของ host นั้น",
           "localRateLimit": "โควตา API ของ {{value0}} ดึงจาก CLI บนไคลเอนต์เดสก์ท็อปนี้ เลือกเซิร์ฟเวอร์ในเมนู Host ด้านบนของการตั้งค่าเพื่อดูโควตาของเซิร์ฟเวอร์",
-          "remoteServerCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของเซิร์ฟเวอร์ระยะไกลนี้ หากต้องการใช้ host อื่น ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > Remote Orca Servers",
-          "localCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของไคลเอนต์เดสก์ท็อปนี้ หากต้องการใช้เซิร์ฟเวอร์ ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > Remote Orca Servers",
+          "remoteServerCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของเซิร์ฟเวอร์ระยะไกลนี้ หากต้องการใช้ host อื่น ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล",
+          "localCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของไคลเอนต์เดสก์ท็อปนี้ หากต้องการใช้เซิร์ฟเวอร์ ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล",
           "remoteServerIntegration": "บัญชีนี้บันทึกไว้บนเซิร์ฟเวอร์ระยะไกลนี้ และการเปลี่ยนแปลงที่นี่จะทำที่นั่น เลือก host อื่นในเมนู Host ด้านบนของการตั้งค่า",
           "localIntegration": "บัญชีนี้บันทึกไว้บนไคลเอนต์เดสก์ท็อปนี้ เลือกเซิร์ฟเวอร์ในเมนู Host ด้านบนของการตั้งค่าเพื่อดูบัญชีของเซิร์ฟเวอร์"
         },
@@ -12696,7 +12702,7 @@
           "description": "ตรวจทานเซิร์ฟเวอร์ที่จับคู่และอัปเดตการติดตั้งที่รองรับจากไคลเอนต์ Orca นี้",
           "restartWarning": "การอัปเดตจะรีสตาร์ตเซิร์ฟเวอร์เหล่านี้ {{value0}} และ {{value1}} อาจหลุดการเชื่อมต่อชั่วครู่",
           "checking": "กำลังตรวจเซิร์ฟเวอร์ที่จับคู่…",
-          "empty": "ไม่มี Remote Orca Server ที่จับคู่",
+          "empty": "ไม่มีเซิร์ฟเวอร์ Orca ระยะไกลที่จับคู่",
           "updateAll": "อัปเดตทั้งหมด ({{value0}})",
           "noUpdates": "เซิร์ฟเวอร์ทั้งหมดเป็นปัจจุบัน",
           "downloadProgress": "ความคืบหน้าการดาวน์โหลด {{value0}}",
@@ -12728,7 +12734,7 @@
           "disabledByHostPolicyHelp": "ปิดการอัปเดตระยะไกล: ผู้ดูแลเซิร์ฟเวอร์นี้ปิดการอัปเดต Orca",
           "devBuildHelp": "ปิดการอัปเดตระยะไกล: เซิร์ฟเวอร์นี้รัน build สำหรับพัฒนา ให้อัปเดตจาก source checkout ของเซิร์ฟเวอร์",
           "legacyHelp": "อัปเดตเซิร์ฟเวอร์นี้จากระยะไกลไม่ได้ ให้อัปเดต Orca บน host ของเซิร์ฟเวอร์",
-          "managedOverSshRowMenuHelp": "เดสก์ท็อปนี้อัปเดตเซิร์ฟเวอร์นี้ผ่าน SSH ใน Remote Orca Servers ให้เลือก Update Orca on this host ในเมนู ⋯",
+          "managedOverSshRowMenuHelp": "เดสก์ท็อปนี้อัปเดตเซิร์ฟเวอร์นี้ผ่าน SSH ใน เซิร์ฟเวอร์ Orca ระยะไกล ให้เลือก Update Orca on this host ในเมนู ⋯",
           "olderThanClient": "เก่ากว่าแอปนี้"
         },
         "BrowserLinkRoutingSetting": {
@@ -13208,7 +13214,7 @@
           "body": "{{credential}} จัดเก็บโดยไม่เข้ารหัส — ระบบนี้ไม่มี keyring ของ OS ที่ Orca ใช้ได้ ทุกคนที่อ่านดิสก์หรือข้อมูลสำรองของดิสก์ได้จะอ่านข้อมูลรับรองได้ ให้ติดตั้งและปลดล็อก gnome-keyring หรือ kwallet แล้วบันทึกอีกครั้งเพื่อปิดผนึก"
         },
         "sshManagedHostRemove": {
-          "descriptionServerHost": "Orca ทำงานบน {{label}} ใน Remote Orca Servers ให้เปิดเมนู ⋯ ของ {{label}} แล้วเลือก Stop… เพื่อนำ Orca ออกจาก host หรือ Forget… หาก host ไม่มีแล้ว จากนั้นจึงนำ host SSH นี้ออกได้",
+          "descriptionServerHost": "Orca ทำงานบน {{label}} ใน เซิร์ฟเวอร์ Orca ระยะไกล ให้เปิดเมนู ⋯ ของ {{label}} แล้วเลือก Stop… เพื่อนำ Orca ออกจาก host หรือ Forget… หาก host ไม่มีแล้ว จากนั้นจึงนำ host SSH นี้ออกได้",
           "2ca95e9fd7": "จัดการเซิร์ฟเวอร์ระยะไกล"
         },
         "managedServers": {
@@ -13510,7 +13516,7 @@
           "submit": "จับคู่ใหม่",
           "success": "จับคู่กับ {{name}} ใหม่แล้ว",
           "failed": "จับคู่ใหม่ไม่สำเร็จ",
-          "descriptionShareComputer": "{{name}} ไม่ยอมรับคอมพิวเตอร์นี้แล้ว บน {{name}} ให้เปิด การตั้งค่า → Remote Orca Servers → Share this computer สร้างลิงก์สำหรับ Orca อีกเครื่อง แล้ววางที่นี่"
+          "descriptionShareComputer": "{{name}} ไม่ยอมรับคอมพิวเตอร์นี้แล้ว บน {{name}} ให้เปิด การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล → Share this computer สร้างลิงก์สำหรับ Orca อีกเครื่อง แล้ววางที่นี่"
         },
         "usageCredentialHost": {
           "outdated": "อัปเดต Orca บน {{host}} เพื่อบันทึก key นี้ที่นั่น",
@@ -19442,7 +19448,7 @@
         "stopped": "{{distro}} หยุดอยู่",
         "start": "เริ่ม",
         "connecting": "กำลังเชื่อมต่อ {{distro}}…",
-        "startFailed": "เริ่ม {{distro}} ไม่ได้ ตรวจที่ การตั้งค่า → Remote Orca Servers",
+        "startFailed": "เริ่ม {{distro}} ไม่ได้ ตรวจที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล",
         "unverifiable": "Orca ตรวจไม่ได้ว่า {{distro}} ทำงานอยู่หรือไม่",
         "startToSend": "เริ่ม {{distro}} เพื่อส่ง",
         "startDistro": "เริ่ม {{distro}}"
@@ -21115,7 +21121,7 @@
           "unread": "อ่านบัญชี Orca ของ {{host}} ไม่ได้ อัปเดตหรือเชื่อมต่อ {{host}} อีกครั้ง",
           "signInThere": "เรียกใช้ `orca auth login` บน {{host}} เพื่อลงชื่อเข้าใช้",
           "wslConnecting": "กำลังเชื่อมต่อ {{host}}…",
-          "wslNotConnected": "เชื่อมต่อ {{host}} ใน การตั้งค่า → Remote Orca servers เพื่อดูหรือลงชื่อเข้าใช้บัญชี Orca ของ host"
+          "wslNotConnected": "เชื่อมต่อ {{host}} ใน การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล เพื่อดูหรือลงชื่อเข้าใช้บัญชี Orca ของ host"
         }
       },
       "hostScope": {
@@ -21902,7 +21908,12 @@
   },
   "aiVault": {
     "sessionAccount": "บัญชี",
-    "sessionAccountUnknown": "ไม่ทราบ"
+    "sessionAccountUnknown": "ไม่ทราบ",
+    "scanIssues": {
+      "transcriptTooLarge": "บทสนทนา {{label}} ใหญ่เกินกว่าจะโหลดในประวัติเซสชัน ลองทำต่อใน {{label}} โดยตรง",
+      "invalidResultsSkipped_one": "ข้ามรายการผลลัพธ์ประวัติเซสชันของ agent ที่ไม่ถูกต้อง {{count}} รายการ",
+      "invalidResultsSkipped_other": "ข้ามรายการผลลัพธ์ประวัติเซสชันของ agent ที่ไม่ถูกต้อง {{count}} รายการ"
+    }
   },
   "common": {
     "new": "สร้างใหม่",
@@ -22888,7 +22899,7 @@
       "defaultHostNoBots": "Orca บน host เริ่มต้น {{host}} ยังรัน bot ไม่ได้",
       "defaultHostNotConnected": "host เริ่มต้น {{host}} ไม่ได้เชื่อมต่อ เชื่อมต่อเพื่อสร้าง bot ที่นั่น",
       "hostNeedsServer": "ต้องใช้เซิร์ฟเวอร์ Orca",
-      "hostNeedsServerHint": "ตั้งค่าเซิร์ฟเวอร์ Orca บน {{host}} ที่ การตั้งค่า → Remote Orca Servers เพื่อรัน bot",
+      "hostNeedsServerHint": "ตั้งค่าเซิร์ฟเวอร์ Orca บน {{host}} ที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล เพื่อรัน bot",
       "hostAs": "ในชื่อ {{account}}",
       "hostReconnect": "เชื่อมต่อใหม่",
       "hostReconnecting": "กำลังเชื่อมต่อใหม่…",
