@@ -1,46 +1,63 @@
 # Orca Thai Language Pack (ภาษาไทย)
 
-Thai (`th`) UI translation for [Orca](https://github.com/stablyai/orca), as an Orca language-pack plugin (`execution: "data"`: content only, nothing runs). Local only, not published yet.
+ชุดภาษาไทยสำหรับ [Orca](https://github.com/stablyai/orca) ในรูปแบบ plugin ประเภท language pack (`execution: "data"`: มีแต่ไฟล์คำแปล ไม่มีโค้ดที่รัน)
 
-**Status: phase 2.** Targets Orca **v1.4.309** (`6c21a7f`). 100% of translatable strings are translated (25203/25203). Strings still shown in English are protected copy, which Orca does not let a pack override, or text hardcoded in Orca's source. See [reports/not-translatable.md](reports/not-translatable.md).
+- ทดสอบกับ Orca **v1.4.309** (`6c21a7f`) ต้องใช้ Orca 1.4.246 ขึ้นไป
+- แปลข้อความที่แปลได้ครบ **100%** (25,203 / 25,203)
+- วันที่แสดงเป็น **พ.ศ.** (เช่น `14 ธ.ค. 2569`) เพราะ Orca จัดรูปแบบวันที่ด้วย `Intl` ตาม locale `th` ซึ่งใช้ปฏิทินพุทธเป็นค่าเริ่มต้น
+- ยังมีข้อความประมาณ **2,900 ข้อความที่เป็นภาษาอังกฤษ** เพราะ Orca ป้องกันไว้ไม่ให้ชุดภาษาแก้ (ข้อความด้านกฎหมาย ความปลอดภัย และการกระทำที่ลบข้อมูล) หรือเขียนตายตัวไว้ในซอร์สของ Orca รายการทั้งหมดอยู่ใน [reports/not-translatable.md](reports/not-translatable.md)
 
-## ภาษาไทย
+## ติดตั้ง
 
-ชุดภาษาไทยสำหรับ Orca ในรูปแบบ plugin ประเภท language pack (มีแต่ข้อมูล ไม่มีโค้ดที่รัน) ขณะนี้อยู่ในเฟส 2 และอ้างอิง Orca v1.4.309 (`6c21a7f`) แปลข้อความที่แปลได้ครบ 100% แล้ว ข้อความที่ยังเป็นภาษาอังกฤษมีสองแบบ คือข้อความที่ Orca ป้องกันไว้ไม่ให้ชุดภาษาแก้ และข้อความที่เขียนตายตัวไว้ในซอร์สของ Orca รายละเอียดอยู่ใน [reports/not-translatable.md](reports/not-translatable.md)
+1. เปิด Orca ไปที่ **Settings → Plugins** แล้วค้นหา "Thai Language Pack" ใน community marketplace แล้วกดติดตั้ง
+2. ไปที่ **Settings → Appearance → Language** แล้วเลือก **ไทย**
 
-ติดตั้งแบบนักพัฒนา (โหลดจากโฟลเดอร์นี้):
-
-```sh
-orca plugin validate .
-orca plugin dev load .
-```
-
-ก่อนแปล อ่าน [GLOSSARY.md](GLOSSARY.md) (น้ำเสียง, คำศัพท์, ปุ่ม vs สถานะ) แล้วรัน `npm run check` ทุกครั้งก่อน commit คำสั่งนี้จะล้มเหลวถ้า key ไม่ตรงกับภาษาอังกฤษ, placeholder ไม่ครบ, ผิดกฎของ Orca, แปลข้อความที่ถูกป้องกัน หรือผิด glossary
-
-## Install (development)
+ใช้จากโฟลเดอร์ในเครื่อง (สำหรับทดสอบหรือแก้คำแปล):
 
 ```sh
-orca plugin validate .
-orca plugin dev load .      # or: orca plugin dev watch .  (reloads on change, Ctrl-C unloads)
+git clone https://github.com/ohthanasak/orca-thai-language-pack.git
+orca plugin validate orca-thai-language-pack
+orca plugin dev load orca-thai-language-pack   # หรือ dev watch เพื่อโหลดใหม่ทุกครั้งที่แก้ไฟล์
 ```
 
-Requires Orca 1.4.246 or newer. Node 20+ for the scripts below (no dependencies, no build step).
+## ช่วยแก้คำแปล
 
-## Workflow
+เจอคำแปลผิด ไม่เป็นธรรมชาติ หรือปุ่มที่ข้อความล้น เปิด [issue](https://github.com/ohthanasak/orca-thai-language-pack/issues) พร้อมภาพหน้าจอ หรือส่ง pull request ได้เลย
+
+1. อ่าน [GLOSSARY.md](GLOSSARY.md) ก่อน (น้ำเสียง, คำศัพท์ที่ใช้ร่วมกัน, ปุ่ม vs สถานะ) คำศัพท์ที่เครื่องตรวจได้อยู่ใน [glossary/terms.json](glossary/terms.json)
+2. แก้ใน `locales/th.json` (key เดียวกับ `source/en.json` ของ Orca)
+3. รัน `npm run check` และ `npm test` ให้ผ่านก่อน commit (ต้องใช้ Node 20 ขึ้นไป ไม่มี dependency)
+
+`npm run check` จะล้มเหลวถ้า key ไม่ตรงกับภาษาอังกฤษ, placeholder (`{{x}}`, `<0>…</0>` ฯลฯ) ไม่ครบ, ผิดกฎข้อความของ Orca, แปลข้อความที่ถูกป้องกัน หรือผิด glossary
+
+ข้อความที่อยู่ใน `reports/not-translatable.md` แก้จากชุดภาษานี้ไม่ได้ ต้องเสนอให้ Orca แก้ที่ต้นทาง
+
+## English
+
+Thai (`th`) UI translation for [Orca](https://github.com/stablyai/orca), packaged as a data-only language-pack plugin.
+
+- Tested with Orca **v1.4.309**; requires Orca 1.4.246 or newer.
+- 100% of translatable strings are translated (25,203 / 25,203).
+- Dates show in the Buddhist era (พ.ศ.), because Orca formats dates with `Intl` for the `th` locale.
+- About 2,900 strings stay in English: Orca protects them from language-pack overrides or hardcodes them in its source. See [reports/not-translatable.md](reports/not-translatable.md).
+
+**Install:** Settings → Plugins → community marketplace → *Thai Language Pack*, then Settings → Appearance → Language → **ไทย**. For a local checkout: `orca plugin dev load <folder>`.
+
+**Contribute:** read [GLOSSARY.md](GLOSSARY.md), edit `locales/th.json`, and make sure `npm run check` and `npm test` pass. Issues and pull requests are welcome.
+
+## Maintainer workflow
 
 | Command | What it does |
 | --- | --- |
 | `npm run sync-en [-- --ref <sha\|tag>]` | Fetches Orca's `en.json` (default `main`) plus the protected-copy lists into `source/`, records the commit in `source/en.meta.json`, and keeps the previous snapshot as `source/en.prev.json`. Uses `gh` if installed, else the GitHub API (`GITHUB_TOKEN` optional). |
-| `npm run delta` | Compares `en.prev.json` with `en.json` and the pack: **missing**, **stale** (English changed after translation), **removed** keys. Writes `reports/delta.md` and `reports/delta.json`. |
-| `npm run check` | Strict check of `locales/th.json` (exit 1 on errors): unknown keys, placeholder multiset (`{{x}}`, `{{x, format}}`, `$t(...)`, `<0>…</0>`/tags, `%s`/`%d`, `{x}`), Orca's string policy (length, newlines, control/bidi characters), key safety and depth, protected security copy, glossary and style rules (`glossary/terms.json`), `_one`/`_other` pairs. Prints coverage with Orca's formula, warns under 80%, counts untranslated translatable paths (`--untranslated` lists them) and values identical to English that are not only terms, brands, placeholders or search keywords (`--identical` lists them; intended English comes from `keepEnglish` in `glossary/terms.json`), and runs `orca plugin validate .` when the CLI is installed (`--no-orca` skips it, `--json` for machine output). |
-| `npm run shared-keys` | Shallow, sparse checkout of stablyai/orca (the commit in `en.meta.json`) in the OS temp folder, outside this repo, deleted afterwards. Writes `reports/shared-keys.md`: keys used from more than one place and keys whose English is an action/state word (Open, Draft, Merged…), with every `file:line`. `--src <dir>` uses an existing checkout. |
-| `npm run tm -- export\|apply` | Translation-memory batches: `export` prints untranslated English once per unique string (`--ambiguous` per key for action/state words), `apply` writes `work/batch.th.txt` / `work/keys.th.txt` back into `locales/th.json`. |
-| `npm run park -- park\|restore` | When targeting an older Orca than some translations, moves keys missing from `source/en.json` to `parked/th.json` (with their English) and restores those whose English is unchanged later. |
+| `npm run delta` | Compares `en.prev.json` with `en.json` and the pack: **missing**, **stale** (English changed after translation), **removed** keys. Writes `reports/delta.md`. |
+| `npm run check` | Strict check of `locales/th.json` (exit 1 on errors): unknown keys, placeholders, Orca's string policy, protected copy, glossary and style rules, `_one`/`_other` pairs. Prints coverage with Orca's formula; `--untranslated` and `--identical` list gaps; runs `orca plugin validate .` when the CLI is installed (`--no-orca` skips it, `--json` for machine output). |
+| `npm run shared-keys` | Temporary sparse checkout of stablyai/orca; writes `reports/shared-keys.md` (keys used from more than one place, and action/state words). |
+| `npm run tm -- export\|apply` | Translation-memory batches for untranslated strings. |
+| `npm run park -- park\|restore` | Moves translations for keys newer than the targeted Orca to `parked/th.json`, and restores them later. |
 | `npm test` | Tests for the checker (`node:test`). |
 
-Keys change between Orca releases (the catalog is experimental and ~78% of keys are hashed `auto.*` IDs). After every `sync-en`, run `delta` and `check`, then fix stale and removed keys.
-
-## Layout
+Keys change between Orca releases. After every `sync-en`, run `delta` and `check`, then fix stale and removed keys.
 
 ```
 orca-plugin.json          plugin manifest (locale th, displayName ไทย)
@@ -53,21 +70,6 @@ parked/th.json            translations for keys newer than the targeted Orca
 reports/                  generated reports; upstream-key-splits.md is maintained by hand
 test/                     checker tests
 ```
-
-## On-screen review (later)
-
-The checker cannot see layout. Once the pack is usable:
-
-1. `orca plugin dev load .` (or `dev watch .` while editing), then choose **ไทย** in Orca's language settings. This needs ≥ 80% coverage (met).
-2. Walk the main surfaces (sidebar, worktree dialogs, source control, settings, terminal, dashboard) and take screenshots into `review/screenshots/<date>/`, named by surface.
-3. Look for clipped buttons, bad line breaks (Thai has no spaces to wrap on), button-vs-status mistakes, and English left behind. Fix in `locales/th.json`; log shared keys that cannot be worded for every usage in `reports/upstream-key-splits.md`.
-
-## TODO
-
-- [ ] **Thai date display: พ.ศ. vs ค.ศ.** Orca registers the pack under a `th-…` locale, and `Intl` formats `th` dates in the Buddhist calendar by default (`14 ธ.ค. 2569`, not `2026`). Check on screen which Orca dates go through `Intl`/i18next formatting, decide which era Thai developers expect (likely ค.ศ. for commit/PR dates), and propose a `-u-ca-gregory` fix upstream if needed.
-- [ ] Decide the **TBD — owner decides** terms in GLOSSARY.md.
-- [x] Translate to ≥ 80% coverage (100% at v1.4.309).
-- [ ] Raise upstream issues for hardcoded strings listed in `reports/not-translatable.md`.
 
 ## License
 
