@@ -2644,9 +2644,13 @@
         "linearTitle": "Linear",
         "linearDescription": "วิธีการทำงานของ Linear ใน Orca รายการตรวจสอบการตั้งค่า skill ของ agent และ prompt ตัวอย่าง",
         "pluginsTitle": "plugin",
+        "pluginsDescription": "ติดตั้งและจัดการ plugin ของ Orca (Alpha)",
         "tasksDescription": "เชื่อมต่อผู้ให้บริการ ติดตั้ง skill Linear และเลือกสิ่งที่จะแสดงในงาน",
         "artifactsTitle": "artifact",
-        "automationsTitle": "ระบบอัตโนมัติ"
+        "artifactsDescription": "แชร์ไฟล์ HTML และ Markdown กับทีมและจัดการลิงก์สาธารณะ",
+        "automationsTitle": "ระบบอัตโนมัติ",
+        "automationsDescription": "กำหนดเวลางานของ agent และเลือกว่าจะแสดงระบบอัตโนมัติในแถบด้านข้างหรือไม่",
+        "shareSkillsDescription": "แชร์ skill ด้วยลิงก์ที่ไม่เปิดเผย ทุกคนที่มีลิงก์ติดตั้ง skill ได้"
       },
       "useMacosTccPromptNotice": {
         "dismiss": "ไม่ต้องแสดงอีก"
@@ -2695,6 +2699,7 @@
         "b0b92666c9": "ความคิดเห็น",
         "5cd09beaf9": "ลองอีกครั้ง",
         "0b6b5646ed": "ยังไม่ได้มอบหมาย",
+        "0cc62bd690": "คัดลอก prompt",
         "666cfdd835": "ไม่ทราบ",
         "ef21405c6d": "issue ของ Jira"
       },
@@ -2723,6 +2728,7 @@
         "b0eac92d85": "ลองอีกครั้ง",
         "543970c87a": "กิจกรรม",
         "f63ef94ea8": "issue",
+        "f6c6381593": "คัดลอก prompt",
         "db3f269d98": "ค้นหาโปรเจกต์",
         "b51276c8d6": "โปรเจกต์",
         "42589845bc": "สร้าง",
@@ -2764,7 +2770,8 @@
         "filesRetry": "ลองอีกครั้ง",
         "828f045847": "คำแนะนำ",
         "77d9388fb0": "ไม่ทราบ",
-        "5df7c41d2a": "ลองอีกครั้ง"
+        "5df7c41d2a": "ลองอีกครั้ง",
+        "diffSplit": "แยก"
       },
       "QuickOpen": {
         "1dbd3f59ff": "ย้าย",
@@ -2907,7 +2914,8 @@
             "c5f949e489": "issue",
             "8d669084f6": "ถูกจำกัด",
             "d0d0e13a5a": "PR",
-            "e369bf4fec": "เลือก"
+            "e369bf4fec": "เลือก",
+            "linkedPullRequestsOverflow": "+อีก {{count}} รายการ"
           },
           "ProjectGroupHeader": {
             "82a22d2079": "ปัจจุบัน",
@@ -3097,6 +3105,7 @@
             "restart": "รีสตาร์ต"
           },
           "TerminalLinkActionPopover": {
+            "openLink": "เปิดลิงก์",
             "openFolder": "เปิดโฟลเดอร์",
             "openWithDefaultApp": "เปิดด้วยแอปเริ่มต้น",
             "copyLink": "คัดลอกลิงก์",
@@ -3120,6 +3129,12 @@
           },
           "TerminalRemoteRuntimeReconnectBanner": {
             "signInButton": "ลงชื่อเข้าใช้"
+          },
+          "TerminalQuickCommandsSubmenu": {
+            "3ccc7981bb": "host ใช้ไม่ได้"
+          },
+          "AgentLaunchPaneNotice": {
+            "copyPrompt": "คัดลอก prompt"
           },
           "WslHostUnavailableBanner": {
             "turnOn": "เปิดใช้"
@@ -3204,6 +3219,9 @@
           "TabWorkspaceLayoutMenuSection": {
             "right": "ขวา",
             "left": "เหลือ"
+          },
+          "TabBarQuickCommandHostLoadStatus": {
+            "82e294f3ca": "host ใช้ไม่ได้"
           }
         }
       },
@@ -3961,6 +3979,7 @@
           "cb142070b4": "รีเฟรช",
           "f43ad6edf3": "skill",
           "6a62a0168c": "ไม่พบรายการที่ตรงกัน",
+          "35b9a724a0": "พร้อมใช้งาน",
           "allSources": "ทั้งหมด",
           "sharedLinks": "ลิงก์ที่แชร์",
           "retry": "ลองอีกครั้ง"
@@ -3971,10 +3990,14 @@
           "checkNow": "ตรวจสอบอีกครั้ง"
         },
         "SkillFreshnessStatusPill": {
+          "updateAvailable": "มีอัปเดต",
           "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
           "details": "รายละเอียด",
           "checking": "กำลังตรวจสอบ…",
           "checkFailed": "ตรวจหาไม่สำเร็จ"
+        },
+        "SkillShareDialog": {
+          "copied": "คัดลอกลิงก์แชร์แล้ว"
         },
         "SkillCard": {
           "01c5a16e01": "เลือก {{value0}}"
@@ -3995,6 +4018,9 @@
         },
         "SkillBundleInstallReview": {
           "01c5a11e0d": "เลือกทั้งหมด"
+        },
+        "SkillShareSelectionControls": {
+          "01c5a15e02": "แชร์ skill"
         },
         "SkillRow": {
           "detailPath": "path",
@@ -4042,7 +4068,8 @@
         "skillPlanOpCopy": {
           "link": "ลิงก์",
           "needsAttention": "ต้องดำเนินการ",
-          "replace": "แทนที่"
+          "replace": "แทนที่",
+          "updateAvailable": "มีอัปเดต"
         }
       },
       "sidebar": {
@@ -9606,150 +9633,501 @@
           "whatTitle": "สิ่งที่ skill ทำร่วมกับผู้ใช้",
           "whatScaffold": "เขียนสูตรและสคริปต์สำหรับผู้ให้บริการ — เชื่อมต่อผ่านเซิร์ฟเวอร์ Orca หรือ SSH",
           "whatBuild": "สร้าง base image ที่ใช้ซ้ำได้และลงชื่อเข้าใช้ agent ให้",
+          "whatValidate": "ตรวจสอบเพื่อให้สร้าง workspace บนนั้นได้",
+          "promptHint": "ใน workspace ใดก็ได้ ให้ถาม agent ว่า:",
           "copy": "คัดลอก",
-          "copied": "คัดลอกแล้ว"
+          "copied": "คัดลอกแล้ว",
+          "recipes": "สูตร",
+          "recipesHelp": "สูตรจาก orca.yaml และ plugin ที่เปิดใช้จะแสดงที่นี่ พร้อมเปิด workspace",
+          "checking": "กำลังตรวจหาสูตร...",
+          "none": "ยังไม่พบสูตร",
+          "cloudVmSkillTitle": "skill ตั้งค่า Cloud VM",
+          "cloudVmRefresh": "รีเฟรชสูตร Cloud VM",
+          "setUpWithAgent": "ตั้งค่าด้วย agent",
+          "setUpWithAgentHint": "เริ่ม agent เริ่มต้นใน {{repo}} agent จะแก้ orca.yaml เรียกใช้ doctor จนผ่าน แล้วเปิด PR",
+          "setUpWithAgentNoRepo": "เพิ่มโปรเจกต์ก่อน"
+        },
+        "ephemeralVmsExperimentalSetting": {
+          "description": "แสดงตัวควบคุมการตั้งค่าและเป้าหมายการรัน workspace สำหรับสภาพแวดล้อมตามต้องการที่ repo เป็นเจ้าของ",
+          "cloudVmToggleLabel": "สลับ Cloud VM"
         },
         "SourceControlActionRepoOverrideNote": {
           "agent": "agent",
-          "commandTemplate": "เทมเพลตคำสั่ง"
+          "agentArgs": "อาร์กิวเมนต์ CLI",
+          "commandTemplate": "เทมเพลตคำสั่ง",
+          "more": "+อีก {{count}} รายการ",
+          "plural": "การบันทึกแบบส่วนกลางจะไม่เปลี่ยน {{count}} repository ที่มีสูตรของตัวเอง",
+          "recipe": "สูตร",
+          "reviewFirst": "ตรวจทานก่อน",
+          "singular": "การบันทึกแบบส่วนกลางจะไม่เปลี่ยน 1 repository ที่มีสูตรของตัวเอง",
+          "tooltipTitle": "การแทนที่ของ repository",
+          "surface": "แชตหรือ CLI"
         },
         "linear": {
           "agent": {
             "skill": {
               "install": {
                 "cta": {
+                  "skillLabel": "skill ของ agent:",
                   "checking": "กำลังตรวจสอบ…",
                   "notInstalled": "ยังไม่ได้ติดตั้ง",
                   "recheck": "ตรวจสอบอีกครั้ง",
+                  "description": "ให้ agent อ่านและแก้งานใน Linear ได้ การตั้งค่าแบบแนะนำทีละขั้นทั้งหมด (เชื่อมต่อ + skill + การแสดงผล) อยู่ใน การตั้งค่า → Task Sources",
                   "copyFailed": "คัดลอกคำสั่งไม่สำเร็จ",
                   "copyCommand": "คัดลอกคำสั่ง",
+                  "installedDescription": "ติดตั้ง skill ของ agent แล้ว หากต้องการอัปเดต ให้เรียกใช้:",
                   "copiedCommand": "คัดลอกคำสั่งแล้ว"
                 }
               },
               "search": {
                 "title": "Linear",
+                "description": "สถานะ skill ของ Linear ตัวอย่างการใช้งาน และลิงก์ไปยังการตั้งค่า Task Sources",
                 "linear": "linear",
-                "skill": "skill"
+                "tickets": "tickets ตั๋ว",
+                "issues": "issues",
+                "skill": "skill",
+                "orcaLinear": "orca-linear"
               }
             }
           }
         },
         "GrokAccountsSection": {
+          "a1b2c3d4e5": "Grok (xAI)",
+          "f6e5d4c3b2": "แสดงการใช้เครดิตรายสัปดาห์จากการลงชื่อเข้าใช้ Grok CLI (ไฟล์เซสชัน ~/.grok/auth.json)",
+          "0d8e77bc40": "เอกสาร Grok CLI",
           "ad47a33f72": "กำลังโหลด…",
-          "0bb18642b7": "การใช้งาน"
+          "b2c3d4e5f6": "ลงชื่อเข้าใช้แล้ว",
+          "e5f6a7b8c9": "ยังไม่ได้ลงชื่อเข้าใช้ Grok CLI",
+          "f6a7b8c9d0": "ใน terminal ให้เรียกใช้ grok login แล้วคลิก รีเฟรชการใช้งาน ที่นี่",
+          "3325d996cb": "รีเฟรชการใช้งาน",
+          "a8f3e2c1b4": "เครดิตรายสัปดาห์",
+          "b7e2d9f0a3": "% เครดิตรายสัปดาห์เดียวกับหน้าจอ grok /usage ใน terminal",
+          "c6d1a8f4e2": "รีเซ็ต {{when}}",
+          "e6dadc1e2b": "การใช้งานรายเดือน",
+          "75e396bf42": "การใช้งานรายเดือนที่รวมอยู่สำหรับบัญชี Grok แบบเรียกเก็บเงินรวม",
+          "b36fa2c908": "ลงชื่อเข้าใช้แล้ว Orca อ่านเซสชัน Grok CLI ที่เก็บไว้ในดิสก์",
+          "f08c41de73": "เซสชันหมดอายุ — เรียกใช้ grok บนคอมพิวเตอร์ที่รัน Orca แล้วรอให้เริ่มทำงาน หากมีการขอ ให้ลงชื่อเข้าใช้ให้เสร็จ แล้วคลิก รีเฟรชการใช้งาน ไม่ต้องส่งข้อความแชต",
+          "0bb18642b7": "การใช้งาน",
+          "a8f4139350": "Grok ไม่ได้รายงานเปอร์เซ็นต์การใช้งานของบัญชีนี้"
         },
         "AppearanceWindowSidebarSection": {
           "usagePercentageDisplayUsed": "ใช้ไป",
           "usagePercentageDisplayRemaining": "คงเหลือ"
         },
+        "TerminalInteractionSection": {
+          "567633ff50": "คลิกขวาเพื่อวางคลิปบอร์ดลงใน terminal กด Control ค้างแล้วคลิกเพื่อเปิดเมนูบริบท",
+          "c64497148a": "คลิกขวาเพื่อวางคลิปบอร์ด กด Control ค้างแล้วคลิกเพื่อเปิดเมนูบริบท"
+        },
         "MobilePairingConnectionOptions": {
           "connecting": "กำลังเชื่อมต่อ",
+          "available": "พร้อมใช้งาน",
           "reconnecting": "กำลังเชื่อมต่อใหม่",
-          "unavailable": "ใช้งานไม่ได้"
+          "unavailable": "ใช้งานไม่ได้",
+          "pathGroup": "วิธีที่โทรศัพท์เชื่อมต่อถึงคอมพิวเตอร์นี้",
+          "anywhereTitle": "Orca Relay",
+          "anywhereDescription": "โทรศัพท์ใช้เครือข่ายมือถือหรือ Wi‑Fi ใดก็ได้ ต้องลงชื่อเข้าใช้สำหรับ Relay เท่านั้น",
+          "relayUnavailable": "build นี้ใช้ Orca Relay ไม่ได้ ให้ใช้ LAN",
+          "signIn": "ลงชื่อเข้าใช้สำหรับ Relay",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+          "localTitle": "LAN",
+          "localDescription": "โทรศัพท์ต้องอยู่ใน Wi‑Fi นี้หรือเชื่อมต่อผ่าน Tailscale ไม่ต้องมีบัญชี",
+          "retrying": "กำลังลองใหม่",
+          "relayCell": "เซลล์ Relay",
+          "relaySignInDetail": "ลงชื่อเข้าใช้ Orca บนเดสก์ท็อปนี้และส่งการเชื่อมต่อของโทรศัพท์ผ่านเซิร์ฟเวอร์ของ Orca ส่วน LAN ไม่ต้องมีบัญชี"
         },
         "MobilePairingSetupSection": {
-          "step1Title": "การเชื่อมต่อ"
+          "title": "จับคู่โทรศัพท์",
+          "overview": "สร้าง QR code แล้วสแกนใน Orca Mobile ที่ Pair Desktop",
+          "step1Title": "การเชื่อมต่อ",
+          "step2Title": "ที่อยู่ของคอมพิวเตอร์นี้",
+          "step2LocalDescription": "โทรศัพท์ต้องเข้าถึงที่อยู่นี้ได้ผ่าน Tailscale หรือ Wi‑Fi",
+          "regenerate": "สร้าง QR code ใหม่",
+          "generate": "สร้าง QR code",
+          "refresh": "รีเฟรชอินเทอร์เฟซเครือข่าย",
+          "step2RelayDescription": "ไม่บังคับ เลือกที่อยู่ Wi‑Fi หรือ Tailscale ที่โทรศัพท์ควรใช้เมื่ออยู่ใกล้ — มักเร็วกว่า Relay และ Relay ยังใช้ได้เมื่ออยู่ห่าง",
+          "step2RelayDisclosure": "ใช้เส้นทางในเครื่องที่เร็วกว่าด้วย"
         },
         "MachineNameField": {
-          "label": "ชื่อเครื่อง"
+          "label": "ชื่อเครื่อง",
+          "description": "อุปกรณ์และ host อื่นจะเห็น “{{name}}” เว้นว่างไว้เพื่อใช้ชื่อของคอมพิวเตอร์เอง",
+          "pending": "อุปกรณ์และ host อื่นจะเห็นชื่อนี้ เว้นว่างไว้เพื่อใช้ชื่อคอมพิวเตอร์ที่ตรวจพบ",
+          "placeholder": "ตรวจพบโดยอัตโนมัติ"
         },
         "SkillUsageExampleDialog": {
-          "copyFailed": "คัดลอก prompt ไม่สำเร็จ"
+          "copiedPrompt": "คัดลอกตัวอย่าง prompt แล้ว",
+          "copyFailed": "คัดลอก prompt ไม่สำเร็จ",
+          "copyExampleAria": "คัดลอกตัวอย่าง prompt ของ {{value0}}",
+          "copyPrompt": "คัดลอก prompt"
         },
         "LinearAgentSkillPane": {
           "title": "Linear",
+          "description": "Linear ทำงานใน Orca อย่างไร: เรียกดู issue เริ่ม workspace ที่ลิงก์ไว้ และให้ agent อัปเดตตั๋วด้วย /orca-linear",
+          "howToUse": "ตัวอย่าง prompt",
+          "howToUseDescription": "คลิกการ์ดเพื่อคัดลอก prompt ใช้ใน worktree ที่ลิงก์กับ Linear หลังติดตั้ง skill แล้ว",
+          "manageConnectionHint": "ตรวจดู workspace ของ Linear ที่เชื่อมต่อและ API key ใน",
           "manageConnectionLink": "การผสานรวม"
+        },
+        "MobileRelayBetaNotice": {
+          "notice": "Orca Relay อยู่ในช่วงเบต้า"
         },
         "EditorFontFamilySetting": {
           "description": "ฟอนต์ที่ใช้ในตัวแก้ไขไฟล์และมุมมอง diff และในโค้ด Markdown เมื่อตั้งค่าไว้ เว้นว่างเพื่อใช้ฟอนต์ของ terminal",
+          "placeholder": "เหมือนฟอนต์ terminal",
           "458ec82128": "ฟอนต์ของตัวแก้ไข"
         },
         "GeneralRemoteServerUpdates": {
-          "fdd271abf0": "เซิร์ฟเวอร์ Orca ระยะไกล"
+          "serverCount": "เซิร์ฟเวอร์ที่จับคู่ {{value0}} รายการ",
+          "currentCount": "เป็นปัจจุบัน {{value0}} รายการ",
+          "manualCount": "ต้องอัปเดตเอง {{value0}} รายการ",
+          "offlineCount": "ออฟไลน์ {{value0}} รายการ",
+          "description": "ตรวจและอัปเดตเซิร์ฟเวอร์ Orca ที่จับคู่จากไคลเอนต์นี้",
+          "serverCountOne": "เซิร์ฟเวอร์ที่จับคู่ 1 รายการ",
+          "fdd271abf0": "เซิร์ฟเวอร์ Orca ระยะไกล",
+          "newerCount": "ใหม่กว่าแอปนี้ {{value0}} รายการ",
+          "olderCount": "เก่ากว่าแอปนี้ {{value0}} รายการ"
         },
         "RemoteServerUpdateDialog": {
+          "versionUnavailable": "ไม่ทราบเวอร์ชัน",
+          "restartingHelp": "กำลังรอให้เซิร์ฟเวอร์ตัวใหม่เชื่อมต่อกลับมาด้วยเวอร์ชันใหม่",
           "retry": "ลองอีกครั้ง",
           "update": "อัปเดตเซิร์ฟเวอร์",
+          "description": "ตรวจดูเซิร์ฟเวอร์ที่จับคู่และอัปเดตการติดตั้งที่รองรับจากไคลเอนต์ Orca นี้",
+          "restartWarning": "การอัปเดตจะรีสตาร์ตเซิร์ฟเวอร์เหล่านี้ {{value0}} และ {{value1}} อาจหลุดการเชื่อมต่อชั่วครู่",
+          "checking": "กำลังตรวจเซิร์ฟเวอร์ที่จับคู่…",
+          "empty": "ไม่มี Remote Orca Server ที่จับคู่",
+          "updateAll": "อัปเดตทั้งหมด ({{value0}})",
+          "noUpdates": "เซิร์ฟเวอร์ทั้งหมดเป็นปัจจุบัน",
+          "downloadProgress": "ความคืบหน้าการดาวน์โหลด {{value0}}",
+          "liveTabOne": "แท็บที่ใช้งานอยู่ 1 แท็บ",
+          "liveTabs": "แท็บที่ใช้งานอยู่ {{value0}} แท็บ",
+          "livePaneOne": "บานหน้าต่างที่ใช้งานอยู่ 1 บาน",
+          "livePanes": "บานหน้าต่างที่ใช้งานอยู่ {{value0}} บาน",
+          "dca6780b3a": "อัปเดตเซิร์ฟเวอร์ Orca ระยะไกล",
+          "offlineHelp": "Orca เชื่อมต่อเซิร์ฟเวอร์นี้ไม่ได้",
           "showDetails": "แสดงรายละเอียด",
-          "hideDetails": "ซ่อนรายละเอียด"
+          "hideDetails": "ซ่อนรายละเอียด",
+          "refreshFailed": "ตรวจเซิร์ฟเวอร์ที่จับคู่ไม่ได้"
         },
         "RemoteServerUpdateStatus": {
           "checking": "กำลังตรวจสอบ…",
+          "available": "มีอัปเดต",
           "current": "เป็นเวอร์ชันล่าสุดแล้ว",
+          "manual": "อัปเดตเอง",
+          "checkingUpdate": "กำลังตรวจอัปเดต…",
           "downloading": "กำลังดาวน์โหลด…",
           "restarting": "กำลังรีสตาร์ต…",
-          "failed": "อัปเดตไม่สำเร็จ"
+          "failed": "อัปเดตไม่สำเร็จ",
+          "nodeServerHelp": "ปิดการอัปเดตระยะไกล: เซิร์ฟเวอร์นี้รัน Orca โดยไม่มีตัวอัปเดตในตัว เช่นเดียวกับเซิร์ฟเวอร์ Node ของ Orca (orcad) ให้ติดตั้ง Orca รุ่นใหม่บนเซิร์ฟเวอร์ แล้วรีสตาร์ต orca serve",
+          "updaterNotStartedHelp": "ปิดการอัปเดตระยะไกล: Orca บนเซิร์ฟเวอร์นี้ยังไม่ได้เริ่มตัวอัปเดต รีสตาร์ต Orca ที่นั่นแล้วตรวจอีกครั้ง หรืออัปเดตบนเซิร์ฟเวอร์",
+          "headlessServeHelp": "ปิดการอัปเดตระยะไกล: เซิร์ฟเวอร์นี้รัน orca serve โดยไม่มีตัวควบคุมการอัปเดต จึงรีสตาร์ตตัวเองเป็นเวอร์ชันใหม่ไม่ได้ ให้อัปเดต Orca บนเซิร์ฟเวอร์ แล้วรีสตาร์ตบริการ",
+          "systemPackageHelp": "ปิดการอัปเดตระยะไกล: Orca บนเซิร์ฟเวอร์นี้ติดตั้งด้วยแพ็กเกจของระบบหรือตัวติดตั้งอื่นที่ต้องเป็นผู้อัปเดต ให้อัปเดตตามวิธีที่ติดตั้ง เช่น ใช้ apt หรือ dnf สำหรับ .deb หรือ .rpm",
+          "pinnedUpdateUnsupportedHelp": "ปิดการอัปเดตระยะไกล: เซิร์ฟเวอร์นี้เก่าเกินกว่าจะบังคับใช้นโยบายการอัปเดตของทีม ให้อัปเดต Orca บนเซิร์ฟเวอร์เองหนึ่งครั้งเพื่อเปิดการอัปเดตอัตโนมัติ",
+          "updatesDisabledByPolicyHelp": "ปิดการอัปเดตระยะไกล: ทีมของคุณปิดการอัปเดต Orca",
+          "disabledByHostPolicyHelp": "ปิดการอัปเดตระยะไกล: ผู้ดูแลเซิร์ฟเวอร์นี้ปิดการอัปเดต Orca",
+          "devBuildHelp": "ปิดการอัปเดตระยะไกล: เซิร์ฟเวอร์นี้รัน build สำหรับพัฒนา ให้อัปเดตจาก source checkout ของเซิร์ฟเวอร์",
+          "legacyHelp": "อัปเดตเซิร์ฟเวอร์นี้จากระยะไกลไม่ได้ ให้อัปเดต Orca บน host ของเซิร์ฟเวอร์",
+          "managedOverSshRowMenuHelp": "เดสก์ท็อปนี้อัปเดตเซิร์ฟเวอร์นี้ผ่าน SSH ใน Remote Orca Servers ให้เลือก Update Orca on this host ในเมนู ⋯",
+          "olderThanClient": "เก่ากว่าแอปนี้"
+        },
+        "BrowserLinkRoutingSetting": {
+          "description": "เปิดลิงก์ http(s) จากทุกที่ใน Orca ในเบราว์เซอร์ในตัว หน้าลงชื่อเข้าใช้และ {{shortcut}} จะใช้เบราว์เซอร์ของระบบเสมอ",
+          "descriptionBase": "เปิดลิงก์ http(s) จากทุกที่ใน Orca ในเบราว์เซอร์ในตัว หน้าลงชื่อเข้าใช้ยังเปิดในเบราว์เซอร์ของระบบ",
+          "shortcutMac": "⇧⌘-click",
+          "shortcutOther": "Shift+Ctrl+click"
+        },
+        "BrowserLinkRoutingModifierSetting": {
+          "titleSystem": "กด Shift ค้างเพื่อเปิดในเว็บเบราว์เซอร์",
+          "titleOrca": "กด Shift ค้างเพื่อเปิดใน Orca",
+          "descriptionSystem": "ลิงก์จะเปิดใน Orca ดังนั้น {{chord}}+click จะส่งลิงก์ไปยังเบราว์เซอร์ของระบบแทน",
+          "descriptionOrca": "ลิงก์จะเปิดในเบราว์เซอร์ของระบบ เมื่อเปิดใช้ {{chord}}+click จะเปิดลิงก์ในเบราว์เซอร์ในตัวของ Orca แทน"
+        },
+        "BrowserLinkRoutingBackgroundSetting": {
+          "title": "เปิดลิงก์ในเบื้องหลัง",
+          "description": "ลิงก์จาก terminal แชต และ markdown จะเข้าไปในเบราว์เซอร์โดยไม่ดึงโฟกัสจากจุดที่คลิก"
         },
         "BrowserLinkPlacementSetting": {
+          "title": "เปิดลิงก์เป็น",
+          "description": "แยก จะเปิดลิงก์ข้างบานหน้าต่างที่คลิก ส่วน แท็บ จะเปิดเป็นแท็บในบานหน้าต่างนั้น",
+          "split": "แยก",
           "tab": "แท็บ"
         },
+        "BrowserTerminalLinkActionsSetting": {
+          "titleV2": "การคลิกลิงก์ไฟล์และ URL",
+          "descriptionV3": "ควบคุมการคลิก path ไฟล์และ URL ที่ตรวจพบในบานหน้าต่าง terminal และบันทึกแชต",
+          "plainClickLabel": "คลิกธรรมดา",
+          "plainClickDescriptionV2": "เลือกว่าการคลิกซ้ายจะแสดงการดำเนินการ เปิดลิงก์ หรือใช้ลักษณะการทำงานเริ่มต้น Cmd/Ctrl-click จะเปิดโดยตรงเสมอ",
+          "plainClickAriaLabelV2": "ลักษณะการทำงานของลิงก์เมื่อคลิกธรรมดา",
+          "middleClickLabel": "คลิกกลาง",
+          "middleClickDescription": "เลือกสิ่งที่การคลิกล้อเมาส์ทำกับ URL ที่ตรวจพบใน terminal",
+          "middleClickAriaLabel": "คลิกกลาง",
+          "actionsLabelV2": "แสดงการดำเนินการ",
+          "openLinkLabel": "เปิดลิงก์",
+          "defaultBehaviorLabel": "ใช้ลักษณะการทำงานเริ่มต้น"
+        },
         "PluginDevelopmentSection": {
+          "pathRequired": "ป้อน path โฟลเดอร์ plugin",
+          "title": "การพัฒนา",
           "remove": "นำออก",
+          "pathLabel": "path โฟลเดอร์ plugin สำหรับพัฒนา",
+          "placeholder": "path ไปยังโฟลเดอร์ plugin",
           "add": "เพิ่ม path"
         },
         "PluginMarketplaceBrowser": {
+          "manageSources": "จัดการแหล่งที่มา",
           "refreshing": "กำลังรีเฟรช…",
           "refresh": "รีเฟรช",
+          "noInstalledTitle": "ไม่ได้ติดตั้ง plugin",
+          "noInstalled": "plugin ที่ติดตั้งจะแสดงที่นี่",
+          "loading": "กำลังโหลด plugin จากแค็ตตาล็อก…",
           "tryAgain": "ลองอีกครั้ง",
-          "clearSearch": "ล้างการค้นหา"
+          "noSourcesTitle": "ไม่ได้กำหนดค่าแค็ตตาล็อก",
+          "addSource": "เพิ่มแค็ตตาล็อก",
+          "noResultsTitle": "ไม่มี plugin ที่ตรงกัน",
+          "noResults": "ไม่มี plugin ในแค็ตตาล็อกที่ตรงกับการค้นหานี้",
+          "clearSearch": "ล้างการค้นหา",
+          "emptyTitle": "ยังไม่มีรายการ",
+          "empty": "แค็ตตาล็อกที่กำหนดค่าไว้ไม่มี plugin ในรายการ"
         },
         "PluginsSettingsSection": {
+          "systemLabel": "ระบบ plugin",
+          "loading": "กำลังโหลด plugin…",
+          "noInstalledResultsTitle": "ไม่มี plugin ที่ตรงกัน",
+          "noInstalledResults": "ไม่มี plugin ที่ติดตั้งซึ่งตรงกับการค้นหานี้",
+          "emptyTitle": "ยังไม่ได้ติดตั้ง plugin",
+          "empty": "เรียกดูแท็บ All เพื่อติดตั้ง plugin จากแค็ตตาล็อก",
+          "install": "ติดตั้ง plugin",
           "title": "plugin"
         },
         "plugins": {
           "search": {
-            "title": "plugin"
+            "title": "plugin",
+            "description": "ติดตั้งและจัดการ plugin ของ Orca (Alpha)",
+            "install": "install plugin ติดตั้ง plugin",
+            "permissions": "plugin permissions สิทธิ์ของ plugin",
+            "logs": "plugin logs log ของ plugin",
+            "development": "development plugins plugin สำหรับพัฒนา"
           }
         },
         "LinearAgentSkillGuide": {
+          "setupConnectTitle": "1. เชื่อมต่อ Linear",
+          "setupConnectBody": "Personal API key เพื่อให้ Orca แสดงรายการ issue และเปิด workspace ที่ลิงก์ไว้ได้",
           "manageKeys": "จัดการ key",
+          "addAccess": "เพิ่มการเข้าถึง",
+          "setupSkillTitle": "2. ติดตั้ง skill ของ agent",
+          "setupSkillBody": "agent ใช้ /orca-linear เพื่อคัดแยก issue โพสต์อัปเดต และลิงก์ pull request หรือ merge request",
+          "setupVisibleTitle": "3. แสดง Linear ในงาน",
+          "setupVisibleBody": "คง Linear ไว้ในตัวเลือกแหล่งงานและทางลัดของแถบด้านข้าง",
+          "setupTitle": "รายการตรวจสอบการตั้งค่า",
+          "setupBody": "ต้องทำครบทั้งสามข้อจึงจะใช้งาน + agent ได้เต็มรูปแบบ เส้นทางสำหรับครั้งแรกอยู่ใน Task Sources ด้วย",
+          "setupReady": "พร้อมทั้งหมด",
+          "setupProgress": "พร้อม {{done}} จาก {{total}}",
+          "notesTitle": "ควรรู้",
+          "notesIntro": "ข้อเตือนสั้นๆ หลังเชื่อมต่อ Linear และติดตั้ง skill แล้ว",
+          "noteLinkedTitle": "เริ่มจาก issue ของ Linear",
+          "noteLinkedBody": "การดำเนินการกับตั๋วทำงานได้ดีที่สุดใน worktree ที่สร้างจากงาน เพื่อให้ issue ยังลิงก์เป็นบริบท",
+          "noteSlashTitle": "พูดถึง /orca-linear",
+          "noteSlashBody": "ในแชต ให้ใช้ /orca-linear (หรือขอเป็นภาษาธรรมดา) เพื่อให้ agent โหลด skill ในรอบนั้น",
+          "noteKeysTitle": "key ผูกกับ runtime",
+          "noteKeysBody": "API key และ workspace จัดเก็บไว้สำหรับ runtime ที่ใช้งาน",
+          "noteVisibilityTitle": "ซ่อน ≠ ยกเลิกการเชื่อมต่อ",
+          "noteVisibilityBody": "การซ่อน Linear ใน Task Sources แค่นำออกจากตัวเลือก ไม่ได้นำ key หรือ skill ออก",
           "setupChecking": "กำลังตรวจสอบ…",
+          "setupUnverified": "ตรวจสอบไม่ได้",
           "c5cd02806b": "แหล่งงาน"
         },
         "TaskSourceLinearSetup": {
+          "connectTitle": "เชื่อมต่อ Linear",
+          "connectDescription": "เพิ่ม Personal API key เพื่อให้ Orca เรียกดู issue และเปิด workspace พร้อมบริบทของตั๋วได้",
           "manageAccess": "จัดการ key",
-          "addAccess": "เพิ่มการเข้าถึง Linear"
+          "addAccess": "เพิ่มการเข้าถึง Linear",
+          "connectedHint": "workspace และ key จัดเก็บไว้สำหรับ runtime ที่ใช้งาน เพิ่มการเข้าถึงได้ทุกเมื่อ",
+          "recheck": "ตรวจการเชื่อมต่ออีกครั้ง",
+          "skillTitle": "ติดตั้ง skill ของ agent สำหรับ Linear",
+          "skillDescription": "ให้ agent ใช้ /orca-linear เพื่ออ่านตั๋ว โพสต์อัปเดต เปลี่ยนสถานะ และแนบ pull request หรือ merge request",
+          "skillBlocked": "เชื่อมต่อ Linear ก่อน แล้วติดตั้ง skill สำหรับ agent",
+          "skillPanelTitle": "skill ของ Linear",
+          "showDescription": "รวม Linear ไว้ในตัวเลือกแหล่งงานของหน้างานและทางลัดของแถบด้านข้าง"
         },
         "TaskSourceProviderCard": {
           "statusChecking": "กำลังตรวจสอบ…",
+          "statusConnectRequired": "ต้องเชื่อมต่อ",
+          "statusSkillRequired": "ต้องมี skill",
           "statusUnavailable": "ไม่มีสถานะ",
-          "statusIncomplete": "ต้องตั้งค่า"
+          "statusIncomplete": "ต้องตั้งค่า",
+          "collapseSetup": "ยุบขั้นตอนตั้งค่า {{provider}}",
+          "expandSetup": "แสดงขั้นตอนตั้งค่า {{provider}}",
+          "statusUnverified": "ตรวจสอบไม่ได้",
+          "d2d9e9707b": "ซ่อนจากงาน"
         },
         "TaskSourceShowInTasksStep": {
-          "shown": "แสดง"
+          "shown": "แสดง",
+          "hideProviderAction": "ซ่อน {{provider}} จากงาน",
+          "showProviderAction": "แสดง {{provider}} ในงาน",
+          "lastProviderAction": "{{provider}} แสดงในงานอยู่ ต้องแสดงผู้ให้บริการไว้อย่างน้อยหนึ่งราย",
+          "lastProviderHint": "ต้องแสดงผู้ให้บริการในงานไว้อย่างน้อยหนึ่งราย",
+          "description": "รวมผู้ให้บริการนี้ไว้ในตัวเลือกแหล่งงานและทางลัดของแถบด้านข้าง",
+          "8f0bb9edf3": "แสดงในงาน"
         },
         "RuntimeHostAccessForm": {
+          "namePlaceholder": "เวิร์กสเตชัน Linux",
           "accessLink": "ลิงก์เข้าถึง",
           "accessLinkPlaceholder": "orca://pair?code=...",
+          "accessLinkHelp": "Orca แสดงปลายทางก่อนเชื่อมต่อ ข้อมูลรับรองจะถูกซ่อนไว้",
           "destination": "ปลายทางของลิงก์",
+          "loopbackTitle": "ลิงก์นี้ชี้กลับมาที่อุปกรณ์นี้",
+          "loopbackDescription": "ลิงก์ใช้ {{endpoint}} ซึ่งชี้กลับมาที่อุปกรณ์ที่เปิดลิงก์ ไม่ใช่คอมพิวเตอร์อีกเครื่องที่สร้างลิงก์",
+          "identityMismatch": "host ของ Orca ที่เชื่อมต่อได้ไม่ตรงกับลิงก์เข้าถึงนี้",
+          "identityMismatchHelp": "Orca เชื่อมต่อ {{endpoint}} ได้ แต่ host นั้นไม่ตรงกับลิงก์นี้ ให้สร้างลิงก์ใหม่บน host อีกเครื่อง",
+          "invalidLink": "ลิงก์เข้าถึงนี้ใช้ไม่ได้แล้ว",
+          "invalidLinkHelp": "สร้างลิงก์เข้าถึงใหม่บน host อีกเครื่องแล้วลองอีกครั้ง",
           "incompatible": "เวอร์ชัน Orca เข้ากันไม่ได้",
-          "nameLabel": "ชื่อ"
+          "incompatibleHelp": "อัปเดต Orca บนอุปกรณ์นี้และ host อีกเครื่อง แล้วลองอีกครั้ง",
+          "interrupted": "การเชื่อมต่อถูกขัดจังหวะ",
+          "interruptedHelp": "การเชื่อมต่อหยุดระหว่างการตรวจสอบ ตรวจเครือข่ายหรือ SSH tunnel แล้วลองอีกครั้ง",
+          "unavailable": "host ใช้ไม่ได้",
+          "unavailableHelp": "ตรวจให้แน่ใจว่า Orca ทำงานอยู่บน host อีกเครื่อง และเครือข่ายหรือ SSH tunnel เข้าถึง {{endpoint}} ได้",
+          "sshTunnelHelp": "เปิด tunnel ไว้ตลอดขณะใช้การเชื่อมต่อนี้",
+          "saveFailed": "บันทึก host ไม่ได้",
+          "saveFailedHelp": "ตรวจสอบ host แล้ว แต่ Orca บันทึกไม่ได้ ตรวจชื่อและที่จัดเก็บการตั้งค่าในเครื่อง แล้วลองอีกครั้ง",
+          "differentServer": "ลิงก์นี้เป็นของเซิร์ฟเวอร์อื่น",
+          "differentServerHelp": "ลิงก์จับคู่นี้เป็นของเซิร์ฟเวอร์อื่น ให้สร้างลิงก์บนเซิร์ฟเวอร์ที่กำลังจับคู่ใหม่",
+          "loopbackRecoveryTunnel": "บนคอมพิวเตอร์อีกเครื่อง ให้เปิด Share this computer แล้วสร้างลิงก์สำหรับ Another device ด้วยที่อยู่ Tailscale หรือ LAN หากเข้าถึงผ่าน SSH tunnel ให้เปิดตัวเลือกด้านล่าง",
+          "sshTunnelReach": "ฉันเข้าถึงที่อยู่นี้ผ่าน SSH tunnel",
+          "addServerWithTunnel": "เพิ่มผ่าน tunnel",
+          "addServer": "เพิ่มเซิร์ฟเวอร์",
+          "nameLabel": "ชื่อ",
+          "optional": "(ไม่บังคับ)",
+          "headlessHelpPrefix": "รัน Orca โดยไม่มีหน้าต่างใช่ไหม บนคอมพิวเตอร์เครื่องนั้น ให้เรียกใช้"
+        },
+        "CloudVmSetupGuide": {
+          "cardTitle": "Cloud VM",
+          "cardDescription": "สร้างต่อ workspace จากสูตรสภาพแวดล้อม",
+          "setUpRecipes": "ตั้งค่าสูตร"
+        },
+        "ReleaseBuildPicker": {
+          "build": "Build",
+          "searchLabel": "ค้นหา build",
+          "searchPlaceholder": "ค้นหา build…",
+          "noMatches": "ไม่มี build ที่ตรงกัน"
+        },
+        "ReleaseChannelSection": {
+          "switchFailed": "สลับไปใช้ build นั้นไม่ได้",
+          "loadingBuilds": "กำลังโหลด build…",
+          "noBuilds": "ไม่พบ build",
+          "refresh": "รีเฟรชรายการ build",
+          "webUnavailable": "สลับ build ได้เฉพาะในแอปเดสก์ท็อป",
+          "downloadInstaller": "ดาวน์โหลดตัวติดตั้ง",
+          "manualInstallHint": "build ของ {{value0}} บน Windows ไม่ได้ลงนาม ตัวอัปเดตในแอปจึงติดตั้งทับ build ที่ลงนามแล้วไม่ได้ ให้เรียกใช้ตัวติดตั้งที่ดาวน์โหลดหนึ่งครั้ง — Windows จะเตือนว่าไม่รู้จักผู้เผยแพร่ — หลังจากนั้นการสลับทุกครั้ง รวมถึงกลับไป {{stable}} จะทำได้จากที่นี่",
+          "stableLabel": "Stable",
+          "rcLabel": "RC",
+          "hourlyLabel": "รายชั่วโมง",
+          "adhocLabel": "เฉพาะกิจ",
+          "devChannelPlatforms": "macOS, Windows และ Linux"
         },
         "VoiceMicrophoneSetting": {
           "systemDefault": "ค่าเริ่มต้นของระบบ",
-          "label": "ไมโครโฟน"
+          "unavailable": "ใช้ไม่ได้",
+          "label": "ไมโครโฟน",
+          "accessHint": "อนุญาตให้เข้าถึงไมโครโฟนเพื่อแสดงรายการอุปกรณ์รับเสียง",
+          "allowAccess": "อนุญาตการเข้าถึง",
+          "noMicrophoneFound": "ไม่พบไมโครโฟน เชื่อมต่อไมโครโฟนแล้วลองอีกครั้ง",
+          "openFailedDetail": "เปิดไมโครโฟนไม่ได้ {{value0}}",
+          "openFailed": "เปิดไมโครโฟนไม่ได้",
+          "openedSystemSettings": "เปิด Privacy & Security ของ macOS แล้ว ให้สิทธิ์เข้าถึงไมโครโฟน แล้วลองอีกครั้ง",
+          "permissionDenied": "การเข้าถึงไมโครโฟนถูกบล็อก ให้สิทธิ์ในการตั้งค่าระบบ แล้วลองอีกครั้ง"
+        },
+        "TerminalTccAttributionNotice": {
+          "body": "daemon ของ terminal ถูกเริ่มโดยการติดตั้ง Orca ที่ไม่มีอยู่แล้ว macOS จึงระบุไม่ได้ว่าคำสั่งของ daemon มาจาก Orca — สิทธิ์ Accessibility และ Automation จะถูกเพิกเฉยโดยไม่แจ้ง (osascript ล้มเหลวด้วยข้อผิดพลาด -25211) การรีสตาร์ต daemon จะแก้ปัญหานี้ แต่เซสชัน terminal ที่ทำงานอยู่จะปิด",
+          "title": "สิทธิ์ของ macOS ไปไม่ถึง terminal",
+          "63b8513f1e": "เปิดการจัดการเซสชัน"
         },
         "artifacts": {
+          "signIn": "ลงชื่อเข้าใช้ Orca",
           "title": "artifact",
+          "description": "แชร์ไฟล์ HTML และ Markdown กับทีมและจัดการลิงก์สาธารณะ",
+          "howToTitle": "วิธีใช้ artifact",
+          "howToDescription": "เผยแพร่ไฟล์ HTML หรือ Markdown เป็นลิงก์สาธารณะ แล้วแชร์กับทีม",
+          "shareStepTitle": "เลือกไฟล์ที่จะแชร์",
+          "shareStepDescription": "เปิดไฟล์ HTML หรือ Markdown แล้วเลือก Share as artifact หรือขอให้ agent แชร์",
+          "linkStepTitle": "คัดลอกลิงก์สาธารณะ",
+          "linkStepDescription": "หลังเผยแพร่ ให้คัดลอกลิงก์แล้วส่งให้ทีม",
+          "manageStepTitle": "จัดการใน Orca",
+          "manageStepDescription": "เปิด artifact จากแถบด้านข้างเพื่อดูตัวอย่างหรือนำลิงก์ออก",
+          "showButtonDescription": "แสดงทางลัด artifact ในแถบด้านข้าง",
+          "openArtifactsDescriptionV2": "ดูตัวอย่าง คัดลอก และจัดการลิงก์ที่แชร์ผ่านบัญชีของคุณ",
+          "signInTitle": "ลงชื่อเข้าใช้เพื่อแชร์ artifact",
+          "signInDescription": "ใช้บัญชี Orca เพื่ออัปโหลด artifact และจัดการลิงก์สาธารณะ",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+          "enableStepTitle": "เปิดการแชร์ artifact",
+          "enableStepWebDescription": "เปิด การตั้งค่า → Artifacts ในแอปเดสก์ท็อป Orca บนอุปกรณ์ host แล้วเปิดการเผยแพร่",
+          "enableStepDescription": "เปิด “อนุญาตให้เผยแพร่ลิงก์ artifact สาธารณะ” ด้านบน",
+          "allowPublishing": "อนุญาตให้เผยแพร่ลิงก์ artifact สาธารณะ",
+          "allowPublishingWebDescription": "เฉพาะเดสก์ท็อป เปิด การตั้งค่า → Artifacts บนอุปกรณ์ host เพื่อเปลี่ยนการตั้งค่านี้",
+          "allowPublishingDescription": "เผยแพร่ไฟล์ HTML และ Markdown เป็นลิงก์ที่ทุกคนที่มี URL เปิดได้ ลิงก์ที่มีอยู่จะยังอยู่จนกว่าจะลบจาก artifact",
+          "howToDescriptionDisabled": "เปิดการแชร์ artifact ด้านบนเพื่อเผยแพร่ไฟล์ HTML หรือ Markdown เป็นลิงก์สาธารณะ",
+          "allowPublishingSearchDescription": "อนุญาตให้ Orca เผยแพร่ไฟล์ HTML และ Markdown เป็นลิงก์สาธารณะ",
+          "keywordArtifacts": "artifacts artifact",
           "keywordShare": "share แชร์",
+          "keywordPublic": "public สาธารณะ",
           "keywordPermission": "permission",
-          "keywordMarkdown": "Markdown"
+          "keywordHtml": "HTML",
+          "keywordMarkdown": "Markdown",
+          "keywordUpload": "upload อัปโหลด",
+          "09f41ce46c": "แสดงปุ่ม artifact",
+          "7b2b114099": "เปิด artifact"
         },
         "orcaAccount": {
+          "reconnectRequired": "เซสชันหมดอายุ ลงชื่อเข้าใช้อีกครั้งเพื่อใช้ฟีเจอร์คลาวด์",
+          "unavailable": "build นี้ลงชื่อเข้าใช้ Orca ไม่ได้",
+          "signedOut": "ลงชื่อเข้าใช้เพื่อเพิ่มฟีเจอร์คลาวด์ให้ Orca รวมถึง artifact และ Orca Relay",
+          "checking": "กำลังตรวจสถานะบัญชี…",
           "account": "บัญชี Orca",
           "signOut": "ลงชื่อออก",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+          "signIn": "ลงชื่อเข้าใช้ Orca",
+          "title": "บัญชี Orca",
+          "description": "แชร์งานได้ทันทีและเข้าถึงเดสก์ท็อปจาก Orca Mobile ได้ทุกที่",
+          "searchDescription": "ลงชื่อเข้าใช้หรือออกจากระบบบัญชีที่ใช้กับ artifact และ Orca Relay",
+          "managed": "ทีมของคุณจัดการการตั้งค่า Orca บางรายการ",
+          "deviceReportNamedViewers": "เจ้าของและผู้ดูแลที่ {{teams}} ดูรายงานจากอุปกรณ์นี้ได้",
+          "deviceReportViewers": "เจ้าของและผู้ดูแลทีมดูรายงานจากอุปกรณ์นี้ได้",
+          "reportingDetails": "รายละเอียดการรายงานของอุปกรณ์",
+          "reportingDisclosure": "มุมมอง Devices แสดงเวอร์ชัน Orca ช่องทางรุ่น ชื่ออุปกรณ์ แพลตฟอร์ม สถานะการอัปเดต plugin ที่จำเป็นซึ่ง Orca ติดตั้งไม่ได้ และเวลาที่อุปกรณ์รายงานล่าสุด",
+          "benefitsTitle": "รวมอยู่ในบัญชีของคุณ",
+          "artifactsTitle": "การแชร์ artifact",
+          "artifactsDescription": "เผยแพร่ไฟล์ HTML และ Markdown แล้วจัดการลิงก์ที่แชร์ทั้งหมดจาก Orca",
+          "relayTitle": "Orca Relay",
+          "relayDescription": "เชื่อมต่อ Orca Mobile กับเดสก์ท็อปนี้ผ่านเครือข่ายมือถือหรือ Wi-Fi ใดก็ได้",
+          "skillsTitle": "การแชร์ skill",
+          "skillsDescription": "แชร์ skill เดียวหรือทั้งชุดผ่านลิงก์ที่ไม่เปิดเผย แล้วติดตั้งบนเครื่องใดก็ได้ที่ใช้",
           "keywordAccount": "account บัญชี",
           "keywordLogin": "login",
+          "keywordLogout": "logout ออกจากระบบ",
           "keywordSignIn": "sign in ลงชื่อเข้าใช้",
+          "keywordSignOut": "sign out ออกจากระบบ",
           "keywordRelay": "relay",
-          "keywordCloud": "cloud คลาวด์"
+          "keywordCloud": "cloud คลาวด์",
+          "mdmManaged": "องค์กรของคุณกำหนดให้ต้องลงชื่อเข้าใช้บนอุปกรณ์นี้"
         },
         "automations": {
+          "showButtonDescription": "แสดงทางลัดระบบอัตโนมัติในแถบด้านข้าง",
+          "howItWorksTitle": "ระบบอัตโนมัติทำงานอย่างไร",
+          "howItWorksDescription": "กำหนดเวลางานของ agent ครั้งเดียว แล้วให้ Orca สร้างการรันแต่ละครั้งและเก็บผลลัพธ์ไว้ด้วยกัน",
+          "defineStepTitle": "อธิบายงาน",
+          "defineStepDescription": "เลือกโปรเจกต์ agent prompt และกำหนดเวลา",
+          "runStepTitle": "Orca เริ่มการรันแต่ละครั้ง",
+          "runStepDescription": "agent ที่เลือกจะได้ workspace ใหม่เมื่อถึงกำหนดเวลา",
+          "reviewStepTitle": "ตรวจทานผลลัพธ์",
+          "reviewStepDescription": "ตรวจดูการรันล่าสุดและทำงานต่อเมื่อต้องการ",
+          "openAutomationsDescription": "สร้างกำหนดเวลาและตรวจดูการรันล่าสุด",
           "title": "ระบบอัตโนมัติ",
+          "description": "กำหนดเวลางานของ agent และเลือกว่าจะแสดงระบบอัตโนมัติในแถบด้านข้างหรือไม่",
           "keywordAutomations": "automations ระบบอัตโนมัติ",
           "keywordSchedule": "schedule กำหนดเวลา",
           "keywordAgent": "agent",
-          "d92f253d2d": "แสดงปุ่มระบบอัตโนมัติ"
+          "keywordRuns": "runs การรัน",
+          "d92f253d2d": "แสดงปุ่มระบบอัตโนมัติ",
+          "9cb6e73d53": "เปิดระบบอัตโนมัติ"
         },
         "AgentAwakeSetting": {
           "on": "เปิด",
@@ -9757,66 +10135,275 @@
           "off": "ปิด"
         },
         "RepositoryGitHubAccountSection": {
+          "unsupported": "GitHub CLI ของ runtime นี้เก่าเกินไปสำหรับการผูกบัญชี (ต้องใช้ gh ≥ 2.40)",
+          "capabilityUnknown": "ระบุไม่ได้ว่า GitHub CLI ของ runtime นี้รองรับการผูกบัญชีหรือไม่ ลองอีกครั้ง",
+          "envToken": "บัญชีที่ใช้ token จากสภาพแวดล้อมผูกไม่ได้ ให้ใช้การลงชื่อเข้าใช้แบบ keyring",
+          "invalidBinding": "การผูกบัญชี GitHub นั้นไม่ถูกต้อง",
+          "unavailable": "ใช้บัญชี GitHub นั้นบน runtime นี้ไม่ได้",
+          "saveFailed": "บันทึกการผูกบัญชี GitHub ไม่ได้",
+          "description": "ใช้การลงชื่อเข้าใช้ gh ที่ระบุสำหรับการเรียก issue และ pull request ของ GitHub ในโปรเจกต์นี้",
+          "longDescription": "Orca แทรก token อายุสั้นจากการลงชื่อเข้าใช้แบบ keyring ที่เลือกลงในการเรียก gh แต่ละครั้งของโปรเจกต์นี้ Project View ยังใช้การลงชื่อเข้าใช้แวดล้อม",
           "selectLabel": "บัญชี",
+          "ambient": "ค่าเริ่มต้น (การลงชื่อเข้าใช้ gh แวดล้อม)",
+          "unavailableOption": "{{user}} @ {{host}} (ใช้ไม่ได้)",
+          "capabilityBlocked": "ผูกบัญชีไม่ได้จนกว่า GitHub CLI ของ runtime นี้จะรองรับ `gh auth token --user` (gh ≥ 2.40)",
+          "capabilityUnknownHint": "ระบุไม่ได้ว่า GitHub CLI บน runtime นี้รองรับการผูกบัญชีหรือไม่ ล้างการผูกหรือลองอีกครั้ง",
+          "notEnforced": "บันทึกแล้ว แต่ runtime นี้ไม่ได้บังคับใช้ (host ที่มีหลายเวอร์ชันปนกัน)",
+          "refreshAccounts": "รีเฟรชบัญชี GitHub",
           "b3249d1abc": "บัญชี GitHub"
         },
         "shareSkills": {
+          "description": "แชร์ skill ด้วยลิงก์ที่ไม่เปิดเผย ทุกคนที่มีลิงก์ติดตั้ง skill ได้",
+          "allowAgentPublishing": "อนุญาตให้ agent และ Orca CLI เผยแพร่ลิงก์ skill",
+          "allowAgentPublishingDescription": "ให้คำสั่งเผยแพร่ skill ที่ติดตั้งซึ่งระบุชื่อไว้ชัดเจน โฟลเดอร์ skill อาจมีสคริปต์ การกำหนดค่า หรือข้อมูลลับ จึงปิดไว้เป็นค่าเริ่มต้น",
+          "allowAgentPublishingWebDescription": "เฉพาะเดสก์ท็อป เปิด การตั้งค่า → Share Skills บนอุปกรณ์ host เพื่อเปลี่ยนการตั้งค่านี้",
+          "selectTitle": "เลือก skill อย่างน้อยหนึ่งรายการ",
+          "selectDescription": "เปิด Skills เลือก Share skills แล้วเลือก skill ที่จะรวมไว้หลังลิงก์เดียว",
+          "reviewTitle": "ตรวจทานและเผยแพร่",
+          "reviewDescription": "ตรวจทานไฟล์ สคริปต์ และไฟล์ปฏิบัติการที่รวมอยู่ก่อนอัปโหลดชุดที่แก้ไขไม่ได้",
+          "copyTitle": "คัดลอกลิงก์ที่ไม่เปิดเผย",
+          "copyDescription": "ทุกคนที่มีลิงก์ตรวจดูและติดตั้ง skill ทั้งหมดหรือที่เลือกได้โดยไม่ต้องลงชื่อเข้าใช้",
+          "manageTitle": "จัดการหรือเพิกถอนลิงก์",
+          "manageDescription": "การเพิกถอนจะบล็อกการเข้าถึงในอนาคต skill ที่ติดตั้งบนเครื่องอื่นแล้วจะยังอยู่ที่นั่น",
+          "linkTitle": "ลิงก์ skill ที่ไม่เปิดเผย",
+          "linkDescription": "ชุดที่แชร์จะค้นหาหรือแสดงใน Orca ไม่ได้ ลิงก์คือข้อมูลรับรอง จึงควรส่งให้เฉพาะคนที่ไว้ใจ",
+          "signInTitle": "ลงชื่อเข้าใช้เพื่อแชร์ skill",
+          "signInWebDescription": "การเผยแพร่และการจัดการลิงก์ใช้ได้ในแอปเดสก์ท็อป Orca",
+          "signInDescription": "ใช้บัญชี Orca เพื่อเผยแพร่ชุดและจัดการลิงก์ ผู้รับไม่ต้องมีบัญชี",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+          "signIn": "ลงชื่อเข้าใช้ Orca",
+          "howToTitle": "วิธีแชร์ skill",
+          "howToDescription": "เผยแพร่ skill เดียวหรือชุด เช่น คอลเลกชัน 30 skill ไว้หลังลิงก์เดียว",
+          "openSkillsDescription": "เผยแพร่ชุด ติดตั้งจากลิงก์ หรือจัดการ skill ที่ติดตั้งและที่แชร์",
+          "searchDescription": "แชร์ skill ด้วยลิงก์ที่ไม่เปิดเผย ทุกคนที่มีลิงก์ติดตั้ง skill ได้",
+          "linksReconnect": "ลงชื่อเข้าใช้อีกครั้งเพื่อจัดการลิงก์ที่แชร์",
+          "linksUnavailable": "ใช้ลิงก์ที่แชร์ไม่ได้ในขณะนี้",
+          "linkCopied": "คัดลอกลิงก์แชร์แล้ว",
+          "linkRevoked": "เพิกถอนลิงก์แล้ว",
+          "revokeFailed": "Orca เพิกถอนลิงก์นี้ไม่ได้",
+          "activeLinks": "ลิงก์ที่แชร์อยู่",
+          "activeLinksDescription": "เฉพาะคนที่มีลิงก์เท่านั้นที่เปิดได้ เลิกแชร์ลิงก์เพื่อบล็อกการตรวจดูและการติดตั้งในอนาคต",
+          "noActiveLinks": "ไม่มีลิงก์ที่ใช้งานอยู่ เผยแพร่ชุด skill จาก Skills เพื่อสร้างลิงก์",
           "copyLink": "คัดลอกลิงก์",
+          "confirmUnshare": "ยืนยันการเลิกแชร์",
+          "unshare": "เลิกแชร์",
+          "showButton": "แสดงปุ่ม skill",
+          "showButtonDescription": "แสดงทางลัด skill ในแถบด้านข้าง",
           "keywordSkills": "skills skill",
           "keywordShare": "share แชร์",
+          "keywordBundle": "bundle ชุด",
           "keywordLink": "link ลิงก์",
-          "keywordRevoke": "revoke เพิกถอน"
+          "keywordUnlisted": "unlisted ไม่เปิดเผย",
+          "keywordRevoke": "revoke เพิกถอน",
+          "ca754fefa1": "แชร์ skill",
+          "57e360b791": "จัดการใน skill",
+          "c07ba8ab0b": "เปิด skill"
         },
         "bitbucket": {
           "credentials": {
             "dialog": {
-              "connectFailed": "เชื่อมต่อไม่สำเร็จ"
+              "title": "เชื่อมต่อ Bitbucket",
+              "authModeLabel": "วิธียืนยันตัวตนของ Bitbucket",
+              "modeBasic": "อีเมลและ API token",
+              "modeToken": "Access token",
+              "accessToken": "Access token",
+              "apiToken": "API token",
+              "scopeUser": "แสดงชื่อบัญชี",
+              "scopeRepository": "อ่านสถานะ build",
+              "scopeReadPullRequest": "อ่าน pull request",
+              "scopeWritePullRequest": "สร้าง pull request",
+              "scopesWriteNote": "สำหรับการใช้แบบอ่านอย่างเดียว ให้ละ scope การเขียน การเขียนไม่รวมการอ่าน ให้เลือกแต่ละ scope แยกกัน",
+              "connectFailed": "เชื่อมต่อไม่สำเร็จ",
+              "accessTokenPlaceholder": "access token ของ repository, โปรเจกต์ หรือ workspace",
+              "emailPlaceholder": "you@example.com",
+              "apiTokenPlaceholder": "API token ของ Atlassian",
+              "baseUrlPlaceholder": "https://api.bitbucket.org/2.0"
             }
           },
           "integration": {
             "card": {
-              "account_scope_prefix": "ขอบเขตบัญชี"
+              "description": "pull request และสถานะ build สำหรับ Bitbucket Cloud",
+              "edit": "แก้ไขข้อมูลรับรอง",
+              "accountUnknown": "Bitbucket Cloud",
+              "authModeToken": "Access token",
+              "authModeBasic": "อีเมลและ API token",
+              "disconnect": "ยกเลิกการเชื่อมต่อ Bitbucket",
+              "envManaged": "กำหนดค่าผ่านตัวแปรสภาพแวดล้อม ยกเลิกตัวแปร ORCA_BITBUCKET_* เพื่อจัดการข้อมูลรับรองนี้ใน Orca",
+              "storedAuthFailed": "ข้อมูลรับรอง Bitbucket ที่บันทึกไว้ยืนยันตัวตนไม่ได้ ให้แก้ไข หรือตรวจว่า token ยังมีสิทธิ์เข้าถึง pull request",
+              "storedCredential": "บันทึกไว้ใน Orca บนเครื่องนี้ ตัวแปรสภาพแวดล้อม ORCA_BITBUCKET_* มีผลเหนือกว่าเมื่อตั้งค่าไว้",
+              "notConfigured": "เชื่อมต่อบัญชี Bitbucket Cloud ด้วย API token ของ Atlassian หรือ access token ตัวแปรสภาพแวดล้อม ORCA_BITBUCKET_* ก็ใช้ได้และมีผลเหนือกว่า",
+              "disconnectFailed": "นำข้อมูลรับรอง Bitbucket ที่บันทึกไว้ออกไม่ได้",
+              "statusLoadFailed": "ตรวจหาข้อมูลรับรอง Bitbucket ที่บันทึกไว้ไม่ได้",
+              "replaceCredentials": "จัดการข้อมูลรับรอง",
+              "credentialName": "ข้อมูลรับรอง Bitbucket ของคุณ",
+              "storedCredentialRemote": "บันทึกไว้ใน Orca บนเซิร์ฟเวอร์ที่เลือก ตัวแปรสภาพแวดล้อม ORCA_BITBUCKET_* ที่นั่นมีผลเหนือกว่าเมื่อตั้งค่าไว้",
+              "account_scope_prefix": "ขอบเขตบัญชี",
+              "scopeFollowsWorkspace": "ตรวจบน host ที่รัน workspace ที่เปิดอยู่ ข้อมูลรับรองที่บันทึกที่นี่จะจัดเก็บบน host นั้น"
             }
           }
         },
+        "GlobalWorktreeVisibilitySourcesSetting": {
+          "saveFailed": "บันทึกค่าเริ่มต้นการแสดงผลไม่ได้",
+          "updateServer": "อัปเดตเซิร์ฟเวอร์นี้เพื่อกำหนดค่าเริ่มต้นของแหล่งที่มา",
+          "updateServerDefaults": "อัปเดตเซิร์ฟเวอร์นี้เพื่อกำหนดค่าเริ่มต้นการแสดงผล"
+        },
         "EphemeralVmCleanupStopDialog": {
+          "title": "หยุดการล้างข้อมูลไหม",
+          "description": "VM อาจยังทำงานอยู่และมีค่าใช้จ่าย ลองล้างข้อมูลอีกครั้งได้ภายหลัง",
+          "cancel": "ล้างข้อมูลต่อ",
           "stopping": "กำลังหยุด…",
           "confirm": "หยุดการล้างข้อมูล"
         },
+        "shortcutDefinitionCatalog": {
+          "missionControlConflict": "ถูกบล็อกโดย Mission Control กำหนดปุ่มใหม่ที่นี่หรือเปลี่ยนใน System Settings",
+          "bindingConflict": "{{binding}} ขัดแย้งกับ {{actions}}"
+        },
         "contrast": {
           "description": "ปรับให้อ่านข้อความง่ายขึ้น หรือคงสีที่โปรแกรมใน terminal เลือกไว้",
+          "ratio": "เป้าหมายคอนทราสต์",
+          "autoDescription": "สมดุลระหว่างความอ่านง่ายกับธีม terminal แนะนำ",
+          "offDescription": "คงสีของโปรแกรมไว้ รวมถึงข้อความหรี่และตัวคั่น Powerline",
+          "customDescription": "เลือกว่าจะเพิ่มคอนทราสต์ระหว่างข้อความกับพื้นหลังมากเพียงใด",
           "auto": "อัตโนมัติ",
           "off": "ปิด",
           "custom": "กำหนดเอง",
+          "targetDescription": "ค่าที่สูงขึ้นจะเพิ่มคอนทราสต์เมื่อทำได้ สีพื้นหลังไม่เปลี่ยน",
+          "subtle": "น้อย",
+          "strong": "มาก",
           "aa914efccf": "คอนทราสต์สี"
         },
+        "TerminalRenderingSection": {
+          "fffab5890b": "แสดงรูปภาพใน terminal โดยตรงด้วยโปรโตคอลกราฟิก SIXEL, iTerm2 (IIP) และ Kitty",
+          "08db7947d8": "รูปภาพในบรรทัด"
+        },
         "CursorAccountsSection": {
+          "source": {
+            "keychain": "macOS Keychain (cursor-agent)",
+            "keyring": "Linux keyring (cursor-agent)",
+            "cli": "ไฟล์ยืนยันตัวตนของ Cursor CLI",
+            "desktop": "Cursor IDE"
+          },
           "title": "เคอร์เซอร์",
+          "subtitle": "แสดงการใช้งานแพ็กเกจ Cursor จากการลงชื่อเข้าใช้ที่มีอยู่บนคอมพิวเตอร์นี้ Orca แค่อ่าน — ไม่เปลี่ยนการลงชื่อเข้าใช้ Cursor",
+          "dashboardLink": "แดชบอร์ด Cursor",
           "loading": "กำลังโหลด…",
+          "signedIn": "ลงชื่อเข้าใช้แล้ว",
+          "signedInFrom": "ลงชื่อเข้าใช้แล้ว Orca อ่านเซสชันที่เก็บไว้ใน {{source}}",
+          "signedInGeneric": "ลงชื่อเข้าใช้แล้ว Orca อ่านเซสชัน Cursor ที่เก็บไว้บนคอมพิวเตอร์นี้",
+          "expired": "การลงชื่อเข้าใช้หมดอายุ — เรียกใช้ cursor-agent login บนคอมพิวเตอร์ที่รัน Orca แล้วคลิก รีเฟรชการใช้งาน",
+          "signedOut": "ไม่พบการลงชื่อเข้าใช้ Cursor บนคอมพิวเตอร์นี้",
+          "signedOutHelp": "ลงชื่อเข้าใช้ด้วย Cursor IDE หรือเรียกใช้ cursor-agent login ใน terminal แล้วคลิก รีเฟรชการใช้งาน ที่นี่",
+          "refreshUsage": "รีเฟรชการใช้งาน",
+          "usageTitle": "การใช้งานแพ็กเกจ",
+          "usageDescription": "Cursor เรียกเก็บเงินจากสองโควตาที่รีเซ็ตตามรอบบิล และค่าใช้จ่ายตามการใช้งานเมื่อโควตาหมด",
           "planTotal": "แพ็กเกจ",
-          "usageLabel": "การใช้งาน"
+          "resets": "รีเซ็ต {{when}}",
+          "usageLabel": "การใช้งาน",
+          "noAllowance": "Cursor ไม่ได้รายงานโควตาการใช้งานของบัญชีนี้",
+          "staleUsage": "การใช้งานล่าสุดที่ทราบ — การรีเฟรชล่าสุดล้มเหลว: {{reason}}"
+        },
+        "UnsealedCredentialNotice": {
+          "body": "{{credential}} จัดเก็บโดยไม่เข้ารหัส — ระบบนี้ไม่มี keyring ของ OS ที่ Orca ใช้ได้ ทุกคนที่อ่านดิสก์หรือข้อมูลสำรองของดิสก์ได้จะอ่านข้อมูลรับรองได้ ให้ติดตั้งและปลดล็อก gnome-keyring หรือ kwallet แล้วบันทึกอีกครั้งเพื่อปิดผนึก"
+        },
+        "sshManagedHostRemove": {
+          "descriptionServerHost": "Orca ทำงานบน {{label}} ใน Remote Orca Servers ให้เปิดเมนู ⋯ ของ {{label}} แล้วเลือก Stop… เพื่อนำ Orca ออกจาก host หรือ Forget… หาก host ไม่มีแล้ว จากนั้นจึงนำ host SSH นี้ออกได้",
+          "2ca95e9fd7": "จัดการเซิร์ฟเวอร์ระยะไกล"
         },
         "managedServers": {
           "row": {
+            "notRunning": "ไม่ได้ทำงาน",
             "refresh": "รีเฟรชสถานะ",
+            "migration": "การย้าย: {{phase}}",
+            "rollback": "ย้อนกลับ",
+            "recover": "กู้คืน",
             "updating": "กำลังอัปเดต…",
+            "cancelStop": "ยกเลิกการหยุด",
+            "confirmStop": "หยุดและนำเซิร์ฟเวอร์ออก",
+            "keep": "ให้ทำงานต่อ",
+            "deferredVersion": "เลื่อนการอัปเดตเป็น {{version}} แล้ว",
+            "confirmRestore": "กู้คืน snapshot แล้วรีสตาร์ต",
+            "keepState": "คงสถานะไว้",
+            "statusUnknown": "ไม่ทราบสถานะ",
             "checking": "กำลังตรวจสอบ…",
-            "notNow": "ไว้ทีหลัง"
+            "forget": "ลืม…",
+            "confirmForget": "ลืมบนเดสก์ท็อปนี้",
+            "keepLinked": "คงการลิงก์ไว้",
+            "forgetDescription": "ยกเลิกการลิงก์เซิร์ฟเวอร์นี้ที่นี่โดยไม่ติดต่อ host หาก host กลับมา เซิร์ฟเวอร์อาจยังทำงานอยู่ที่นั่น",
+            "orcaVersion": "Orca บน host นี้: {{version}}",
+            "stopOrcaDescription": "หยุด Orca บน host SSH และนำออกจากรายการนี้",
+            "updateOrcaOnHost": "อัปเดต Orca บน host นี้",
+            "updateAnyway": "อัปเดตต่อไป",
+            "notNow": "ไว้ทีหลัง",
+            "forceUpdate": "มี terminal ทำงานอยู่บน host นี้ terminal จะยังทำงานระหว่างอัปเดต และบานหน้าต่างจะเชื่อมต่อใหม่เมื่อเซิร์ฟเวอร์ของ Orca รีสตาร์ต",
+            "forceUpdateUncounted": "Orca นับ terminal บน host นี้ไม่ได้ การอัปเดตจะดำเนินต่อเฉพาะเมื่อไม่มี daemon ของ terminal ทำงานที่นั่น และ terminal ที่เซิร์ฟเวอร์ของ Orca รันเองจะสิ้นสุด"
           },
+          "description": "Orca ติดตั้งตัวเองบน host SSH ที่ว่างและอัปเดตตัวเองให้เป็นปัจจุบัน",
           "deploy": {
             "host": "host SSH",
             "name": "ชื่อเซิร์ฟเวอร์"
           },
           "access": {
+            "unlink": "เลิกใช้ SSH",
+            "port": "พอร์ตเซิร์ฟเวอร์",
             "linking": "กำลังเชื่อมต่อ…",
-            "retry": "ลองอีกครั้ง"
+            "pendingLink": "การเชื่อมต่อผ่าน SSH ไม่เสร็จ",
+            "pendingUnlink": "การหยุดการเข้าถึง SSH ไม่เสร็จ",
+            "retry": "ลองอีกครั้ง",
+            "linkedRoute": "เชื่อมต่อผ่าน {{host}} พอร์ตเซิร์ฟเวอร์ {{port}}",
+            "chooseHost": "เลือก host"
           },
           "search": {
-            "keywordSsh": "ssh"
+            "title": "Orca บน host SSH ของคุณ",
+            "keywordSsh": "ssh",
+            "keywordFormerName": "managed servers เซิร์ฟเวอร์ที่จัดการ"
+          },
+          "phase": {
+            "fenced": "host ถูกล็อก",
+            "staged": "คัดลอกส่วนที่ stage",
+            "committed": "คัดลอกส่วนที่ commit",
+            "retired": "เสร็จแล้ว"
+          },
+          "recovery": {
+            "activate": "การอัปเดตถูกขัดจังหวะ",
+            "rollback": "การย้อนกลับถูกขัดจังหวะ",
+            "decommission": "การหยุดถูกขัดจังหวะ"
+          },
+          "terminals": {
+            "unknown": "terminal ที่ทำงานอยู่: ไม่ทราบ",
+            "count": "terminal ที่ทำงานอยู่: {{count}}"
+          },
+          "blocker": {
+            "notFound": "host SSH ไม่มีแล้ว",
+            "owned": "Orca ทำงานบน host SSH นี้อยู่แล้ว",
+            "catalog": "ยังย้ายโปรเจกต์บน host นี้ไม่ได้",
+            "terminals": "terminal บน host นี้ยังทำงานอยู่ ({{count}}) ให้ปิดก่อน",
+            "portForwards": "port forward ที่บันทึกไว้จะอยู่กับ host SSH",
+            "dependents": "สถานะที่ยังย้ายไม่ได้: {{kinds}}",
+            "unverifiable": "Orca อ่าน {{sources}} ที่บันทึกไว้ไม่ได้ จึงบอกไม่ได้ว่าจะย้ายอะไร"
           },
           "kind": {
+            "portForward": "port forward",
             "terminalLease": "terminals terminal",
-            "automation": "automations ระบบอัตโนมัติ"
+            "terminalRecovery": "บันทึกการกู้คืน terminal",
+            "workspaceSession": "แท็บที่เปิดและเลย์เอาต์",
+            "worktreeMetadata": "รายละเอียด worktree",
+            "worktreeLineage": "ประวัติ worktree",
+            "workspaceLineage": "ประวัติ workspace",
+            "sparsePreset": "preset ของ sparse checkout",
+            "retiredWorktreeName": "ชื่อ worktree ที่เลิกใช้",
+            "automation": "automations ระบบอัตโนมัติ",
+            "automationRun": "การรันระบบอัตโนมัติ",
+            "mobileTabSelection": "การเลือกแท็บบนมือถือ",
+            "uiRouting": "การตั้งค่าแถบด้านข้างและตัวกรอง"
+          },
+          "loadFailed": "Orca โหลด host SSH และการย้ายที่ยังไม่เสร็จไม่ได้ เปิดการตั้งค่าอีกครั้งเพื่อลองใหม่",
+          "outcome": {
+            "chatsRunning": "ยังไม่เสร็จ: มีแชตทำงานอยู่บน host นี้ ให้อัปเดตเมื่อแชตเสร็จ",
+            "chatsUncounted": "ยังไม่เสร็จ: เซิร์ฟเวอร์ของ host นี้บอกไม่ได้ว่ามีแชตทำงานอยู่หรือไม่ และการอัปเดตจะทำให้แชตสิ้นสุด ให้อัปเดตเมื่อ host ว่าง",
+            "live": "ไม่เสร็จ: terminal หรือแชตที่เก็บไว้บนเซิร์ฟเวอร์นี้ยังทำงานอยู่ ให้ปิดแล้วลองอีกครั้ง",
+            "unverifiable": "ไม่เสร็จ: Orca ยืนยันไม่ได้ว่ามีอะไรทำงานอยู่บนเซิร์ฟเวอร์นี้ ลองอีกครั้งเมื่อเชื่อมต่อ host ได้",
+            "migration": "ไม่เสร็จ: การย้ายมายังเซิร์ฟเวอร์นี้ยังไม่เสร็จ ให้ดำเนินการต่อก่อน",
+            "deferred": "ยังไม่เสร็จ: เซิร์ฟเวอร์ยังไม่พร้อมสำหรับการนี้ ลองอีกครั้งภายหลัง"
           }
         },
         "sshHostServer": {
@@ -9826,10 +10413,12 @@
           "window": {
             "weekly": "รายสัปดาห์"
           },
+          "refreshUsage": "รีเฟรชการใช้งาน",
           "keyTitle": "API key",
           "notSaved": "ยังไม่บันทึก",
           "replace": "แทนที่",
-          "forgetKey": "ลืม key"
+          "forgetKey": "ลืม key",
+          "usageTitle": "การใช้งานแพ็กเกจ"
         },
         "NotificationHostToggles": {
           "machines": "เครื่อง"
@@ -9865,6 +10454,7 @@
           "confirm": "คืนขนาด"
         },
         "serverList": {
+          "addTitle": "เพิ่มเซิร์ฟเวอร์",
           "hideDetails": "ซ่อนรายละเอียด",
           "details": "รายละเอียด",
           "address": "ที่อยู่",
@@ -9873,7 +10463,9 @@
           "connecting": "กำลังเชื่อมต่อ…",
           "thisComputer": "คอมพิวเตอร์เครื่องนี้",
           "updateAll": "อัปเดตทั้งหมด",
+          "addServer": "เพิ่มเซิร์ฟเวอร์",
           "checkForUpdates": "ตรวจหาอัปเดต",
+          "unreachableLead": "Orca เชื่อมต่อเซิร์ฟเวอร์นี้ไม่ได้",
           "retry": "ลองอีกครั้ง",
           "cloudVm": "Cloud VM",
           "editName": "แก้ไข",
@@ -9940,6 +10532,10 @@
         },
         "CopilotAccountsSection": {
           "loading": "กำลังโหลด…",
+          "signedIn": "ลงชื่อเข้าใช้แล้ว",
+          "refreshUsage": "รีเฟรชการใช้งาน",
+          "resets": "รีเซ็ต {{when}}",
+          "staleUsage": "การใช้งานล่าสุดที่ทราบ — การรีเฟรชล่าสุดล้มเหลว: {{reason}}",
           "usageLabel": "การใช้งาน",
           "bucketChat": "แชต"
         }
@@ -10023,6 +10619,7 @@
           },
           "SourceControlTextGenerationDialogForm": {
             "1f6fcfb6cf": "เทมเพลตคำสั่ง",
+            "4eab815004": "อาร์กิวเมนต์ CLI",
             "914c8f6ac2": "คำสั่งกำหนดเอง",
             "9c14186dd2": "agent"
           },
@@ -10127,6 +10724,7 @@
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
+            "copyPrompt": "คัดลอก prompt",
             "copied": "คัดลอกแล้ว",
             "copy": "คัดลอก",
             "folder": "โฟลเดอร์"
@@ -10160,6 +10758,10 @@
           },
           "CreateHostedReviewBasePicker": {
             "205ef284fa": "branch ฐาน"
+          },
+          "fileExplorerMultiDrag": {
+            "moreItems_one": "+อีก {{count}} รายการ",
+            "moreItems_other": "+อีก {{count}} รายการ"
           }
         }
       },
@@ -10273,12 +10875,14 @@
           "a8fb43cf1c": "ดำเนินการต่อ",
           "b622eba64d": "กลับ",
           "010dddcf27": "คัดลอกรหัสจับคู่",
+          "85067b9e06": "รีเฟรชอินเทอร์เฟซเครือข่าย",
           "dfd2aa9d5d": "เครือข่าย",
           "34f878d04f": "เพิกถอน {{value0}}",
           "94829abdb1": "จับคู่แล้ว",
           "5410d55d79": "Orca Mobile",
           "pairingQrError": "แสดงรหัสจับคู่นี้เป็น QR code ไม่ได้ ให้คัดลอกไปวางใน Orca Mobile แทน",
-          "pairingCodeReady": "รหัสจับคู่พร้อมแล้ว"
+          "pairingCodeReady": "รหัสจับคู่พร้อมแล้ว",
+          "directAddressHint": "ไม่บังคับ เลือกที่อยู่ Wi‑Fi หรือ Tailscale ที่โทรศัพท์ควรใช้เมื่ออยู่ใกล้ — มักเร็วกว่า Relay และ Relay ยังใช้ได้เมื่ออยู่ห่าง"
         },
         "MobilePage": {
           "baea63c445": "คัดลอกลิงก์ไม่สำเร็จ",
@@ -10567,7 +11171,8 @@
         },
         "RichMarkdownCodeBlock": {
           "232d9ed853": "คัดลอกแล้ว",
-          "983b9576b4": "Markdown"
+          "983b9576b4": "Markdown",
+          "8c4a3fa02d": "HTML"
         },
         "RichMarkdownErrorBoundary": {
           "aad0998127": "ลองอีกครั้ง"
@@ -10834,6 +11439,7 @@
           },
           "GrabConfirmationSheet": {
             "26fd87f4df": "คัดลอก",
+            "7d1480fbf1": "HTML",
             "9098b118ab": "หน้า",
             "accessibleNameOpenQuote": "\"",
             "eb98a0971a": "\"",
@@ -10857,7 +11463,8 @@
       "automations": {
         "AutomationPromptDisclosure": {
           "showLess": "แสดงน้อยลง",
-          "copied": "คัดลอกแล้ว"
+          "copied": "คัดลอกแล้ว",
+          "copyPrompt": "คัดลอก prompt"
         },
         "AutomationDetail": {
           "host": "host",
@@ -10882,6 +11489,7 @@
           "149c0b49c7": "workspace"
         },
         "AutomationSchedulePicker": {
+          "55b2ef82a4": "รายชั่วโมง",
           "837d902bba": "รายสัปดาห์"
         },
         "AutomationSessionField": {
@@ -11023,6 +11631,9 @@
       "jira": {
         "connect": {
           "dialog": {
+            "7b3967c12f": "API token ของ Atlassian",
+            "3d81bf3ab3": "API token",
+            "e91b9a4073": "you@example.com",
             "8d1223fa5c": "ชื่อผู้ใช้"
           }
         }
@@ -11137,17 +11748,23 @@
           "delete": "ลบ",
           "title": "artifact",
           "refresh": "รีเฟรช",
-          "retry": "ลองอีกครั้ง"
+          "shareSignInHeading": "ลงชื่อเข้าใช้เพื่อแชร์ artifact",
+          "shareSignInCopy": "ใช้บัญชี Orca เพื่ออัปโหลด artifact และจัดการลิงก์สาธารณะ",
+          "signIn": "ลงชื่อเข้าใช้ Orca",
+          "retry": "ลองอีกครั้ง",
+          "signInAgainAction": "ลงชื่อเข้าใช้อีกครั้ง"
         },
         "copyLink": "คัดลอกลิงก์",
         "expired": "ลิงก์หมดอายุแล้ว",
         "ArtifactPublishButton": {
           "accountTitle": "บัญชี Orca",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
           "signIn": "ลงชื่อเข้าใช้",
           "tryAgain": "ลองอีกครั้ง"
         },
         "ArtifactPublishedLinkPanel": {
           "copyLink": "คัดลอกลิงก์",
+          "openLink": "เปิดลิงก์",
           "updating": "กำลังอัปเดต…"
         },
         "ArtifactListSearchField": {
@@ -11159,6 +11776,7 @@
           "selectAll": "เลือกทั้งหมด"
         },
         "typeMarkdown": "Markdown",
+        "typeHtml": "HTML",
         "ArtifactListFilterMenu": {
           "today": "วันนี้"
         },
@@ -11180,6 +11798,12 @@
         "none": "ไม่มี"
       },
       "browserPane": {
+        "workspaceDoc": {
+          "externalLinkConfirm": "เปิดลิงก์"
+        },
+        "externalApp": {
+          "confirmLink": "เปิดลิงก์"
+        },
         "httpAuth": {
           "title": "ลงชื่อเข้าใช้",
           "username": "ชื่อผู้ใช้",
@@ -11187,7 +11811,12 @@
         }
       },
       "UnexpectedSignoutCard": {
-        "3e8f5c2a91": "ปิด"
+        "3e8f5c2a91": "ปิด",
+        "8d2e4f7a1b": "การแชร์ artifact",
+        "6e3f1a9c5b": "Orca Relay",
+        "4b7d2e8f1a": "เชื่อมต่อ Orca Mobile กับเดสก์ท็อปนี้ผ่านเครือข่ายมือถือหรือ Wi-Fi ใดก็ได้",
+        "9a4c6b2d7e": "การแชร์ skill",
+        "c5b3e8a17d": "ลงชื่อเข้าใช้ Orca"
       },
       "plainSshTerminal": {
         "minimize": "ย่อหน้าต่าง"
@@ -11544,6 +12173,7 @@
       "automationRun": {
         "github": "GitHub",
         "linear": "Linear",
+        "openLink": "เปิดลิงก์",
         "openAutomation": "เปิดระบบอัตโนมัติ",
         "showLess": "แสดงน้อยลง",
         "what": {
@@ -11551,7 +12181,8 @@
             "comment": "ความคิดเห็น",
             "pr_conflicted": "ขัดแย้ง"
           }
-        }
+        },
+        "finished": "เสร็จแล้ว"
       },
       "slackMirror": {
         "retry": "ลองอีกครั้ง"
@@ -11635,7 +12266,8 @@
       }
     },
     "agentSessionContinuation": {
-      "agent": "agent"
+      "agent": "agent",
+      "copyPrompt": "คัดลอก prompt"
     },
     "settings": {
       "terminal": {
@@ -11672,6 +12304,7 @@
         "idleCompactionSearchCompact": "compact กะทัดรัด",
         "idleCompactionSearchCache": "cache แคช",
         "idleCompactionSearchUsage": "usage การใช้งาน",
+        "claudeArtifactToolSearchArtifacts": "artifacts artifact",
         "claudeArtifactToolSearchTokens": "tokens",
         "openedPullRequestsSearchPr": "PR",
         "ciResultLinesSearchChecks": "checks",
@@ -11746,6 +12379,9 @@
           "showMore": "แสดงเพิ่มอีก {{count}}",
           "showFewer": "แสดงน้อยลง"
         },
+        "trigger": {
+          "hourly": "รายชั่วโมง"
+        },
         "status": {
           "justNow": "เมื่อสักครู่"
         },
@@ -11785,6 +12421,7 @@
           "signedOutHeading": "ลงชื่อออกจาก Orca แล้ว",
           "expiredHeading": "การลงชื่อเข้าใช้หมดอายุ",
           "signIn": "ลงชื่อเข้าใช้",
+          "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
           "mobileSignedOutShort": "ลงชื่อออกแล้ว",
           "mobileExpiredShort": "การลงชื่อเข้าใช้หมดอายุ"
         }
@@ -11955,7 +12592,10 @@
   },
   "sessionSearch": {
     "panel": {
-      "retry": "ลองอีกครั้ง"
+      "retry": "ลองอีกครั้ง",
+      "hostSkipReason": {
+        "unavailable": "ใช้ไม่ได้"
+      }
     }
   },
   "sessionHistory": {
@@ -12052,11 +12692,14 @@
       "apiKeyRemove": "นำออก",
       "location": "ตำแหน่ง",
       "environment": "สภาพแวดล้อม",
+      "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
       "chatCopied": "คัดลอกแล้ว"
     },
     "claude": {
       "systemDefault": "ค่าเริ่มต้นของระบบ",
       "systemDefaultIsSavedDismiss": "ปิด",
+      "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+      "usageSignInLabel": "ลงชื่อเข้าใช้อีกครั้ง",
       "signIn": "ลงชื่อเข้าใช้",
       "signInLinkCopyFailed": "คัดลอกลิงก์ไม่ได้",
       "switchSessions": {
@@ -12069,6 +12712,7 @@
       }
     },
     "codex": {
+      "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
       "usageSignInLabel": "ลงชื่อออกแล้ว"
     },
     "hostSignIn": {
@@ -12095,6 +12739,8 @@
   },
   "workspaceDeletion": {
     "branchRefusal": {
+      "moreCount_one": "+อีก {{count}} รายการ",
+      "moreCount_other": "+อีก {{count}} รายการ",
       "details": "รายละเอียด",
       "retry": "ลองอีกครั้ง"
     }
@@ -12505,7 +13151,8 @@
     "google": {
       "retry": "ลองอีกครั้ง",
       "add": {
-        "notNow": "ไว้ทีหลัง"
+        "notNow": "ไว้ทีหลัง",
+        "signInButton": "ลงชื่อเข้าใช้อีกครั้ง"
       },
       "hostChoice": {
         "continue": "ดำเนินการต่อ"
@@ -12520,6 +13167,7 @@
         "working": "กำลังทำงาน"
       },
       "action": {
+        "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
         "turnOn": "เปิดใช้",
         "checkAgain": "ตรวจสอบอีกครั้ง",
         "continue": "ดำเนินการต่อ"
@@ -12551,6 +13199,7 @@
       "addTool": "เพิ่ม",
       "checkLimit": "ตรวจสอบอีกครั้ง",
       "signIn": "ลงชื่อเข้าใช้",
+      "signInAgainMenu": "ลงชื่อเข้าใช้อีกครั้ง",
       "tryAgain": "ลองอีกครั้ง"
     },
     "templates": {
@@ -12630,12 +13279,15 @@
       "needsSignIn": "ต้องลงชื่อเข้าใช้",
       "remove": "นำออก",
       "signIn": "ลงชื่อเข้าใช้",
+      "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
       "signInMissing": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
+      "signedIn": "ลงชื่อเข้าใช้แล้ว",
       "unconfirmed": "ยังไม่ยืนยัน",
       "wontStart": "จะไม่เริ่ม"
     },
     "handToBot": {
-      "pick": "บอต"
+      "pick": "บอต",
+      "optional": "(ไม่บังคับ)"
     },
     "palette": {
       "section": "บอต",
@@ -12661,6 +13313,7 @@
       "kindLinear": "issue ของ Linear",
       "showFewer": "แสดงน้อยลง",
       "needsYou": "รอการตอบกลับ",
+      "statusUnknown": "ไม่ทราบสถานะ",
       "searchRetry": "ลองอีกครั้ง",
       "showMoreCount": "แสดงเพิ่มอีก {{count}}",
       "needsYouCount": "{{count}} รายการรอการตอบกลับ"
@@ -12688,6 +13341,7 @@
         "discard": "ละทิ้ง"
       },
       "chat": {
+        "moreItems": "+อีก {{count}} รายการ",
         "chipLabel": "{{title}}, {{status}}"
       },
       "chatFallback": "แชต",
@@ -12939,6 +13593,8 @@
   "workspaceCleanup": {
     "removal": {
       "toast": {
+        "moreCount_one": "+อีก {{count}} รายการ",
+        "moreCount_other": "+อีก {{count}} รายการ",
         "details": "รายละเอียด",
         "reason": {
           "workspaceMissing": "workspace ไม่มีอยู่แล้ว"
@@ -12965,6 +13621,11 @@
       "reparentedTitle": "ย้าย {{name}} ไปยัง {{window}} พร้อม workspace หลักแล้ว",
       "moveFailedNoActiveWorkspace": "เลือก workspace ก่อนย้ายไปหน้าต่างใหม่",
       "moveFailedArchived": "workspace ที่เก็บถาวรแล้วเปิดในหน้าต่างใหม่ไม่ได้"
+    }
+  },
+  "ownership": {
+    "createdElsewhere": {
+      "copyPrompt": "คัดลอก prompt"
     }
   },
   "tabWindow": {
