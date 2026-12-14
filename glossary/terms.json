@@ -18,7 +18,7 @@
     { "id": "terminal", "en": "\\bterminals?\\b", "required": [ "terminal" ], "level": "warn", "forbidden": [ "เทอร์มินัล", "เทอมินัล", "เทอร์มินอล" ] },
     { "id": "agent", "en": "\\bagents?\\b", "required": [ "agent" ], "level": "warn", "forbidden": [ "เอเจนต์", "เอเจนท์", "เอเย่นต์" ] },
     { "id": "issue", "en": "\\bissues?\\b", "required": [ "issue" ], "level": "warn", "forbidden": [ "อิชชู", "อิสชู", "อิชชิว" ] },
-    { "id": "review", "en": "\\breview(s|ed|ing|er|ers)?\\b", "required": [ "review" ], "level": "warn", "forbidden": [] },
+    { "id": "review", "en": "\\breview(s|ed|ing|er|ers)?\\b", "required": [ "review", "ตรวจทาน" ], "level": "warn", "forbidden": [ "รีวิว" ] },
     { "id": "hook", "en": "\\bhooks?\\b", "required": [ "hook" ], "level": "warn", "forbidden": [ "ฮุก", "ฮุค" ] },
     { "id": "plugin", "en": "\\bplug-?ins?\\b", "required": [ "plugin" ], "level": "warn", "forbidden": [ "ปลั๊กอิน", "ปลักอิน" ] },
     { "id": "skill", "en": "\\bskills?\\b", "required": [ "skill" ], "level": "warn", "forbidden": [ "สกิล" ] },

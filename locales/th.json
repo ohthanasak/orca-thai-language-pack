@@ -4414,7 +4414,7 @@
           "RemoteServerUpdateStatusSegment": {
             "updating": "กำลังอัปเดต {{value0}}/{{value1}}",
             "updatingTooltip": "กำลังอัปเดต Remote Orca Server",
-            "failedTooltip": "เปิดการอัปเดต Remote Orca Server เพื่อตรวจสอบและลองอีกครั้ง",
+            "failedTooltip": "เปิดการอัปเดต Remote Orca Server เพื่อตรวจทานและลองอีกครั้ง",
             "updatedTooltip": "อัปเดต Remote Orca Server เสร็จแล้ว",
             "failedCount_one": "อัปเดตเซิร์ฟเวอร์ไม่สำเร็จ {{count}} รายการ",
             "failedCount_other": "อัปเดตเซิร์ฟเวอร์ไม่สำเร็จ {{count}} รายการ",
@@ -4543,7 +4543,7 @@
             "activeWorkspace": "นี่คือ workspace ที่ใช้งานอยู่",
             "mainWorktreeProtected": "worktree หลักได้รับการป้องกัน",
             "workspaceProtected": "workspace ได้รับการป้องกัน",
-            "canDeleteAfterReview": "ลบได้หลังตรวจสอบ",
+            "canDeleteAfterReview": "ลบได้หลังตรวจทาน",
             "noLinkedIssue": "ไม่มี issue ที่ลิงก์ไว้",
             "noLinkedReview": "ไม่มี PR ที่ลิงก์ไว้",
             "browserTabsOpen_one": "เปิดแท็บเบราว์เซอร์ {{count}} แท็บ",
@@ -5672,7 +5672,7 @@
         "useAddRepoLocalFolderFlow": {
           "7ab10e4974": "ใช้ path บน host เพื่อเพิ่มโปรเจกต์จาก host ระยะไกล",
           "skippedBatchFolders": "ข้ามบางโฟลเดอร์",
-          "skippedBatchFoldersDescription": "เพิ่มโฟลเดอร์ที่ข้ามไปทีละโฟลเดอร์เพื่อตรวจสอบหรือยืนยัน"
+          "skippedBatchFoldersDescription": "เพิ่มโฟลเดอร์ที่ข้ามไปทีละโฟลเดอร์เพื่อตรวจทานหรือยืนยัน"
         },
         "useAddRepoNestedImportFlow": {
           "680cac2c82": "{{value0}} ล้มเหลว",
@@ -5896,7 +5896,7 @@
           "sshConfigPickerLoadFailed": "อ่าน ~/.ssh/config ไม่สำเร็จ",
           "sshConfigPickerResolveFailed": "ระบุ host ใน SSH config นั้นไม่สำเร็จ",
           "sshConfigPickerRestartRequired": "รีสตาร์ต Orca เพื่อใช้การอัปเดตตัวเลือก SSH config ให้เสร็จ",
-          "sshConfigPickerFilled": "กรอกจาก {{value0}} แล้ว ตรวจสอบแล้วบันทึก",
+          "sshConfigPickerFilled": "กรอกจาก {{value0}} แล้ว ตรวจทานแล้วบันทึก",
           "sshConfigPickerTitle": "เลือกจาก ~/.ssh/config",
           "sshConfigPickerImportDescription": "เลือก host เพื่อกรอกฟอร์ม หรือเพิ่ม host ใหม่ทั้งหมดลงในรายการ host ของ Orca",
           "sshConfigPickerFilter": "กรอง host…",
@@ -10517,7 +10517,7 @@
           "description": "Linear ทำงานใน Orca อย่างไร: เรียกดู issue เริ่ม workspace ที่ลิงก์ไว้ และให้ agent อัปเดตตั๋วด้วย /orca-linear",
           "howToUse": "ตัวอย่าง prompt",
           "howToUseDescription": "คลิกการ์ดเพื่อคัดลอก prompt ใช้ใน worktree ที่ลิงก์กับ Linear หลังติดตั้ง skill แล้ว",
-          "manageConnectionHint": "ตรวจดู workspace ของ Linear ที่เชื่อมต่อและ API key ใน",
+          "manageConnectionHint": "ตรวจทาน workspace ของ Linear ที่เชื่อมต่อและ API key ใน",
           "manageConnectionLink": "การผสานรวม"
         },
         "MobileRelayBetaNotice": {
@@ -10544,7 +10544,7 @@
           "restartingHelp": "กำลังรอให้เซิร์ฟเวอร์ตัวใหม่เชื่อมต่อกลับมาด้วยเวอร์ชันใหม่",
           "retry": "ลองอีกครั้ง",
           "update": "อัปเดตเซิร์ฟเวอร์",
-          "description": "ตรวจดูเซิร์ฟเวอร์ที่จับคู่และอัปเดตการติดตั้งที่รองรับจากไคลเอนต์ Orca นี้",
+          "description": "ตรวจทานเซิร์ฟเวอร์ที่จับคู่และอัปเดตการติดตั้งที่รองรับจากไคลเอนต์ Orca นี้",
           "restartWarning": "การอัปเดตจะรีสตาร์ตเซิร์ฟเวอร์เหล่านี้ {{value0}} และ {{value1}} อาจหลุดการเชื่อมต่อชั่วครู่",
           "checking": "กำลังตรวจเซิร์ฟเวอร์ที่จับคู่…",
           "empty": "ไม่มี Remote Orca Server ที่จับคู่",
@@ -14761,7 +14761,7 @@
         "kimiCredentialVariableMissing": "Kimi ไม่มีตัวแปรสภาพแวดล้อมของข้อมูลรับรองที่กำหนดค่าไว้ ตั้งค่าบน host ที่รันก่อนลองอีกครั้ง",
         "kimiCredentialsRequired": "Kimi ต้องมีข้อมูลรับรองของผู้ให้บริการ เปิด Kimi บน host ที่รันเพื่อกำหนดค่าผู้ให้บริการหรือลงชื่อเข้าใช้ แล้วลองอีกครั้ง",
         "kimiModelMissing": "Kimi ไม่มีโมเดลที่ใช้ได้ เปิด Kimi บน host ที่รันเพื่อกำหนดค่าหรือเลือกโมเดล แล้วลองอีกครั้ง",
-        "kimiPromptHookBlocked": "hook prompt ของ Kimi บล็อกคำขอ หรือเริ่มรอบไม่ได้ ตรวจ hook และการกำหนดค่าของ Kimi ก่อนลองอีกครั้ง",
+        "kimiPromptHookBlocked": "hook prompt ของ Kimi บล็อกคำขอ หรือเริ่มรอบไม่ได้ ตรวจทาน hook และการกำหนดค่าของ Kimi ก่อนลองอีกครั้ง",
         "kimiCancelled": "Kimi ยกเลิกคำขอก่อนสร้างข้อความเสร็จ ลองอีกครั้ง",
         "kimiEmptyPrompt": "Kimi ได้รับ prompt ว่าง แก้ค่านั้นในสูตรการสร้างหรืออาร์กิวเมนต์ CLI แล้วลองอีกครั้ง",
         "kimiEmptyModel": "Kimi ได้รับโมเดลว่าง แก้ค่านั้นในสูตรการสร้างหรืออาร์กิวเมนต์ CLI แล้วลองอีกครั้ง",

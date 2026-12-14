@@ -44,7 +44,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | push / pull / fetch          | push / pull / fetch                     | `push ไปยัง origin`.                                                |
 | remote (Git) / remote host   | remote / remote host                    | Adjective "remote": `ระยะไกล` (`host ระยะไกล`). Never `รีโมต`.       |
 | issue                        | issue                                   |                                                                      |
-| review / code review         | review / code review                    | `ขอ review`.                                                         |
+| review / code review / reviewer | review / code review / reviewer   | Git/PR sense stays English: `ขอ review`, `ผู้ review`. Plain verb "check over" may be `ตรวจทาน` (`ตรวจทานแล้วบันทึก`). Never `รีวิว`. |
 | check (CI)                   | check                                   |                                                                      |
 | label (issue/PR)             | label                                   | Never `ป้ายกำกับ`, `เลเบล`.                                            |
 | approve / comment            | อนุมัติ / ความคิดเห็น                   | Never `คอมเมนต์`.                                                     |
@@ -82,6 +82,29 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | port forwarding              | การส่งต่อพอร์ต                            |                                                                      |
 
 Do not translate placeholders (`{{value0}}`, `{{count, number}}`, `{host}`), nesting (`$t(...)`), markup (`<0>…</0>`, `<code>`), commands, paths, keyboard keys, or labels that belong to another product's UI. `npm run check` fails when the placeholder multiset differs from English; reordering is fine.
+
+## Known false-positive warnings
+
+`npm run check` matches English words without knowing their sense, so some warnings are expected and need no change. Keep the translation as is when the warning falls in one of these cases:
+
+| Rule | Expected when the English means… | Example |
+| ---- | -------------------------------- | ------- |
+| `glossary:automation` | a generic "automation tool" or the macOS Automation permission, not Orca automations | `เครื่องมืออัตโนมัติ` |
+| `glossary:delete` | a quoted UI label or telemetry event name kept in English (`Force Delete`) | `คลิก Force Delete แล้ว` |
+| `glossary:fetch` | download data from the web or a secret manager, not `git fetch` | `ดึง schema` |
+| `glossary:file` | the verb "file a request", or a product name | `ส่งคำขอฟีเจอร์` |
+| `glossary:folder` | the product name `Task Folder` | `Task Folder` |
+| `glossary:issue` | a problem, not a GitHub/Linear issue | `ปัญหาเครือข่าย` |
+| `glossary:label` | a UI text label, not an issue/PR label | `ป้ายเมนู` |
+| `glossary:project` | a placeholder value (`my-project`) or an English UI path | `my-project` |
+| `glossary:prompt` | an operating-system permission dialog, not an LLM prompt | `ข้อความถามจาก macOS` |
+| `glossary:remove` | remove words from dictated text (`ตัด`), not take an item out of a list | `ตัดคำเติม` |
+| `glossary:session` | an English UI path or identifier (`Manage Sessions`, `Session ID`) | `คัดลอก Session ID` |
+| `glossary:settings` | another product's UI name (`System Settings`), or wording that reads better without it | `System Settings` |
+| `glossary:shortcut` | a launcher or entry point (`ทางลัด`), not a keyboard shortcut (`ปุ่มลัด`) | `ทางลัด Orca Mobile` |
+| `style:lowercase-terms` | a product name, sentence start or another app's UI (`Terminal`, `Issue Type`) | `เรียกใช้ใน Terminal` |
+
+Any other warning is a real finding: fix the translation or the glossary.
 
 ## Button vs status
 
