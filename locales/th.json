@@ -2585,6 +2585,7 @@
     "lib": {
       "agent": {
         "catalog": {
+          "5dff448636": "OpenClaw",
           "667c104cff": "เคอร์เซอร์",
           "9e2a9bb87b": "ดำเนินการต่อ",
           "09973b4d84": "OMP",
@@ -3050,6 +3051,7 @@
         "4f2fddc2b7": "ไม่มีคำอธิบาย"
       },
       "LinearIssueWorkspace": {
+        "c23e79e5c0": "การดำเนินการ",
         "b0eac92d85": "ลองอีกครั้ง",
         "543970c87a": "กิจกรรม",
         "e1e0a9bca9": "เริ่ม workspace",
@@ -3340,6 +3342,7 @@
         "f6fa3c97d0": "ผู้ review",
         "8aba10579d": "ผู้รับผิดชอบ",
         "b797bdd7c3": "ล้างการค้นหา",
+        "eec0c5c079": "ค้นหา...",
         "4826fd1ad8": "ปิด · Esc",
         "cb98f0350c": "สร้างเมื่อ {{value0}}",
         "585dba2989": "เปิด workspace ที่แนบกับ issue นี้ไม่ได้",
@@ -3410,6 +3413,7 @@
       "TerminalSearch": {
         "7cb40c04eb": "รายการที่ตรงถัดไป",
         "0f3066256e": "รายการที่ตรงก่อนหน้า",
+        "e07012f26e": "ค้นหา...",
         "10e039b591": "ไม่มีผลลัพธ์"
       },
       "UpdateCard": {
@@ -3965,7 +3969,8 @@
             "signInButton": "ลงชื่อเข้าใช้"
           },
           "TerminalQuickCommandsSubmenu": {
-            "3ccc7981bb": "host ใช้ไม่ได้"
+            "3ccc7981bb": "host ใช้ไม่ได้",
+            "54f29b7c0d": "กำลังโหลดโฮสต์…"
           },
           "AgentLaunchPaneNotice": {
             "agent": "agent",
@@ -4084,7 +4089,8 @@
             "left": "เหลือ"
           },
           "TabBarQuickCommandHostLoadStatus": {
-            "82e294f3ca": "host ใช้ไม่ได้"
+            "82e294f3ca": "host ใช้ไม่ได้",
+            "7c129b08ff": "กำลังโหลดโฮสต์…"
           },
           "nativeChatCliFork": {
             "cannotOpenInCli": "เปิดเซสชันนี้ใน CLI ไม่ได้"
@@ -4904,6 +4910,10 @@
           "7a366323e7": "โฟลเดอร์",
           "0e5b43a9e3": "workspace",
           "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้"
+        },
+        "SkillInstallWorkspaceCombobox": {
+          "search": "ค้นหา workspace...",
+          "empty": "ไม่พบ workspace"
         },
         "SkillShareReviewContent": {
           "6d6233a3a4": "คัดลอกลิงก์",
@@ -13473,7 +13483,10 @@
         },
         "RepoCombobox": {
           "b3e15f4525": "เพิ่มโปรเจกต์",
-          "3639fd9da2": "SSH"
+          "3639fd9da2": "SSH",
+          "e7ed739236": "ไม่มีโปรเจกต์/โฟลเดอร์ที่ตรงกับการค้นหา",
+          "a0c48f5f29": "ค้นหาโปรเจกต์/โฟลเดอร์...",
+          "116812151a": "กำลังเพิ่มโปรเจกต์…"
         },
         "repo": {
           "icon": {
@@ -14900,114 +14913,384 @@
       },
       "automations": {
         "AutomationCustomCronPanel": {
-          "0e1de0358b": "เดือน"
+          "3e3b2c369f": "นิพจน์ cron",
+          "e81a02d61b": "กรอก cron แบบห้าฟิลด์ที่ถูกต้องก่อนบันทึก",
+          "968e66d686": "กรอก cron แบบห้าฟิลด์",
+          "f6ca30da23": "cron แบบกำหนดเองถูกต้อง",
+          "a226dbdd40": "นาที",
+          "ec9c1e35df": "ชั่วโมง",
+          "2d82246d23": "วัน",
+          "0e1de0358b": "เดือน",
+          "77e96bded6": "วันในสัปดาห์"
         },
         "AutomationPromptDisclosure": {
           "showLess": "แสดงน้อยลง",
           "showMore": "แสดงเพิ่มเติม",
           "copied": "คัดลอกแล้ว",
+          "copyFailed": "คัดลอกไม่สำเร็จ",
           "copyPrompt": "คัดลอก prompt"
         },
         "AutomationDetail": {
           "host": "host",
+          "401f40ae79": "ค่าใช้จ่ายโดยประมาณ",
+          "a7c312430d": "รันล่าสุด",
           "2df8970cd5": "agent",
+          "e353ab9516": "ตรวจสอบล่วงหน้า",
           "15ea446b93": "เซสชัน",
+          "5405a09b1f": "ตำแหน่งที่รัน",
+          "2f8baf5360": "สร้างจาก",
+          "578ff46987": "รันครั้งถัดไป",
           "18763ded26": "กำหนดการ",
+          "dbef8dc110": "ระบบอัตโนมัติผ่าน SSH นี้จะรันเฉพาะขณะที่ Orca ติดต่อโฮสต์ SSH ได้ หากการเชื่อมต่อใหม่ต้องใช้ข้อมูลรับรองแบบโต้ตอบ หรือโฮสต์ไม่พร้อมใช้งาน การรันจะถูกบันทึกว่าข้าม",
+          "1f6026358e": "ลบระบบอัตโนมัติ",
+          "2fb1605beb": "รันตอนนี้",
+          "221916d93c": "สร้างระบบอัตโนมัติเพื่อเริ่มตั้งเวลางานของ agent",
           "29baf8f4c2": "แหล่งที่มา",
+          "lastRunFailed": "การรันล่าสุดล้มเหลว",
+          "noGrace": "ไม่มีช่วงผ่อนผัน",
+          "graceMinutes_one": "{{count}} นาที",
+          "graceMinutes_other": "{{count}} นาที",
+          "graceHours_one": "{{count}} ชั่วโมง",
+          "graceHours_other": "{{count}} ชั่วโมง",
           "usageUnavailable": "ใช้งานไม่ได้",
+          "noRuns": "ไม่มีการรัน",
+          "projectDefault": "ค่าเริ่มต้นของโปรเจกต์",
+          "reuseLiveSession": "ใช้เซสชันที่ทำงานอยู่ซ้ำ",
+          "freshEachRun": "ใหม่ทุกครั้งที่รัน",
+          "precheckEnabled": "เปิดใช้งาน, {{timeout}}",
           "precheckNone": "ไม่มี",
+          "migrate": "ย้าย",
+          "migrateNotice": "{{host}} ถูกอัปเกรดเป็นโฮสต์ระยะไกลใหม่ ย้ายระบบอัตโนมัตินี้เพื่อให้ทำงานต่อ",
+          "needsMigration": "ต้องย้าย",
+          "repeats": "ทำซ้ำ",
+          "missedRunGrace": "ช่วงผ่อนผันสำหรับการรันที่พลาด",
+          "execution": "การรัน",
+          "notRunYet": "ยังไม่ได้รัน",
+          "usageDetail_one": "{{tokens}} token · รายงานแล้ว {{known}}/{{count}} การรัน",
+          "usageDetail_other": "{{tokens}} token · รายงานแล้ว {{known}}/{{count}} การรัน",
+          "createdBy": "สร้างโดย",
+          "createdByPluginTitle": "plugin {{plugin}}",
+          "createdByEnded": "plugin ถูกนำออกหรือปิดใช้งาน ต้องขอก่อนเปลี่ยนระบบอัตโนมัตินี้",
           "runNowStarting": "กำลังเริ่ม…"
         },
         "AutomationEditorDialog": {
           "57b722cbba": "agent",
+          "6ff66f9012": "การรันใหม่",
           "a2e688226d": "worktree",
+          "6f9610e667": "worktree จะรันใน workspace ที่เลือก การรันใหม่จะสร้าง workspace ใหม่จาก branch ที่เลือกทุกครั้ง",
+          "2c3fd9bfa1": "วิธีใช้โหมด workspace",
           "b28b140eaf": "workspace",
+          "0d17f4ca8f": "เลือกโปรเจกต์",
           "02d351877e": "โปรเจกต์",
+          "a4ac8fcc62": "/goal",
+          "827b25a81e": "รองรับ skill พาธไฟล์ และคำสั่งในตัว เช่น",
+          "6d778190b7": "รันการตรวจสอบ dependency รายสัปดาห์และสรุปการเปลี่ยนแปลงที่เสี่ยง",
           "058c23cb3f": "prompt",
           "c4b19094c2": "กำหนดการ",
-          "e46c1aa9ad": "สร้าง"
+          "e46c1aa9ad": "สร้าง",
+          "777548c2d6": "บันทึกการเปลี่ยนแปลง",
+          "e8c2a14f70": "เมื่อบันทึกแล้ว จะรันอัตโนมัติจนกว่าจะหยุดชั่วคราว"
+        },
+        "AutomationEditorDialogHeader": {
+          "31f9253920": "ใช้เทมเพลต",
+          "58f56b73d9": "ชื่อระบบอัตโนมัติ",
+          "1d9826933e": "ตรวจสอบ repo ในวันธรรมดา",
+          "4133d33862": "สร้างระบบอัตโนมัติ",
+          "17086b48ee": "แก้ไขระบบอัตโนมัติ"
         },
         "AutomationMissedRunGraceField": {
-          "521f77cd58": "1 ชั่วโมง"
+          "0f4459e91d": "48 ชั่วโมง",
+          "adbab51feb": "24 ชั่วโมง",
+          "ba50e2a230": "12 ชั่วโมง",
+          "2dc9ee84d0": "3 ชั่วโมง",
+          "521f77cd58": "1 ชั่วโมง",
+          "e5ad263ae5": "30 นาที",
+          "529dc6c0b7": "ไม่มีช่วงผ่อนผัน",
+          "3d70c185c8": "หาก Orca หรือโฮสต์ที่รันไม่พร้อมใช้งานในเวลาที่กำหนด Orca จะรันครั้งที่พลาดหนึ่งครั้งเมื่อกลับมาพร้อมใช้งานภายในช่วงนี้ การรันที่พลาดซึ่งเก่ากว่านั้นจะถูกข้าม",
+          "3df53d554a": "วิธีใช้ช่วงผ่อนผันสำหรับการรันที่พลาด",
+          "fc089e5fde": "ช่วงผ่อนผัน"
+        },
+        "AutomationEditorPromptSection": {
+          "a7c3e91b04": "แก้ไขชื่อ"
+        },
+        "AutomationPrecheckFields": {
+          "d2a2ac89ac": "10 นาที",
+          "bf49585b3c": "5 นาที",
+          "d84d3765fd": "2 นาที",
+          "c820119736": "1 นาที",
+          "51e28cdad9": "30 วินาที",
+          "bb2dfb3629": "หมดเวลา",
+          "99a577306c": "gh pr list --json number -q '.[0].number'",
+          "c2a762a180": "ตรวจสอบล่วงหน้า"
         },
         "AutomationRunHistory": {
-          "149c0b49c7": "workspace"
+          "402651bfb6": "ยังไม่มีการรัน",
+          "86a248187e": "ค่าใช้จ่าย",
+          "149c0b49c7": "workspace",
+          "historyUnavailable": "ไม่มีประวัติการรันจากโฮสต์นี้ ซึ่งไม่ได้หมายความว่าระบบอัตโนมัติล้มเหลวหรือไม่มีการรัน"
         },
         "AutomationSchedulePicker": {
+          "9e677335b0": "นาที",
           "d90981f766": "เวลา",
+          "6b914c5fbb": "วัน",
+          "233b8c94b6": "ความถี่",
           "55b2ef82a4": "รายชั่วโมง",
-          "837d902bba": "รายสัปดาห์"
+          "f0202f3a89": "ทุกวัน",
+          "57e83307d0": "วันธรรมดา",
+          "837d902bba": "รายสัปดาห์",
+          "ddba78647e": "cron แบบกำหนดเอง"
+        },
+        "AutomationTimeField": {
+          "39ec1383f6": "AM หรือ PM",
+          "32a5e4e35e": "นาที",
+          "aa593eb5e2": "ชั่วโมง"
         },
         "AutomationSessionField": {
+          "f3c76dce51": "ใช้ซ้ำ",
+          "c90888ee94": "ใหม่",
+          "b675112193": "ใช้ซ้ำ จะส่งการรันครั้งต่อไปไปยังเซสชันระบบอัตโนมัติก่อนหน้าที่ยังทำงานอยู่ หากเซสชันนั้นไม่มีแล้ว Orca จะเริ่มเซสชันใหม่",
+          "4bdce31f37": "วิธีใช้การใช้เซสชันซ้ำ",
           "5ad314118e": "เซสชัน"
         },
         "AutomationsPage": {
           "295698292f": "รันอีกครั้ง",
+          "0e110a3469": "การรัน",
+          "25060635c6": "เพิ่มใหม่",
+          "d207ab4c25": "เริ่มจากเทมเพลต",
           "f4612e3f78": "แก้ไข",
+          "2faecab10b": "รันตอนนี้",
+          "13118faadf": "โปรเจกต์ที่ไม่รู้จัก",
+          "19a6e30eae": "รีเฟรชระบบอัตโนมัติ",
           "77c2778945": "ระบบอัตโนมัติ",
+          "e1bf9b1512": "workspace ไม่พร้อมใช้งาน",
+          "126d726546": "การดำเนินการกับระบบอัตโนมัติภายนอกล้มเหลว",
+          "37288942f0": "ระบบอัตโนมัติภายนอกทำงานต่อแล้ว",
+          "77c518a34b": "ระบบอัตโนมัติภายนอกหยุดชั่วคราวแล้ว",
+          "4d7878402c": "ระบบอัตโนมัติภายนอกเข้าคิวแล้ว",
+          "4c22bc9913": "ลบระบบอัตโนมัติภายนอกแล้ว",
+          "3a4c476aa0": "รันระบบอัตโนมัติซ้ำไม่สำเร็จ",
+          "a1bdb57008": "การรันระบบอัตโนมัติเข้าคิวแล้ว",
           "8a3226f172": "เปิดการตั้งค่า",
+          "d2a01b0b6f": "เปลี่ยนได้ในการตั้งค่า",
+          "690b94da54": "ครั้งหน้าจะข้ามการยืนยันนี้",
+          "b11170a008": "บันทึกระบบอัตโนมัติไม่สำเร็จ",
+          "2a20596d6b": "บันทึกระบบอัตโนมัติแล้ว",
+          "244727e655": "อัปเดตระบบอัตโนมัติแล้ว",
+          "moved": "ย้ายระบบอัตโนมัติไปที่ {host} แล้ว",
+          "moveOriginalKept": "สร้างบน {host} แล้ว แต่ลบต้นฉบับไม่ได้ ให้นำออกจากโฮสต์เดิม",
+          "moveOriginalUnverified": "สร้างบน {host} แล้ว แต่ยืนยันการลบต้นฉบับไม่ได้ ตรวจสอบโฮสต์เดิมก่อนลองอีกครั้ง",
+          "32534e7c9c": "เลือก workspace ที่พร้อมใช้งานก่อนบันทึก",
+          "2360ffc956": "เลือก agent ที่เปิดใช้งานก่อนบันทึก",
+          "6e91dab317": "กรอกกำหนดเวลาขั้นสูงที่ถูกต้องก่อนบันทึก",
+          "64bdb2304f": "เลือกกำหนดเวลาที่รองรับก่อนบันทึก",
+          "2430fecf53": "เลือกตำแหน่งที่รันและกรอก prompt ก่อนบันทึก",
+          "missingWorkspace": "ไม่มี workspace",
           "usageUnavailable": "ไม่มีข้อมูลการใช้งาน",
+          "noRunUsageYet": "ยังไม่มีการใช้งานจากการรัน",
+          "latestSavedOutput": "ผลลัพธ์ล่าสุดที่บันทึกไว้",
           "fullOutputUnavailable": "โหลดผลลัพธ์ทั้งหมดไม่ได้",
           "retryFullOutput": "ลองอีกครั้ง",
           "tableName": "ชื่อ",
           "tableProject": "โปรเจกต์",
           "tableHost": "host",
-          "tableStatus": "สถานะ"
+          "tableStatus": "สถานะ",
+          "tableActions": "การดำเนินการ",
+          "newAutomation": "ระบบอัตโนมัติใหม่",
+          "rowActions": "การดำเนินการของระบบอัตโนมัติ",
+          "tableLastRun": "รันล่าสุด",
+          "ownerChanged": "ระบบอัตโนมัตินี้เปลี่ยนโฮสต์แล้ว รีเฟรชแล้วลองอีกครั้ง",
+          "setupSkippedChanged": "ไม่ได้รันการตั้งค่า: branch ของการรันนี้มีคำสั่งตั้งค่าใน orca.yaml ต่างจากที่อนุมัติไว้ตอนบันทึกระบบอัตโนมัติ บันทึกระบบอัตโนมัติอีกครั้งเพื่อตรวจทานคำสั่งปัจจุบัน",
+          "runUsageSummaryTokens_one": "ประมาณ {{cost}} · {{tokens}} token",
+          "runUsageSummaryTokens_other": "ประมาณ {{cost}} · {{tokens}} token"
+        },
+        "AutomationsPageSkeleton": {
+          "55527b7bcf": "กำลังโหลดระบบอัตโนมัติ"
         },
         "CreateFromPicker": {
+          "f061f49e3f": "ค้นหา branch ของ repo...",
+          "dd3841b442": "แยก branch จาก",
+          "ef6d762538": "ค่าเริ่มต้นของโปรเจกต์",
+          "e53d306056": "{{value0}} (ค่าเริ่มต้น)",
+          "79512f22a7": "ไม่พบ branch",
           "9ce96621f4": "กำลังค้นหา branch..."
         },
         "ExternalAutomationManagers": {
+          "e02f970595": "ไม่พบตัวจัดการระบบอัตโนมัติภายนอก",
+          "6da3bfba4b": "ในระบบอัตโนมัติ",
+          "3d58d5b67d": "ไม่พบรายการจาก",
+          "a42bf2b27e": "ลบระบบอัตโนมัติภายนอก",
+          "1c3bfd38fe": "ทำงานระบบอัตโนมัติภายนอกต่อ",
+          "0def1693bb": "หยุดระบบอัตโนมัติภายนอกชั่วคราว",
+          "cc77ba88ff": "รันระบบอัตโนมัติภายนอก",
+          "5820648765": "ล่าสุด",
+          "20fd7a3a15": "ถัดไป",
+          "c6695e6fbd": "ระบบอัตโนมัติภายนอก",
+          "5524365227": "OpenClaw",
           "92405f1431": "ใช้งานไม่ได้",
+          "dbdcec22bd": "อ่านอย่างเดียว",
+          "0a2d4359a8": "จัดการได้",
           "automationCount_one": "{{count}} ระบบอัตโนมัติ",
           "automationCount_other": "{{count}} ระบบอัตโนมัติ"
         },
+        "WorkspaceCombobox": {
+          "ee5b280eba": "ไม่พบ workspace",
+          "8e9c8cc6b5": "ค้นหา workspace...",
+          "66a0cd9628": "เลือก workspace"
+        },
         "automation": {
           "templates": {
-            "39ed39280a": "ความพร้อมของ release"
+            "37571fcb16": "หางานที่ค้าง ไฟล์ที่สร้างอัตโนมัติที่ล้าสมัย และการตรวจสอบในเครื่องที่ล้มเหลว",
+            "8a0228bea3": "ตรวจคิวรายชั่วโมง",
+            "3b7281c75f": "สแกนงานล่าสุดและชี้ความเสี่ยงด้านความถูกต้อง UX และความครอบคลุมของเทสต์",
+            "6023075b27": "review การเปลี่ยนแปลงรายวัน",
+            "513401db93": "เตรียมสรุปความเสี่ยงของ release รายสัปดาห์จากสถานะปัจจุบันของโปรเจกต์",
+            "39ed39280a": "ความพร้อมของ release",
+            "a7fbd32ddb": "ตรวจ dependency เทสต์ที่ล้มเหลว และการเปลี่ยนแปลงที่เปิดอยู่ซึ่งเสี่ยงในทุกวันธรรมดา",
+            "b84757677d": "ตรวจสอบ repo ในวันธรรมดา",
+            "repoHealth": {
+              "category": "สุขภาพของ repo",
+              "name": "ตรวจสอบ repo ในวันธรรมดา",
+              "prompt": "ตรวจทานสุขภาพของ repository ตรวจการอัปเดต dependency เทสต์ที่ล้มเหลว สถานะ lint/typecheck และการเปลี่ยนแปลงที่เปิดอยู่ซึ่งเสี่ยง สรุปสิ่งที่พบและเสนอการดำเนินการถัดไป"
+            },
+            "releasePrep": {
+              "category": "เตรียม release",
+              "name": "review ความพร้อมของ release",
+              "prompt": "เตรียมสรุปความพร้อมของ release หาสิ่งที่บล็อก การเปลี่ยนแปลงเสี่ยงที่ยังไม่ merge การตรวจสอบที่ขาด และช่องว่างของเอกสาร ปิดท้ายด้วยคำแนะนำสั้นๆ ว่าควร release หรือไม่"
+            },
+            "recurringReview": {
+              "category": "review ประจำ",
+              "name": "review การเปลี่ยนแปลงรายวัน",
+              "prompt": "review การเปลี่ยนแปลงล่าสุดใน workspace นี้ เน้นความเสี่ยงด้านความถูกต้อง UX ที่ถดถอย เทสต์ที่ขาด และงานที่ต้องติดตาม รายงานให้สั้นและนำไปดำเนินการได้"
+            },
+            "maintenance": {
+              "category": "การบำรุงรักษา",
+              "name": "ตรวจบำรุงรักษารายชั่วโมง",
+              "prompt": "ตรวจงานที่ค้าง ไฟล์ที่สร้างอัตโนมัติที่ล้าสมัย การตรวจสอบที่ล้มเหลว และสิ่งที่ต้องให้คนดูแล รายงานเฉพาะปัญหาที่ดำเนินการได้"
+            }
+          },
+          "list": {
+            "last": {
+              "run": {
+                "statusWithRelative": "{{status}} {{relative}}"
+              }
+            }
+          },
+          "schedule": {
+            "label": {
+              "086a5a9fe2": "กำหนดเวลาไม่ถูกต้อง",
+              "ba20c92073": "กำหนดเวลาแบบกำหนดเอง",
+              "a95afb7483": "ทุกชั่วโมงที่นาที :{{minute}}",
+              "280ccd2701": "ทุกวันเวลา {{time}}",
+              "3f1422adc1": "วันธรรมดาเวลา {{time}}",
+              "cc71e252ba": "ทุกวัน {{day}} เวลา {{time}}"
+            }
           }
         },
         "AutomationProjectCombobox": {
+          "search": "ค้นหาโปรเจกต์/โฟลเดอร์...",
+          "empty": "ไม่มีโปรเจกต์/โฟลเดอร์ที่ตรงกับการค้นหา",
+          "chooseHost": "เลือกโฮสต์ของระบบอัตโนมัติ",
+          "adding": "กำลังเพิ่มโปรเจกต์…",
           "addProject": "เพิ่มโปรเจกต์"
         },
         "AutomationSetupDecisionField": {
-          "18f000ad4e": "ขั้นสูง"
+          "5a7863909c": "รันการตั้งค่าสำหรับ workspace ใหม่แต่ละรายการ",
+          "18f000ad4e": "ขั้นสูง",
+          "874b72195b": "เมื่อระบบอัตโนมัตินี้สร้าง workspace ให้เตรียมแบบเดียวกับการสร้าง worktree เอง คือรันการตั้งค่าของโปรเจกต์และเปิดแท็บ terminal"
         },
         "AutomationListSearchField": {
+          "tooLong": "ข้อความค้นหายาวเกินไป จึงไม่ได้กรองรายการ",
+          "label": "ค้นหาระบบอัตโนมัติ",
+          "placeholder": "ค้นหา...",
           "tooLongShort": "ยาวเกินไป",
           "clear": "ล้างการค้นหา"
         },
+        "AutomationListLocalRows": {
+          "c92c9463c6": "การดำเนินการของระบบอัตโนมัติ"
+        },
         "AutomationListFilterMenu": {
+          "926e785e4d": "ค้นหา agent...",
+          "491043ee45": "ไม่มี agent ที่ตรงกับการค้นหา",
           "removeFilter": "นำตัวกรอง {{value0}} ออก",
+          "succeeded": "สำเร็จ",
+          "neverRan": "ไม่เคยรัน",
           "all": "ทั้งหมด",
           "clear": "ล้างตัวกรอง",
           "agent": "agent",
-          "bot": "บอต"
+          "bot": "บอต",
+          "lastRun": "รันล่าสุด"
+        },
+        "AutomationListSortHeader": {
+          "sortedAscending": "{{value0}}, เรียงจากน้อยไปมาก",
+          "sortedDescending": "{{value0}}, เรียงจากมากไปน้อย"
         },
         "emptyState": {
-          "unknownHost": "host นี้"
+          "unknownHost": "host นี้",
+          "hostLoading": "กำลังโหลดโฮสต์…",
+          "hostLoadingDetail": "กำลังรอให้ {{hostLabel}} รายงานระบบอัตโนมัติ",
+          "hostError": "โหลดระบบอัตโนมัติจาก {{hostLabel}} ไม่ได้",
+          "hostUnavailableDetail": "ติดต่อโฮสต์ไม่ได้ จึงไม่ทราบระบบอัตโนมัติของโฮสต์นี้",
+          "hostIncompatibleDetail": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตามโฮสต์",
+          "hostStaleDetail": "การรีเฟรชครั้งล่าสุดไม่เสร็จ",
+          "hostNotConnected": "{{hostLabel}} ไม่ได้เชื่อมต่อ",
+          "hostNotConnectedDetail": "เชื่อมต่อกับโฮสต์นี้เพื่อดูระบบอัตโนมัติที่เก็บไว้",
+          "hostEmpty": "ไม่มีระบบอัตโนมัติบน {{hostLabel}}",
+          "searchNoMatch": "ไม่มีระบบอัตโนมัติที่ตรงกับการค้นหา",
+          "filtersNoMatch": "ไม่มีระบบอัตโนมัติที่ตรงกับตัวกรอง",
+          "allHostsEmpty": "ไม่มีระบบอัตโนมัติในโฮสต์ที่โหลดแล้ว"
+        },
+        "hostNotice": {
+          "loading": "กำลังโหลดโฮสต์…",
+          "unavailable": "ติดต่อ {{hostLabel}} ไม่ได้ แสดงระบบอัตโนมัติที่โหลดล่าสุดจากโฮสต์นี้",
+          "ghost": "{{hostLabel}} ถูกนำออกแล้ว ระบบอัตโนมัติที่ยังผูกไว้ยังแสดงอยู่ในรายการ",
+          "removed": "โฮสต์ที่เลือกไม่พร้อมใช้งานแล้ว แสดงทุกโฮสต์"
         },
         "hostPicker": {
-          "allHosts": "host ทั้งหมด"
+          "allHosts": "host ทั้งหมด",
+          "loadingHost": "กำลังโหลดโฮสต์…"
         },
         "ownerConflict": {
           "dismiss": "ปิด"
         },
+        "capturedOwner": {
+          "orphan": "ระบบอัตโนมัตินี้ไม่มีโฮสต์ให้รัน ลบทิ้ง หรือเพิ่มโฮสต์ที่เป็นเจ้าของกลับมา",
+          "unfenced": "Orca บนโฮสต์นี้ต้องอัปเดตก่อนจึงจะดูประวัติการรันหรือจัดการระบบอัตโนมัตินี้ได้ การรันตามกำหนดเวลาอาจยังทำงานต่อบนโฮสต์",
+          "hostReselection": "แก้ไขระบบอัตโนมัติและเลือกโฮสต์ใหม่ก่อนรัน"
+        },
         "hostStatus": {
           "authority": {
             "loading": "กำลังโหลด",
+            "loadingDescription": "กำลังโหลดระบบอัตโนมัติจากโฮสต์นี้",
             "fresh": "เป็นเวอร์ชันล่าสุดแล้ว",
+            "freshDescription": "โหลดระบบอัตโนมัติจากโฮสต์นี้แล้ว",
             "refreshing": "กำลังรีเฟรช",
+            "refreshingDescription": "กำลังตรวจหาการเปลี่ยนแปลงในโฮสต์นี้",
+            "staleError": "ยังไม่ได้รีเฟรช",
+            "staleErrorDescription": "แสดงระบบอัตโนมัติที่โหลดล่าสุดจากโฮสต์นี้ การรีเฟรชครั้งล่าสุดไม่เสร็จ",
             "unavailable": "เชื่อมต่อไม่ได้",
-            "incompatible": "อัปเดตเซิร์ฟเวอร์"
+            "unavailableDescription": "ติดต่อโฮสต์นี้ไม่ได้ จึงโหลดระบบอัตโนมัติไม่ได้",
+            "incompatible": "อัปเดตเซิร์ฟเวอร์",
+            "incompatibleDescription": "เซิร์ฟเวอร์นี้ไม่รองรับการค้นหาระบบอัตโนมัติตามโฮสต์ อัปเดตเพื่อโหลดระบบอัตโนมัติของโฮสต์นี้"
           },
           "execution": {
+            "connectedDescription": "โฮสต์นี้เชื่อมต่ออยู่และรันระบบอัตโนมัติได้",
             "connecting": "กำลังเชื่อมต่อ",
+            "connectingDescription": "กำลังเชื่อมต่อกับโฮสต์นี้",
             "disconnected": "ยังไม่ได้เชื่อมต่อ",
-            "unavailable": "ใช้งานไม่ได้"
+            "disconnectedDescription": "ระบบอัตโนมัติบนโฮสต์นี้จะรันไม่ได้จนกว่าการเชื่อมต่อจะกลับมา",
+            "unavailable": "ใช้งานไม่ได้",
+            "unavailableDescription": "เป้าหมายที่รันนี้ไม่พร้อมใช้งานแล้ว",
+            "unknown": "ไม่ทราบสถานะการเชื่อมต่อ",
+            "unknownDescription": "ยังไม่ได้โหลดสถานะการเชื่อมต่อของโฮสต์นี้"
           },
           "query": {
-            "incompatible": "อัปเดตเซิร์ฟเวอร์"
+            "legacyUnscopedDescription": "เซิร์ฟเวอร์นี้แสดงระบบอัตโนมัติโดยไม่แยกตามโฮสต์ จึงแก้ไขหรือรันจากที่นี่ไม่ได้",
+            "incompatible": "อัปเดตเซิร์ฟเวอร์",
+            "incompatibleDescription": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตามโฮสต์ อัปเดตเพื่อจัดการระบบอัตโนมัติที่นี่",
+            "viewOnly": "ดูอย่างเดียว",
+            "targetRemovedDescription": "โฮสต์นี้ถูกนำออกแล้ว จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้อีก",
+            "targetUnverifiedDescription": "โฮสต์นี้ยังไม่ได้รับการยืนยันตั้งแต่การเชื่อมต่อหลุด จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้",
+            "targetUnregisteredDescription": "โฮสต์นี้ไม่มีข้อมูลการลงทะเบียน จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้"
           },
           "action": {
             "retry": "ลองอีกครั้ง",
@@ -15015,53 +15298,175 @@
             "updateServer": "อัปเดตเซิร์ฟเวอร์"
           }
         },
+        "ownerAction": {
+          "failed": "การดำเนินการกับระบบอัตโนมัตินั้นไม่เสร็จ"
+        },
         "externalScope": {
+          "uncheckedHost": "ตรวจสอบ {{host}} ไม่ได้",
           "retryUncheckedHosts": "ลองอีกครั้ง",
           "uncheckedHostActions": "การดำเนินการของ host",
-          "removeUncheckedHost": "นำ host ออก…"
+          "removeNamedUncheckedHost": "นำ {{host}} ออก…",
+          "removeUncheckedHost": "นำ host ออก…",
+          "uncheckedHostCount_one": "ตรวจสอบ {{count}} โฮสต์ไม่ได้",
+          "uncheckedHostCount_other": "ตรวจสอบ {{count}} โฮสต์ไม่ได้"
         },
         "createDestination": {
-          "label": "host"
+          "label": "host",
+          "placeholder": "เลือกโฮสต์",
+          "storedOn": "เก็บและตั้งเวลาโดย {authority}",
+          "unselected": "เลือกโฮสต์ที่เก็บและตั้งเวลาระบบอัตโนมัตินี้",
+          "orphan": "ระบบอัตโนมัติที่ไม่มีโฮสต์รับรายการใหม่ไม่ได้ เลือกโฮสต์ที่จะสร้างระบบอัตโนมัตินี้",
+          "unavailable": "โฮสต์นั้นยังรับระบบอัตโนมัติใหม่ไม่ได้ เลือกโฮสต์อื่นเพื่อสร้าง",
+          "projectUnavailable": "เลือกโปรเจกต์ที่พร้อมใช้งานบนโฮสต์นี้ก่อนบันทึก",
+          "stale": "{host} เปลี่ยนไประหว่างที่ฟอร์มนี้เปิดอยู่ เลือกอีกครั้งก่อนบันทึก",
+          "projectStale": "{host} เปลี่ยนไประหว่างที่ฟอร์มนี้เปิดอยู่ เลือกโปรเจกต์อีกครั้งก่อนบันทึก",
+          "projectMismatch": "โปรเจกต์นั้นไม่ได้อยู่บน {host} เลือกโปรเจกต์บนโฮสต์นั้น หรือเลือกโฮสต์อื่น",
+          "noProjects": "ไม่มีโปรเจกต์ที่ตั้งค่าไว้บน {host} เพิ่มโปรเจกต์ที่นั่น หรือเลือกโฮสต์อื่น",
+          "updateRequired": "อัปเดตเซิร์ฟเวอร์ Orca บน {hosts} เพื่อเก็บระบบอัตโนมัติที่นั่น",
+          "move": "การบันทึกจะสร้างระบบอัตโนมัตินี้บน {host} และลบต้นฉบับพร้อมประวัติการรัน"
+        },
+        "AutomationListToolbar": {
+          "runs": "การรัน"
         },
         "AutomationRunsDashboard": {
+          "search": "ค้นหาการรัน…",
           "filters": "ตัวกรอง",
           "host": "host",
           "status": "สถานะ",
+          "refresh": "รีเฟรชการรัน",
+          "successful24h": "สำเร็จ · 24 ชั่วโมง",
+          "failed24h": "ล้มเหลว · 24 ชั่วโมง",
+          "successful7d": "สำเร็จ · 7 วัน",
+          "failed7d": "ล้มเหลว · 7 วัน",
           "automation": "ระบบอัตโนมัติ",
+          "triggered": "เริ่มการทำงานแล้ว",
+          "loading": "กำลังโหลดการรัน…",
           "noRuns": "ยังไม่มีการรัน",
+          "emptyDescription": "การรันจะแสดงที่นี่หลังระบบอัตโนมัติเริ่มทำงาน",
+          "runs": "การรัน",
           "local": "ในเครื่อง",
-          "remote": "remote"
+          "remote": "remote",
+          "historyUnavailable_one": "ไม่มีประวัติการรันสำหรับระบบอัตโนมัติ {{count}} รายการ จำนวนนับรวมเฉพาะประวัติที่มี",
+          "historyUnavailable_other": "ไม่มีประวัติการรันสำหรับระบบอัตโนมัติ {{count}} รายการ จำนวนนับรวมเฉพาะประวัติที่มี",
+          "searchLabel": "ค้นหาการรัน"
+        },
+        "AutomationsPageBreadcrumb": {
+          "ariaLabel": "เส้นทางนำทางของระบบอัตโนมัติ"
         },
         "extraAgentArgs": {
-          "advanced": "ขั้นสูง"
+          "advanced": "ขั้นสูง",
+          "clear": "ล้างอาร์กิวเมนต์",
+          "unsupported": "ยังไม่รองรับอาร์กิวเมนต์เพิ่มเติมสำหรับ agent นี้",
+          "label": "อาร์กิวเมนต์เพิ่มเติมของ agent",
+          "needsFreshSession": "อาร์กิวเมนต์เพิ่มเติมต้องใช้เซสชันใหม่ทุกครั้งที่รัน",
+          "useFreshSessions": "ใช้เซสชันใหม่",
+          "helper": "เพิ่มต่อจากอาร์กิวเมนต์เริ่มต้นของโฮสต์นี้สำหรับแต่ละเซสชันใหม่",
+          "detailLabel": "อาร์กิวเมนต์เพิ่มเติม"
+        },
+        "runHistory": {
+          "runCountSummary_one": "{{count}} การรัน · เสร็จ {{completed}}",
+          "runCountSummary_other": "{{count}} การรัน · เสร็จ {{completed}}",
+          "occurrencesWithLatestCount_other": "{{count}} ครั้ง ล่าสุดเมื่อ {{date}}",
+          "occurrencesCount_other": "{{count}} ครั้ง",
+          "occurrencesCount_one": "{{count}} ครั้ง",
+          "occurrencesWithLatestCount_one": "{{count}} ครั้ง ล่าสุดเมื่อ {{date}}"
+        },
+        "capabilityProbe": {
+          "createIdempotencyUpdateRequired": "การย้ายระบบอัตโนมัติมาที่โฮสต์นี้ต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดต HUB แล้วลองอีกครั้ง"
+        },
+        "editDraft": {
+          "unsupportedSchedule": "ระบบอัตโนมัตินี้มีกำหนดเวลาที่บันทึกไว้ซึ่งไม่รองรับ เลือกกำหนดเวลาที่รองรับก่อนบันทึกการเปลี่ยนแปลง"
+        },
+        "hostCatalog": {
+          "orphanEntryLabel": "ระบบอัตโนมัติแบบเดิมที่ยังไม่ได้กำหนดโฮสต์"
         },
         "automationPageParts": {
+          "nextRunDue": "ถึงกำหนด",
           "never": "ไม่เลย",
           "now": "ตอนนี้",
           "runStatusDispatching": "กำลังเริ่ม",
-          "runStatusSkippedUnavailable": "ใช้งานไม่ได้"
+          "runStatusDispatched": "เริ่มแล้ว",
+          "runStatusSkippedPrecheck": "ข้ามการตรวจสอบล่วงหน้า",
+          "runStatusSkippedUnavailable": "ใช้งานไม่ได้",
+          "runStatusSkippedNeedsInteractiveAuth": "ต้องใช้ข้อมูลรับรอง"
+        },
+        "runContent": {
+          "noOutput": "ไม่มีผลลัพธ์"
         },
         "runViewState": {
-          "openWorkspace": "เปิด workspace"
+          "viewRun": "ดูการรัน",
+          "runOpen": "การรันเปิดอยู่",
+          "handledInTurn": "ตอบในการสนทนาของ bot แล้ว",
+          "terminalOnPairedServer": "terminal ของการรันอยู่บนเซิร์ฟเวอร์ที่จับคู่",
+          "terminalUnavailable": "terminal ของการรันไม่พร้อมใช้งาน",
+          "openWorkspace": "เปิด workspace",
+          "workspaceAvailable": "workspace พร้อมใช้งาน",
+          "snapshotSaved": "บันทึก snapshot แล้ว",
+          "showingSnapshot": "แสดง snapshot ของการรันที่บันทึกไว้",
+          "namedWorkspaceGone": "{{name}} ไม่พร้อมใช้งานแล้ว",
+          "workspaceGone": "workspace ไม่พร้อมใช้งานแล้ว",
+          "noWorkspaceLaunched": "ไม่ได้เปิด workspace"
         },
         "runWorkspaceDisplay": {
-          "removed": "นำออกแล้ว"
+          "notLaunched": "ไม่ได้เริ่ม",
+          "removed": "นำออกแล้ว",
+          "namedRemoved": "{{name}} ถูกนำออกแล้ว"
         },
         "usage": {
+          "tokensAndCost_one": "{{tokens}} token · {{cost}}",
+          "tokensAndCost_other": "{{tokens}} token · {{cost}}",
+          "costUnavailable": "—",
+          "spent": "ใช้ไป {{spend}}",
           "tokens_one": "{{tokens}} token",
           "tokens_other": "{{tokens}} token"
         },
+        "externalActionDisabled": {
+          "actionInProgress": "การดำเนินการระบบอัตโนมัติอื่นยังทำงานอยู่",
+          "sshConnecting": "รอให้โฮสต์ SSH นี้เชื่อมต่อเสร็จ",
+          "connectSshHost": "เชื่อมต่อโฮสต์ SSH นี้ก่อนจัดการระบบอัตโนมัติของ {{provider}}",
+          "cannotManageOnSshHost": "{{provider}} จัดการระบบอัตโนมัติบนโฮสต์ SSH นี้ไม่ได้",
+          "cannotManageLocally": "{{provider}} จัดการระบบอัตโนมัติบนเครื่องนี้ไม่ได้"
+        },
+        "hostSummary": {
+          "partialFailureOfHosts_one": "โหลดไม่ได้ {{failed}} จาก {{count}} โฮสต์",
+          "partialFailureOfHosts_other": "โหลดไม่ได้ {{failed}} จาก {{count}} โฮสต์"
+        },
+        "automationTargetAvailability": {
+          "hostMismatch": "โฮสต์ที่รันซึ่งบันทึกไว้ไม่ตรงกับการตั้งค่าโปรเจกต์นี้แล้ว",
+          "projectSetupNotReady": "การตั้งค่าโปรเจกต์บนโฮสต์ระบบอัตโนมัติที่เลือก: {{setupState}}"
+        },
+        "launchSettings": {
+          "needsFreshSession": "การตั้งค่าการเปิด agent ต้องใช้เซสชันใหม่ทุกครั้งที่รัน"
+        },
         "runNotFound": {
+          "crumbRun": "ไม่พบการรัน",
+          "crumbAutomation": "ไม่พบระบบอัตโนมัติ",
+          "runTitle": "การรันนี้ไม่มีอยู่แล้ว",
+          "automationTitle": "ระบบอัตโนมัตินี้ไม่มีอยู่แล้ว",
+          "runDescription": "ถูกลบหรือหลุดออกจากประวัติการรันที่เก็บไว้",
+          "automationDescription": "ถูกลบ หรือโฮสต์ไม่แสดงรายการนี้แล้ว",
+          "goToAutomations": "ไปที่ระบบอัตโนมัติ",
           "openThisAutomation": "เปิดระบบอัตโนมัติ"
         },
         "recentRuns": {
-          "title": "การรันล่าสุด"
+          "title": "การรันล่าสุด",
+          "allRuns": "การรันทั้งหมด {{count}} รายการ",
+          "allRuns_one": "การรันทั้งหมด {{count}} รายการ",
+          "allRuns_other": "การรันทั้งหมด {{count}} รายการ"
         },
         "runIdentity": {
           "triggerManual": "รันตอนนี้",
           "triggerScheduled": "ตั้งเวลาแล้ว",
+          "newerRun": "การรันที่ใหม่กว่า",
+          "olderRun": "การรันที่เก่ากว่า",
+          "needsCredentials": "{{host}} ต้องใช้ข้อมูลรับรองเพื่อเชื่อมต่อใหม่ การรันนี้จึงไม่ได้เริ่ม",
+          "signIn": "ลงชื่อเข้าใช้ {{host}}",
           "output": "ผลลัพธ์",
-          "startedAt": "เริ่ม {{time}}"
+          "runNumber": "การรัน #{{number}}",
+          "runFailed": "การรันล้มเหลว",
+          "scheduledAt": "กำหนดไว้ {{time}}",
+          "startedAt": "เริ่ม {{time}}",
+          "noFailureReason": "การรันนี้ไม่ได้เริ่ม และไม่มีการบันทึกเหตุผล"
         },
         "runTable": {
           "result": "ผลลัพธ์"
@@ -15072,6 +15477,8 @@
       },
       "agent": {
         "AgentCombobox": {
+          "579c768bde": "ไม่มี agent ที่ตรงกับการค้นหา",
+          "48c6a5a9b4": "ค้นหา agent...",
           "9c6b59fe58": "ตั้งเป็นค่าเริ่มต้น"
         },
         "AgentSettingsDialog": {
@@ -15087,6 +15494,7 @@
           "8c3b621ddf": "โปรเจกต์",
           "4a3986b200": "สถานะ",
           "770d458144": "จัดกลุ่มตาม",
+          "5651b216c6": "โปรเจกต์ที่ไม่รู้จัก",
           "none": "ไม่มี",
           "search": "ค้นหา",
           "showSearch": "แสดงการค้นหา",
@@ -15117,6 +15525,8 @@
       },
       "confirmation": {
         "skip": {
+          "saved": "ครั้งหน้าจะข้ามการยืนยันนี้",
+          "savedDescription": "เปลี่ยนได้ในการตั้งค่า",
           "openSettings": "เปิดการตั้งค่า"
         }
       },
@@ -15339,11 +15749,13 @@
           "updating": "กำลังอัปเดต…"
         },
         "ArtifactListSearchField": {
+          "placeholder": "ค้นหา...",
           "clear": "ล้างการค้นหา"
         },
         "ArtifactListTableHeader": {
           "name": "ชื่อ",
           "size": "ขนาด",
+          "actions": "การดำเนินการ",
           "selectAll": "เลือกทั้งหมด"
         },
         "typeMarkdown": "Markdown",
@@ -15369,6 +15781,7 @@
       },
       "ComposerParentWorktreePicker": {
         "none": "ไม่มี",
+        "searchPlaceholder": "ค้นหา workspace...",
         "noMatches": "ไม่มีรายการที่ตรงกัน"
       },
       "browserPane": {
@@ -15426,6 +15839,9 @@
       },
       "plugins": {
         "declarative": {
+          "KeyValue": {
+            "no": "ไม่พบรายการจาก"
+          },
           "Skeleton": {
             "loading": "กำลังโหลด"
           },
@@ -17674,7 +18090,11 @@
         "browse": {
           "presetAll": "ทั้งหมด",
           "searchLabel": "ค้นหา workspace",
+          "noWorkspaces": "ไม่พบ workspace",
           "sortBy": "เรียงตาม"
+        },
+        "scan": {
+          "noWorkspaces": "ไม่พบ workspace"
         },
         "review": {
           "refresh": "รีเฟรช"
@@ -18336,7 +18756,11 @@
     "automations": {
       "openIn": "เปิดใน",
       "chat": "แชต",
-      "terminal": "terminal"
+      "terminal": "terminal",
+      "runTerminalUnavailable": "terminal ของการรันไม่พร้อมใช้งาน"
+    },
+    "linearWorkspacePicker": {
+      "empty": "ไม่พบ workspace"
     },
     "RepositoryJiraProjectSection": {
       "keywordJira": "jira"
@@ -19146,6 +19570,9 @@
     }
   },
   "workspaceSpace": {
+    "table": {
+      "actions": "การดำเนินการ"
+    },
     "compact": {
       "linked": "ลิงก์แล้ว"
     },
