@@ -1,11 +1,94 @@
 {
+  "queueBatch": {
+    "changed": "คิวมีการเปลี่ยนแปลง ตรวจดูข้อความล่าสุดแล้วลองอีกครั้ง",
+    "stopping": "รอให้ agent หยุดก่อนส่งคิว",
+    "working": "รอให้ agent ทำงานเสร็จก่อนส่งคิว",
+    "unavailable": "รอให้การสนทนาพร้อมก่อนส่งคิว",
+    "prompt": "ตอบคำขอที่รออยู่ก่อนส่งคิว",
+    "editing": "แก้ไขข้อความในคิวให้เสร็จก่อนส่งคิว",
+    "held": "มีข้อความในคิวที่ถูกพักไว้และต้องส่งแยกต่างหาก",
+    "command": "คำสั่ง slash ในคิวต้องส่งแยกต่างหาก",
+    "separate": "ข้อความในคิวต้องส่งแยกต่างหาก",
+    "settings": "ข้อความในคิวใช้การตั้งค่าต่างกัน",
+    "limits": "ข้อความในคิวเกินขีดจำกัดของข้อความเดียว",
+    "incomplete": "ต้องโหลดคิวทั้งหมดก่อนจึงจะส่งข้อความทั้งหมดได้"
+  },
+  "agentLaunch": {
+    "connectSsh": "เชื่อมต่อ SSH host ของ workspace นี้ แล้วลองอีกครั้ง",
+    "sshUnavailable": "SSH host นี้เปิด terminal ไม่ได้ เปิด terminal ใน workspace แล้วเริ่ม agent ที่นั่น",
+    "reconnectServer": "เชื่อมต่อเซิร์ฟเวอร์ Orca ของ workspace นี้ใหม่ แล้วลองอีกครั้ง",
+    "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์ของ workspace นี้ แล้วลองอีกครั้ง",
+    "checkSettings": "ตรวจสอบการตั้งค่าการเปิดของ agent แล้วลองอีกครั้ง",
+    "invalidArgs": "อาร์กิวเมนต์ CLI ของ {{value0}} มีเครื่องหมายคำพูดที่ไม่ได้ปิด แก้ไขแล้วลองอีกครั้ง",
+    "terminalPreparationFailed": "เปิด terminal สำหรับ {{value0}} ไม่ได้ ตรวจสอบการเชื่อมต่อ workspace และการตั้งค่า agent แล้วลองอีกครั้ง",
+    "terminalPromptFailed": "Orca เปิด terminal สำหรับ {{value0}} แล้ว แต่ส่ง prompt ไปไม่ได้ ส่ง prompt ใน terminal นั้น",
+    "opencode": {
+      "versionUnreadable": "Orca อ่านเวอร์ชันของ OpenCode ไม่ได้ รันคำสั่ง OpenCode ที่ตั้งค่าไว้พร้อม --version เพื่อตรวจผลลัพธ์ หรือไม่ต้องเลือกโมเดล",
+      "updateRequired": "OpenCode เวอร์ชันนี้เริ่มด้วยโมเดลที่เลือกอย่างปลอดภัยไม่ได้ อัปเดต OpenCode เป็นรุ่นที่รองรับ หรือไม่ต้องเลือกโมเดล",
+      "invalidConfig": "OpenCode ใช้โมเดลที่เลือกกับการตั้งค่าการเปิดไม่ได้ ตรวจสอบการตั้งค่าการเปิดของ OpenCode แล้วลองอีกครั้ง หรือไม่ต้องเลือกโมเดล",
+      "unsupportedLaunch": "OpenCode ใช้โมเดลที่เลือกกับการเปิดครั้งนี้ไม่ได้ เปิด terminal ในเครื่องใหม่ด้วยอาร์กิวเมนต์ที่รองรับ หรือไม่ต้องเลือกโมเดล",
+      "notFound": "ไม่พบ OpenCode ติดตั้ง OpenCode หรือตั้งค่าคำสั่ง OpenCode ในการตั้งค่าเป็นพาธเต็ม หรือไม่ต้องเลือกโมเดล"
+    }
+  },
   "csv": {
+    "detectingDelimiter": "กำลังตรวจหาตัวคั่น…",
+    "indexProgress": "กำลังทำดัชนี CSV… {{percent}}%",
     "loadingCell": "กำลังโหลด…",
+    "nextRows": "แถวถัดไป",
+    "previousRows": "แถวก่อนหน้า",
+    "readOnlyPreview": "ตัวอย่างไฟล์ขนาดใหญ่ · อ่านอย่างเดียว",
+    "resizeColumn": "ปรับขนาดคอลัมน์ {{column}}",
+    "rowWindow": "แถว {{first}}–{{last}}",
+    "editor": "ตัวแก้ไข CSV",
+    "editCell": "แก้ไขแถว {{row}} คอลัมน์ {{column}}",
+    "filterRows": "กรองแถว",
+    "edit": "แก้ไขเซลล์",
     "copy": "คัดลอก",
     "paste": "วาง",
+    "rows": "แถว",
     "insertRowAbove": "แทรกแถวด้านบน",
     "insertRowBelow": "แทรกแถวด้านล่าง",
-    "columns": "คอลัมน์"
+    "deleteRows": "ลบแถวที่เลือก",
+    "columns": "คอลัมน์",
+    "newColumn": "คอลัมน์ {{column}}",
+    "insertColumnBefore": "แทรกคอลัมน์ก่อนหน้า",
+    "insertColumnAfter": "แทรกคอลัมน์ถัดไป",
+    "moveColumnLeft": "ย้ายคอลัมน์ไปทางซ้าย",
+    "moveColumnRight": "ย้ายคอลัมน์ไปทางขวา",
+    "deleteColumns": "ลบคอลัมน์ที่เลือก",
+    "sort": "เรียงลำดับ",
+    "sortAscending": "เรียงคอลัมน์ที่เลือกจากน้อยไปมาก",
+    "sortDescending": "เรียงคอลัมน์ที่เลือกจากมากไปน้อย",
+    "originalOrder": "ลำดับแถวเดิม",
+    "inspectionOnly": "ดูอย่างเดียว · ลำดับแถวในไฟล์ไม่เปลี่ยน",
+    "error": {
+      "tooManyCells": "CSV มีเซลล์มากเกินกว่าจะแสดงตัวอย่างได้อย่างปลอดภัย",
+      "recordTooLarge": "เรคคอร์ด CSV ใหญ่เกินกว่าจะแสดงตัวอย่างได้อย่างปลอดภัย",
+      "tooManyPages": "CSV มีหน้ามากเกินกว่าจะแสดงตัวอย่างได้อย่างปลอดภัย",
+      "previewRecordLimit": "เรคคอร์ด CSV เกินขีดจำกัดการแสดงตัวอย่าง 1 MB",
+      "binaryData": "ไฟล์นี้มีข้อมูลไบนารี",
+      "previewColumnLimit": "CSV เกินขีดจำกัดการแสดงตัวอย่าง 4,096 คอลัมน์",
+      "changedOnDisk": "CSV บนดิสก์มีการเปลี่ยนแปลง โหลดไฟล์ใหม่เพื่อรีเฟรชตัวอย่าง",
+      "pageBoundaryMismatch": "ขอบเขตหน้าของ CSV ไม่ตรงกัน โหลดตัวอย่างใหม่",
+      "canceled": "ยกเลิกการแสดงตัวอย่าง CSV แล้ว",
+      "workerFailed": "worker แสดงตัวอย่าง CSV ล้มเหลว โหลดไฟล์ใหม่เพื่อลองอีกครั้ง",
+      "workerUnreadableResponse": "worker แสดงตัวอย่าง CSV ส่งผลลัพธ์ที่อ่านไม่ได้",
+      "cellMissing": "ไม่มีแถวหรือคอลัมน์ CSV ที่เลือกอยู่แล้ว",
+      "rowMissing": "ไม่มีแถว CSV ที่เลือกอยู่แล้ว",
+      "columnLimit": "CSV เกินขีดจำกัด 4,096 คอลัมน์",
+      "recordLimit": "เรคคอร์ด CSV เกินขีดจำกัด 1 MB",
+      "tableEditBudget": "การแก้ไขตารางต้องไม่เกิน 1 MiB ใช้มุมมองซอร์สสำหรับการเปลี่ยนแปลงที่ใหญ่กว่านี้",
+      "editConflict": "CSV มีการเปลี่ยนแปลงระหว่างแก้ไขเซลล์นี้ ยกเลิกแล้วลองอีกครั้ง",
+      "saveFailed": "บันทึก CSV ไม่ได้ การแก้ไขยังอยู่ในฉบับร่าง",
+      "pasteConflict": "CSV มีการเปลี่ยนแปลงก่อนวางเสร็จ ลองอีกครั้ง",
+      "copyTooManyCells": "เลือกเซลล์ให้น้อยลงเพื่อคัดลอกในครั้งเดียว",
+      "copyTooLarge": "เซลล์ที่เลือกใหญ่เกินกว่าจะคัดลอกได้อย่างปลอดภัย",
+      "pasteExceedsTable": "ข้อมูลที่วางเกินขนาดตาราง เพิ่มแถวหรือคอลัมน์ก่อน",
+      "pasteTooManyCells": "เลือกเซลล์ให้น้อยลงเพื่อวางในครั้งเดียว"
+    }
+  },
+  "osDocumentOpen": {
+    "failed": "เปิดไฟล์ไม่สำเร็จ"
   },
   "sidebar": {
     "botsSplit": {
@@ -264,59 +347,256 @@
   },
   "browser": {
     "googleCookieClear": {
-      "clear": "ล้าง"
+      "signInKeyword": "ลงชื่อเข้าใช้",
+      "unavailable": "ใช้ไม่ได้กับโปรไฟล์นี้บน host ที่เลือก",
+      "action": "ล้าง cookie ของ Google…",
+      "confirmTitle": "ล้าง cookie ของ Google จาก {{profile}} หรือไม่",
+      "confirmDescription": "ระบบจะออกจากระบบ Google ในเบราว์เซอร์ของ Orca สำหรับโปรไฟล์นี้ เว็บไซต์อื่นยังคงลงชื่อเข้าใช้อยู่",
+      "clear": "ล้าง",
+      "cleared": "ล้าง cookie ของ Google จาก {{profile}} แล้ว",
+      "empty": "ไม่มี cookie ของ Google ให้ล้างใน {{profile}}",
+      "remaining": "นำ cookie ของ Google บางรายการออกจาก {{profile}} ไม่ได้ ลองอีกครั้ง",
+      "unverified": "ตรวจสอบ cookie ของ Google ใน {{profile}} ไม่ได้ ลองอีกครั้ง",
+      "fe3f6e1721": "cookie ของ Google",
+      "explanationUpdated": "Orca นำเข้า cookie เซสชันของ Google และข้าม cookie ตรวจสอบความสมบูรณ์ที่ผูกกับอุปกรณ์ หาก Google ค้างอยู่ที่บัญชีผิดหรือออกจากระบบอยู่เรื่อย ๆ ให้ล้าง cookie ของ Google จากโปรไฟล์ที่ใช้งานอยู่ แล้วลงชื่อเข้าใช้อีกครั้ง เว็บไซต์อื่นยังคงลงชื่อเข้าใช้อยู่"
+    },
+    "guestRecovery": {
+      "failed": "หน้าเบราว์เซอร์หยุดทำงานโดยไม่คาดคิด ลองอีกครั้งเพื่อกู้คืน"
+    },
+    "claimedDownload": {
+      "saved": "บันทึกไปที่ {{place}} แล้ว"
+    },
+    "serverPage": {
+      "download": {
+        "started": "กำลังดาวน์โหลดไปที่ {{path}} บน {{host}}",
+        "saveHere": "บันทึกลงคอมพิวเตอร์นี้",
+        "copying": "กำลังดาวน์โหลด {{filename}} ลงคอมพิวเตอร์นี้…",
+        "copied": "บันทึกไปที่ {{path}} แล้ว",
+        "copyFailed": "บันทึก {{filename}} ลงคอมพิวเตอร์นี้ไม่ได้",
+        "showInFolder": "แสดงในโฟลเดอร์"
+      },
+      "print": {
+        "failed": "บันทึกหน้าเป็น PDF ไม่ได้"
+      }
     },
     "clientHosted": {
-      "details": "รายละเอียด"
+      "preparationFailed": "เริ่มเบราว์เซอร์ระยะไกลบนเดสก์ท็อปนี้ไม่ได้ ตรวจสอบการเชื่อมต่อที่จับคู่ไว้แล้วลองอีกครั้ง",
+      "runsOnServerTitle": "แท็บนี้ทำงานบนเซิร์ฟเวอร์",
+      "runsOnServerBody": "เปิดที่นั่นเพื่อทำงานต่อ",
+      "details": "รายละเอียด",
+      "noBrowserTitle": "เปิดแท็บนี้ที่นี่ไม่ได้",
+      "noBrowserBody": "เซิร์ฟเวอร์นี้ไม่มีเบราว์เซอร์",
+      "download": {
+        "started": "กำลังดาวน์โหลด {{filename}}…",
+        "completed": "ดาวน์โหลด {{filename}} แล้ว",
+        "canceled": "ยกเลิกการดาวน์โหลดแล้ว",
+        "failed": "ดาวน์โหลดไม่สำเร็จ"
+      },
+      "hostPaneOfflineTitle": "อุปกรณ์นั้นไม่ได้เชื่อมต่ออยู่แล้ว",
+      "hostPaneNamedTitle": "แสดงบน {{device}}",
+      "hostPaneTitle": "แสดงบนอุปกรณ์อื่น",
+      "hostPaneOfflineDescription": "หน้านี้ยังคงอยู่ในรายการเพื่อให้ปิดจากที่นี่ได้ และจะกลับมาเมื่ออุปกรณ์เชื่อมต่อใหม่",
+      "hostPaneDescription": "หน้านี้แสดงผลบนเดสก์ท็อปที่จับคู่ไว้ซึ่งเปิดหน้านี้",
+      "hostRowClose": "ปิดหน้าที่โฮสต์ไว้",
+      "hostRowCloseFailed": "ปิดหน้านี้ไม่ได้ อุปกรณ์ที่โฮสต์อยู่อาจไม่ว่าง ลองอีกครั้ง",
+      "hostRowOfflineNamed": "ออฟไลน์ — เคยโฮสต์บน {{device}}",
+      "hostRowOffline": "ออฟไลน์ — อุปกรณ์ที่โฮสต์อยู่ปิดไปแล้ว",
+      "hostRowNamed": "โฮสต์บน {{device}}",
+      "hostRow": "โฮสต์บนอุปกรณ์อื่น",
+      "teammatePaneTitle": "เปิดบนคอมพิวเตอร์ของ {{name}}",
+      "teammatePaneDescription": "แท็บเบราว์เซอร์ของ {{name}} แสดงบนคอมพิวเตอร์ของเขาเอง"
     },
     "navigation": {
       "back": "กลับ",
       "forward": "ส่งต่อ",
       "reload": "โหลดใหม่"
     },
+    "reopenOnServer": {
+      "action": "เปิดบนเซิร์ฟเวอร์",
+      "pending": "กำลังเปิด…",
+      "caveat": "เปิดบนเซิร์ฟเวอร์ที่ที่อยู่ล่าสุดของหน้านี้ สถานะการลงชื่อเข้าใช้อาจต่างกัน",
+      "failed": "เปิดหน้านี้บน host ระยะไกลไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+    },
+    "deviceMove": {
+      "toThisComputer": "เปิดบนคอมพิวเตอร์นี้",
+      "toHost": "เปิดบน {{host}}",
+      "tooltip": "เปิดที่อยู่นี้ในแท็บใหม่อีกฝั่งและปิดแท็บนี้ อาจต้องลงชื่อเข้าใช้อีกครั้ง",
+      "failedToThisComputer": "เปิดหน้านี้บนคอมพิวเตอร์นี้ไม่ได้"
+    },
     "sshRoute": {
+      "preparingTitle": "กำลังเชื่อมต่อผ่าน SSH host",
+      "errorTitle": "ใช้การกำหนดเส้นทางเบราว์เซอร์ผ่าน SSH ไม่ได้",
+      "errorDescription": "หน้าใน workspace นี้เปิดผ่าน SSH host ของ workspace และตั้งค่าการกำหนดเส้นทางไม่ได้",
       "retry": "ลองอีกครั้ง",
+      "tryAnyway": "ลองต่อไป",
+      "browseLocally": "เปิดในเครื่อง",
+      "forwardingBlockedTitle": "เซิร์ฟเวอร์ SSH บล็อกการรับส่งข้อมูลของเบราว์เซอร์",
+      "sshUnavailableTitle": "การเชื่อมต่อ SSH ใช้ไม่ได้",
+      "forwardingBlockedDescription": "เซิร์ฟเวอร์นี้ปฏิเสธการส่งต่อ TCP (มักเป็น “AllowTcpForwarding no” ในการตั้งค่า sshd) ซึ่งจำเป็นต่อการเปิดเว็บผ่านเซิร์ฟเวอร์ ขอให้ผู้ดูแลระบบอนุญาตการส่งต่อ หรือเปิดเว็บจากอุปกรณ์นี้แทน",
+      "sshUnavailableDescription": "หน้าใน workspace นี้เปิดผ่าน SSH host ของ workspace และขณะนี้ใช้การเชื่อมต่อนั้นไม่ได้ เชื่อมต่อ host ใหม่แล้วลองอีกครั้ง",
       "showDetails": "แสดงรายละเอียด"
     },
+    "sshEgress": {
+      "routedTooltip": "เปิดเว็บผ่าน {{value0}}",
+      "localTooltip": "เปิดเว็บจากอุปกรณ์นี้ ไม่ใช่ {{value0}}",
+      "routedDetail": "การรับส่งข้อมูลเครือข่ายและ DNS ผ่าน SSH host ของ workspace",
+      "localDetail": "หน้าโหลดจากเครื่องนี้และเครือข่ายของเครื่องนี้",
+      "settingsLink": "การตั้งค่าการกำหนดเส้นทาง"
+    },
+    "remoteEgress": {
+      "clientHostedTooltip": "เปิดเว็บผ่าน {{value0}}",
+      "streamedTooltip": "เปิดเว็บบน {{value0}}",
+      "clientHostedDetail": "หน้าแสดงผลบนอุปกรณ์นี้ การรับส่งข้อมูลเครือข่ายและ DNS ผ่าน host ระยะไกล",
+      "streamedDetail": "หน้าทำงานบน host ระยะไกลและสตรีมมายังอุปกรณ์นี้",
+      "teammateTooltip": "เปิด localhost ผ่าน {{value0}}",
+      "teammateDetail": "หน้าแสดงผลบนอุปกรณ์นี้ หน้า localhost ผ่าน host ที่แชร์ ส่วนเว็บไซต์อื่นโหลดจากเครือข่ายของเครื่องนี้"
+    },
+    "remote": {
+      "findUnavailable": "ใช้การค้นหาในหน้าไม่ได้ขณะที่หน้านี้สตรีมจาก host ระยะไกล",
+      "selectionTooLargeToCopy": "ส่วนที่เลือกใหญ่เกินกว่าจะคัดลอกจากหน้าที่สตรีมจาก host ระยะไกล"
+    },
     "userAgentMigration": {
+      "degradedDescription": "ตรวจสอบตัวเลือกตัวตนเบราว์เซอร์แบบเก่าไม่ได้ เลือก Cleaned หรือ Native ในการตั้งค่าเบราว์เซอร์ การเปลี่ยนแปลงจะมีผลหลังรีสตาร์ต",
+      "description": "นำการตั้งค่า user-agent รายโปรไฟล์ออกแล้ว เลือก Cleaned หรือ Native ในการตั้งค่าเบราว์เซอร์ การเปลี่ยนแปลงจะมีผลหลังรีสตาร์ต",
+      "title": "ตัวตนเบราว์เซอร์ใช้กับทั้งแอปแล้ว",
       "openSettings": "เปิดการตั้งค่า"
     },
+    "request": {
+      "pairedServerWorkspace": "workspace นี้ทำงานบนเซิร์ฟเวอร์ที่จับคู่ไว้ ใช้แท็บเบราว์เซอร์ของเซิร์ฟเวอร์นั้น",
+      "floatingWorkspaceDisabled": "workspace แบบลอยถูกปิดใช้งานบนเดสก์ท็อปนี้"
+    },
     "newTab": {
+      "emptyHint": "ค้นหาหรือป้อนที่อยู่ด้านบน เว็บไซต์ที่เข้าชม dev server ที่ทำงานใน workspace นี้ รวมถึง PR และ issue ของ workspace จะแสดงที่นี่",
+      "openServerFailed": "เปิด {{address}} ไม่ได้",
+      "removedFromHistory": "นำ “{{title}}” ออกจากประวัติแล้ว",
+      "removeSuggestion": "นำออกจากประวัติ",
       "suggested": "แนะนำ",
       "thisWorkspace": "workspace นี้",
       "undo": "เลิกทำ",
       "checks": {
+        "canceled": "ยกเลิก check แล้ว",
         "failing": "check ล้มเหลว",
         "passing": "check ผ่าน",
         "pending": "การตรวจสอบรอดำเนินการ"
-      }
+      },
+      "runningElsewhere": "{{count}} รายการกำลังทำงานใน workspace อื่น"
+    },
+    "managedProfile": {
+      "createFailed": "สร้างโปรไฟล์เบราว์เซอร์ของ workspace นี้ไม่ได้ ปิดแท็บนี้แล้วเปิดแท็บใหม่เพื่อลองอีกครั้ง"
+    },
+    "extensions": {
+      "menu": "ส่วนขยาย",
+      "empty": "ไม่มีส่วนขยายที่เปิดใช้สำหรับโปรไฟล์นี้",
+      "visitWebStore": "ไปที่ Chrome Web Store",
+      "openWebStoreFailed": "เปิด Chrome Web Store ไม่ได้",
+      "manage": "จัดการส่วนขยาย"
     },
     "history": {
+      "clear": "ล้างประวัติ",
       "clearAllTime": "ตลอดเวลา",
+      "clearLastHour": "ชั่วโมงที่แล้ว",
+      "clearRange": "ล้างประวัติตั้งแต่",
       "clearToday": "วันนี้",
+      "cleared": "ล้างประวัติการเข้าชมแล้ว",
+      "description": "ค้นหาและจัดการประวัติการเข้าชม",
+      "empty": "หน้าที่เข้าชมจะแสดงที่นี่",
       "enterKey": "Enter",
       "escKey": "Esc",
       "menuItem": "ประวัติ",
+      "noMatches": "ไม่มีหน้าที่ตรงกับการค้นหา",
+      "remove": "นำออกจากประวัติ",
       "removeShort": "นำออก",
+      "search": "ค้นหาประวัติ",
       "title": "ประวัติ",
       "today": "วันนี้",
-      "yesterday": "เมื่อวาน"
+      "yesterday": "เมื่อวาน",
+      "showMore": "แสดงเพิ่ม (เหลืออีก {{count}})"
+    },
+    "viewport": {
+      "mobile-s": "มือถือ S — 320 × 568",
+      "mobile-m": "มือถือ M — 375 × 667",
+      "mobile-l": "มือถือ L — 425 × 812",
+      "tablet": "แท็บเล็ต — 768 × 1024",
+      "laptop": "แล็ปท็อป — 1024 × 768",
+      "laptop-l": "แล็ปท็อป L — 1440 × 900",
+      "desktop": "เดสก์ท็อป — 1920 × 1080"
     },
     "cookieImport": {
       "errors": {
-        "fileUnreadable": "อ่านไฟล์ที่เลือกไม่ได้"
+        "notAuthorized": "ไม่ได้รับอนุญาต",
+        "profileNotFound": "ไม่พบโปรไฟล์เซสชัน",
+        "invalidBrowserProfile": "ชื่อโปรไฟล์เบราว์เซอร์ไม่ถูกต้อง",
+        "browserNotFound": "ไม่พบเบราว์เซอร์ในระบบนี้",
+        "browserProfileDatabaseMissing": "ไม่พบฐานข้อมูล cookie ของโปรไฟล์ \"{{profile}}\"",
+        "fileUnreadable": "อ่านไฟล์ที่เลือกไม่ได้",
+        "fileInvalidJson": "ไฟล์ไม่ใช่ JSON ที่ถูกต้อง",
+        "fileNotArray": "ต้องเป็นอาร์เรย์ JSON ของออบเจ็กต์ cookie",
+        "fileEmpty": "ไฟล์ cookie ว่างเปล่า",
+        "fileNoValidCookies_one": "ไม่พบ cookie ที่ถูกต้อง ข้ามไป {{count}} รายการเนื่องจากฟิลด์ขาดหายหรือไม่ถูกต้อง",
+        "fileNoValidCookies_other": "ไม่พบ cookie ที่ถูกต้อง ข้ามไป {{count}} รายการเนื่องจากฟิลด์ขาดหายหรือไม่ถูกต้อง",
+        "databaseNotFound": "ไม่พบฐานข้อมูล cookie ของ {{browser}}",
+        "databaseCopyFailed": "คัดลอกฐานข้อมูล cookie ของ {{browser}} ไม่ได้ ลองปิด {{browser}} ก่อน",
+        "noCookies": "ไม่พบ cookie ใน {{browser}}",
+        "noValidCookies": "ไม่พบ cookie ที่ถูกต้องใน {{browser}}",
+        "allCookiesExpired": "cookie ทั้งหมดของ {{browser}} หมดอายุแล้ว",
+        "encryptionKeyDenied": "เข้าถึงคีย์เข้ารหัสของ {{browser}} ไม่ได้ ระบบปฏิบัติการอาจปฏิเสธการเข้าถึง",
+        "readFailed": "อ่าน cookie ของ {{browser}} ไม่ได้",
+        "importFailed": "นำเข้า cookie จาก {{browser}} ไม่ได้",
+        "importFailedTryClosing": "นำเข้า cookie จาก {{browser}} ไม่ได้ ลองปิด {{browser}} ก่อน",
+        "importFailedWithLog": "นำเข้า cookie จาก {{browser}} ไม่ได้: {{detail}} รายละเอียดถูกเขียนไว้ที่ {{logPath}}",
+        "safariFullDiskAccess": "macOS ปฏิเสธการเข้าถึง cookie ของ Safari ให้สิทธิ์ Full Disk Access แก่ Orca ใน System Settings → Privacy & Security → Full Disk Access",
+        "macFullDiskAccess": "macOS ปฏิเสธการเข้าถึง cookie ของ {{browser}} ให้สิทธิ์ Full Disk Access แก่ Orca ใน System Settings → Privacy & Security → Full Disk Access แล้วรีสตาร์ต Orca",
+        "connectionEnded": "การเชื่อมต่อกับเซิร์ฟเวอร์นี้สิ้นสุดระหว่างการนำเข้า เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+        "serverRepaired": "เซิร์ฟเวอร์นี้ถูกจับคู่ใหม่ระหว่างการนำเข้า ลองอีกครั้ง",
+        "sshHostDisconnected": "หน้านี้ไม่ได้เชื่อมต่อผ่าน SSH host แล้ว เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+        "pageChanged": "หน้านี้ถูกปิดหรือเปลี่ยนโปรไฟล์ระหว่างการนำเข้า ลองอีกครั้ง",
+        "noCookiesForSites": "ไม่พบ cookie สำหรับ {{sites}}",
+        "serverCantImportSites": "อัปเดต Orca บนเซิร์ฟเวอร์นี้เพื่อนำเข้าเว็บไซต์ที่เลือก",
+        "noRefreshSource": "ไม่มีการนำเข้าเบราว์เซอร์ให้รีเฟรชสำหรับโปรไฟล์นี้"
       },
       "notice": {
+        "failed": "นำเข้า cookie ล้มเหลว: {{reason}}",
+        "importedCount_one": "นำเข้า cookie แล้ว {{countLabel}} รายการ",
+        "importedCount_other": "นำเข้า cookie แล้ว {{countLabel}} รายการ",
         "reload": "โหลดใหม่"
+      },
+      "sshPage": {
+        "stored": "เก็บไว้ในเบราว์เซอร์สำหรับ {{host}}",
+        "googleCookiesSkipped": "ไม่ได้นำเข้า cookie ของ Google เปิดหน้าที่เปิดเว็บผ่าน {{host}} แล้วลงชื่อเข้าใช้ Google"
+      },
+      "agentPrompt": {
+        "titleSingle": "agent ต้องการการลงชื่อเข้าใช้ {{site}}",
+        "titleMany": "agent ต้องการการลงชื่อเข้าใช้ {{count}} เว็บไซต์",
+        "importSingle": "นำเข้า cookie ของ {{site}} จาก {{source}} มายังโปรไฟล์นี้ เว็บไซต์อื่นไม่ได้รับผลกระทบ",
+        "importMany": "นำเข้า cookie ของ {{sites}} จาก {{source}} มายังโปรไฟล์นี้ เว็บไซต์อื่นไม่ได้รับผลกระทบ",
+        "refreshSingle": "รีเฟรช cookie ของ {{site}} จาก {{source}} มายังโปรไฟล์นี้ เว็บไซต์อื่นไม่ได้รับผลกระทบ",
+        "refreshMany": "รีเฟรช cookie ของ {{sites}} จาก {{source}} มายังโปรไฟล์นี้ เว็บไซต์อื่นไม่ได้รับผลกระทบ",
+        "deny": "ไม่อนุญาต"
       }
     },
     "passwords": {
       "savePrompt": {
+        "open": "ข้อเสนอบันทึกรหัสผ่าน",
+        "updateTitle": "อัปเดตรหัสผ่านหรือไม่",
+        "saveTitle": "บันทึกรหัสผ่านหรือไม่",
         "username": "ชื่อผู้ใช้",
-        "notNow": "ไว้ทีหลัง"
+        "password": "รหัสผ่าน",
+        "never": "ไม่ต้องบันทึกสำหรับเว็บไซต์นี้",
+        "notNow": "ไว้ทีหลัง",
+        "saveChip": "บันทึกรหัสผ่าน",
+        "updateChip": "อัปเดตรหัสผ่าน"
       },
       "fill": {
-        "noUsername": "(ไม่มีชื่อผู้ใช้)"
+        "noUsername": "(ไม่มีชื่อผู้ใช้)",
+        "title": "การลงชื่อเข้าใช้ที่บันทึกไว้",
+        "otherLogins": "การลงชื่อเข้าใช้อื่นในเว็บไซต์นี้"
+      },
+      "import": {
+        "copyFailed": "คัดลอกรหัสผ่านที่บันทึกไว้ของ {{browser}} ไม่ได้ ลองปิด {{browser}} ก่อน",
+        "invalidProfile": "โปรไฟล์ {{browser}} ไม่ถูกต้อง",
+        "notFound": "ไม่พบรหัสผ่านที่บันทึกไว้ใน {{browser}}",
+        "readFailed": "อ่านรหัสผ่านที่บันทึกไว้ของ {{browser}} ไม่ได้",
+        "unsupportedBrowser": "เบราว์เซอร์นี้ไม่รองรับบนแพลตฟอร์มนี้"
       }
     },
     "toolbar": {
@@ -336,6 +616,7 @@
       "expandNotes": "ขยายบันทึก"
     },
     "profileCookieClear": {
+      "unavailable": "ใช้ไม่ได้กับโปรไฟล์นี้บน host ที่เลือก",
       "clear": "ล้าง"
     },
     "grabToast": {
@@ -350,6 +631,9 @@
       "clear": "ล้างการเลือก"
     },
     "import": {
+      "category": {
+        "extensions": "ส่วนขยาย"
+      },
       "completeTitle": "นำเข้าเสร็จแล้ว",
       "retry": "ลองอีกครั้ง",
       "fromLabel": "จาก",
@@ -17883,7 +18167,8 @@
             "3d81bf3ab3": "API token",
             "e91b9a4073": "you@example.com",
             "2849ddb295": "อีเมล Atlassian",
-            "8d1223fa5c": "ชื่อผู้ใช้"
+            "8d1223fa5c": "ชื่อผู้ใช้",
+            "70035652d7": "รหัสผ่าน"
           }
         }
       },
@@ -18005,6 +18290,7 @@
       "star": {
         "nag": {
           "StarNagToastHost": {
+            "opening": "กำลังเปิด…",
             "dismiss": "ปิด"
           }
         }
@@ -18147,6 +18433,7 @@
         "httpAuth": {
           "title": "ลงชื่อเข้าใช้",
           "username": "ชื่อผู้ใช้",
+          "password": "รหัสผ่าน",
           "confirm": "ลงชื่อเข้าใช้"
         }
       },
