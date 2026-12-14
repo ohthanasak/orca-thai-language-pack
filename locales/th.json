@@ -16544,109 +16544,284 @@
           "forkOf": "fork ของ {{value0}}",
           "resetDone": "รีเซ็ตไอคอนและสีแล้ว",
           "undo": "เลิกทำ",
+          "styleLetters": "ตัวอักษร",
           "styleImage": "รูปภาพ",
+          "faviconPlaceholder": "เว็บไซต์สำหรับ favicon",
+          "lettersInput": "ไม่เกิน 2 ตัวอักษร",
+          "lettersPlaceholder": "1–2 ตัวอักษร",
+          "useLetters": "ใช้ “{{value0}}”",
           "openSettings": "เปิดการตั้งค่า",
+          "noIconFound": "ไม่พบไอคอน",
           "githubAvatar": "อวาตาร์ GitHub",
+          "websiteIcon": "ไอคอนเว็บไซต์",
           "fetchIcon": "fetch",
+          "uploadTooLarge": "เกิน 256 KB",
           "options": "ตัวเลือก"
         }
       },
       "pet": {
         "pet": {
           "models": {
-            "a84d5677ff": "OpenCode"
+            "7433516faf": "Gremlin",
+            "a84d5677ff": "OpenCode",
+            "2528586aa7": "Claudino"
           }
         }
       },
       "onboarding": {
+        "AgentStep": {
+          "e6a369bd04": "agent ยอดนิยม",
+          "d7b3ef168b": "พบในระบบ",
+          "9c163bb0e0": "วิธีติดตั้ง",
+          "1eee1c7bd8": "ไม่พบ agent ใน PATH เลือกหนึ่งตัวเพื่อติดตั้งภายหลัง หรือดำเนินการต่อด้วย terminal เปล่า",
+          "hideAgents": "ซ่อน agent",
+          "yoloModeLabel": "โหมด Yolo",
+          "yoloPermissionsDescription": "agent จะรันคำสั่งและแก้ไขไฟล์โดยไม่ถาม และบางตัวยังข้าม sandbox ของตัวเองด้วย ใช้เฉพาะในโปรเจกต์ที่เชื่อถือ",
+          "showMoreAgents_one": "แสดง agent เพิ่มอีก {{count}} ตัว →",
+          "showMoreAgents_other": "แสดง agent เพิ่มอีก {{count}} ตัว →",
+          "agentNotOnPath": "<agent>{{agent}}</agent> ยังไม่อยู่ใน PATH Orca จะตั้งเป็นค่าเริ่มต้นไว้ และติดตั้งได้ทุกเมื่อ",
+          "showMoreAgents": "แสดง agent เพิ่มอีก {{value0}} ตัว →"
+        },
         "IntegrationsStep": {
+          "277f30eb34": "Linear, GitLab, Bitbucket, Azure DevOps, Gitea และ Jira อยู่ใน การตั้งค่า > การผสานรวม",
+          "3a3e360289": "แหล่งที่มาของงานเพิ่มเติม",
           "80e3ce0bc9": "ตรวจสอบอีกครั้ง",
           "04ef416712": "เพิ่มการเข้าถึง Linear",
           "dd9c186a8b": "เพิ่มการเข้าถึง workspace",
           "27743304b1": "Linear",
+          "af69f42372": "กด Enter เพื่อรันการยืนยันตัวตนของ GitHub CLI ตรวจสอบ GitHub อีกครั้งหลังขั้นตอนในเบราว์เซอร์หรืออุปกรณ์เสร็จสิ้น",
+          "f9d2e12d17": "คำสั่งลงชื่อเข้าใช้ GitHub",
+          "6d469169f2": "ตั้งค่า GitHub",
+          "bd5d976fb2": "ติดตั้ง gh",
+          "50db38cf4b": "pull request, issue และสถานะ check",
           "c1547656f0": "กำลังตรวจสอบ…",
+          "8405043962": "ต้องลงชื่อเข้าใช้",
+          "5c115cb713": "ยังไม่ได้ติดตั้ง CLI",
           "217beb0658": "GitHub",
+          "4983ae7433": "เพิ่มสิทธิ์เข้าถึง Linear ด้วย Personal API key key แบบสิทธิ์เต็มจะแสดงทุกทีมที่เจ้าของ key เข้าถึงได้",
           "d6e5dba05a": "ลงชื่อเข้าใช้",
-          "0b4a7d23ab": "กำลังลงชื่อเข้าใช้"
+          "0b4a7d23ab": "กำลังลงชื่อเข้าใช้",
+          "linearWorkspacesLinkedSingular": "ลิงก์แล้ว {{count}} workspace เพิ่ม workspace อื่นหรือแทนที่ key แบบจำกัดได้ทุกเมื่อ",
+          "linearWorkspacesLinkedPlural": "ลิงก์แล้ว {{count}} workspace เพิ่ม workspace อื่นหรือแทนที่ key แบบจำกัดได้ทุกเมื่อ"
         },
         "NotificationStep": {
           "3bede04483": "ส่งการแจ้งเตือนทดสอบ",
           "dc897423e1": "เลือกเสียงแจ้งเตือน",
+          "0fe570690c": "เลือกเสียงเตือนที่ Orca เล่นหลังแสดงการแจ้งเตือนบนเดสก์ท็อป",
+          "0af746e41f": "เลือกเสียง",
+          "e52aacf380": "กำลังโหลดการตั้งค่าการแจ้งเตือน…",
+          "3cd5374e22": "การตั้งค่าการแจ้งเตือนยังโหลดไม่เสร็จ",
           "b6a994e36e": "เล่นเสียงแจ้งเตือนไม่ได้",
           "c0692baa52": "เลือกไฟล์ที่กำหนดเอง",
           "ac80d97e02": "เปลี่ยนไฟล์ที่กำหนดเอง",
-          "4f6a1da718": "เปิดการตั้งค่าระบบ"
+          "56b836215c": "กำลังตรวจสอบสิทธิ์การแจ้งเตือน…",
+          "fd84d3e9b8": "เปิดการแจ้งเตือนแล้ว",
+          "4f7bce5644": "macOS จะแจ้งเตือนเมื่อ agent ทำงานเสร็จหรือ terminal ต้องการความสนใจ",
+          "95d99b52fa": "อนุญาตการแจ้งเตือนสำหรับ Orca",
+          "4f6a1da718": "เปิดการตั้งค่าระบบ",
+          "90b5d2e363": "macOS ไม่ได้ส่งการแจ้งเตือนของ Orca"
         },
         "OnboardingFlow": {
-          "a249f81538": "Orca"
+          "1b5e182e9f": "ยินดีต้อนรับสู่ Orca",
+          "adaa0aa627": "ไปที่ขั้นตอนการเริ่มต้นใช้งาน {{value0}}: {{value1}}",
+          "a249f81538": "Orca",
+          "277ba45540": "การเริ่มต้นใช้งาน Orca",
+          "97c42cda00": "ติดตั้ง GitHub CLI เพื่อ:",
+          "ae3b00ca82": "ตั้งค่างานจาก GitHub",
+          "ff92d15436": "Orca จะแจ้งเตือนเมื่อ agent ทำงานเสร็จหรือต้องการความช่วยเหลือ",
+          "b054332836": "ตั้งค่าการแจ้งเตือน",
+          "f396db9f20": "ปรับให้รู้สึกเหมือนบ้าน",
+          "198b148b3c": "เลือก agent เริ่มต้น",
+          "windowsTerminalTitle": "ตั้งค่าเริ่มต้นของ terminal บน Windows",
+          "windowsTerminalSubtitle": "เลือก shell เริ่มต้นสำหรับบานหน้าต่างใหม่ และลักษณะการทำงานของการคลิกขวาใน terminal",
+          "stepOfTotal": "{{current}} จาก {{total}}"
         },
         "OnboardingFooter": {
-          "ba58547306": "กลับ"
+          "ba58547306": "กลับ",
+          "111d3f8d92": "ตั้งค่าภายหลัง"
+        },
+        "OnboardingInlineCommandTerminal": {
+          "4123609efd": "กำลังเริ่ม terminal..."
+        },
+        "OnboardingSkipConfirmationDialog": {
+          "9f47f345a4": "ใช้เวลาไม่นาน",
+          "e4726b2d50": "ข้ามการเริ่มต้นใช้งานหรือไม่"
         },
         "ThemeStep": {
+          "a4b254779d": "ปุ่ม Option ของ macOS",
+          "6c51398942": "เมาส์",
           "b3a99a2d29": "หน้าต่าง",
+          "86c0f1caa2": "ระยะขอบ",
+          "06a24f4f2d": "สี",
+          "c021e9dddd": "ชุดสีของธีม",
           "ab2a583a97": "เคอร์เซอร์",
+          "cc1858e19e": "ฟอนต์",
           "248c812283": "นำเข้า",
+          "7ee9234e54": "พบการตั้งค่า Ghostty",
+          "78b6386140": "นำเข้าจาก Ghostty แล้ว",
+          "2c3aa538f8": "กำลังค้นหาการตั้งค่า Ghostty…",
           "ad192706e6": "สว่าง",
           "fa7b673ea9": "มืด",
           "827ea7b4a2": "ตามระบบ",
+          "699ddf83c2": "นำเข้าการตั้งค่า Ghostty ไม่สำเร็จ",
+          "16a9f0446a": "ไม่พบการตั้งค่า Ghostty ให้นำเข้า",
           "ad19e5c916": "กำลังนำเข้า…",
-          "906c4373fe": "settings การตั้งค่า"
+          "906c4373fe": "settings การตั้งค่า",
+          "moreTerminalOptions": "ตัวเลือก terminal เพิ่มเติม รวมถึงฟอนต์ เคอร์เซอร์ และชุดสี อยู่ใน <settings>การตั้งค่า → terminal</settings>",
+          "8ca01945f2": "เส้นแบ่ง"
+        },
+        "use": {
+          "onboarding": {
+            "flow": {
+              "52acfbef51": "บันทึกความคืบหน้าไม่ได้"
+            }
+          }
         },
         "WindowsTerminalStep": {
           "powerShell": "PowerShell",
+          "powerShellPwsh": "ใช้ PowerShell 7 ขึ้นไปเมื่อมี และใช้ Windows PowerShell เป็นตัวสำรอง",
+          "powerShellInbox": "ใช้ Windows PowerShell ที่มีในทุกการติดตั้ง Windows ที่รองรับ",
           "commandPrompt": "Command Prompt",
+          "commandPromptDescription": "เปิดบานหน้าต่าง terminal ใหม่ด้วยลักษณะการทำงานแบบ cmd.exe ดั้งเดิม",
           "gitBash": "Git Bash",
+          "gitBashDescription": "ใช้ bash.exe ของ Git for Windows สำหรับเวิร์กโฟลว์ shell แบบ Unix",
+          "gitBashUnavailable": "เลือกไว้ แต่ไม่พบ Git Bash บนเครื่องนี้",
           "wsl": "WSL",
-          "rightClickPasteDescription": "คลิกขวาเพื่อวางจากคลิปบอร์ด Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท"
+          "wslDescription": "เริ่มบานหน้าต่าง terminal ใหม่ใน distro เริ่มต้นของ Windows Subsystem for Linux",
+          "wslUnavailable": "เลือกไว้ แต่ไม่พบ WSL บนเครื่องนี้",
+          "rightClickPaste": "วางเมื่อคลิกขวา",
+          "rightClickPasteDescription": "คลิกขวาเพื่อวางจากคลิปบอร์ด Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท",
+          "rightClickMenu": "เปิดเมนูบริบท",
+          "rightClickMenuDescription": "การคลิกขวาจะเปิดเมนู terminal วางจากเมนูหรือแป้นพิมพ์",
+          "loading": "กำลังโหลดการตั้งค่า terminal...",
+          "defaultShell": "shell เริ่มต้น",
+          "defaultShellDescription": "เลือก shell ที่ Orca เปิดสำหรับบานหน้าต่าง terminal ใหม่บน Windows",
+          "wslDistribution": "WSL distribution",
+          "wslDistributionDescription": "ใช้ distribution เริ่มต้นของ Windows หรือเลือก distro ที่ติดตั้งไว้",
+          "loadingDistros": "กำลังโหลด distribution",
+          "windowsDefault": "ค่าเริ่มต้นของ Windows",
+          "rightClickBehavior": "ลักษณะการทำงานของการคลิกขวา",
+          "rightClickBehaviorDescription": "เลือกการทำงานของเมาส์ใน terminal ที่ตรงกับความเคยชินบน Windows"
+        },
+        "mac": {
+          "notification": {
+            "permission": {
+              "card": {
+                "f696515944": "คลิกอนุญาตในกล่องโต้ตอบของ macOS",
+                "721d2bedb6": "เปิด Allow notifications สำหรับ Orca ใน System Settings"
+              }
+            }
+          }
         },
         "FeatureSetupInlineTerminal": {
+          "789b59936e": "กด Enter เพื่อรันคำสั่งและยืนยัน npx หากถูกถาม ตั้งค่านี้ภายหลังในการตั้งค่าได้เช่นกัน",
+          "47fc6cc6dc": "คำสั่งตั้งค่า skill",
           "c767ab7061": "ตั้งค่า skill"
         }
       },
       "new": {
         "workspace": {
+          "manageSettings": {
+            "discardTitle": "ทิ้งการเปลี่ยนแปลงที่ยังไม่บันทึกหรือไม่",
+            "discardForProjectsDescription": "การเปิดการตั้งค่าโปรเจกต์จะปิดฟอร์มนี้และทิ้งการเปลี่ยนแปลงที่ยังไม่บันทึก",
+            "discardForHostsDescription": "การเปิดการตั้งค่า host จะปิดฟอร์มนี้และทิ้งการเปลี่ยนแปลงที่ยังไม่บันทึก",
+            "discardGenericDescription": "การออกจากฟอร์มนี้จะทิ้งการเปลี่ยนแปลงที่ยังไม่บันทึก"
+          },
           "SetProjectLocationDialog": {
             "title": "ตั้งตำแหน่งโปรเจกต์",
+            "description": "เลือกตำแหน่งของ {{project}} บน {{host}}",
             "browseFolder": "เรียกดูโฟลเดอร์",
-            "cloneFromUrl": "clone จาก URL"
+            "browseFolderHelp": "ใช้ checkout หรือโฟลเดอร์ที่มีอยู่บน host นี้",
+            "cloneFromUrl": "clone จาก URL",
+            "cloneFromUrlHelp": "clone repository นี้ไปยัง {{host}}",
+            "saveLocation": "ตั้งตำแหน่ง"
           },
           "SmartWorkspaceNameField": {
             "e57c53727c": "เพิ่มโปรเจกต์…",
+            "4bd98f1091": "สลับโปรเจกต์หรือไม่",
             "0c9e668e3a": "ล้าง",
+            "7199ff19c7": "ล้างแหล่งที่เลือก",
             "370a1faf67": "เปิดในเบราว์เซอร์",
+            "2c69728c2a": "เปิดลิงก์ในเบราว์เซอร์",
             "6f07a18604": "ชื่อ",
             "2e4c7c95fe": "branch",
             "2cfc6be192": "GitLab",
             "7a47af0565": "Linear",
             "0a180280bd": "GitHub",
+            "b3c60c2b7c": "อัจฉริยะ",
             "26824f60dd": "ทั้งหมด",
             "fda67f0b61": "โปรเจกต์ปัจจุบัน",
+            "3e8bb1176a": "เชื่อมต่อ Linear ในการตั้งค่าเพื่อค้นหา issue",
+            "switchTaskSourceTitle": "สลับแหล่งที่มาของงานหรือไม่",
+            "currentTaskSource": "แหล่งที่มาของงานปัจจุบัน",
+            "placeholderNameOrLinearUrl": "พิมพ์ชื่อ URL ของ Linear หรือ URL ของ Jira",
+            "placeholderWorkspaceName": "พิมพ์ชื่อ workspace",
+            "placeholderSmartWithBranchGitLabLinear": "พิมพ์ชื่อ #1234 branch หรือ URL ของ GitHub/GitLab, Linear หรือ Jira",
+            "placeholderSmartGitLabLinear": "พิมพ์ชื่อ #1234 หรือ URL ของ GitHub/GitLab, Linear หรือ Jira",
+            "placeholderSmartWithBranchGitLab": "พิมพ์ชื่อ #1234 branch หรือ URL ของ GitHub, GitLab หรือ Jira",
+            "placeholderSmartGitLab": "พิมพ์ชื่อ #1234 หรือ URL ของ GitHub, GitLab หรือ Jira",
             "unavailable": "ใช้งานไม่ได้",
+            "searchGitHub": "ค้นหา PR และ issue ของ GitHub",
+            "searchGitLab": "ค้นหา MR และ issue ของ GitLab",
             "searchBranches": "ค้นหา branch",
+            "searchLinear": "ค้นหา issue ของ Linear",
             "workspaceName": "ชื่อ workspace",
+            "loadingJira": "กำลังโหลด issue ของ Jira…",
+            "jiraDisconnected": "เชื่อมต่อ Jira ในการตั้งค่าเพื่อลิงก์ issue นี้",
+            "jiraSiteNotConnected": "ไซต์ Jira นี้ยังไม่ได้เชื่อมต่อ",
+            "jiraRuntimeUpdate": "อัปเดต runtime ระยะไกลเพื่อลิงก์ Jira",
+            "jiraReadFailed": "โหลด issue ของ Jira นี้ไม่ได้",
+            "chooseJiraAccount": "เลือกบัญชี Jira",
+            "jiraLoaded": "โหลด issue ของ Jira แล้ว",
             "openSettings": "การตั้งค่า",
             "retryJira": "ลองอีกครั้ง",
+            "searchJira": "ค้นหา issue ของ Jira หรือวาง URL ของ issue",
             "jiraMode": "Jira",
+            "jiraSelectBindFailed": "ลิงก์ issue ของ Jira นี้ไม่ได้ เลือกไซต์ที่ตรงกันหรือเชื่อมต่อ Jira ใหม่ แล้วลองอีกครั้ง",
             "emoji": "อีโมจิ",
             "loadingLinearIssue": "กำลังโหลด issue ของ Linear…",
             "linearLoginUnreadableTitle": "เชื่อมต่อ Linear ใหม่",
-            "linearLoginUnreadableBody": "อ่านการลงชื่อเข้าใช้ Linear ที่บันทึกไว้ไม่ได้ เชื่อมต่อใหม่ในการตั้งค่า"
+            "linearLoginUnreadableBody": "อ่านการลงชื่อเข้าใช้ Linear ที่บันทึกไว้ไม่ได้ เชื่อมต่อใหม่ในการตั้งค่า",
+            "keepRepo": "ใช้ {{name}} ต่อ",
+            "switchToRepo": "สลับไปใช้ {{name}}",
+            "crossRepoDifferentTaskSource": "URL ของ GitHub ชี้ไปที่ {{repo}} ซึ่งต่างจากแหล่งที่มาของงานที่เลือก",
+            "crossRepoDifferentProject": "URL ของ GitHub ชี้ไปที่ {{repo}} ซึ่งต่างจากโปรเจกต์ที่เลือก",
+            "useAsWorkspaceName": "ใช้ <name>\"{{name}}\"</name> เป็นชื่อ workspace",
+            "createNewBranchNamed": "สร้าง branch ใหม่ <name>{{name}}</name>"
           },
           "ProjectCombobox": {
             "empty": "ไม่พบโปรเจกต์ที่ตรงกับการค้นหา",
             "addProject": "เพิ่มโปรเจกต์",
             "label": "โปรเจกต์",
+            "browse": "เรียกดูโปรเจกต์",
             "listLabel": "โปรเจกต์",
+            "noProjects": "ยังไม่มีโปรเจกต์",
             "projectDetail": "โปรเจกต์",
             "manageProjects": "จัดการโปรเจกต์"
           },
           "RunTargetCombobox": {
-            "label": "รันบน"
+            "listLabel": "เป้าหมายการรัน",
+            "label": "รันบน",
+            "browse": "เรียกดูเป้าหมายการรัน"
           },
           "projectCombobox": {
             "recentHeading": "ล่าสุด",
-            "projectsHeading": "โปรเจกต์"
+            "projectsHeading": "โปรเจกต์",
+            "foldersHeading": "โฟลเดอร์"
+          },
+          "smart": {
+            "workspace": {
+              "empty": {
+                "hint": {
+                  "42997fb707": "เริ่มพิมพ์เพื่อสร้างชื่อหรือค้นหาแหล่งที่มา",
+                  "b2bc38e7d7": "เริ่มพิมพ์เพื่อค้นหา PR และ issue ของ GitHub",
+                  "b1418294ea": "เริ่มพิมพ์เพื่อค้นหา MR และ issue ของ GitLab",
+                  "80e7791c93": "ไม่มี branch ที่ตรงกัน",
+                  "b4e65d98a6": "เริ่มพิมพ์เพื่อค้นหา issue ของ Linear",
+                  "5ba5d3e516": "เริ่มพิมพ์เพื่อค้นหา issue ของ Jira หรือวาง URL ของ issue"
+                }
+              }
+            }
           }
         }
       },
@@ -16862,9 +17037,16 @@
           "rate": {
             "limit": {
               "display": {
+                "ebc0e8ecf1": "กำลังโหลดงบ API ของ GitLab...",
+                "a2d3d1fdde": "ไม่มีข้อมูลงบ API ของ GitLab",
+                "a2f68645ac": "รีเฟรชงบ API ของ GitLab",
+                "2f9c16d6c3": "Orca ใช้ REST ผ่าน GitLab CLI",
+                "14e144f7a7": "งบ API ของ GitLab",
                 "0a891e8935": "REST API",
+                "953f7c6062": "GitLab host นี้ไม่ได้ส่ง header ของ rate limit กลับมา",
                 "budget_scope_prefix": "ขอบเขตงบ",
-                "resetUnknown": "ไม่ทราบ"
+                "resetUnknown": "ไม่ทราบ",
+                "remainingOfLimit": "เหลือ {{remaining}} จาก {{limit}} รีเซ็ตใน {{reset}}"
               }
             }
           }
@@ -16872,19 +17054,41 @@
       },
       "floating": {
         "terminal": {
+          "FloatingTerminalIconContextMenu": {
+            "8e7d775287": "ซ่อน workspace แบบลอย",
+            "763f5fa2c1": "ย้ายไปที่ปุ่มลอย",
+            "0ee79e0674": "ย้ายไปที่แถบสถานะ",
+            "a2fbd81c1b": "รีเซ็ตตำแหน่ง/ขนาด"
+          },
           "FloatingTerminalOrchestrationDialog": {
             "f726054620": "ให้ agent ส่งต่อบริบทและประสานงานผ่าน Orca ได้",
             "1cd3f8af64": "skill Orchestration",
+            "6f0aed26b8": "ติดตั้ง Orca CLI และ skill การประสานงาน เพื่อให้ agent ประสานงานผ่าน Orca ได้",
             "05d7aabc20": "ยังไม่ได้ติดตั้ง",
-            "dfd021ce46": "กำลังตรวจสอบ…"
+            "dfd021ce46": "กำลังตรวจสอบ…",
+            "543f325a14": "เปิดใช้การประสานงาน"
           },
           "FloatingTerminalPanel": {
             "fc1042e92b": "ย่อหน้าต่าง",
+            "8b07759314": "เบราว์เซอร์ใหม่",
+            "88ffb502e5": "เปิดโน้ต Markdown",
+            "629528690b": "โน้ต Markdown ใหม่",
             "3215fc73e9": "terminal ใหม่",
-            "adc281394d": "ปิด"
+            "adc281394d": "ปิด",
+            "8cf80db43b": "ตั้งค่า Orca CLI และ skill ของ agent เพื่อให้ agent ประสานงานผ่าน Orca ได้",
+            "2a3c5ddf5e": "เปิดใช้การประสานงาน"
+          },
+          "FloatingTerminalToggleButton": {
+            "3b04b065b5": "แสดง workspace แบบลอย",
+            "4cb418b991": "แสดง workspace แบบลอย มีกิจกรรมใหม่",
+            "5785dd9148": "ย่อ workspace แบบลอย"
           },
           "FloatingTerminalWindowControls": {
             "2f6054342c": "ย่อหน้าต่าง",
+            "1bbaa0302f": "ย่อ workspace แบบลอย",
+            "3f4ca29961": "ขยาย workspace แบบลอยเต็มที่",
+            "1c79cba25d": "คืนขนาด workspace แบบลอย",
+            "648352c51f": "เปิด {{value0}} ใน workspace แบบลอย",
             "109870e023": "ขยายใหญ่สุด",
             "b5686fee1e": "คืนขนาด"
           }
@@ -17326,32 +17530,89 @@
       "error": {
         "boundaries": {
           "RecoverableRenderErrorBoundary": {
-            "55001880db": "ลองอีกครั้ง"
+            "55001880db": "ลองอีกครั้ง",
+            "34a189ae0f": "ส่วนอื่นของแอปยังทำงานอยู่ ลองส่วนนี้อีกครั้ง หรือสลับไปที่อื่นแล้วกลับมา",
+            "ab855c11f4": "ส่วนนี้ของ Orca เกิดข้อผิดพลาด"
           }
         }
       },
       "emulator": {
         "pane": {
+          "EmulatorPane": {
+            "59b08fa031": "ไม่มีอีมูเลเตอร์ที่เชื่อมต่อ"
+          },
           "emulator": {
+            "device": {
+              "frame": {
+                "9406c15775": "หน้าจออีมูเลเตอร์",
+                "8f25ffaf8a": "หน้าจออีมูเลเตอร์ กำลังรับแป้นพิมพ์ กด Escape เพื่อปล่อย"
+              }
+            },
             "pane": {
               "toolbar": {
+                "06e10d7356": "ปิดอีมูเลเตอร์",
                 "e7a0d1897e": "แชตหลัก",
+                "6bd8dff42a": "หมุน",
                 "868c0f2938": "กำลังทำงาน…",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
+              }
+            },
+            "screen": {
+              "stream": {
+                "content": {
+                  "8b1a0d8694": "ตัวอย่างอีมูเลเตอร์",
+                  "36841af608": "สตรีมขาดการเชื่อมต่อ",
+                  "5f818f12ab": "กำลังเชื่อมต่ออีมูเลเตอร์…",
+                  "5ee64cd44e": "หน้าจออีมูเลเตอร์"
+                }
+              }
+            }
+          },
+          "use": {
+            "emulator": {
+              "frame": {
+                "stream": {
+                  "f1c0179002": "สตรีมไม่ได้ส่งเฟรม"
+                }
+              }
+            },
+            "mobile": {
+              "emulator": {
+                "agent": {
+                  "setup": {
+                    "state": {
+                      "35dea1ae12": "การควบคุมโดย agent พร้อมแล้ว",
+                      "skillNotInstalled": "ยังไม่ได้ติดตั้ง skill ของ Orca CLI",
+                      "c94ff11e91": "ตรวจสอบสถานะการตั้งค่าอีกครั้งไม่ได้"
+                    }
+                  }
+                }
               }
             }
           },
           "MobileEmulatorAgentSetupGuide": {
+            "2fda9ff015": "ตั้งค่าการควบคุมโดย agent",
+            "0ac0fef514": "การควบคุมโดย agent พร้อมแล้ว",
+            "2bdfff8763": "การควบคุมโดย agent (ไม่บังคับ)",
             "3756cbeca7": "ไว้ทีหลัง",
-            "ebceac65a4": "ตั้งค่า"
+            "ebceac65a4": "ตั้งค่า",
+            "installSkillPrompt": "ติดตั้ง skill ของ Orca CLI เมื่อต้องการให้ agent ควบคุมซิมูเลเตอร์นี้",
+            "3f003507f4": "เปิดการตั้งค่า"
           },
           "MobileEmulatorAgentSetupGuideSteps": {
-            "21f5687c07": "skill Orca CLI"
+            "21f5687c07": "skill Orca CLI",
+            "64fb057667": "สอนคำสั่ง orca emulator ให้ agent สำหรับ worktree นี้"
           },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "ปิด",
+            "5789936d9a": "ดูตัวอย่างซิมูเลเตอร์ iOS ขณะที่ agent ควบคุมหน้าจอ",
             "8014b4b80b": "เก็บไว้"
-          }
+          },
+          "useEmulatorScreenKeyboard": {
+            "pasteTooLarge": "ข้อความที่วางยาวเกินกว่าจะป้อนผ่านแป้นพิมพ์ของอีมูเลเตอร์",
+            "pasteTargetUnavailable": "วางผ่านแป้นพิมพ์ของอีมูเลเตอร์ไม่สำเร็จเพราะอุปกรณ์ยังไม่พร้อม"
+          },
+          "manualLaunchFailed": "เริ่มอีมูเลเตอร์ไม่ได้"
         }
       },
       "editor": {
@@ -18190,43 +18451,119 @@
       },
       "dictation": {
         "DictationController": {
-          "bb7f599ee7": "เปิดการตั้งค่า"
+          "de136f1199": "ข้อผิดพลาดของเสียงพูด: {{value0}}",
+          "55127a3706": "พิมพ์ด้วยเสียงไม่สำเร็จ: {{value0}}",
+          "bb7f599ee7": "เปิดการตั้งค่า",
+          "2d5b9fabf9": "ถูกปฏิเสธการเข้าถึงไมโครโฟน ให้สิทธิ์ในการตั้งค่าระบบ แล้วรีสตาร์ต Orca",
+          "noModel": "ยังไม่ได้เลือกโมเดลเสียงพูด ดาวน์โหลดได้ใน การตั้งค่า > เสียง",
+          "disabled": "การพิมพ์ด้วยเสียงถูกปิดอยู่ เปิดได้ใน การตั้งค่า > เสียง",
+          "notReady": "โมเดลเสียงพูดยังไม่พร้อม ดาวน์โหลดได้ใน การตั้งค่า > เสียง",
+          "modelNeedsUpdate": "โมเดลเสียงพูดต้องอัปเดตเพื่อให้ใช้งานต่อได้ อัปเดตเป็นเวอร์ชันที่เร็วกว่าใน การตั้งค่า > เสียง",
+          "unknownModel": "โมเดลที่เลือกใช้ไม่ได้แล้ว เลือกโมเดลอื่นใน การตั้งค่า > เสียง",
+          "5d2c3e7ae3": "ไม่พบเสียงพูด",
+          "micFallback": "ไมโครโฟนที่เลือกใช้ไม่ได้ ใช้ค่าเริ่มต้นของระบบแทน",
+          "micDisconnected": "ไมโครโฟนขาดการเชื่อมต่อ หยุดพิมพ์ด้วยเสียงแล้ว",
+          "cloudLimitReached": "หยุดพิมพ์ด้วยเสียงเมื่อถึงขีดจำกัดคลาวด์ 10 นาที",
+          "retryUnmatched": "การลองใหม่ไม่ทราบว่าพิมพ์คำใดไปแล้ว จึงแทรกคำทั้งหมด"
+        },
+        "dictation-transcript-delivery": {
+          "copiedAfterFailedInsert": "แทรกข้อความจากการพิมพ์ด้วยเสียงไม่ได้ จึงคัดลอกไปที่คลิปบอร์ดแทน",
+          "copiedWithoutTarget": "ไม่มีช่องข้อความที่โฟกัสอยู่ ข้อความจากการพิมพ์ด้วยเสียงจึงถูกคัดลอกไปที่คลิปบอร์ด",
+          "lost": "แทรกหรือคัดลอกข้อความจากการพิมพ์ด้วยเสียงไม่ได้"
         },
         "DictationIndicator": {
-          "finish": "เสร็จสิ้น"
+          "4977162383": "เสียงดังเกินไป",
+          "finishing": "กำลังจบ…",
+          "listening": "กำลังฟัง…",
+          "finish": "เสร็จสิ้น",
+          "oneMinuteLeft": "เหลืออีกหนึ่งนาที",
+          "sendsWhenLanded": "ส่งเมื่อข้อความถูกป้อนแล้ว",
+          "entersWhenLanded": "กด Enter เมื่อข้อความถูกป้อนแล้ว"
         },
         "DictationPillFailure": {
+          "discard": "ทิ้งการบันทึกเสียง",
+          "modelFailed": "โหลดโมเดลเสียงพูดไม่ได้",
+          "transcribeFailed": "ถอดความไม่ได้ เก็บการบันทึกเสียงไว้แล้ว",
           "openSettings": "เปิดการตั้งค่า",
           "retry": "ลองอีกครั้ง"
         }
       },
       "dashboard": {
+        "DashboardAgentChildDisclosure": {
+          "hideChildAgents_one": "ซ่อน agent ลูก {{count}} ตัว",
+          "hideChildAgents_other": "ซ่อน agent ลูก {{count}} ตัว",
+          "showChildAgents_one": "แสดง agent ลูก {{count}} ตัว",
+          "showChildAgents_other": "แสดง agent ลูก {{count}} ตัว"
+        },
         "DashboardAgentRow": {
           "912e136cd9": "ส่ง",
+          "a743da52ff": "ขยายรายละเอียด",
+          "a41fb5376e": "ยุบรายละเอียด",
           "5ae84475cc": "ปิด",
-          "justNow": "เมื่อสักครู่"
+          "b06e13fcf7": "ปิด agent",
+          "0272969e28": "ส่งถึง agent นี้",
+          "justNow": "เมื่อสักครู่",
+          "timeAgo": "{{duration}} ที่แล้ว",
+          "dispatchedAgents_one": "{{agentType}} - ส่ง agent ไปทำงาน {{count}} ตัว",
+          "dispatchedAgents_other": "{{agentType}} - ส่ง agent ไปทำงาน {{count}} ตัว",
+          "startedAgo": "เริ่มเมื่อ {{time}}",
+          "doneAgo": "เสร็จเมื่อ {{time}}",
+          "noUpdateIn": "ไม่มีการอัปเดตใน {{duration}}"
         },
         "DashboardAgentRowMessage": {
-          "0a01046763": "ถูกขัดจังหวะ"
+          "0a01046763": "ถูกขัดจังหวะ",
+          "1ec01cef03": "ถูกขัดจังหวะโดยผู้ใช้"
         }
       },
       "crash": {
         "report": {
           "CrashReportDialog": {
-            "835037edc9": "Orca"
+            "835037edc9": "Orca",
+            "8e24fe4f75": "ส่งรายงานข้อขัดข้องแล้ว",
+            "8b8473c544": "คัดลอกรายงานข้อขัดข้องแล้ว",
+            "765591798d": "กำลังตรวจหารายงานข้อขัดข้อง...",
+            "ead6fc0510": "ไม่ได้บันทึกรายงานข้อขัดข้องอัตโนมัติไว้ ยังคงส่งรายละเอียดได้ และแนบ log การวินิจฉัยล่าสุดเมื่อมี"
           },
           "submit": {
             "notice": {
-              "copyDetails": "คัดลอกรายละเอียด"
+              "unknownError": "คำขอรายงานข้อขัดข้องล้มเหลวก่อนจะแจ้งสาเหตุ",
+              "ticketUploaded": "อัปโหลดตั๋ววินิจฉัย {{value0}} แล้วแต่ไม่ได้ลิงก์",
+              "uncheckDiagnostics": "ยกเลิกการเลือก \"แนบ log การวินิจฉัยล่าสุด\" แล้วลองอีกครั้ง หรือคัดลอกรายละเอียด",
+              "checkConnection": "ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง หรือคัดลอกรายละเอียด",
+              "notSent": "ไม่ได้ส่งรายงานข้อขัดข้อง",
+              "copyDetails": "คัดลอกรายละเอียด",
+              "sentWithoutDiagnostics": "ส่งรายงานข้อขัดข้องโดยไม่มี log การวินิจฉัย",
+              "diagnosticsReason": "ไม่ได้แนบ log การวินิจฉัย: {{value0}}"
             }
+          },
+          "copy": {
+            "copyFailed": "คัดลอกรายละเอียดรายงานข้อขัดข้องไม่ได้"
+          },
+          "CrashReportDialogSurface": {
+            "reportTitle": "รายงานข้อขัดข้อง",
+            "uiErrorTitle": "Orca พบข้อผิดพลาด UI ที่กู้คืนได้",
+            "closedTitle": "Orca ปิดตัวโดยไม่คาดคิด",
+            "reportDescription": "ส่งรายงานข้อขัดข้องที่รักษาความเป็นส่วนตัว รวม log การวินิจฉัยล่าสุดที่ลบข้อมูลสำคัญแล้วเมื่อมี",
+            "uiErrorDescription": "ส่งรายงานการวินิจฉัยที่รักษาความเป็นส่วนตัว เพื่อช่วยให้เราเข้าใจส่วน UI ที่ล้มเหลว",
+            "reportNotesPlaceholder": "ไม่บังคับ: เกิดอะไรขึ้น",
+            "uiErrorNotesPlaceholder": "ไม่บังคับ: ทำอะไรอยู่ก่อนเกิดข้อผิดพลาด UI นี้",
+            "renderError": "ข้อผิดพลาดการแสดงผลของ React",
+            "renderErrorIn": "ข้อผิดพลาดการแสดงผลของ React ใน {{surface}}"
           }
         }
       },
       "contextual": {
         "tours": {
+          "ContextualTourControl": {
+            "186eecc34f": "ตั้งชื่อ workspace อัตโนมัติจากข้อความแรกของ agent",
+            "731c5573df": "ตั้งชื่ออัตโนมัติจากข้อความแรก"
+          },
           "ContextualTourOverlaySurface": {
             "4a9568f773": "กลับ",
             "complete": "เสร็จสิ้น"
+          },
+          "ContextualTourProgressDots": {
+            "stepOfTotal": "{{current}} จาก {{total}}"
           },
           "contextual": {
             "tour": {
