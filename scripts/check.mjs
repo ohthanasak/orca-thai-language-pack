@@ -100,7 +100,7 @@ export function compileKeepEnglish(keepEnglish = {}) {
  * or a settings search keyword (English kept so English queries still match).
  */
 export function intendedEnglishReason(path, english, keepRe) {
-  if (/\.search\./.test(path)) return 'search-keyword'
+  if (/\.search\.|[Ss]earch(?:[A-Z]|Keywords?\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\.kw\./.test(path)) return 'search-keyword'
   let rest = stripPlaceholders(english)
     // file names, paths, URLs, flags, shortcuts: ~/x, /a/b, .env, orca.yaml, --flag, orca://x
     .replace(/\S*[/\\:@]\S*|\S*\.[A-Za-z0-9]+\b|--?[\w-]+/g, ' ')
