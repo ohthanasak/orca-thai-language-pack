@@ -3048,7 +3048,48 @@
         "mixedContentWebSocket": "หน้า HTTPS นี้เชื่อมต่อกับเซิร์ฟเวอร์ Orca แบบ ws:// ธรรมดาไม่ได้ เปิด web client ผ่าน HTTP หรือจับคู่กับปลายทาง wss://"
       },
       "webPreloadApi": {
-        "aiVaultUnavailableForHost": "ประวัติเซสชันของ agent ใช้กับ host ที่รันงานนี้ไม่ได้"
+        "aiVaultUnavailableForHost": "ประวัติเซสชันของ agent ใช้กับ host ที่รันงานนี้ไม่ได้",
+        "runtimeEnvironmentManuallyDisconnected": "สภาพแวดล้อม runtime ถูกตัดการเชื่อมต่อด้วยตนเอง",
+        "loopbackPairingBlocked": "ลิงก์เข้าถึงนี้ชี้กลับมายังอุปกรณ์นี้",
+        "remotePairingUnreachable": "เชื่อมต่อ Orca ที่ {{endpoint}} ไม่ได้",
+        "remotePairingInvalidDetails": "ลิงก์เข้าถึงนี้มีรายละเอียดการเชื่อมต่อที่ไม่ถูกต้อง",
+        "remotePairingSaveFailed": "Orca ยืนยัน host แล้วแต่บันทึกไม่ได้ ตรวจสอบที่เก็บข้อมูลของเบราว์เซอร์แล้วลองอีกครั้ง",
+        "remotePairingRepairUnavailable": "จับคู่ใหม่ในเบราว์เซอร์ไม่ได้ จับคู่เบราว์เซอร์นี้กับเซิร์ฟเวอร์อีกครั้ง"
+      },
+      "web": {
+        "preload": {
+          "api": {
+            "31bfe8ae1a": "ใช้ไม่ได้ใน web client",
+            "67ec964791": "นำเข้า cookie ใน web client ไม่ได้",
+            "275a776357": "ดึงข้อมูลองค์ประกอบด้วยการวางเมาส์ใน web client ไม่ได้",
+            "8dfcb7a351": "ถ่ายภาพหน้าจอส่วนที่เลือกใน web client ไม่ได้",
+            "31bea294d5": "ใช้โหมดจับใน web client ไม่ได้",
+            "b8a1618172": "สร้างรายละเอียด pull request ใน web client ไม่ได้",
+            "e57c82d276": "ค้นหาโมเดลสำหรับข้อความ commit ใน web client ไม่ได้",
+            "9fc90740b6": "สร้างข้อความ commit ใน web client ไม่ได้",
+            "fb290366b2": "ใช้บนเว็บไม่ได้"
+          }
+        },
+        "runtime": {
+          "environment": {
+            "07f788de83": "WebSocket"
+          }
+        }
+      },
+      "pairingSecurity": {
+        "storedCodeNoEd25519": "เบราว์เซอร์นี้เก็บรหัสจับคู่ที่ใช้ซ้ำได้ เพราะสร้างคีย์ลงชื่อเข้าใช้ที่ปลอดภัย (Ed25519) ไม่ได้ ใช้เบราว์เซอร์รุ่นปัจจุบันแล้วจับคู่อีกครั้งเพื่อการจับคู่ที่ปลอดภัยกว่า",
+        "sessionNoEd25519": "การจับคู่นี้ใช้ได้เฉพาะขณะที่แท็บนี้เปิดอยู่ เพราะเบราว์เซอร์นี้สร้างคีย์ลงชื่อเข้าใช้ที่ปลอดภัย (Ed25519) ไม่ได้ ใช้เบราว์เซอร์รุ่นปัจจุบันเพื่อให้จดจำการจับคู่ได้"
+      },
+      "runtimeAuth": {
+        "insecureOrigin": "Orca ปฏิเสธการจับคู่จากหน้านี้ เพราะเป็น http ธรรมดาบนเครื่องอื่น ใครก็ตามบนเส้นทางเครือข่ายอาจแทนที่หน้านี้และขโมยรหัสจับคู่ได้ เปิด web client ผ่าน https, ที่ localhost บนคอมพิวเตอร์นี้ หรือผ่าน SSH tunnel หากต้องการอนุญาตต่อไป ผู้ดูแลเซิร์ฟเวอร์สามารถรีสตาร์ต Orca ด้วย ORCA_ALLOW_INSECURE_WEB_PAIRING=1",
+        "deviceDowngraded": "เซิร์ฟเวอร์ Orca นี้ไม่รองรับคีย์ลงชื่อเข้าใช้ของเบราว์เซอร์นี้แล้ว (อาจถูกลดเวอร์ชัน) อัปเดตเซิร์ฟเวอร์ หรือจับคู่เบราว์เซอร์นี้อีกครั้ง",
+        "unauthorized": "ไม่ได้รับอนุญาต จับคู่ web client นี้อีกครั้ง",
+        "unauthorizedLinkUsedOrExpired": "ไม่ได้รับอนุญาต ลิงก์จับคู่นี้อาจหมดอายุหรือถูกใช้ไปแล้ว สร้างลิงก์จับคู่ใหม่ใน Orca แล้วเปิดลิงก์นั้น"
+      },
+      "preloadApi": {
+        "attachFileAgain": "แนบไฟล์อีกครั้ง",
+        "attachmentOverLimit": "'{{fileName}}' เกินขีดจำกัดไฟล์แนบในแชต {{maxMb}} MB",
+        "cliManagedOnServer": "การลงทะเบียน CLI จัดการบนเซิร์ฟเวอร์ Orca ไม่ใช่ในเว็บเบราว์เซอร์"
       }
     },
     "store": {
@@ -4067,6 +4108,62 @@
       }
     },
     "hooks": {
+      "useComposerState": {
+        "b2ead86962": "หา base ของ PR ไม่สำเร็จ",
+        "3db83fc58a": "ไม่มีพาธโปรเจกต์บน host นี้สำหรับไฟล์แนบ",
+        "ba6cb77082": "เชื่อมต่อโปรเจกต์ไม่สำเร็จ",
+        "chooseOrAddProjectBeforeWorkspace": "เลือกหรือเพิ่มโปรเจกต์ก่อนสร้าง workspace",
+        "folderWorkspaceCreateFailedTitle": "สร้าง workspace แบบโฟลเดอร์ไม่สำเร็จ",
+        "folderWorkspaceCreateFailedMessage": "สร้าง workspace แบบโฟลเดอร์ไม่ได้ ตรวจดูรายละเอียดข้อผิดพลาดด้านบน แล้วลองอีกครั้ง",
+        "setupAgentStartupPolicySaveFailed": "บันทึกลักษณะการทำงานเมื่อเริ่ม setup ไม่สำเร็จ",
+        "githubLinkUnresolvedForProject": "โหลด {{repository}}#{{number}} ไม่ได้ ตรวจสอบว่ามีอยู่จริง เข้าถึงได้ และอยู่ใน repository origin หรือ upstream ของโปรเจกต์ที่เลือก",
+        "githubItemUnresolved": "หารายการ GitHub ก่อนสร้าง workspace ไม่ได้",
+        "5f3d2c8a1b": "หา base ของ MR ไม่สำเร็จ",
+        "dropPartiallyAttached_one": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
+        "dropPartiallyAttached_other": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
+        "dropPartiallyAttached": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
+        "folderSetupSupportCheckFailed": "ยืนยันไม่ได้ว่า host นี้รันสคริปต์ setup ของโฟลเดอร์หรือไม่ ลองอีกครั้ง",
+        "addAttachmentFailed": "เพิ่มไฟล์แนบไม่สำเร็จ",
+        "sparseError": {
+          "emptyDirectories": "ป้อนไดเรกทอรีแบบสัมพัทธ์กับ repo อย่างน้อยหนึ่งรายการ",
+          "invalidDirectories": "ใช้ไดเรกทอรีแบบสัมพัทธ์กับ repo ไม่ใช่พาธ root หรือพาธแม่",
+          "localReposOnly": "ขณะนี้ sparse checkout รองรับเฉพาะ repo ในเครื่อง"
+        },
+        "startFromResetHint": {
+          "branch": "เดิมคือ {{branch}}",
+          "mr": "เดิมคือ MR !{{number}}",
+          "pr": "เดิมคือ PR #{{number}}"
+        }
+      },
+      "useGlobalFileDrop": {
+        "38c9f034ff": "อัปโหลดไฟล์ที่วางไม่สำเร็จ",
+        "d720e2f855": "อัปโหลดไฟล์ที่วางบางไฟล์ไม่ได้",
+        "245faa95b9": "ไม่มีพาธ workspace ระยะไกลสำหรับไฟล์ที่วาง",
+        "nativeDropTooManyPathsDescription": "วางไฟล์ได้ครั้งละไม่เกิน {{value0}} ไฟล์",
+        "nativeDropTooManyPaths": "ไฟล์ที่วางมีจำนวนมากเกินไป",
+        "nativeDropPathsTooLargeDescription": "วางไฟล์ให้น้อยลงหรือใช้รายการพาธที่สั้นลง",
+        "nativeDropPathsTooLarge": "รายการพาธที่วางใหญ่เกินไป",
+        "ownerChanged": "ยืนยันไม่ได้ว่า host ใดเป็นเจ้าของ workspace นี้ ลองอีกครั้งหลังเชื่อมต่อใหม่",
+        "hostMismatch": "ตัวแก้ไขนี้อยู่บน host อื่น เปิดไฟล์จาก workspace ต้นทาง",
+        "workspaceOpenFailed": "เปิด {{fileName}} ไม่ได้ เปิดจาก workspace ต้นทางแล้วลองอีกครั้ง",
+        "nativeDropUnresolvedPathsDescription": "บันทึกลงดิสก์ก่อน แล้ววางไฟล์ที่บันทึกไว้",
+        "nativeDropUnresolvedPaths": "Orca อ่านพาธของไฟล์ที่วางไม่ได้",
+        "nativeDropTempCopyFailed_one": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้",
+        "nativeDropTempCopyFailed_other": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้",
+        "nativeDropTempCopyFailed": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้"
+      },
+      "useIpcEvents": {
+        "0e3cf53060": "ไม่พบแท็บเบราว์เซอร์ {{value0}}",
+        "2f6637fe6c": "แท็บเบราว์เซอร์ {{value0}} ถูกปักหมุดไว้",
+        "unsent_notes_close_canceled": "แท็บเบราว์เซอร์ {{value0}} มีโน้ตที่ยังไม่ส่ง และผู้ใช้เลือกเปิดไว้",
+        "a8d2bf8e9e": "ไม่มีแท็บเบราว์เซอร์ที่ใช้งานอยู่ให้ปิด",
+        "f000b2ff76": "ไม่มี worktree ที่ใช้งานอยู่",
+        "7a64b31991": "สร้าง terminal ในเครื่องไม่ได้ขณะที่ runtime ระยะไกลทำงานอยู่",
+        "ef223fbb6b": "มีอุปกรณ์พยายามเชื่อมต่อแต่ยังไม่ได้จับคู่",
+        "11992d0337": "หากเป็นโทรศัพท์หรือ Orca client อื่น ให้จับคู่ใหม่จาก การตั้งค่า → มือถือ",
+        "6573cfe955": "เปิดการตั้งค่ามือถือ",
+        "unresolvedTerminalWorktreeOwner": "สร้าง terminal ไม่ได้เพราะหาเจ้าของ worktree ไม่ได้"
+      },
       "useSettingsNavigationMetadata": {
         "4a728cd56b": "ฟีเจอร์ใหม่ที่ยังอยู่ระหว่างพัฒนา ลองใช้ได้",
         "225071c560": "ทดลอง",
@@ -4152,12 +4249,37 @@
       "useLargeTextControlPaste": {
         "pasteTooLarge": "ข้อมูลที่วางใหญ่เกินไป"
       },
+      "useInstalledAgentSkills": {
+        "unreadableSkillSource": "โฟลเดอร์ skill หนึ่งไม่ตอบสนอง สถานะนี้จึงอาจไม่ครบ"
+      },
       "useMacosTccPromptNotice": {
+        "titleOne": "macOS เพิ่งแสดงคำขอเข้าถึงไฟล์",
+        "titleMany": "macOS แสดงคำขอเข้าถึงไฟล์ {{count}} ครั้ง",
+        "subtitle": "Full Disk Access จะหยุดคำขอเหล่านี้",
+        "enable": "เปิด Full Disk Access",
         "dismiss": "ไม่ต้องแสดงอีก"
       },
       "useMacTccAttributionSeveredNotice": {
+        "title": "สิทธิ์ของ macOS อาจไปไม่ถึง terminal ของ Orca",
+        "description": "terminal ของ Orca ที่กำลังทำงานโฮสต์โดย daemon ที่เริ่มจากการติดตั้ง Orca ครั้งก่อน macOS อาจไม่ใช้สิทธิ์ Accessibility, Automation หรือสิทธิ์ไฟล์ที่ได้รับการป้องกันของ Orca กับ terminal เหล่านั้น รีสตาร์ต daemon จาก จัดการเซสชัน เพื่อกู้คืนการเข้าถึง การดำเนินการนี้จะปิด terminal ของ Orca ที่กำลังทำงานทั้งหมด",
+        "openManageSessions": "เปิดจัดการเซสชัน",
         "dismiss": "ปิด",
+        "folderAccessTitle": "terminal อ่าน {{folder}} ไม่ได้",
+        "folderAccessDescription": "macOS บล็อกบริการ terminal ของ Orca จากโฟลเดอร์นี้ คำสั่งที่รันในโฟลเดอร์นี้จึงอาจล้มเหลวจนกว่าจะแก้ไข",
         "folderAccessFix": "แก้ไข"
+      },
+      "ipcEvents": {
+        "sshManagedServer": {
+          "refusedBlocked": "Orca ตั้งค่าตัวเองบน SSH host นี้ไม่ได้ ดูสาเหตุได้ที่ SSH host ในการตั้งค่า"
+        }
+      },
+      "composerState": {
+        "runtimeTargetSelection": {
+          "selectProjectFirst": "เลือกโปรเจกต์ก่อน"
+        }
+      },
+      "skills": {
+        "scanInstalledFailed": "สแกน skill ที่ติดตั้งไว้ไม่ได้"
       }
     },
     "components": {
@@ -4166,14 +4288,25 @@
       },
       "hostPicker": {
         "searchHosts": "ค้นหา host…",
-        "noHostsMatch": "ไม่มี host ที่ตรงกัน"
+        "noHostsMatch": "ไม่มี host ที่ตรงกัน",
+        "moreHosts_one": "มีอีก {{count}} host ค้นหาด้วยชื่อเพื่อหา host ที่ต้องการ",
+        "moreHosts_other": "มีอีก {{count}} host ค้นหาด้วยชื่อเพื่อหา host ที่ต้องการ"
       },
       "CodexRestartChip": {
-        "c72a5fb234": "รีสตาร์ต"
+        "a4c8e1b2f7": "Codex ยังลงชื่อเข้าใช้เป็น {{value0}}",
+        "c72a5fb234": "รีสตาร์ต",
+        "d3e8a1f4b2": "สลับบัญชีแล้ว",
+        "9375620cc3": "รีสตาร์ตเซสชันนี้เพื่อใช้ {{value0}} เซสชันจะใช้บัญชีเดิมจนกว่าจะรีสตาร์ต",
+        "6133594b12": "ใช้บัญชีเดิม"
       },
       "FirstLaunchBanner": {
+        "b9e1b966c7": "ปิดประกาศ",
         "94cc673726": "เข้าใจแล้ว",
-        "d1deebb050": "นโยบายความเป็นส่วนตัว"
+        "fc5cc29955": "ไม่เข้าร่วม",
+        "d1deebb050": "นโยบายความเป็นส่วนตัว",
+        "958d2cc31b": "การนับแบบไม่ระบุตัวตนว่าใช้ฟีเจอร์ใดบ้างช่วยให้เราจัดลำดับสิ่งที่จะสร้าง ไม่มีเนื้อหาไฟล์ prompt ผลลัพธ์ terminal หรือข้อมูลใดที่ระบุตัวตน เปลี่ยนได้ตลอดเวลาใน การตั้งค่า -> ความเป็นส่วนตัวและการวัดการใช้งาน",
+        "9784b4d7bc": "ช่วยเราตัดสินใจว่าจะสร้างอะไรต่อไป",
+        "fcbee32f08": "ประกาศการวัดการใช้งาน"
       },
       "GitHubItemDialog": {
         "refreshTask": "รีเฟรชงาน",
@@ -4430,26 +4563,49 @@
       },
       "JiraIssueWorkspace": {
         "b0b92666c9": "ความคิดเห็น",
+        "a585fd204e": "เพิ่มความคิดเห็นใน Jira...",
         "2441be6f9f": "เริ่ม workspace",
         "9178090e26": "ยังไม่มีความคิดเห็น",
         "5cd09beaf9": "ลองอีกครั้ง",
         "9a980b06b9": "ความคิดเห็น",
         "c4889a47e4": "ไม่มีคำอธิบาย",
+        "0f3c07a901": "backend, bug",
         "aee97b6913": "label",
         "444865b4a8": "ชื่อเรื่อง",
         "0b6b5646ed": "ยังไม่ได้มอบหมาย",
         "51bed73f88": "ไม่มีลำดับความสำคัญ",
+        "76513c7898": "ปิดตัวอย่าง issue ของ Jira",
+        "857bd2f88f": "ดูตัวอย่าง แก้ไข และเริ่มงานจาก issue ที่เลือก",
         "0cc62bd690": "คัดลอก prompt",
+        "80efa101c5": "คัดลอกชื่อ branch ที่แนะนำ",
         "38839801e8": "คัดลอก key",
         "779bb91ee0": "คัดลอก URL",
         "69da9a208c": "เปิดใน Jira",
+        "fa132c8aed": "เพิ่มความคิดเห็นไม่สำเร็จ",
+        "ea21952aa3": "อัปเดต issue ของ Jira ไม่สำเร็จ",
         "666cfdd835": "ไม่ทราบ",
         "ef21405c6d": "issue ของ Jira",
         "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย"
       },
       "Landing": {
         "f9eaa9e12d": "เพิ่มโปรเจกต์",
+        "6ca6ff404e": "ORCA",
+        "520304a067": "โลโก้ Orca",
+        "00cee697c1": "รัน \"gh auth login\" ใน terminal เพื่อเชื่อมต่อบัญชี GitHub",
+        "9f96d018b7": "GitHub CLI ยังไม่ได้ยืนยันตัวตน",
+        "73e1ad4282": "Orca ใช้ GitHub CLI (gh) เพื่อแสดง pull request, issue และ check",
+        "5beaef5f9e": "ยังไม่ได้ติดตั้ง GitHub CLI",
+        "b673e7cf1b": "ต้องใช้ Git สำหรับโปรเจกต์ Git, source control และการจัดการ workspace",
+        "e5b7296d9d": "ยังไม่ได้ติดตั้ง Git",
+        "cd21242762": "เพิ่มโปรเจกต์เพื่อเริ่มต้น",
+        "9c00bd4adf": "เลือก workspace จากแถบด้านข้างเพื่อเริ่ม",
+        "0d0ace8861": "ให้ดาวบน GitHub",
+        "ec43b38ba7": "ให้ดาวบน GitHub แล้ว",
+        "157bb5ecbb": "เปิด GitHub",
         "preflightDismiss": "ปิด",
+        "moveUpWorkspace": "เลื่อน workspace ขึ้น",
+        "moveDownWorkspace": "เลื่อน workspace ลง",
+        "installGit": "ติดตั้ง Git",
         "installGitHubCli": "ติดตั้ง GitHub CLI",
         "learnMore": "ดูข้อมูลเพิ่มเติม"
       },
@@ -4468,34 +4624,55 @@
         "dddaa7a0a6": "หัวข้อ 2",
         "e3f741d258": "หัวข้อ 1",
         "68a41d5665": "ข้อความเนื้อหา",
+        "7c52151156": "การจัดรูปแบบคำอธิบาย issue",
+        "5c16ec8f14": "URL ของลิงก์",
         "4f2fddc2b7": "ไม่มีคำอธิบาย"
       },
       "LinearIssueTextEditor": {
-        "04d73b72dc": "ชื่อ issue"
+        "947ba2d6f4": "เพื่อบันทึก",
+        "04d73b72dc": "ชื่อ issue",
+        "1e08a1ec80": "ต้องระบุชื่อเรื่อง"
       },
       "LinearIssueWorkspace": {
+        "ad5dec37b7": "ดูตัวอย่าง แก้ไข และเริ่มงานจาก issue ที่เลือก",
         "c23e79e5c0": "การดำเนินการ",
         "b0eac92d85": "ลองอีกครั้ง",
         "543970c87a": "กิจกรรม",
+        "7a4997d8bb": "ปิดตัวอย่าง issue ของ Linear",
         "e1e0a9bca9": "เริ่ม workspace",
         "30a7f56c0a": "เริ่ม workspace จาก issue",
+        "30c1242f3a": "คัดลอกตัวระบุ",
         "9a9a884236": "คัดลอก URL",
+        "97c19a84f1": "คัดลอก URL ของ Linear",
         "f63ef94ea8": "issue",
         "f6c6381593": "คัดลอก prompt",
+        "5d670ec8dc": "คัดลอกชื่อ branch ที่แนะนำ",
+        "937ba6ad9a": "กำลังโหลดโปรเจกต์",
         "db3f269d98": "ค้นหาโปรเจกต์",
         "b51276c8d6": "โปรเจกต์",
+        "8b5b593053": "อัปเดตโปรเจกต์ไม่สำเร็จ",
+        "f9d4ef9807": "อัปเดตโปรเจกต์แล้ว",
+        "38b80780c2": "โหลดโปรเจกต์ไม่สำเร็จ",
         "42589845bc": "สร้าง",
+        "c182e02de5": "ชื่อเรื่องของ issue ย่อย",
+        "8c55d6696a": "เพิ่ม issue ย่อย",
+        "b25e453c9d": "สร้าง issue ย่อยไม่สำเร็จ",
         "aeed19d003": "สร้างเมื่อ {{value0}}",
+        "9a1317cdd3": "โหลด issue ย่อยไม่สำเร็จ",
         "61f424f8ca": "issue ของ Linear",
         "ca8778c124": "ไม่ทราบ",
         "65239a714b": "Linear",
+        "76ffd3c937": "ค้นหาโปรเจกต์ที่จะเพิ่ม",
         "c11b4e3cc2": "ไม่พบโปรเจกต์",
+        "519c3587f3": "เพิ่มในโปรเจกต์",
         "openAttachedWorkspace": "เปิด workspace ที่แนบกับ issue",
         "openWorkspace": "เปิด workspace",
+        "openOnLinear": "เปิดใน Linear",
         "moreWorkspaceActions": "การดำเนินการอื่นของ workspace สำหรับ issue",
         "startNewWorkspace": "เริ่ม workspace ใหม่",
         "workspaceSection": "workspace",
         "noWorkspaceYet": "ยังไม่มี",
+        "issueDescriptionLabel": "คำอธิบาย issue",
         "issueUpdated": "อัปเดตเมื่อ {{time}}"
       },
       "LinearItemDrawer": {
@@ -4503,53 +4680,130 @@
         "a4fcc57522": "ยังไม่มีความคิดเห็น",
         "fde849b2b6": "ความคิดเห็น",
         "9dc54172db": "ปิด · Esc",
+        "0190b760c1": "เปิดใน Linear",
+        "04a442f796": "ดูตัวอย่างและแก้ไข issue ของ Linear ที่เลือก",
         "d369841269": "ส่งความคิดเห็น",
         "2fcff829a8": "เพิ่มความคิดเห็น…",
+        "2820f0f0f0": "แสดงความคิดเห็น...",
         "6ab35eafd5": "เพิ่มความคิดเห็นไม่สำเร็จ",
+        "367f828482": "ไม่พบ label",
         "cddd9b04a7": "กำลังโหลด label",
         "23886c7eec": "เพิ่ม label",
+        "7f7b89b631": "label: {{value0}}",
+        "b2376d0179": "กำลังโหลดสมาชิก",
         "ceeb8c6153": "ล้าง",
+        "fbb90300e2": "ค่าประมาณที่กำหนดเอง",
         "780ea6ed89": "ไม่พบสถานะ",
         "59b6cd3706": "กำลังโหลดสถานะ",
         "64bfffc4dd": "label",
+        "dd304de85a": "คุณสมบัติ",
+        "0be31fef8e": "ค่าประมาณต้องเป็นจำนวนเต็มที่ไม่ติดลบ",
         "48e17e8cbd": "ไม่ทราบ",
+        "858d0630da": "ปิดตัวอย่าง",
         "39883467f4": "issue ของ Linear",
+        "fda549766e": "{{value0}} เพื่อแสดงความคิดเห็น",
         "d71cd3003e": "+ ผู้รับผิดชอบ",
         "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
         "openAttachedWorkspace": "เปิด workspace ที่แนบกับ issue",
         "openWorkspace": "เปิด workspace",
         "moreWorkspaceActions": "การดำเนินการอื่นของ workspace สำหรับ issue",
-        "startNewWorkspace": "เริ่ม workspace ใหม่"
+        "startNewWorkspace": "เริ่ม workspace ใหม่",
+        "setEstimate": "ตั้งค่าประมาณ",
+        "estimateValue": "ค่าประมาณ {{estimate}}"
       },
       "NewWorkspaceComposerCard": {
+        "openExistingWorkspace": "เปิด workspace ที่มีอยู่",
+        "createMultiple": "สร้างเพิ่ม",
         "f8728aa4f9": "บันทึก",
+        "0ee17638fe": "ชื่อ workspace",
         "2688050e4b": "ชื่อ",
         "f0470c7383": "ขั้นสูง",
+        "ba64270bdb": "กำหนดค่า agent",
+        "ab63f25397": "เปิดการตั้งค่า agent",
+        "0c5d6a479c": "[ไม่บังคับ]",
         "dccd26d4e4": "เลือกโปรเจกต์",
         "d6b0a96f32": "เพิ่มโปรเจกต์",
         "969a8bff66": "โปรเจกต์",
         "23bb365554": "orca.yaml",
+        "a239038146": "ข้อผิดพลาดการเชื่อมต่อ SSH",
+        "9a70e4859e": "เลือกว่าจะรัน setup ก่อนสร้าง workspace นี้หรือไม่",
+        "803b7fe72f": "กำลังตรวจสอบการกำหนดค่า setup...",
+        "92e34f0311": "การตั้งค่าในเครื่อง",
+        "326a578923": "orca.yaml + ในเครื่อง",
+        "ac3748dcda": "สร้างจาก",
         "f660aa1454": "กำลังเชื่อมต่อ",
+        "runOn": "รันบน",
+        "addProjectBeforeWorkspace": "เพิ่มโปรเจกต์ก่อนสร้าง workspace",
+        "connectProjectFirst": "เชื่อมต่อโปรเจกต์นี้ก่อน",
+        "defaultBranchUpdateFailed": "อัปเดต branch เริ่มต้นของโปรเจกต์ไม่ได้ ลองอีกครั้ง",
+        "sshNotConnected": "ไม่ได้เชื่อมต่อ SSH",
+        "connectingSsh": "กำลังเชื่อมต่อ SSH...",
+        "sshAuthenticationFailed": "การยืนยันตัวตน SSH ล้มเหลว",
+        "preparingSshConnection": "กำลังเตรียมการเชื่อมต่อ SSH...",
+        "reconnectingSsh": "กำลังเชื่อมต่อ SSH ใหม่...",
+        "sshReconnectionFailed": "เชื่อมต่อ SSH ใหม่ไม่สำเร็จ",
         "notConnected": "ยังไม่ได้เชื่อมต่อ",
+        "notePasteTooLarge": "ข้อความที่วางยาวเกินกว่าช่องโน้ตจะรับได้",
+        "waitForSetupBeforeAgent": "รอก่อนเริ่ม agent",
+        "destroyDisabled": "ปิดใช้ destroy",
+        "destroyConfigured": "กำหนดค่า destroy แล้ว",
+        "noDestroyConfigured": "ไม่มี destroy",
+        "ephemeralVm": "สภาพแวดล้อมแยกต่อ workspace",
+        "chooseRunTarget": "เลือกเป้าหมาย",
+        "noRunTargets": "ยังไม่มีเป้าหมายการรันที่พร้อมสำหรับโปรเจกต์นี้",
+        "perWorkspaceEnvHint": "จัดเตรียมสภาพแวดล้อมตามต้องการจากสูตร",
+        "connectTimedOut": "การเชื่อมต่อหมดเวลา อาจยังเชื่อมต่ออยู่ในเบื้องหลัง",
         "connectingHost": "กำลังเชื่อมต่อ…",
+        "setLocation": "ตั้งตำแหน่งโปรเจกต์",
+        "setLocationOnHost": "ตั้งตำแหน่งโปรเจกต์บน {{host}}",
+        "setLocationTooltip": "เลือกโฟลเดอร์หรือ clone โปรเจกต์นี้ไปยัง {{host}}",
         "addHost": "เพิ่ม host",
         "addSshHost": "เพิ่ม host SSH",
+        "addSshHostHint": "เชื่อมต่อผ่าน SSH",
+        "addRemoteOrcaServer": "เพิ่มเซิร์ฟเวอร์ Orca ระยะไกล",
+        "addRemoteOrcaServerHint": "Orca บนคอมพิวเตอร์เครื่องอื่น",
         "hostConnectionFailed": "เชื่อมต่อไม่สำเร็จ",
         "reconnect": "เชื่อมต่อใหม่",
+        "setupConfigDefaultTabs": "คำสั่งแท็บเริ่มต้น",
+        "setupConfigSetupAndDefaultTabs": "setup และคำสั่งแท็บเริ่มต้น",
         "setupConfigSetupScript": "สคริปต์ setup",
+        "runDefaultTabCommands": "รันคำสั่งแท็บเริ่มต้น",
+        "runSetupAndDefaultTabCommands": "รัน setup และคำสั่งแท็บเริ่มต้น",
+        "runSetupCommand": "รัน setup",
+        "askRunDefaultTabCommands": "รันคำสั่งแท็บเริ่มต้นตอนนี้หรือไม่",
+        "askRunSetupAndDefaultTabCommands": "รัน setup และคำสั่งแท็บเริ่มต้นตอนนี้หรือไม่",
+        "askRunSetup": "รัน setup ตอนนี้หรือไม่",
+        "runSetupNow": "รัน setup ตอนนี้",
+        "runCommandsNow": "รันคำสั่งตอนนี้",
+        "skipForNow": "ข้ามไปก่อน",
+        "skipCommands": "ข้ามคำสั่ง",
+        "connectProject": "เชื่อมต่อ {{name}}",
+        "manageHosts": "จัดการ host",
         "branch": "branch",
         "branchAuto": "อัตโนมัติ",
         "addNote": "เพิ่มบันทึก",
+        "checkout": "checkout",
         "moreOptions": "ตัวเลือกเพิ่มเติม",
+        "fewerOptions": "ตัวเลือกน้อยลง",
         "localOnly": "ในเครื่องเท่านั้น",
-        "unsavedChanges": "การเปลี่ยนแปลงที่ยังไม่บันทึก"
+        "needsGitRepo": "ต้องเป็น git repo",
+        "editingPreset": "กำลังแก้ไข preset",
+        "unsavedChanges": "การเปลี่ยนแปลงที่ยังไม่บันทึก",
+        "unsavedPresetCreateHint": "มีการเปลี่ยนแปลง preset ที่ยังไม่บันทึก บันทึกหรือยกเลิกในขั้นสูงเพื่อสร้าง"
       },
       "NewWorkspaceComposerModal": {
         "createWorktree": "สร้าง worktree",
         "createWorkspace": "สร้าง workspace"
       },
       "PullRequestConfirmation": {
-        "squashLabel": "Squash and merge"
+        "closeTitle": "ปิด PR #{{number}} หรือไม่",
+        "mergeLabel": "สร้าง merge commit",
+        "mergeTitle": "merge PR #{{number}} ด้วย merge commit หรือไม่",
+        "rebaseLabel": "rebase และ merge",
+        "rebaseTitle": "rebase และ merge PR #{{number}} หรือไม่",
+        "reopenTitle": "เปิด PR #{{number}} อีกครั้งหรือไม่",
+        "squashLabel": "Squash and merge",
+        "squashTitle": "squash และ merge PR #{{number}} หรือไม่"
       },
       "PullRequestPage": {
         "2560588245": "ขอผู้ review ไม่สำเร็จ",
@@ -4724,13 +4978,29 @@
         "9b40d7b018": "คัดลอก"
       },
       "NativeChatResumeOnRestartModal": {
+        "activityUnnamed": "ไม่มีชื่อ",
+        "activityApproval": "กำลังรอการอนุมัติ: {{value0}}",
+        "activityQuestion": "กำลังรอคำตอบ: {{value0}}",
+        "activityMidReply": "กำลังตอบกลับอยู่",
+        "activitySubagentOne": "subagent กำลังทำงาน: {{value0}}",
+        "activityMonitorOne": "กำลังติดตาม: {{value0}}",
         "workspaceSelectedCount": "{{value0}} จาก {{value1}}",
         "collapseNode": "ยุบ {{value0}}",
-        "expandNode": "ขยาย {{value0}}"
+        "expandNode": "ขยาย {{value0}}",
+        "activitySubagentCount_other": "subagent กำลังทำงาน {{count}} รายการ",
+        "activityMonitorCount_other": "กำลังติดตามงานเบื้องหลัง {{count}} รายการ",
+        "activityMonitorCount_one": "กำลังติดตามงานเบื้องหลัง {{count}} รายการ",
+        "activitySubagentCount_one": "subagent กำลังทำงาน {{count}} รายการ"
       },
       "StarNagCard": {
+        "30c36231c1": "Orca เป็นโอเพนซอร์ส หากช่วยงานได้ในวันนี้ การให้ดาวบน GitHub จะช่วยให้นักพัฒนาคนอื่นค้นพบ Orca",
         "b5e685e4d9": "ปิด",
-        "d32015fec7": "กำลังเปิด..."
+        "5f6df21046": "ชอบ Orca ไหม",
+        "2d67b6c849": "ให้ดาวบน GitHub",
+        "af3c9bbb37": "กำลังให้ดาว…",
+        "d32015fec7": "กำลังเปิด...",
+        "157bb5ecbb": "เปิด GitHub",
+        "8c967b4d15": "ภายหลัง"
       },
       "TaskPage": {
         "issueFilterState": "สถานะ",
@@ -5045,15 +5315,25 @@
       },
       "Terminal": {
         "5c1d2a32bb": "กำลังโหลดตัวแก้ไข...",
-        "37da0d736f": "แท็บเบราว์เซอร์ใหม่"
+        "37da0d736f": "แท็บเบราว์เซอร์ใหม่",
+        "a2a279b32a": "บันทึกหมดเวลาหรือล้มเหลว แก้ไขข้อผิดพลาดก่อนปิด",
+        "5b2c1a9e44": "ไม่พบ CLI ของ agent ติดตั้ง CLI หรือเลือก agent เริ่มต้นในการตั้งค่า",
+        "quitSnapshotSaveFailed": "ยกเลิกการออกแล้ว: บันทึกสแนปช็อตเซสชันไม่ได้ ({{value0}})",
+        "reloadSnapshotSaveFailed": "ยกเลิกการโหลดใหม่แล้ว: บันทึกสแนปช็อตเซสชันไม่ได้ ({{value0}})"
       },
       "TerminalSearch": {
         "7cb40c04eb": "รายการที่ตรงถัดไป",
         "0f3066256e": "รายการที่ตรงก่อนหน้า",
+        "42e466b9f1": "Regex",
+        "90c61387d9": "ตรงตัวพิมพ์เล็ก-ใหญ่",
         "e07012f26e": "ค้นหา...",
         "10e039b591": "ไม่มีผลลัพธ์"
       },
       "UpdateCard": {
+        "68b235d264": "รีสตาร์ตเพื่ออัปเดต",
+        "6714206e5a": "ดาวน์โหลด Orca v{{value0}} แล้ว รีสตาร์ตเมื่อพร้อม",
+        "93794ea932": "กำลังดาวน์โหลด Orca v{{value0}}",
+        "8acbdd3961": "ย่อไปที่แถบสถานะ",
         "3553a8672f": "รายละเอียด",
         "44324ef542": "บันทึกประจำรุ่น",
         "aad383aecc": "บันทึกประจำรุ่น",
@@ -16036,6 +16316,7 @@
       "new": {
         "workspace": {
           "SetProjectLocationDialog": {
+            "title": "ตั้งตำแหน่งโปรเจกต์",
             "browseFolder": "เรียกดูโฟลเดอร์",
             "cloneFromUrl": "clone จาก URL"
           },
@@ -16052,6 +16333,7 @@
             "fda67f0b61": "โปรเจกต์ปัจจุบัน",
             "unavailable": "ใช้งานไม่ได้",
             "searchBranches": "ค้นหา branch",
+            "workspaceName": "ชื่อ workspace",
             "openSettings": "การตั้งค่า",
             "retryJira": "ลองอีกครั้ง",
             "jiraMode": "Jira",
@@ -16067,6 +16349,9 @@
             "listLabel": "โปรเจกต์",
             "projectDetail": "โปรเจกต์",
             "manageProjects": "จัดการโปรเจกต์"
+          },
+          "RunTargetCombobox": {
+            "label": "รันบน"
           },
           "projectCombobox": {
             "recentHeading": "ล่าสุด",
@@ -18571,7 +18856,11 @@
         "nag": {
           "StarNagToastHost": {
             "opening": "กำลังเปิด…",
-            "dismiss": "ปิด"
+            "starring": "กำลังให้ดาว…",
+            "openGithub": "เปิด GitHub",
+            "starOnGithub": "ให้ดาวบน GitHub",
+            "dismiss": "ปิด",
+            "later": "ภายหลัง"
           }
         }
       },
@@ -21794,6 +22083,9 @@
         "terminal": "terminal"
       }
     },
+    "toastFallbacks": {
+      "dropPathsTooLarge": "รายการพาธที่วางใหญ่เกินไป"
+    },
     "dictation": {
       "cleanupNotice": {
         "dismiss": "ปิด"
@@ -23273,7 +23565,8 @@
     },
     "errors": {
       "jira": {
-        "createFailed": "สร้าง issue ไม่สำเร็จ"
+        "createFailed": "สร้าง issue ไม่สำเร็จ",
+        "commentFailed": "เพิ่มความคิดเห็นไม่สำเร็จ"
       }
     }
   },
@@ -23309,6 +23602,11 @@
         "githubRepo_other": "{{count}} repository",
         "githubRepo": "{{count}} repository"
       }
+    }
+  },
+  "codeHost": {
+    "errors": {
+      "titleRequired": "ต้องระบุชื่อเรื่อง"
     }
   },
   "featureWall": {
