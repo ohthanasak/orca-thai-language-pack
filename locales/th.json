@@ -20386,30 +20386,95 @@
       "cleanup": {
         "browse": {
           "presetAll": "ทั้งหมด",
+          "presetIdle": "ไม่ได้ใช้งาน 30 วันขึ้นไป",
+          "presetChanged": "มีการเปลี่ยนแปลง",
+          "sortOldest": "เก่าสุดก่อน",
+          "sortNewest": "ใหม่สุดก่อน",
           "shown": "แสดง {{count}} รายการ",
+          "undeletable": "ลบไม่ได้ {{count}} รายการ",
           "searchLabel": "ค้นหา workspace",
           "noWorkspaces": "ไม่พบ workspace",
+          "noMatches": "ไม่มี workspace ที่ตรงกับตัวกรองเหล่านี้",
           "sortBy": "เรียงตาม"
         },
         "scan": {
-          "noWorkspaces": "ไม่พบ workspace"
+          "progress": "กำลังสแกน workspace ({{value0}}/{{value1}})",
+          "singleError": "ตรวจสอบ {{value0}} ไม่ได้: {{value1}} workspace บางรายการอาจหายไป รีเฟรชเพื่อลองอีกครั้ง",
+          "noWorkspaces": "ไม่พบ workspace",
+          "fallbackRepository": "repository หนึ่ง",
+          "gitListFailed": "Git แสดงรายการ worktree ไม่ได้",
+          "multipleErrorsWithMore_one": "ตรวจสอบ {{count}} repository ไม่ได้ ({{names}} และอีก {{moreCount}} รายการ) workspace บางรายการอาจหายไป รีเฟรชเพื่อลองอีกครั้ง",
+          "multipleErrorsWithMore_other": "ตรวจสอบ {{count}} repository ไม่ได้ ({{names}} และอีก {{moreCount}} รายการ) workspace บางรายการอาจหายไป รีเฟรชเพื่อลองอีกครั้ง",
+          "multipleErrorsCount_one": "ตรวจสอบ {{count}} repository ไม่ได้ ({{names}}) workspace บางรายการอาจหายไป รีเฟรชเพื่อลองอีกครั้ง",
+          "multipleErrorsCount_other": "ตรวจสอบ {{count}} repository ไม่ได้ ({{names}}) workspace บางรายการอาจหายไป รีเฟรชเพื่อลองอีกครั้ง",
+          "readyCount_one": "พบ {{count}} workspace",
+          "readyCount_other": "พบ {{count}} workspace",
+          "pairedServerDisconnected": "เซิร์ฟเวอร์ Orca ที่จับคู่ไว้ขาดการเชื่อมต่อ",
+          "pairedScanStreamClosed": "สตรีมการสแกนล้าง workspace ปิดแล้ว"
+        },
+        "candidateRow": {
+          "ignoredFilesBlocker": "ไฟล์ในเครื่องที่ถูก ignore",
+          "ignoredFilesNamed": "ไฟล์ที่ถูก ignore: {{value0}}",
+          "ignoredFilesUnchecked": "ตรวจไฟล์ที่ถูก ignore ไม่ครบ",
+          "botWorkActiveBlocker": "bot กำลังทำงาน",
+          "botWorkspaceSharedBlocker": "bot ต้องใช้อยู่",
+          "botStorageUnverifiedBlocker": "ยังยืนยันสถานะ bot ไม่ได้",
+          "openPrBlocker": "pull request ที่เปิดอยู่"
         },
         "review": {
-          "refresh": "รีเฟรช"
+          "title": "ตรวจทาน workspace",
+          "refresh": "รีเฟรช",
+          "checking": "กำลังตรวจหาการเปลี่ยนแปลง",
+          "scannedJustNow": "สแกนเมื่อสักครู่",
+          "scannedSecondsAgo": "สแกนเมื่อ {{count}} วินาทีที่แล้ว",
+          "scannedMinutesAgo": "สแกนเมื่อ {{count}} นาทีที่แล้ว",
+          "scannedHoursAgo": "สแกนเมื่อ {{count}} ชั่วโมงที่แล้ว",
+          "scannedWithSelections": "{{freshness}} · เก็บรายการที่เลือกไว้"
         },
         "row": {
-          "noChanges": "ไม่มีการเปลี่ยนแปลง"
+          "unsavedFiles_one": "ไฟล์ที่ยังไม่บันทึก {{count}} ไฟล์",
+          "unsavedFiles_other": "ไฟล์ที่ยังไม่บันทึก {{count}} ไฟล์",
+          "prMerged": "merge PR แล้ว",
+          "noChanges": "ไม่มีการเปลี่ยนแปลง",
+          "projectOnHost": "{{project}} · {{host}}",
+          "notGit": "ไม่ใช่ workspace ของ git ให้นำโปรเจกต์ออกจาก Orca แทน",
+          "unreachable": "เชื่อมต่อ {{host}} ไม่ได้ เชื่อมต่อใหม่เพื่อลบ หรือนำออกจาก Orca",
+          "unreachableReconnectOnly": "เชื่อมต่อ {{host}} ไม่ได้ เชื่อมต่อใหม่เพื่อลบ",
+          "mainCheckout": "ลบ checkout หลักของโปรเจกต์ไม่ได้",
+          "uncommittedFiles_one": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
+          "uncommittedFiles_other": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
+          "couldntCheck": "ตรวจหาการเปลี่ยนแปลงไม่ได้"
         },
         "selectAll": {
           "all": "เลือกทั้งหมด {{count}} รายการ"
         },
         "runCard": {
+          "title": "กำลังลบ workspace",
+          "progress": "{{done}}/{{total}}",
           "minimize": "ย่อหน้าต่าง",
+          "restoreAria": "กำลังลบ workspace {{done}}/{{total}}",
           "dismiss": "ปิด"
         },
+        "done": {
+          "failedLine_one": "ลบไม่ได้ {{count}} รายการ",
+          "failedLine_other": "ลบไม่ได้ {{count}} รายการ",
+          "title": "ลบ workspace แล้ว {{deleted}} จาก {{total}}",
+          "titleWithKept_one": "ลบ workspace แล้ว {{deleted}} จาก {{total}} · เก็บโฟลเดอร์ไว้ {{count}} โฟลเดอร์สำหรับ checkout ใหม่",
+          "titleWithKept_other": "ลบ workspace แล้ว {{deleted}} จาก {{total}} · เก็บโฟลเดอร์ไว้ {{count}} โฟลเดอร์สำหรับ checkout ใหม่",
+          "singleTitle": "ลบ workspace แล้ว {{deleted}} จาก {{total}}",
+          "singleTitleWithKept_one": "ลบ workspace แล้ว {{deleted}} จาก {{total}} · เก็บโฟลเดอร์ไว้ {{count}} โฟลเดอร์สำหรับ checkout ใหม่",
+          "singleTitleWithKept_other": "ลบ workspace แล้ว {{deleted}} จาก {{total}} · เก็บโฟลเดอร์ไว้ {{count}} โฟลเดอร์สำหรับ checkout ใหม่"
+        },
         "deleting": {
+          "title_one": "กำลังลบ {{count}} workspace",
+          "title_other": "กำลังลบ {{count}} workspace",
+          "runInBackground": "รันในเบื้องหลัง",
+          "progress": "ลบแล้ว {{done}} จาก {{total}}",
           "statusDeleted": "ลบแล้ว",
-          "statusDeleting": "กำลังลบ…"
+          "statusDeleting": "กำลังลบ…",
+          "statusFailed": "ลบไม่ได้",
+          "statusKept": "เก็บโฟลเดอร์ไว้",
+          "unconfirmed": "ยืนยันไม่ได้ว่าลบแล้ว รีเฟรชเพื่อตรวจสอบ"
         }
       },
       "creation": {
@@ -22541,6 +22606,13 @@
   },
   "wslDriveRuntimeAsk": {
     "notNow": "ไว้ทีหลัง"
+  },
+  "wslRuntimeRetired": {
+    "hint": "หากต้องการรัน agent ใน WSL ให้เพิ่มโปรเจกต์บน WSL host ของโปรเจกต์นั้นแทน",
+    "addedTitle": "{{name}} ทำงานบน Windows",
+    "pinnedBody": "Orca ไม่รันโปรเจกต์ที่เก็บบนไดรฟ์ Windows ใน WSL อีกต่อไป ดังนั้น Git, terminal และ agent ของโปรเจกต์นี้จึงทำงานบน Windows หากต้องการรัน agent ใน {{distro}} ด้วย ให้เพิ่มโฟลเดอร์นี้ใน {{distro}} ด้วย",
+    "leaveProject": "เลือก WSL อีกไม่ได้แล้ว ให้เพิ่มโปรเจกต์บน WSL host ของโปรเจกต์นั้นแทน",
+    "leaveDefault": "เลือก WSL อีกไม่ได้แล้ว ให้เพิ่มโปรเจกต์บน WSL host ของโปรเจกต์นั้นแทน โปรเจกต์ที่ใช้ค่าเริ่มต้นจะออกจาก WSL ด้วย"
   },
   "wslDriveUnc": {
     "label": "ตำแหน่ง"
@@ -25728,23 +25800,78 @@
     "browseOnline": "เรียกดู"
   },
   "agentCliUpdate": {
+    "offHelp": "Orca จะไม่ตรวจหาอัปเดตของ CLI",
+    "remind": "เตือนเมื่อมีอัปเดต",
+    "remindHelp": "แสดงการแจ้งเตือนเมื่อมีอัปเดต",
+    "auto": "อัปเดตอัตโนมัติ",
+    "policy": "ทีมเป็นผู้จัดการการอัปเดต",
+    "invite": "อัปเดต CLI ของ agent อัตโนมัติหรือไม่",
+    "keep": "ใช้การแจ้งเตือนต่อ",
     "updating": "กำลังอัปเดต…",
     "tryAgain": "ลองอีกครั้ง",
+    "versions": "{{installed}} → {{latest}}",
     "claudeProduct": "Claude Code",
+    "codexProduct": "Codex CLI",
+    "grokProduct": "Grok Build",
     "opencodeProduct": "OpenCode",
     "opencode2Product": "OpenCode 2",
     "ompProduct": "OMP",
+    "copilotProduct": "GitHub Copilot CLI",
+    "copilotShortProduct": "Copilot CLI",
+    "kimiProduct": "Kimi Code",
+    "cursorProduct": "Cursor CLI",
+    "hermesProduct": "Hermes Agent",
+    "gooseProduct": "Goose CLI",
     "auggieProduct": "Auggie",
+    "kiloProduct": "Kilo CLI",
     "mimoCodeProduct": "MiMo Code",
     "qwenCodeProduct": "Qwen Code",
+    "devinProduct": "Devin CLI",
+    "codebuddyProduct": "CodeBuddy Code",
+    "antigravityProduct": "Antigravity CLI",
     "dshProduct": "DeepSeek Harness",
     "commandCopied": "คัดลอกคำสั่งแล้ว",
+    "commandNotCopied": "คัดลอกคำสั่งไม่ได้",
     "copyCommand": "คัดลอก",
+    "manualHint": "รันใน terminal:",
+    "noOutput": "คำสั่งไม่ได้แสดงผลลัพธ์ใด ๆ",
+    "updateAll": "อัปเดตทั้งหมด",
     "thisComputer": "คอมพิวเตอร์เครื่องนี้",
+    "statusUpdating": "กำลังอัปเดต CLI",
+    "statusCount_one": "อัปเดต CLI {{count}} รายการ",
+    "statusCount_other": "อัปเดต CLI {{count}} รายการ",
+    "failedChip": "อัปเดตล้มเหลว",
+    "failedChipLabel": "อัปเดตล้มเหลว: ดูข้อผิดพลาด",
+    "failedChipTooltip": "อัปเดตล้มเหลว คลิกเพื่อดูรายละเอียด",
+    "failedTitle": "อัปเดต {{product}} ไม่ได้",
+    "failedDescription": "Orca รัน <code>{{command}}</code> บน <strong>{{host}}</strong> เพื่ออัปเดต {{product}} จาก <strong>{{installedVersion}}</strong> เป็น <strong>{{latestVersion}}</strong> แต่ล้มเหลว",
+    "failedDescriptionNoCommand": "Orca อัปเดต {{product}} บน <strong>{{host}}</strong> ไม่ได้",
     "cardLabel": "อัปเดต CLI ของ agent",
+    "toastUpdating_one": "กำลังอัปเดต CLI {{current}} จาก {{count}}",
+    "toastUpdating_other": "กำลังอัปเดต CLI {{current}} จาก {{count}}",
+    "toastDone_one": "อัปเดต CLI แล้ว {{count}} รายการ",
+    "toastDone_other": "อัปเดต CLI แล้ว {{count}} รายการ",
+    "hideList": "ซ่อนรายการ",
+    "showList": "แสดงรายการ",
+    "toastUpdate": "อัปเดต {{total}} รายการ",
+    "toastRetry": "ลองใหม่ {{failed}} รายการ",
     "copied": "คัดลอกแล้ว",
     "manualSection": "กำหนดเอง",
-    "retry": "ลองอีกครั้ง"
+    "toastFailedCount_one": "อัปเดตล้มเหลว {{count}} รายการ",
+    "toastFailedCount_other": "อัปเดตล้มเหลว {{count}} รายการ",
+    "sectionHeading": "CLI",
+    "cliOnHost": "{{cli}} บน {{host}}",
+    "unreadAfterUpdate": "Orca อ่านเวอร์ชันของ {{location}} หลังอัปเดตไม่ได้",
+    "readsVersion": "Orca อ่าน {{agent}} {{version}} จาก {{location}}",
+    "readsBehindLatest": "Orca อ่าน {{agent}} {{version}} จาก {{location}} รุ่นล่าสุดคือ {{latest}}",
+    "openInstructions": "เปิดวิธีอัปเดต",
+    "updateInstructions": "วิธีอัปเดต:",
+    "modelSectionRequires": "ต้องใช้ {{product}} {{version}} ขึ้นไป",
+    "modelSectionSwitchTarget": "สลับไปใช้ {{target}}",
+    "modelSectionChannelLag": "ต้องใช้ {{product}} {{version}} ขึ้นไป (ช่องทาง v{{latest}})",
+    "retry": "ลองอีกครั้ง",
+    "waiting": "กำลังรอนโยบายของทีม",
+    "managed": "จัดการโดยทีม"
   },
   "backgroundWorkerPaused": {
     "retry": "ลองอีกครั้ง"
@@ -25853,6 +25980,9 @@
         }
       }
     }
+  },
+  "pullRequestTab": {
+    "openAction": "pull request ที่เปิดอยู่"
   },
   "sidebarPill": {
     "avail": "อัปเดต Orca",
