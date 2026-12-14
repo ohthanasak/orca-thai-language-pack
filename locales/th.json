@@ -367,6 +367,7 @@
       "clear": "ล้าง"
     },
     "import": {
+      "completeTitle": "นำเข้าเสร็จแล้ว",
       "retry": "ลองอีกครั้ง",
       "submit": "นำเข้า",
       "actionShort": "นำเข้า"
@@ -2568,6 +2569,7 @@
       "rateLimits": {
         "errors": {
           "claudeUsageUnavailable": "ขณะนี้ไม่มีข้อมูลการใช้งาน Claude",
+          "unknown": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ",
           "waitingForClaudeSession": "กำลังรอเซสชัน Claude"
         }
       },
@@ -2581,6 +2583,7 @@
         "40d80bad8a": "Beta",
         "2eece16ad1": "การแจ้งเตือน",
         "93d88d20bf": "ลักษณะที่ปรากฏ",
+        "3d65d3f1b9": "กำหนดค่าการรองรับ emulator มือถือสำหรับ Orca และ agent",
         "8c197f74a1": "เบราว์เซอร์",
         "3fc3db144f": "คำสั่งด่วน",
         "a9fb10afca": "terminal",
@@ -2613,6 +2616,7 @@
         "038b3d39b1": "คัดลอกแล้ว",
         "773ff70035": "ไม่ทราบ",
         "3e544d966d": "issue",
+        "6e43a16435": "ในบรรทัด",
         "timeline": {
           "activity": "กิจกรรม"
         },
@@ -2687,7 +2691,8 @@
         "branch": "branch",
         "branchAuto": "อัตโนมัติ",
         "moreOptions": "ตัวเลือกเพิ่มเติม",
-        "localOnly": "ในเครื่องเท่านั้น"
+        "localOnly": "ในเครื่องเท่านั้น",
+        "unsavedChanges": "การเปลี่ยนแปลงที่ยังไม่บันทึก"
       },
       "NewWorkspaceComposerModal": {
         "createWorkspace": "สร้าง workspace"
@@ -2831,6 +2836,7 @@
             "2219e945ef": "กำลังโหลด…",
             "ebde486e3c": "ล้าง",
             "c5f949e489": "issue",
+            "8d669084f6": "ถูกจำกัด",
             "d0d0e13a5a": "PR",
             "e369bf4fec": "เลือก"
           },
@@ -3013,6 +3019,7 @@
             "c2f0b72b8d": "แทรก"
           },
           "TerminalErrorToast": {
+            "e4aa243f8c": "รีสตาร์ต daemon",
             "retry": "ลองอีกครั้ง"
           },
           "TerminalProcessExitOverlay": {
@@ -3020,6 +3027,7 @@
           },
           "TerminalLinkActionPopover": {
             "openFolder": "เปิดโฟลเดอร์",
+            "openWithDefaultApp": "เปิดด้วยแอปเริ่มต้น",
             "copyLink": "คัดลอกลิงก์",
             "copied": "คัดลอกแล้ว",
             "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ"
@@ -5286,6 +5294,7 @@
       },
       "shared": {
         "MacFolderAccessFixDialog": {
+          "openSystemSettings": "เปิดการตั้งค่าระบบ",
           "restarting": "กำลังรีสตาร์ต…",
           "restart": "รีสตาร์ต"
         }
@@ -5491,106 +5500,704 @@
           "2d133152fa": "ไม่มีสภาพแวดล้อมเริ่มต้น",
           "3f1bdf3cb4": "ข้อความสภาพแวดล้อมใหญ่เกินกว่าจะแยกวิเคราะห์อย่างปลอดภัย",
           "codexSessionSource": "นำเข้าการสนทนา Codex จาก",
-          "codexSessionSourceInfo": "เกี่ยวกับการนำเข้าการสนทนา Codex"
+          "codexSessionSourceInfo": "เกี่ยวกับการนำเข้าการสนทนา Codex",
+          "codexSessionSourceTooltip": "แม้ประวัติจะใช้ร่วมกันระหว่างบัญชี Orca จะคัดลอกการสนทนาของ Codex home นี้ไปไว้ใน ~/.codex เพื่อให้ /resume แสดงรายการได้ ข้อความที่เพิ่มในโฟลเดอร์นี้หลังคัดลอกการสนทนาแล้วจะไม่ไปถึงสำเนา",
+          "noAgentsDetected": "ไม่พบ agent หากติดตั้งไว้แล้ว การตรวจหาอาจหมดเวลา",
+          "9f30095d49": "สิทธิ์ของ agent"
+        },
+        "AppIconSelector": {
+          "d5a112dc9b": "ไอคอนถัดไป",
+          "415fa76f64": "ไอคอนแอปที่เลือก",
+          "5f5142a62a": "ไอคอนก่อนหน้า"
         },
         "AppearancePane": {
+          "b707773a0d": "เมื่อเปิด การปิดหน้าต่างจะให้ Orca ทำงานต่อใน system tray แทนการออก บน Linux หากยืนยัน system tray ไม่ได้ จะย่อหน้าต่างแทน",
+          "0cd9b8228f": "เลือกไอคอนแอปที่แสดงใน Dock และตัวสลับหน้าต่าง",
+          "61d842eca0": "แสดงทางลัด Orca Mobile ในแถบด้านข้าง ยังเปิดได้จาก Toolbox",
           "dc29f3cc0d": "แถบด้านข้าง",
+          "ef89200c1f": "เมื่อไม่ได้อยู่ในบานหน้าต่าง terminal",
+          "fd89b5487c": "สว่าง",
+          "7d26ccabe8": "มืด",
           "fb0e0b4453": "ตามระบบ",
-          "terminalTitle": "terminal"
+          "932ff1fbff": "ธีม",
+          "leftSidebarAppearance": {
+            "tinted": "แต้มสี",
+            "tintColorDescription": "สีที่ผสมลงในพื้นผิวแถบด้านข้างซ้าย",
+            "tintOpacityDescription": "ควบคุมความเข้มของสีที่ผสมลงในแถบด้านข้าง",
+            "tintDescription": "ใช้แถบด้านข้างซ้ายแบบค่าเริ่มต้นหรือแต้มสี หากต้องการให้ตาม terminal ให้เลือก Match Terminal เป็นธีมสว่างหรือมืด",
+            "fcc653abee": "ลักษณะแถบด้านข้างซ้าย",
+            "df205a675e": "ความเข้มของสี",
+            "ba1d9a0607": "สีแถบด้านข้าง",
+            "tintOpacityRange": "0 ถึง {{max}}"
+          },
+          "interfaceTitle": "อินเทอร์เฟซ",
+          "terminalTitle": "terminal",
+          "windowSidebarSummary": "แถบด้านข้าง แถบสถานะ และตัวสำรวจไฟล์",
+          "gitIgnoredGlossary": "ไฟล์ที่ตรงกับ .gitignore",
+          "statusBarDescription": "เลือกตัวบ่งชี้ที่จะแสดงในแถบสถานะ",
+          "showPinnedWorktreesInGroups": {
+            "title": "แสดง worktree ที่ปักหมุดในรายการเดิมด้วย",
+            "description": "worktree ที่ปักหมุดจะอยู่ในส่วนที่ปักหมุดและแสดงใน ทั้งหมด, โปรเจกต์, สถานะ และ PR ด้วย"
+          },
+          "e0f9902e18": "แสดงปุ่มงาน",
+          "7e958ee950": "แสดงไฟล์ที่ Git ละเว้น",
+          "173edfb768": "การซูม UI",
+          "907888cd09": "ไอคอนแอป",
+          "8e374ce9a3": "ตัวสำรวจไฟล์",
+          "3a5d06686d": "แถบสถานะ",
+          "7be0027489": "แสดงปุ่มระบบอัตโนมัติ",
+          "8063dd3b6b": "ชื่อแอปในแถบชื่อเรื่อง",
+          "d2b4ddbea0": "แสดงปุ่ม Orca Mobile",
+          "657a7230a2": "ฟอนต์ IDE",
+          "95a5581f66": "ย่อไปที่ tray เมื่อปิด",
+          "e90c5d745a": "หน้าต่างและแถบด้านข้าง"
         },
         "AutoRenameBranchFromWorkSetting": {
+          "1626524572": "Nautilus",
+          "0de9fda203": "ละทิ้ง",
+          "c71770c455": "{basePrompt}",
+          "a869d0edd8": "เทมเพลตคำสั่งตั้งชื่อ branch",
           "e784ea62dc": "ขั้นสูง",
-          "cfd82406dd": "กำลังบันทึก…"
+          "d9b65054ef": ") เป็นชื่อสั้นที่สรุปงาน จะเปลี่ยนชื่อเฉพาะ branch ที่ Orca ตั้งชื่อเอง และจะไม่เปลี่ยนหลัง push แล้ว",
+          "12ea4a408d": "เมื่อ agent เริ่มทำงานใน workspace ใหม่ Orca จะเปลี่ยนชื่อ branch ที่สร้างอัตโนมัติ (เช่น",
+          "ef787db0e3": "เปลี่ยนชื่อ branch และ worktree อัตโนมัติ",
+          "6a051586d2": "เปลี่ยนชื่อ branch ที่สร้างอัตโนมัติตามงานเมื่อ agent เริ่มทำงาน",
+          "cfd82406dd": "กำลังบันทึก…",
+          "7c7e34a66d": "การเปลี่ยนแปลงที่ยังไม่บันทึก",
+          "commandTemplateDescription": "ใช้ <basePrompt>{basePrompt}</basePrompt> เพื่อรวม<promptLink> prompt ตั้งชื่อ branch ในตัว</promptLink>ของ Orca และอ้างอิง <firstPrompt>{firstPrompt}</firstPrompt> และ <assistantMessage>{assistantMessage}</assistantMessage> ได้ Orca จะสร้างเฉพาะส่วนสุดท้าย เช่น <example>fix-login-flow</example> การตั้งค่าคำนำหน้า branch ยังมีผล"
         },
         "BaseRefPicker": {
-          "d166ff883d": "ปัจจุบัน"
+          "1b8e54151f": "ไม่พบ branch ที่ตรงกัน",
+          "d166ff883d": "ปัจจุบัน",
+          "a4a9372eb2": "กำลังค้นหา branch...",
+          "7db7fb87e5": "ค้นหา branch ตามชื่อ...",
+          "773a5687a3": "ใช้ branch หลัก",
+          "ade9a5bb03": ") เพื่อจำกัดผลลัพธ์",
+          "b468f46726": "upstream/main",
+          "80f7c82303": ") หรือ ref เต็ม (เช่น",
+          "915ad97875": "upstream",
+          "a5c16712c1": "พบ remote หลายรายการ พิมพ์ชื่อ remote (เช่น",
+          "9a14ec7400": "เลือก branch ฐานด้านล่าง",
+          "086ce7f369": "ตาม branch หลัก ({{value0}})",
+          "2f3cda96f5": "ปักหมุดไว้สำหรับ repo นี้",
+          "ee110e1830": "ไม่มี ref ฐานเริ่มต้น"
+        },
+        "BrowserDefaultZoomSetting": {
+          "siteDefault": "การซูมสำหรับเว็บไซต์ที่ยังไม่ได้ซูม",
+          "f3d989184e": "การซูมเริ่มต้น"
+        },
+        "BrowserHomePageSetting": {
+          "37a30c5bfd": "https://google.com",
+          "c6cbd1c105": "บันทึกหน้าแรกแล้ว",
+          "6a37540f4b": "URL ที่เปิดเมื่อสร้างแท็บเบราว์เซอร์ใหม่ เว้นว่างเพื่อเปิดแท็บเปล่า",
+          "9b9df9fe19": "หน้าแรกเริ่มต้น"
         },
         "BrowserPane": {
+          "7d4c0a2aa4": "ชื่อโปรไฟล์",
+          "612f7f6861": "สร้างโปรไฟล์ไม่สำเร็จ",
+          "8f22b7580d": "สร้างโปรไฟล์ \"{{value0}}\" แล้ว",
+          "c0f85056d9": "โปรไฟล์เบราว์เซอร์บนเซิร์ฟเวอร์ Orca นี้",
           "86b7c83fee": "คอมพิวเตอร์เครื่องนี้",
+          "6480776a03": "โปรไฟล์เบราว์เซอร์สำหรับ host ที่เลือก",
           "5e19a692f7": "host",
+          "e4aaf8051b": "ในเมนูแถบเครื่องมือ",
+          "cd47bc9622": "เลือกโปรไฟล์เริ่มต้นสำหรับแท็บเบราว์เซอร์ใหม่ นำเข้า cookie และสลับโปรไฟล์ต่อแท็บได้",
+          "aa1074bfe9": "จัดการโปรไฟล์เบราว์เซอร์และนำเข้า cookie จาก Chrome, Edge, Comet หรือเบราว์เซอร์อื่น",
+          "3e46903ad4": "ใช้เมื่อพิมพ์ข้อความที่ไม่ใช่ URL ในแถบที่อยู่",
+          "7b225c78f5": "เครื่องมือค้นหาที่ใช้เมื่อพิมพ์ข้อความที่ไม่ใช่ URL ในแถบที่อยู่",
           "64898ecdab": "สร้าง",
-          "7b649a578a": "กำลังสร้าง…"
+          "7b649a578a": "กำลังสร้าง…",
+          "bc44903d30": "เซสชันและ cookie",
+          "7a366a05e1": "การส่งต่อลิงก์",
+          "549f28cf10": "เพิ่มโปรไฟล์",
+          "e25fd16b91": "เครื่องมือค้นหาเริ่มต้น",
+          "ddd634b250": "เซสชันและ cookie",
+          "f36182ff2f": "โปรไฟล์เบราว์เซอร์ใหม่"
+        },
+        "BrowserProfileRow": {
+          "8e636cae25": "นำโปรไฟล์ \"{{value0}}\" ออกแล้ว",
+          "796d846483": "ยังไม่ได้นำเข้า cookie",
+          "removeProfile": "นำโปรไฟล์ออก",
+          "removeFailed": "นำโปรไฟล์ \"{{value0}}\" ออกไม่ได้"
+        },
+        "BrowserUseComputerUseNotice": {
+          "79209b37b9": "หากการนำเข้า cookie ไม่เหมาะ Computer Use ควบคุมแอปในเครื่องได้และอาจใช้เซสชันเบราว์เซอร์ที่ลงชื่อเข้าใช้อยู่แล้ว ติดตั้ง skill Orca Computer Use (macOS ต้องให้สิทธิ์ความเป็นส่วนตัวด้วย)",
+          "333984cf90": "ใช้เซสชันเบราว์เซอร์ที่มีอยู่",
+          "9895ed44de": "เปิด Computer Use"
+        },
+        "BrowserUseEnableSwitch": {
+          "ce4d6f80d8": "เปิดให้ agent ใช้เบราว์เซอร์"
         },
         "BrowserUseExamples": {
-          "1199258ace": "คัดลอก"
+          "1199258ace": "คัดลอก",
+          "1188e56af4": "คัดลอก prompt ตัวอย่าง",
+          "b84807f228": "\"",
+          "59722f31b4": "\"",
+          "c5325e91f6": "วาง prompt เหล่านี้ใน Claude Code, Codex หรือ agent อื่นในโปรเจกต์ที่ติดตั้ง skill ไว้",
+          "2a180694f7": "ลองใช้ — prompt ตัวอย่าง",
+          "5ec620ccc4": "คัดลอกไม่สำเร็จ",
+          "a602d43069": "คัดลอก {{value0}} แล้ว"
         },
         "BrowserUsePane": {
-          "2ccfc9cff8": "นำเข้า"
+          "67d9a53f47": "จัดการโปรไฟล์",
+          "112f70adc4": "นำเข้าล่าสุดจาก {{value0}}",
+          "af8c83ed61": "นำเข้า cookie จาก Chrome, Edge หรือเบราว์เซอร์อื่นเพื่อให้ agent ใช้การลงชื่อเข้าใช้ซ้ำได้",
+          "68ea76eb71": "ติดตั้ง skill Browser Use เพื่อให้ agent ใช้งานเบราว์เซอร์ของ Orca ได้",
+          "96b91c6349": "ให้ agent เขียนโค้ดควบคุมเบราว์เซอร์นี้ด้วยการลงชื่อเข้าใช้ที่มีอยู่",
+          "2ccfc9cff8": "นำเข้า",
+          "0462565413": "นำเข้าอีกครั้ง",
+          "finishSteps": "ให้ agent เขียนโค้ดควบคุมเบราว์เซอร์นี้ด้วยการลงชื่อเข้าใช้ที่มีอยู่ ทำตามขั้นตอนด้านล่างให้เสร็จ",
+          "b3e79d1c51": "นำเข้า cookie ของเบราว์เซอร์",
+          "507fdae102": "การใช้เบราว์เซอร์ของ agent",
+          "4451b3c0a6": "ติดตั้ง skill การใช้เบราว์เซอร์"
+        },
+        "BrowserUseSkillStep": {
+          "0871b6998d": "ให้ agent ไปยังหน้าเว็บและตรวจสอบหน้าในเบราว์เซอร์ของ Orca ได้",
+          "459e24eebc": "skill Browser Use"
         },
         "CliSection": {
+          "a4aafe46e3": "path เป้าหมาย:",
+          "e8012c03a1": "ให้ agent ใช้คำสั่ง workspace, terminal และความคืบหน้าของ Orca ได้",
+          "7f2747f7dd": "ยังไม่ปรากฏใน PATH ของ shell นี้",
+          "b0c310ab46": "เป้าหมาย launcher ที่มีอยู่:",
+          "15eaad0d31": "path ของคำสั่ง:",
           "5dae812f50": "รีเฟรช",
+          "52e640f3a0": "รีเฟรชสถานะ CLI",
+          "d77352f2df": "นำ `{{value0}}` ออกจาก PATH ไม่สำเร็จ",
+          "af5540930c": "นำ `{{value0}}` ออกจาก PATH แล้ว",
+          "a2b13efa94": "ลงทะเบียน `{{value0}}` ใน PATH ไม่สำเร็จ",
+          "9cbcd31338": "ลงทะเบียน `{{value0}}` ใน PATH แล้ว",
+          "7baec27029": "โหลดสถานะ CLI ไม่สำเร็จ",
+          "d00df2e397": "ลงทะเบียน",
           "9a5f8a4568": "นำออก",
-          "068552b191": "กำลังนำออก…"
+          "b0fca411a0": "กำลังลงทะเบียน…",
+          "068552b191": "กำลังนำออก…",
+          "aa6536977e": "Orca จะลงทะเบียน {{value0}} เพื่อให้ใช้คำสั่งได้จาก terminal",
+          "a030816e3e": "การดำเนินการนี้นำ symlink ของคำสั่ง shell ออก ตัว Orca ยังติดตั้งอยู่",
+          "fa87db3d6e": "ลงทะเบียน `{{value0}}` ใน PATH หรือไม่",
+          "14444243ba": "นำ `{{value0}}` ออกจาก PATH หรือไม่",
+          "d363e5929b": "กำลังตรวจสอบการลงทะเบียน CLI…",
+          "installFailureUnknownReason": "Orca ลงทะเบียน CLI ไม่เสร็จและไม่ได้แจ้งเหตุผล",
+          "installFailureConflictRemedy": "นำ {{value0}} ออกแล้วลงทะเบียนอีกครั้งหากไม่ต้องใช้แล้ว",
+          "6f894ef9c2": "แสดงใน Finder",
+          "cbe55e4d48": "แสดงใน Explorer",
+          "71e5d9feae": "แสดงในตัวจัดการไฟล์",
+          "installDescription": {
+            "darwin": "ลงทะเบียน `orca` ใน /usr/local/bin",
+            "linux": "ลงทะเบียน `orca-ide` ใน ~/.local/bin",
+            "unsupported": "ยังลงทะเบียน CLI บนแพลตฟอร์มนี้ไม่ได้",
+            "win32": "ลงทะเบียน `orca` ใน PATH ของผู้ใช้"
+          }
         },
         "CliSkillRuntimeSetup": {
           "c47127f222": "ค่าเริ่มต้นของ WSL"
         },
         "CommitMessageAiPane": {
+          "ad66ff886d": "ค่าเริ่มต้น AI ของ Source Control",
+          "347094560b": "ใช้โดย repository ที่สืบทอดค่าเริ่มต้น hosted review ส่วนกลาง",
+          "2dafc7646e": "ค่าเริ่มต้นการสร้าง hosted review",
+          "e9d46a544d": "ค่าเริ่มต้นที่ใช้เมื่อเปิดตัวเขียน hosted review",
+          "b125eabffa": "เปิด hosted review ที่สร้างแล้วในเบราว์เซอร์หลังส่ง",
+          "7662715213": "เปิด hosted review หลังสร้าง",
+          "b27b0809f3": "สร้างรายละเอียด hosted review หนึ่งครั้งเมื่อเปิดตัวเขียน",
+          "d5f0de6309": "สร้างรายละเอียดเมื่อเปิด Create PR",
+          "6278c0ce43": "ใช้เทมเพลต pull request ของ repository เมื่อยังไม่มีคำอธิบาย",
+          "d8b6764d79": "ใช้เทมเพลต review เมื่อมี",
+          "e001734396": "สร้าง hosted review เป็นฉบับร่าง เว้นแต่เปลี่ยนในตัวเขียน",
+          "6ba48f07a4": "ฉบับร่างเป็นค่าเริ่มต้น",
+          "15b60d54b2": "เช่น ollama run llama3.1 {prompt}",
+          "3f1b26cc91": "เพื่อส่งข้อมูลป้อนของคำสั่งเป็นอาร์กิวเมนต์ มิฉะนั้น Orca จะส่งผ่าน stdin",
+          "4f722a5f53": "ใช้โดยสูตร commit message, pull request และชื่อ branch ที่เลือกคำสั่งกำหนดเอง ใช้",
+          "47e45cbd5a": "คำสั่งกำหนดเอง",
+          "1ef29f8c29": "บรรทัดคำสั่งที่ Orca เรียกใช้เมื่อสูตรข้อความใช้คำสั่งกำหนดเอง",
+          "2339a89104": "เพิ่มปุ่ม AI ที่เรียกใช้ agent ที่เลือกด้วยเทมเพลตคำสั่งของการดำเนินการนั้น",
+          "d5b45a3628": "แสดงการดำเนินการ AI ของ Source Control",
+          "7bcad2b200": "เพิ่มสูตรการดำเนินการสำหรับ commit, pull request, ชื่อ branch และการแก้ไขใน Source Control",
+          "fdee745b87": "merge request",
+          "19e10a12bb": "hosted review",
+          "b8b6fd55b4": "{prompt}",
+          "fc1a525fa5": "placeholder",
+          "a69e1fe91a": "prompt",
+          "1df7d71313": "binary",
           "407d28bde6": "cli",
+          "54038660e0": "command",
           "25350d670f": "custom กำหนดเอง"
         },
         "ComputerUsePane": {
-          "d95d1cfab8": "รีเฟรช"
+          "1735461723": "ให้ agent ตรวจดูและใช้งานแอปเดสก์ท็อปในเครื่องได้",
+          "93255aaf18": "skill Orca Computer Use",
+          "d95d1cfab8": "รีเฟรช",
+          "3383ea1aab": "รีเซ็ตสิทธิ์ Computer Use ไม่ได้",
+          "f189f448a3": "รีเซ็ตการเข้าถึง Computer Use",
+          "5c45349665": "เปิดสิทธิ์ Computer Use ไม่ได้",
+          "7801ac08ec": "ต้องใช้สิทธิ์ Computer Use บน macOS เท่านั้น",
+          "740766c291": "ตั้งค่า Computer Use เสร็จแล้ว",
+          "697005758f": "เปิด Privacy & Security ของ macOS แล้ว",
+          "794807aa21": "เข้าคิว Privacy & Security ของ macOS แล้ว คำขอใหม่กว่าหรือการรีเซ็ตอาจแทนที่",
+          "2168fa5ab0": "โหลดสิทธิ์ Computer Use ไม่ได้",
+          "0c9a33f468": "จับภาพหน้าต่างแอปเพื่อให้ agent ตรวจดูสถานะที่มองเห็นได้",
+          "07bbe4c4cb": "ภาพหน้าจอ",
+          "4d03dec2d0": "อ่านโครงสร้างอินเทอร์เฟซของแอปและดำเนินการตามที่ขอ",
+          "6b5a2cd3a5": "การช่วยการเข้าถึง",
+          "6b17602073": "รีเซ็ตการเข้าถึง",
+          "506f2acf7a": "กำลังรีเซ็ตการเข้าถึง...",
+          "statusGranted": "ได้รับสิทธิ์",
+          "statusUnsupported": "macOS เท่านั้น",
+          "statusNotEnabled": "ไม่ได้เปิดใช้งาน"
         },
         "DeveloperPermissionsPane": {
           "4c17304beb": "รีเฟรช",
+          "6326a4c5cc": "ใช้ตัวควบคุมเหล่านี้เมื่อ CLI แอปในเครื่อง หรือเครื่องมืออัตโนมัติต้องการสิทธิ์ความเป็นส่วนตัวของ macOS Orca จะไม่ถามตอนเริ่มทำงาน",
+          "6f011b9bf6": "เครื่องมือใน terminal สืบทอดสิทธิ์ความเป็นส่วนตัวของ Orca บน macOS",
+          "bfa3402305": "ขอสิทธิ์ไม่ได้",
+          "66e94d6cf3": "ส่งคำขอสิทธิ์แล้ว",
+          "fa809e8ada": "เปิด Privacy & Security ของ macOS แล้ว",
+          "48d87edcd2": "ได้รับสิทธิ์แล้ว",
+          "a552887288": "โหลดสิทธิ์สำหรับนักพัฒนาไม่ได้",
+          "4cfaa7e98a": "เครื่องมืออุปกรณ์ Bluetooth และการทดลองฮาร์ดแวร์ในเครื่อง",
+          "b2210b1b4f": "Bluetooth",
+          "dfbc12c8c8": "เครื่องมือดีบักฮาร์ดแวร์และอุปกรณ์ที่สื่อสารกับอุปกรณ์ USB",
+          "f903bf20b5": "ให้ terminal และเครื่องมือพัฒนาเชื่อมต่อกับบริการในเครือข่ายท้องถิ่น macOS ไม่ได้แจ้งสถานะปัจจุบันของสิทธิ์นี้ให้ Orca",
+          "4a73f5217a": "Apple Events สำหรับสคริปต์ที่ควบคุมแอปอื่นในเครื่อง",
           "e119f0d66b": "ระบบอัตโนมัติ",
+          "7ca17b62c8": "macOS จะระบุชื่อ Orca เมื่อ agent ที่ Orca เรียกใช้อ่านข้อมูลของแอปอื่น เพราะ Orca เป็นโปรเซสที่รับผิดชอบคำสั่งใน terminal ให้สิทธิ์นี้กับ Orca เพื่อลดการถาม แล้วออกและเปิด Orca ใหม่",
+          "c566bca278": "Full Disk Access",
+          "9f35980756": "เครื่องมือจำลองการกดแป้น ควบคุมหน้าต่าง และระบบอัตโนมัติของ UI",
+          "5b2f22ca2d": "การช่วยการเข้าถึง",
+          "0639db5496": "เครื่องมือจับภาพหน้าจอ ระบบอัตโนมัติแบบภาพ และการตรวจ UI",
+          "550cfa3750": "การจับภาพจากเว็บแคมและแอปทดสอบที่ใช้กล้องในเครื่อง",
+          "e5b5f3d6b9": "กล้อง",
+          "cc8151d9fa": "การพิมพ์ด้วยเสียง การถอดเสียง การบันทึกเสียง และ CLI ของ sox, ffmpeg และ Whisper",
+          "16381e040a": "ไมโครโฟน",
+          "dac08ec03e": "กำลังทำงาน...",
+          "actionRequest": "ขอสิทธิ์",
+          "statusGranted": "ได้รับสิทธิ์",
+          "statusDenied": "ถูกปฏิเสธ",
+          "statusNotRequested": "ยังไม่ได้ขอ",
+          "statusRestricted": "ถูกจำกัด",
+          "statusUnsupported": "macOS เท่านั้น",
+          "statusEntitled": "มีสิทธิ์ตาม entitlement",
+          "statusCheckManually": "ตรวจสอบเอง",
+          "localNetworkPromptCheck": "ดูว่ามีข้อความถามจาก macOS หรือไม่",
+          "localNetworkPromptGuidance": "หากถูกถาม ให้เลือกอนุญาต หากไม่มีข้อความถาม ให้เปิดการตั้งค่าระบบแล้วเปิด Orca ใน Privacy & Security → Local Network",
+          "localNetworkOpenSettings": "เปิดการตั้งค่าระบบ",
+          "openSettingsFailed": "เปิดการตั้งค่าระบบไม่ได้",
+          "localNetworkOpenSystemSettings": "เปิดการตั้งค่าระบบ",
+          "statusManagedByMacOS": "จัดการโดย macOS",
+          "connectionTestInvalidTarget": "ป้อนชื่อ host หรือ IP ของ LAN ส่วนตัว และพอร์ตตั้งแต่ 1 ถึง 65535",
+          "connectionTestTimeout": "การเชื่อมต่อหมดเวลา ตรวจสอบเป้าหมาย บริการ และการตั้งค่า Local Network ของ macOS",
+          "connectionTestRefused": "host ตอบกลับ แต่พอร์ตปฏิเสธการเชื่อมต่อ",
+          "connectionTestUnreachable": "เข้าถึงเป้าหมายไม่ได้",
+          "connectionTestUnresolved": "แปลงชื่อ host ไม่ได้",
+          "connectionTestUnsupported": "ทดสอบการเชื่อมต่อได้ในแอปเดสก์ท็อปบน macOS",
+          "connectionTestFailed": "ทดสอบการเชื่อมต่อไม่เสร็จ",
+          "connectionTestTitle": "ทดสอบการเชื่อมต่อ",
+          "connectionTestDescription": "ป้อนบริการบนอุปกรณ์อื่นในเครือข่ายท้องถิ่น Orca จะทดสอบเส้นทางเครือข่ายเดียวกับที่เครื่องมือใน terminal ใช้",
+          "connectionTestLastVerified": "ยืนยันล่าสุด",
+          "connectionTestNotYetVerified": "ยังไม่มีการทดสอบที่สำเร็จ",
           "connectionTestHost": "host",
-          "connectionTestPort": "พอร์ต"
+          "connectionTestPort": "พอร์ต",
+          "connectionTestRunning": "กำลังทดสอบ...",
+          "appStatus": "แอป:",
+          "terminalHostStatus": "host ของ terminal:",
+          "terminalHostRecovery": "หาก terminal อ่านไฟล์ที่ป้องกันไว้ไม่ได้ ให้บันทึกงานแล้วปิดใน Terminal → Manage Sessions รีสตาร์ต daemon หาก terminal ใหม่ได้รับผลกระทบด้วย การรีสตาร์ตจะปิด terminal ที่เปิดอยู่",
+          "28350e590b": "เรียกข้อความถาม",
+          "e2596159f6": "ขอสิทธิ์เข้าถึง",
+          "78b1e0b9d4": "เครือข่ายท้องถิ่น",
+          "a162df27d5": "ทดสอบการเชื่อมต่อ",
+          "91f887e323": "อุปกรณ์ USB",
+          "b8cd05701d": "เปิดการตั้งค่า",
+          "515baa0f5c": "การบันทึกหน้าจอ"
         },
         "ExperimentalPane": {
+          "agentHibernation": {
+            "copy": "หยุด terminal ของ agent เบื้องหลังที่ว่างเมื่อครบระยะเวลาที่ตั้งไว้ และกลับมาทำเซสชันที่รองรับต่อเมื่อเปิดอีกครั้ง โหมดพักของ agent จะเก็บตัวเลือกการเปิดของ agent ที่ Orca เริ่ม ส่วน agent ที่เริ่มเองอาจกลับมาทำงานด้วยค่าเริ่มต้นปัจจุบันของ Orca ยังเป็นฟีเจอร์ทดลองระหว่างปรับโมเดลความปลอดภัย",
+            "description": "หยุด terminal ของ agent เบื้องหลังที่ว่างเมื่อครบระยะเวลาที่ตั้งไว้ และกลับมาทำเซสชันที่รองรับต่อเมื่อเปิดอีกครั้ง",
+            "idleMinutesDescription": "จำนวนนาทีที่ agent เบื้องหลังที่ทำงานเสร็จต้องว่างก่อน Orca จะพักได้",
+            "idleMinutesLabel": "พักหลังจาก",
+            "idleMinutesSuffix": "นาที",
+            "title": "พัก agent",
+            "toggleLabel": "เปิด/ปิดการพัก agent"
+          },
+          "ca2219fe5e": "แสดงสัตว์เลี้ยงเคลื่อนไหวขนาดเล็กที่มุมขวาล่าง เลือกตัวละคร (Claudino, OpenCode, Gremlin) หรืออัปโหลด PNG, APNG, GIF, WebP, JPG หรือ SVG ของตัวเองจากเมนูสัตว์เลี้ยงในแถบสถานะ ซ่อนได้ทุกเมื่อจากเมนูเดียวกันโดยไม่ต้องปิดการตั้งค่านี้",
           "dd6f0a1d45": "สัตว์เลี้ยง",
+          "0e89a574ae": "สัตว์เลี้ยงเคลื่อนไหวลอยอยู่ที่มุมขวาล่าง",
           "nativeChat": {
+            "resumeTitle": "กลับมาทำแชตที่ทำงานอยู่ต่ออัตโนมัติหลังรีสตาร์ต",
+            "resumeCopy": "เมื่อ Orca ออกหรือติดตั้งอัปเดต แชตที่ทำงานอยู่จะกลับมาทำต่ออัตโนมัติเมื่อเปิด Orca ใหม่",
+            "resumeToggleLabel": "เปิด/ปิดการทำต่ออัตโนมัติหลังรีสตาร์ต",
+            "shellEnvNamesLabel": "ตัวแปรที่จะส่งต่อจาก shell",
+            "shellEnvNamePlaceholder": "ชื่อตัวแปร",
             "shellEnvNameAdd": "เพิ่ม",
-            "shellEnvNameRemove": "นำ {{value0}} ออก"
+            "shellEnvNameRemove": "นำ {{value0}} ออก",
+            "shellEnvNamesEmpty": "ยังไม่มีตัวแปร",
+            "shellEnvNamesAlwaysPassed": "PATH, locale และ SSH_AUTH_SOCK จะถูกส่งต่อเสมอ มีผลเมื่อแชตเริ่มหรือทำต่อครั้งถัดไป",
+            "shellEnvTitle": "ใช้สภาพแวดล้อมของ shell",
+            "shellEnvCopy": "แชต Codex และ Claude จะเริ่มด้วยทุกตัวแปรที่ login shell export เหมือน terminal ปิดเพื่อเลือกเองว่าจะส่งตัวแปรใด",
+            "shellEnvToggleLabel": "เปิด/ปิดการใช้สภาพแวดล้อมของ shell"
+          },
+          "agentDashboard": {
+            "title": "Agent Dashboard",
+            "description": "บอร์ด Kanban สำหรับติดตาม agent ในทุก worktree ภายในหน้าต่างหรือแยกหน้าต่าง",
+            "copy": "เพิ่มรายการ Agent Dashboard ในแถบด้านข้างซ้าย ติดตาม agent ที่รอผู้ใช้ กำลังทำงาน หรือเสร็จแล้ว และ agent ที่ว่างได้ตามต้องการ",
+            "toggleLabel": "เปิด/ปิด Agent Dashboard",
+            "modeLabel": "เปิดเป็น",
+            "modeCopy": "แสดงแดชบอร์ดเป็นบอร์ดภายในหน้าต่างข้างแถบด้านข้าง หรือแยกเป็นหน้าต่างใหม่",
+            "modeAriaLabel": "โหมดการเปิด Agent Dashboard",
+            "modeInWindow": "ภายในหน้าต่าง",
+            "modePopout": "แยกหน้าต่าง"
           },
           "worktreeCardStyle": {
-            "title": "รูปแบบการ์ด"
+            "title": "รูปแบบการ์ด",
+            "classic": "แบบคลาสสิก"
+          },
+          "appRail": {
+            "title": "App rail",
+            "description": "แถบไอคอนที่ขอบซ้ายสำหรับสลับระหว่าง workspace และหน้าอื่น",
+            "copy": "เพิ่มแถบไอคอนทางซ้ายของรายการ workspace โดย Workspaces, Settings และ Help จะย้ายไปอยู่บนแถบนี้ และยังมองเห็นเมื่อยุบรายการ",
+            "toggleLabel": "เปิด/ปิด App rail"
+          },
+          "sharedCodexServers": {
+            "title": "เซิร์ฟเวอร์ Codex ที่ใช้ร่วมกัน",
+            "description": "แชต Codex ที่ตั้งค่าเหมือนกันจะใช้โปรเซสเบื้องหลังเดียวร่วมกัน แทนการเริ่มหนึ่งโปรเซสต่อแชต",
+            "copy": "ใช้หน่วยความจำน้อยลงและเริ่มแชตใหม่เร็วขึ้น หากโปรเซสที่ใช้ร่วมกันขัดข้อง ทุกแชตของโปรเซสนั้นจะเชื่อมต่อใหม่ มีผลกับแชตบนคอมพิวเตอร์นี้ที่เริ่มหลังเปลี่ยนการตั้งค่า host ระยะไกลและ WSL ยังใช้หนึ่งโปรเซสต่อแชต",
+            "toggleLabel": "เปิด/ปิดเซิร์ฟเวอร์ Codex ที่ใช้ร่วมกัน"
+          },
+          "activityCenter": {
+            "title": "Activity Center",
+            "description": "กล่องข้อความรวมบน App rail สำหรับ agent และบอตที่ต้องการความสนใจ",
+            "copy": "เพิ่มกล่อง Activity บน App rail สำหรับ agent ที่รอผู้ใช้ งานที่เสร็จแต่ยังไม่ได้อ่าน และคำขอจากบอต ต้องเปิด App rail",
+            "toggleLabel": "เปิด/ปิด Activity Center",
+            "confirmAppRailTitle": "เปิด App rail สำหรับ Activity Center หรือไม่",
+            "confirmAppRailDescription": "Activity Center อยู่บน App rail การเปิดจะเปิดฟีเจอร์ทดลอง App rail ด้วย",
+            "confirmAppRailConfirm": "เปิดทั้งสองอย่าง"
           }
         },
+        "FloatingWorkspacePane": {
+          "3c900e26e5": "ปุ่มลัดใช้ได้ไม่ว่าปุ่มสลับจะแสดงที่ใด",
+          "505001823e": "เลือกไดเรกทอรีของ workspace ลอย",
+          "81afb79785": "แท็บ terminal ลอยใหม่จะเริ่มที่นี่ บันทึก Markdown จะเก็บใน workspace ลอยของ Orca",
+          "41eb95f7f0": "แสดงปุ่มและแผงของ workspace ลอย",
+          "37df688d6f": "เปิด workspace ลอยและเลือกตำแหน่งที่แท็บใหม่จะเริ่ม",
+          "172d1d75c3": "เปิด workspace ลอย",
+          "2374e81dd8": "workspace ลอย",
+          "73ac917638": "ปุ่มลอย",
+          "7cedc178d6": "ไดเรกทอรีของ terminal",
+          "b9c2a85346": "ตำแหน่งปุ่มสลับ",
+          "dd7eb9270a": "แถบสถานะ"
+        },
+        "AgentCacheTimerSection": {
+          "05de84a104": "1 ชั่วโมง",
+          "54395ecd7c": "5 นาที",
+          "8b9e202e0a": "ตั้งให้ตรงกับ cache TTL ของผู้ให้บริการ ค่าเริ่มต้นคือ 5 นาที",
+          "487b176240": "แสดงการนับถอยหลังในแถบด้านข้างหลัง agent Claude ว่าง",
+          "9c20253679": "แสดงการนับถอยหลังหลัง agent Claude ว่าง",
+          "fe590653c1": "Claude แคชการสนทนาเพื่อลดค่าใช้จ่าย เมื่อว่างนานเกินไปแคชจะหมดอายุ และข้อความถัดไปจะส่งบริบททั้งหมดใหม่ด้วยค่าใช้จ่ายที่สูงขึ้น การนับถอยหลังนี้บอกว่าควรกลับมาทำต่อเมื่อใด",
+          "80c454e8a6": "ตั้งให้ตรงกับ cache TTL ของผู้ให้บริการ",
+          "915265188a": "ตัวจับเวลาแคช",
+          "988e060497": "ตัวจับเวลาแคช",
+          "eec81ddfee": "ระยะเวลาตัวจับเวลา"
+        },
         "GeneralEditorSettingsSection": {
+          "f80603d293": "แสดงตัวควบคุมบันทึก Markdown ในทุกมุมมอง Markdown และรวมบันทึก Markdown ในการส่งต่องานของ agent",
+          "5f02e6fb21": "แสดงตัวควบคุมบันทึกรีวิว Markdown ในไฟล์ Markdown",
+          "51161d1647": "แสดงภาพรวม minimap เมื่อแก้ไขไฟล์",
+          "6690b1ffb9": "Minimap",
+          "73a09aad63": "แสดง",
+          "1b87897af9": "แสดงหรือซ่อนแผนผังไฟล์เมื่อเปิดมุมมอง diff รวม",
+          "12cbc0d0d6": "เคียงข้างกัน",
+          "05b6df93b3": "ในบรรทัด",
+          "b492397d34": "รูปแบบที่ใช้แสดง git diff โดยค่าเริ่มต้น",
+          "a5db1d3975": "ms",
+          "fc5c5306ff": "ms",
+          "8112cd6dcf": "ระยะเวลาที่ Orca รอหลังการแก้ไขครั้งล่าสุดก่อนบันทึกอัตโนมัติ การเปิดครั้งแรกใช้ค่าเริ่มต้น",
+          "1bec6d8318": "ระยะเวลาที่ Orca รอหลังการแก้ไขครั้งล่าสุดก่อนบันทึกอัตโนมัติ",
           "45c6e85c4d": "ตัวแก้ไข",
+          "4aa4d9fb73": "ตัดบรรทัดยาวในตัวแก้ไข diff แทนการเลื่อนแนวนอน",
+          "94a479cef3": "แสดงความต่างของช่องว่างต้นและท้ายบรรทัดใน diff",
           "bf16ef0af2": "ปิด",
-          "3f6892f307": "เปิด"
+          "3f6892f307": "เปิด",
+          "5195f0b9ef": "แสดงเส้นใต้และคำแนะนำการสะกดของเบราว์เซอร์ขณะแก้ไข Rich Markdown",
+          "9b18de6eea": "ตัดบรรทัดยาวในตัวแก้ไขไฟล์แทนการเลื่อนแนวนอน",
+          "collapseUnchangedDescription": "แสดงเฉพาะบรรทัดที่เปลี่ยนและบริบทรอบข้างเล็กน้อยใน diff ของไฟล์ โดยซ่อนส่วนที่เหลือไว้ในแถบที่ขยายได้ diff ของ View All Changes จะยุบแบบนี้เสมอ",
+          "markdownDefaultViewDesc": "มุมมองที่ใช้เปิดไฟล์ Markdown คลิกขวาที่ตัวสลับมุมมองในแท็บ Markdown เพื่อเปลี่ยนที่นั่น",
+          "a37865966c": "บันทึกไฟล์อัตโนมัติ",
+          "8b3f8e6b83": "บันทึกรีวิว Markdown",
+          "89ba15b474": "การหน่วงบันทึกอัตโนมัติ",
+          "75e326278e": "ตัดบรรทัดในตัวแก้ไข",
+          "a0361dfb05": "ตรวจการสะกด Rich Markdown",
+          "3f63d16992": "แผนผังไฟล์ diff เริ่มต้น",
+          "1dd79964bf": "มุมมอง Markdown เริ่มต้น",
+          "b11d620d45": "มุมมอง diff เริ่มต้น",
+          "0971ef5c63": "แสดงช่องว่างใน diff",
+          "916c5582f2": "ยุบส่วนที่ไม่เปลี่ยนแปลง",
+          "6f33c2a32f": "ตัดบรรทัดใน diff"
         },
         "AdvancedNetworkSettingsSection": {
-          "c46cdbbd4e": "เครือข่าย"
+          "3e431564b5": "localhost, 127.0.0.1, *.internal",
+          "33ee3ca3af": "ไม่บังคับ คั่น host ด้วยจุลภาค อัฒภาค หรือขึ้นบรรทัดใหม่",
+          "0adfce9fa7": "รองรับ URL แบบ http, https, socks, socks4 และ socks5",
+          "476f302aca": "http://proxy.example.com:8080",
+          "1e214e265a": "เว้นว่างเพื่อใช้การตั้งค่า proxy ของระบบและตัวแปรสภาพแวดล้อม proxy ที่สืบทอดมา",
+          "823e0f15b1": "URL ของ proxy สำหรับคำขอเครือข่ายของ Orca และโปรเซสลูกของ terminal ในเครื่อง",
+          "c46cdbbd4e": "เครือข่าย",
+          "nodeDistMirrorLabel": "มิเรอร์ดาวน์โหลด Node.js",
+          "nodeDistMirrorPlaceholder": "https://mirror.example.com/nodejs/dist",
+          "nodeDistMirrorDescription": "ไม่บังคับ สำเนาของ nodejs.org/dist ที่ Orca ใช้ก่อนเมื่อติดตั้ง Node บนเซิร์ฟเวอร์ SSH และ WSL แต่ละไฟล์ยังถูกตรวจกับรุ่นที่ Orca คาดไว้",
+          "configureProxy": "กำหนดค่า proxy",
+          "f8ec545b7c": "HTTP proxy",
+          "abbc3efa4a": "กฎข้าม proxy"
+        },
+        "GeneralPane": {
+          "editor_preview_tabs": "ใช้แท็บแสดงตัวอย่างซ้ำเมื่อเรียกดูไฟล์",
+          "confirm_running_work_close": "ยืนยันก่อนปิดแชตหรือ terminal ที่ทำงานอยู่",
+          "5cb5475664": "ยืนยันก่อนปิดแท็บที่ปักหมุด"
+        },
+        "GeneralSupportSection": {
+          "6922c1fa2b": "ให้ดาว Orca บน GitHub"
         },
         "GeneralUpdateSettingsSection": {
-          "6d27bd46e3": "ตรวจหาอัปเดต"
+          "02dc082e70": "เริ่มดาวน์โหลดอัปเดตไม่ได้",
+          "ceb579abaf": "ตรวจหาอัปเดตแอปและติดตั้ง Orca รุ่นใหม่กว่า",
+          "6d27bd46e3": "ตรวจหาอัปเดต",
+          "externallyManagedVersionAvailable": "มีเวอร์ชัน {{version}} แล้ว อัปเดต Orca ผ่านตัวจัดการแพ็กเกจของระบบ — Orca ติดตั้งรุ่นนี้เองไม่ได้"
+        },
+        "GeneralWorkspaceSettingsSection": {
+          "3d538a98f7": "เลือกแอปที่ใช้ได้จากเมนู Open in ของ workspace",
+          "4fbf910ded": "สร้าง workspace ในโฟลเดอร์ย่อยที่ตั้งชื่อตาม repo",
+          "a246f5ce6f": "ไดเรกทอรีหลักที่ใช้สร้างโฟลเดอร์ workspace",
+          "5567191a6e": "เรียกดู",
+          "externalWorktrees": "worktree ภายนอก",
+          "externalWorktreesDescription": "เลือก worktree ที่สร้างนอก Orca ที่จะแสดงโดยค่าเริ่มต้นบน host นี้",
+          "ad65d146f6": "แอปใน Open in",
+          "2ffd7c4fc8": "ถามก่อนลบ artifact",
+          "c2d4beaf3a": "ถามก่อนลบ workspace",
+          "9d0ef6a2a6": "ไดเรกทอรี workspace",
+          "3ae2a59ce9": "ถามก่อนลบระบบอัตโนมัติ"
+        },
+        "GhosttyImportModal": {
+          "b58d4c9051": "key ที่ไม่รองรับ",
+          "674b5ccd6b": "ไม่มีการตั้งค่าใหม่ให้นำเข้า — การตั้งค่าปัจจุบันตรงกันแล้ว",
+          "a4c5dec640": "การตั้งค่าที่จะอัปเดต",
+          "4466f4cdaa": "นำเข้าเสร็จแล้ว",
+          "023a52c1f7": "กำลังโหลดตัวอย่าง…",
+          "2763b0c045": "ตรวจทานการตั้งค่าที่จะนำเข้าจาก config ของ Ghostty",
+          "d2f33670a9": "นำเข้าจาก Ghostty",
+          "273e7e81fe": "config",
+          "1f744a72f4": "config",
+          "not_found_choose_file": "ไม่พบ config ของ Ghostty บนคอมพิวเตอร์นี้ เลือกไฟล์ config เพื่อนำเข้าจากตำแหน่งอื่น",
+          "cleared": "ล้างแล้ว",
+          "80e9b42a86": "เลือกไฟล์ config",
+          "9759d2dfa2": "ใช้การเปลี่ยนแปลง"
         },
         "WarpThemeImportModal": {
+          "title": "นำเข้าจาก Warp",
+          "description": "นำเข้าธีม Warp เป็นธีม terminal ของ Orca",
+          "yaml_title": "นำเข้า YAML ของธีม",
+          "yaml_description": "นำเข้าไฟล์ YAML ของธีม (รูปแบบ Warp) เป็นธีม terminal ของ Orca",
+          "yaml_no_themes_found": "ไม่พบธีมในไฟล์ที่เลือก",
+          "loading": "กำลังโหลดธีม Warp...",
+          "found_theme_one": "พบ {{value0}} ธีม",
+          "found_theme_other": "พบ {{value0}} ธีม",
+          "found_in_source": "ใน {{value0}}",
           "clear_all": "ล้างทั้งหมด",
           "select_all": "เลือกทั้งหมด",
-          "00aaf588da": "เลือกโฟลเดอร์"
+          "colors_only": "เฉพาะสี",
+          "no_themes_found": "ไม่พบธีม Warp แบบกำหนดเอง",
+          "builtin_themes_hint": "ธีมที่มากับ Warp เป็นส่วนหนึ่งของแอป Warp และอ่านจากดิสก์ไม่ได้ Orca มีธีมส่วนใหญ่เหล่านั้นอยู่แล้ว เช่น Dracula, Gruvbox, Solarized และ Tokyo Night",
+          "custom_theme_yaml_hint": "ธีมแบบกำหนดเองและธีมจากชุมชนต้องเป็นไฟล์ YAML ในโฟลเดอร์ธีมของ Warp ก่อน การนำเข้าอัตโนมัติจึงจะพบ หาก clone repo ธีมสาธารณะของ Warp ไว้ ให้ใช้ เลือกโฟลเดอร์ เพื่อนำเข้า checkout นั้น",
+          "choose_manually": "เลือกไฟล์ YAML ของธีมหรือโฟลเดอร์เพื่อนำเข้าเอง",
+          "skipped_files": "ไฟล์ที่ข้าม",
+          "more_skipped_files": "ข้ามไฟล์อีก {{value0}} ไฟล์",
+          "import_theme_one": "นำเข้า {{value0}} ธีม",
+          "import_theme_other": "นำเข้า {{value0}} ธีม",
+          "1bceb1553d": "นำเข้าธีม",
+          "00aaf588da": "เลือกโฟลเดอร์",
+          "import_theme": "นำเข้า {{value0}} ธีม",
+          "77f3e3d390": "เลือกไฟล์",
+          "found_theme": "พบ {{value0}} ธีม"
+        },
+        "useWarpThemeImport": {
+          "unknown_error": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ",
+          "imported_one": "นำเข้า {{value0}} ธีมแล้ว",
+          "imported_other": "นำเข้า {{value0}} ธีมแล้ว",
+          "import_failed": "นำเข้าธีมไม่สำเร็จ",
+          "over_limit_one": "การนำเข้าธีมเหล่านี้จะเกินขีดจำกัดธีม terminal แบบกำหนดเอง {{value0}} ธีม ยกเลิกการเลือกธีมใหม่ {{value1}} ธีมแล้วลองอีกครั้ง",
+          "over_limit_other": "การนำเข้าธีมเหล่านี้จะเกินขีดจำกัดธีม terminal แบบกำหนดเอง {{value0}} ธีม ยกเลิกการเลือกธีมใหม่ {{value1}} ธีมแล้วลองอีกครั้ง"
+        },
+        "YamlThemeImportButton": {
+          "label": "นำเข้าจาก YAML"
+        },
+        "BranchPrefixFeedback": {
+          "6c40c0908f": "คำนำหน้าต้องไม่มีช่องว่างหรืออักขระพิเศษ เช่น ~ ^ : ? * [ \\",
+          "64d70b156a": "branch จะใช้ชื่อแบบ {{example}}",
+          "808f9a726e": "จะไม่ใช้คำนำหน้า"
         },
         "GitPane": {
+          "c4f610d057": "header rate limit ของ GitLab CLI REST ปัจจุบันเมื่อมี",
+          "aa204f185f": "rate limit ปัจจุบันของ GitHub CLI REST, Search และ GraphQL",
+          "1ec5c91e1d": "เลือกว่าชื่อ branch จะใช้ชื่อผู้ใช้ Git คำนำหน้าที่กำหนดเอง หรือไม่ใช้คำนำหน้า",
+          "1ffaadf0a0": "คำนำหน้าที่เพิ่มในชื่อ branch เมื่อสร้าง worktree",
+          "b559bf9899": "เช่น feature",
+          "aefa1ecb59": "ยังไม่ได้ตั้งค่าชื่อผู้ใช้ git",
           "3d172725cc": "ไม่มี",
           "1f32ba27a6": "กำหนดเอง",
+          "sourceControlGroupOrderDescription": "เลือกว่าจะแสดง Staged Changes หรือ Changes ก่อนใน Source Control",
+          "changesFirst": "Changes ก่อน",
+          "stagedFirst": "Staged ก่อน",
+          "compareAgainstUpstreamDescription": "เลือกฐานที่ Source Control ใช้โดยค่าเริ่มต้นเพื่อเปรียบเทียบการเปลี่ยนแปลงที่ commit แล้ว Branch upstream จะตาม branch ปัจจุบันอัตโนมัติ และใช้ branch เริ่มต้นของ repository เมื่อไม่มี upstream ยังเปลี่ยนฐานเปรียบเทียบต่อ worktree ได้จากแผง Git ของ worktree นั้น เป้าหมายของ Pull Request และ rebase ไม่เปลี่ยน",
+          "compareBaseRepositoryDefault": "ค่าเริ่มต้นของ repository",
+          "compareBaseBranchUpstream": "Branch upstream",
+          "refreshLocalBaseDescription": "เมื่อสร้าง workspace Orca จะรีเฟรชฐานระยะไกลและ fast-forward branch ในเครื่องที่ตรงกันอย่างปลอดภัย เช่น <mainBranch>main</mainBranch> หรือ <masterBranch>master</masterBranch> เพื่อไม่ให้คำสั่งอย่าง <diffCommand>git diff main...HEAD</diffCommand> เปรียบเทียบกับประวัติที่ล้าสมัย Orca จะข้ามการอัปเดตหาก branch นั้นมีการเปลี่ยนแปลงที่ยังไม่ commit หรือ commit ที่มีเฉพาะในเครื่อง",
+          "jiraIssueKeyCasingDescription": "ตัวพิมพ์ของ issue key ของ Jira ในชื่อ workspace และ branch ที่ Orca แนะนำสำหรับ workspace ใหม่ที่ลิงก์กับ Jira เช่น PROJ-123-fix-login แทน proj-123-fix-login workspace ที่มีอยู่และชื่อที่พิมพ์เองจะไม่เปลี่ยน",
+          "jiraIssueKeyCasingLowercase": "ตัวพิมพ์เล็ก",
+          "jiraIssueKeyCasingPreserve": "key ตัวพิมพ์ใหญ่",
+          "d12c81a103": "ชื่อผู้ใช้ Git",
+          "53a0daed73": "ลำดับกลุ่มใน Source Control",
+          "7826f35f63": "คำนำหน้า branch",
+          "f2765fbbf6": "โควตา API ของ GitLab",
+          "8cdbaf4b03": "ตัวพิมพ์ของ Jira key",
+          "fdbcd676b0": "โควตา API ของ GitHub",
+          "074f7aa0d6": "ฐานเปรียบเทียบเริ่มต้น",
+          "prAutoRefreshUpdateFailed": "อัปเดตการรีเฟรช PR อัตโนมัติบน host นี้ไม่ได้",
           "prAutoRefreshDefault": "อัตโนมัติ",
-          "prAutoRefreshOff": "กำหนดเอง"
+          "prAutoRefreshReduced": "ห่างขึ้น",
+          "prAutoRefreshOff": "กำหนดเอง",
+          "prAutoRefreshAbout": "เกี่ยวกับการอัปเดต PR",
+          "prAutoRefreshHintAutomatic": "อัปเดต pull request และการตรวจสอบให้เป็นปัจจุบัน",
+          "prAutoRefreshHintLessOften": "ตรวจ GitHub ห่างขึ้น เหมาะเมื่อชน rate limit ของ GitHub",
+          "prAutoRefreshTitle": "การอัปเดต PR",
+          "prAutoRefreshDescription": "ความถี่ที่ Orca ตรวจ GitHub หาการเปลี่ยนแปลงของ pull request และ CI",
+          "prAutoRefreshHintOff": "อัปเดตเมื่อ push หรือคลิกรีเฟรช",
+          "prAutoRefreshUnsupportedHost": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนค่านี้",
+          "prAutoRefreshUnknownHost": "เซิร์ฟเวอร์ที่เลือก"
+        },
+        "HiddenExperimentalGroup": {
+          "7c4e18d2f6": "เปิดท่าทางจับภาพ bold-glitch บนเครื่องนี้: {{samplingShortcut}} เริ่มการสุ่มตัวอย่างชุดหนึ่ง {{captureShortcut}} จับหลักฐานของบานหน้าต่างลงดิสก์",
+          "b09f24a51d": "การวินิจฉัยการแสดงผล terminal",
+          "f2c81d904a": "การตั้งค่าทดลองที่ซ่อนอยู่"
+        },
+        "InputPane": {
+          "db15068196": "เปิดโดยค่าเริ่มต้นบน Linux และ macOS โดย Linux ใช้คลิปบอร์ด selection ของระบบ แพลตฟอร์มอื่นใช้บัฟเฟอร์ส่วนตัว",
+          "dc26974909": "วางจากข้อความที่เลือกด้วยคลิกกลาง"
+        },
+        "IntegrationsPane": {
+          "3ba07f933b": "เชื่อมต่อระบบติดตาม issue ที่ Orca ใช้เรียกดูงานและเริ่ม workspace พร้อมบริบทที่ลิงก์ไว้",
+          "70e885705b": "ผู้ให้บริการงาน",
+          "1683acbac4": "เชื่อมต่อ host ของซอร์สที่ Orca ใช้สำหรับ pull request, merge request, การตรวจสอบ และสถานะ review",
+          "298c65ecac": "ผู้ให้บริการ review"
         },
         "KagiSessionLinkForm": {
-          "92f0b4e472": "ล้าง"
+          "92f0b4e472": "ล้าง",
+          "9f741627a7": "ล้างลิงก์เซสชัน Kagi แล้ว",
+          "ff450194cd": "ลิงก์เซสชันส่วนตัวของ Kagi",
+          "e383683485": "https://kagi.com/search?token=...",
+          "81409d9362": "ลิงก์เซสชันส่วนตัว (ไม่บังคับ) สำหรับ auth ของ Kagi",
+          "3e5b7c6c25": "บันทึกลิงก์เซสชัน Kagi แล้ว",
+          "0911d5fa4c": "ป้อนลิงก์เซสชันส่วนตัวของ Kagi จาก https://kagi.com/search?token=..."
+        },
+        "KeybindingsFileActions": {
+          "9e24c0e858": "เปิดใน Cursor",
+          "1637f64033": "เปิดใน VS Code",
+          "400397a10d": "เปิดเมนูไฟล์ keybindings",
+          "c5886a31cc": "เปิดตัวแก้ไขภายนอกไม่สำเร็จ",
+          "cdf794f46d": "ไม่มีไฟล์ keybindings",
+          "dd532a01ce": "เปิด keybindings ใน Orca ไม่สำเร็จ",
+          "ad58206841": "แก้ไขไฟล์ใน Orca",
+          "c322555264": "แสดงในตัวจัดการไฟล์",
+          "5b639aea5c": "โหลดจากดิสก์ใหม่",
+          "4bfe7a2e43": "เปิดด้วยแอปเริ่มต้น"
         },
         "ManageSessionsSection": {
+          "33c2a1e1b4": "ปิดเซสชัน {{value0}}",
+          "2896a50f50": "ไปที่ terminal {{value0}}",
+          "e26a60d9eb": "ไม่มีเซสชัน",
           "39c53d6d74": "กำลังโหลด…",
-          "b3b1cc5708": "รีเฟรช"
+          "5ed15e778c": "รีสตาร์ต daemon",
+          "3282db098c": "ปิดทุกเซสชัน",
+          "b3b1cc5708": "รีเฟรช",
+          "a795a9552a": "เซสชัน",
+          "7c4889a724": "กู้คืน terminal ที่ค้างหรือทำงานผิดปกติด้วยการปิดเซสชันหรือรีสตาร์ต daemon เบื้องหลัง",
+          "8dbd96b463": "ปิดเซสชันไม่ได้",
+          "0735b7a586": "ปิดเซสชันไม่ได้ — เซสชันอาจหายไปแล้ว",
+          "bfba05dccd": "ปิดเซสชันแล้ว",
+          "c535cbdd09": "โหลดเซสชันไม่ได้",
+          "0e07cc838b": "จัดการเซสชัน"
+        },
+        "McpConfigFileRow": {
+          "b145eb6009": "env:"
+        },
+        "McpConfigSection": {
+          "4d16a0d9ac": "ตรวจสอบแล้ว",
+          "b900cd6282": "ไม่พบ config ของ MCP เพิ่ม config ว่างของ workspace เมื่อต้องการให้ repo นี้กำหนดเซิร์ฟเวอร์ MCP ของตัวเอง",
+          "f34c152dc0": "รีเฟรช config ของ MCP",
+          "6bac9ddfc6": "repo ผ่าน SSH อ่านผ่านระบบไฟล์ระยะไกล การสร้าง config เริ่มต้นทำได้เฉพาะ config ที่ root ของ workspace",
+          "96f5609b04": "ตรวจดูนิยามเซิร์ฟเวอร์ MCP ที่ agent ใช้ได้ขณะทำงานในโปรเจกต์นี้",
+          "9ee215caf6": ".mcp.json",
+          "1f3665e35a": "สร้าง config ของ MCP แล้ว",
+          "82436439eb": "เพิ่ม config ของ MCP",
+          "0a5c1ead54": "สร้าง config ว่าง",
+          "detectedServers_one": "ตรวจพบ {{detected}} · {{count}} เซิร์ฟเวอร์",
+          "detectedServers_other": "ตรวจพบ {{detected}} · {{count}} เซิร์ฟเวอร์",
+          "283bebb198": "config ของ MCP"
+        },
+        "MobileEmulatorAgentControlRow": {
+          "8af7a8bc38": "คำสั่งจะทำงานกับ emulator ที่ใช้งานอยู่ของ worktree ปัจจุบัน พิกัดถูกปรับเป็นช่วง 0..1",
+          "c7f3fe0a6e": "คำสั่ง emulator ที่ใช้บ่อย",
+          "d94ca6a623": "ให้ agent ใช้คำสั่ง Orca CLI รวมถึงการควบคุม emulator มือถือ",
+          "67e19ee03c": "skill Orca CLI",
+          "ff4b7e65d6": "ให้ agent ควบคุม emulator มือถือที่ใช้งานอยู่ด้วยคำสั่ง Orca CLI",
+          "10243e70ff": "การควบคุม emulator มือถือของ agent"
         },
         "MobileEmulatorExamples": {
-          "edf13dd03b": "คัดลอก"
+          "edf13dd03b": "คัดลอก",
+          "c12b253997": "คัดลอก prompt ตัวอย่าง",
+          "d151e25078": "\"",
+          "b525ff2b12": "\"",
+          "4daa95f25a": "วาง prompt เหล่านี้ใน Claude Code, Codex หรือ agent อื่นในโปรเจกต์ที่ติดตั้ง skill Orca CLI ไว้",
+          "0820b3f84f": "ลองใช้ — prompt ตัวอย่าง",
+          "1f608e7d60": "คัดลอก prompt ไม่สำเร็จ",
+          "2b077b5544": "คัดลอก prompt แล้ว"
         },
         "MobileEmulatorSettingsPane": {
-          "b5e2d93e01": "กำลังตรวจสอบ…"
+          "19d39113b6": "ให้ agent ควบคุม emulator มือถือที่ใช้งานอยู่ด้วยคำสั่ง Orca CLI",
+          "8aec2f99a0": "รีเฟรชความพร้อมของ emulator",
+          "ae1612c58c": "ความพร้อมใช้งาน",
+          "f9af91ea26": "แสดงการดำเนินการ New Mobile Emulator และให้ agent เชื่อมต่อกับ emulator ที่ใช้งานอยู่",
+          "bc39d0f115": "กำหนดค่าการรองรับ emulator มือถือสำหรับ Orca และ agent",
+          "b5e2d93e01": "กำลังตรวจสอบ…",
+          "d704fb5023": "ต้องตั้งค่า",
+          "06b06429c6": "กำลังตรวจสอบการรองรับ Android SDK และ iOS Simulator",
+          "6d1483d4a0": "ตรวจพบอุปกรณ์ emulator 1 เครื่อง",
+          "0a452d4d3b": "ตรวจพบอุปกรณ์ emulator {{value0}} เครื่อง",
+          "d2d8632e0d": "emulator มือถือ",
+          "b1e5af97e9": "เปิดใช้ emulator มือถือ",
+          "fd698d2d47": "การควบคุม emulator มือถือของ agent"
+        },
+        "MobileNetworkInterfaceSection": {
+          "b2c384cfd6": "ไม่พบอินเทอร์เฟซ"
+        },
+        "MobilePane": {
+          "dd3cd78d04": "สแกนด้วย Orca Mobile"
+        },
+        "MobileSettingsPane": {
+          "49089c92b3": "แสดงปุ่ม Orca Mobile"
         },
         "NotificationsPane": {
           "145227ca2b": "เปิดการตั้งค่า"
+        },
+        "OpenInMenuSetting": {
+          "9d0413817d": "เลือกแอปที่ใช้ได้จากเมนู Open in ของ workspace",
+          "d686e15816": "แอปใน Open in"
         },
         "OrchestrationPane": {
           "7bc082f4de": "คัดลอกคำสั่งติดตั้ง"
         },
         "OrchestrationSkillAgentCoverage": {
           "ffe13e36fb": "ไม่พบ"
+        },
+        "PrivacyDiagnosticBundleControls": {
+          "a5acaffdb6": "ละทิ้ง"
         },
         "QuickCommandsPane": {
           "8764c6e9e4": "นำ {{value0}} ออก",
@@ -5627,6 +6234,7 @@
           "cloningHost": "กำลัง clone…",
           "cloneHost": "clone",
           "cloneFromUrl": "clone จาก URL",
+          "externalWorktrees": "worktree ภายนอก",
           "useGlobal": "ใช้ค่าส่วนกลาง",
           "07deadaa00": "ชื่อที่แสดง",
           "077dc18a4a": "ใช้ค่าส่วนกลาง"
@@ -5637,15 +6245,23 @@
           "403876bb48": "ใช้ค่าส่วนกลาง"
         },
         "RepositorySourceControlAiCustomCommand": {
-          "e56668c291": "ใช้ค่าส่วนกลาง"
+          "e56668c291": "ใช้ค่าส่วนกลาง",
+          "ebffc5a28c": "คำสั่งกำหนดเอง",
+          "f9941f0caf": "เช่น ollama run llama3.1 {prompt}"
         },
         "RepositorySourceControlAiEnablement": {
-          "62511a575d": "ใช้ค่าส่วนกลาง"
+          "62511a575d": "ใช้ค่าส่วนกลาง",
+          "showActionsLabel": "แสดงการดำเนินการ AI ของ Source Control"
         },
         "RepositorySourceControlAiHostedReviewDefaults": {
           "053ccfbf52": "ปิด",
           "777443bf89": "เปิด",
-          "ffc3b26b26": "ใช้ค่าส่วนกลาง"
+          "ffc3b26b26": "ใช้ค่าส่วนกลาง",
+          "aa6ee4b7d6": "ค่าเริ่มต้นการสร้าง hosted review",
+          "629ed8a9d3": "เปิด hosted review หลังสร้าง",
+          "14f1eb99d0": "สร้างรายละเอียดเมื่อเปิด Create PR",
+          "d32b87e754": "ใช้เทมเพลต review เมื่อมี",
+          "981eae7e14": "ฉบับร่างเป็นค่าเริ่มต้น"
         },
         "RuntimeEnvironmentsPane": {
           "c8791efc45": "ไม่มีสถานะ",
@@ -5669,12 +6285,16 @@
           "1c87f8d024": "ขั้นสูง",
           "9907545fa3": "การแจ้งเตือน",
           "2b4474780a": "ลักษณะที่ปรากฏ",
+          "01f9d36292": "กำหนดค่าการรองรับ emulator มือถือสำหรับ Orca และ agent",
           "c46215ea03": "เบราว์เซอร์",
           "3de4bbb841": "terminal",
           "7807c11c4d": "ทั่วไป",
           "6d119427ef": "รายการตรวจสอบเริ่มต้นใช้งาน",
           "8afa676615": "agent",
-          "23931df7e8": "host ระยะไกล"
+          "23931df7e8": "host ระยะไกล",
+          "65358016ea": "ละทิ้ง",
+          "129ae9859c": "emulator มือถือ",
+          "c2bb9fc528": "workspace ลอย"
         },
         "SettingsFormControls": {
           "74bcecd5ec": "ล้าง"
@@ -5694,8 +6314,12 @@
           "cb02e00202": "terminal"
         },
         "SourceControlAiActionRecipeDefaults": {
+          "b3914ecbbc": "ละทิ้ง",
+          "0740d30915": "คำสั่งกำหนดเอง",
           "4f549a5fa8": "กำลังบันทึก…",
+          "817128d94e": "การเปลี่ยนแปลงที่ยังไม่บันทึก",
           "e5b24893ba": "commit",
+          "d74fdc776c": "command",
           "673369fe0c": "cli",
           "926d58e87f": "agent"
         },
@@ -5710,7 +6334,8 @@
         },
         "SshTargetCard": {
           "1810b51482": "กำลังเชื่อมต่อ",
-          "removing": "กำลังนำออก…"
+          "removing": "กำลังนำออก…",
+          "testConnection": "ทดสอบการเชื่อมต่อ"
         },
         "SshTargetDestructiveActions": {
           "remove": "นำออก",
@@ -5728,12 +6353,14 @@
         },
         "TasksPane": {
           "e14063e727": "GitHub",
-          "retryConnection": "ลองอีกครั้ง"
+          "retryConnection": "ลองอีกครั้ง",
+          "30255b39dc": "ผู้ให้บริการงาน"
         },
         "TerminalAppearanceSection": {
           "870377082f": "ปิด",
           "84bd22f2cd": "เปิด",
           "bc9ff84d61": "อัตโนมัติ",
+          "855a76343a": "นำเข้าจาก Ghostty",
           "d9c0df9673": "ความสูงบรรทัด",
           "a157b95a08": "ชุดฟอนต์"
         },
@@ -5754,6 +6381,8 @@
           "81694f1584": "terminal"
         },
         "TerminalThemeSections": {
+          "target_dark": "มืด",
+          "target_light": "สว่าง",
           "undo": "เลิกทำ"
         },
         "TerminalWindowSection": {
@@ -5774,7 +6403,11 @@
           "b2429aeb31": "เพิ่ม"
         },
         "WslCliRegistration": {
+          "119fef6cd2": "path เป้าหมาย:",
+          "1dbb0377d9": "เป้าหมาย launcher ที่มีอยู่:",
+          "554305956d": "path ของคำสั่ง:",
           "9b6627522c": "รีเฟรช",
+          "290bfff3ab": "ลงทะเบียน",
           "f951f85196": "นำออก"
         },
         "accounts": {
@@ -5801,23 +6434,28 @@
           "search": {
             "d2952dfd74": "location ตำแหน่ง",
             "bb9ad95777": "agent",
+            "167daeb5e9": "command",
             "f2932bf22b": "ตรวจพบ",
             "dbc8aca6b0": "sleep พัก",
             "affbf130f6": "กำลังทำงาน",
             "ea71995548": "remove นำออก",
             "7e15b89f6e": "server เซิร์ฟเวอร์",
             "34337ed5c7": "isolate แยก",
-            "runtime": "runtime"
+            "runtime": "runtime",
+            "788559d398": "สิทธิ์ของ agent"
           }
         },
         "appearance": {
           "search": {
+            "4d5b9427b5": "เมื่อเปิด การปิดหน้าต่างจะให้ Orca ทำงานต่อใน system tray แทนการออก บน Linux หากยืนยัน system tray ไม่ได้ จะย่อหน้าต่างแทน",
             "d18b54ca90": "dock",
+            "e80c2af428": "เลือกไอคอนแอปที่แสดงใน Dock และตัวสลับหน้าต่าง",
             "5bff6a2ef0": "แถบด้านข้าง",
             "c1bca1885a": "file explorer ตัวสำรวจไฟล์",
             "bce3ac317a": "git",
             "8b36fb3f64": "typography",
             "a0e09aed9c": "typeface แบบอักษร",
+            "71e06350b4": "ธีม",
             "43cfba3b95": "server เซิร์ฟเวอร์",
             "cf409b6c4d": "พอร์ต",
             "90bdc043ea": "disk ดิสก์",
@@ -5825,6 +6463,26 @@
             "4355f18ac6": "memory หน่วยความจำ",
             "a278406ed5": "remote ระยะไกล",
             "6ecad74eb3": "ssh",
+            "leftSidebarAppearance": {
+              "tintDescription": "ใช้แถบด้านข้างซ้ายแบบค่าเริ่มต้นหรือแต้มสี หากต้องการให้ตาม terminal ให้เลือก Match Terminal เป็นธีมสว่างหรือมืด",
+              "0a5d3677f0": "ลักษณะแถบด้านข้างซ้าย"
+            },
+            "showPinnedWorktreesInGroups": {
+              "title": "แสดง worktree ที่ปักหมุดในรายการเดิมด้วย",
+              "description": "worktree ที่ปักหมุดจะอยู่ในส่วนที่ปักหมุดและแสดงใน ทั้งหมด, โปรเจกต์, สถานะ และ PR ด้วย"
+            },
+            "statusBarUsageFormat": {
+              "placeholder": "placeholder"
+            },
+            "37e6b58b0e": "การซูม UI",
+            "1b404ee6ad": "แสดงปุ่ม Orca Mobile",
+            "d408ece868": "ย่อไปที่ tray เมื่อปิด",
+            "7f5d534f81": "แสดงปุ่มระบบอัตโนมัติ",
+            "fb2353b8dd": "ชื่อแอปในแถบชื่อเรื่อง",
+            "4af9002a0c": "แสดงไฟล์ที่ Git ละเว้น",
+            "19aa904233": "ไอคอนแอป",
+            "9bc701a4d1": "แสดงปุ่มงาน",
+            "aff6e6afdf": "ฟอนต์ IDE",
             "antigravityKeyword": "antigravity"
           }
         },
@@ -5832,7 +6490,12 @@
           "rename": {
             "branch": {
               "search": {
-                "3ef3cbe98c": "agent"
+                "10485c4fc5": "command",
+                "40d21f2efc": "prompt",
+                "722551c5b3": "เทมเพลตคำสั่งตั้งชื่อ branch",
+                "3ef3cbe98c": "agent",
+                "ea94b9da8a": "เปลี่ยนชื่อ branch ที่สร้างอัตโนมัติตามงานเมื่อ agent เริ่มทำงาน",
+                "427f2cd1eb": "เปลี่ยนชื่อ branch และ worktree อัตโนมัติ"
               }
             }
           }
@@ -5849,18 +6512,29 @@
               "terminal": "terminal",
               "chat": "chat แชต"
             },
+            "0628d5943b": "เครื่องมือค้นหาที่ใช้เมื่อพิมพ์ข้อความที่ไม่ใช่ URL ในแถบที่อยู่",
+            "a942905148": "URL ที่เปิดเมื่อสร้างแท็บเบราว์เซอร์ใหม่ เว้นว่างเพื่อเปิดแท็บเปล่า",
             "c4e3bf3282": "tabs แท็บ",
             "clientHostedRemote": {
               "remote": "remote ระยะไกล"
             },
             "sshWorkspaceRouting": {
               "ssh": "ssh"
-            }
+            },
+            "f0eb09ce09": "การส่งต่อลิงก์",
+            "5a70844e54": "เครื่องมือค้นหาเริ่มต้น",
+            "f1da035bcb": "เซสชันและ cookie",
+            "f6de9e25a0": "การซูมเริ่มต้น",
+            "1c2aff8f82": "หน้าแรกเริ่มต้น"
           },
           "use": {
             "search": {
               "d5ad1f7aad": "import นำเข้า",
-              "9d97446873": "agent"
+              "2fb24d17db": "นำเข้า cookie จาก Chrome, Edge หรือเบราว์เซอร์อื่นเพื่อให้ agent ใช้การลงชื่อเข้าใช้ซ้ำได้",
+              "9d97446873": "agent",
+              "a7e82445fa": "ติดตั้ง skill Browser Use เพื่อให้ agent ใช้งานเบราว์เซอร์ของ Orca ได้",
+              "9e2bfa1405": "นำเข้า cookie ของเบราว์เซอร์",
+              "e72d500ca5": "ติดตั้ง skill การใช้เบราว์เซอร์"
             }
           }
         },
@@ -5870,7 +6544,11 @@
               "search": {
                 "3766941527": "agent",
                 "127d512e75": "commit",
-                "57c851a68c": "cli"
+                "402f101af8": "prompt",
+                "f4731b22bf": "command",
+                "57c851a68c": "cli",
+                "0b946b2abe": "เพิ่มสูตรการดำเนินการสำหรับ commit, pull request, ชื่อ branch และการแก้ไขใน Source Control",
+                "24dbdfca78": "แสดงการดำเนินการ AI ของ Source Control"
               }
             }
           }
@@ -5878,6 +6556,7 @@
         "developer": {
           "permissions": {
             "search": {
+              "bbf543a3a1": "Full Disk Access",
               "2270ccff3f": "privacy ความเป็นส่วนตัว"
             }
           }
@@ -5887,23 +6566,33 @@
             "agentHibernation": {
               "agent": "agent",
               "agents": "agents agent",
+              "minutes": "นาที",
               "sleep": "sleep พัก",
-              "terminal": "terminal"
+              "terminal": "terminal",
+              "title": "พัก agent"
             },
+            "6b5a56ac35": "สัตว์เลี้ยงเคลื่อนไหวลอยอยู่ที่มุมขวาล่าง",
             "87d99e634b": "สัตว์เลี้ยง",
             "agentDashboard": {
+              "description": "บอร์ด Kanban สำหรับติดตาม agent ในทุก worktree ภายในหน้าต่างหรือแยกหน้าต่าง",
               "agent": "agent"
             },
             "worktreeCardStyle": {
               "title": "รูปแบบการ์ด"
             },
             "appRail": {
+              "title": "App rail",
+              "description": "แถบไอคอนที่ขอบซ้ายสำหรับสลับระหว่าง workspace และหน้าอื่น",
               "sidebar": "แถบด้านข้าง"
             },
             "sharedCodexServers": {
+              "title": "เซิร์ฟเวอร์ Codex ที่ใช้ร่วมกัน",
+              "description": "แชต Codex ที่ตั้งค่าเหมือนกันจะใช้โปรเซสเบื้องหลังเดียวร่วมกัน แทนการเริ่มหนึ่งโปรเซสต่อแชต",
               "memory": "memory หน่วยความจำ"
             },
             "activityCenter": {
+              "title": "Activity Center",
+              "description": "กล่องข้อความรวมบน App rail สำหรับ agent และบอตที่ต้องการความสนใจ",
               "activity": "activity กิจกรรม",
               "agents": "agents agent",
               "bots": "bots บอต"
@@ -5914,36 +6603,89 @@
           "workspace": {
             "search": {
               "884e5e6132": "markdown",
-              "6410fe83d8": "terminal"
+              "6410fe83d8": "terminal",
+              "0eb607e5ef": "workspace ลอย"
             }
           }
         },
         "general": {
           "search": {
+            "36a72f0d9e": "ให้ดาว Orca บน GitHub",
+            "0efc9d96ad": "prompt",
             "9e86ccd05c": "version เวอร์ชัน",
             "baa263d6d8": "agents agent",
+            "dbeb1f348e": "command",
             "88d3df9ce9": "terminal",
             "924a660a78": "cli",
             "327e3fa70d": "Orca CLI",
             "d05f629d2c": "markdown",
             "3ca5ab78a5": "code โค้ด",
+            "716a4dfb1f": "แสดงภาพรวม minimap เมื่อแก้ไขไฟล์",
+            "6f584fcb48": "Minimap",
             "19baae651b": "แถบด้านข้าง",
             "3b5733573e": "diff",
+            "dec71988f0": "แสดงหรือซ่อนแผนผังไฟล์เมื่อเปิดมุมมอง diff รวม",
+            "ecb9415c80": "รูปแบบที่ใช้แสดง git diff โดยค่าเริ่มต้น",
             "146728ac2c": "delay หน่วงเวลา",
+            "8ea61ad55c": "ระยะเวลาที่ Orca รอหลังการแก้ไขครั้งล่าสุดก่อนบันทึกอัตโนมัติ",
             "6c2ce8457c": "file explorer ตัวสำรวจไฟล์",
             "e1ee631696": "editor ตัวแก้ไข",
+            "a916662068": "เลือกแอปที่ใช้ได้จากเมนู Open in ของ workspace",
             "84c67d0108": "delete ลบ",
+            "b9cffd374d": "สร้าง workspace ในโฟลเดอร์ย่อยที่ตั้งชื่อตาม repo",
+            "d0bc793689": "ไดเรกทอรีหลักที่ใช้สร้างโฟลเดอร์ workspace",
+            "4497e2e2bb": "แสดงเส้นใต้และคำแนะนำการสะกดของเบราว์เซอร์ขณะแก้ไข Rich Markdown",
+            "005be5c699": "ตัดบรรทัดยาวในตัวแก้ไขไฟล์แทนการเลื่อนแนวนอน",
+            "collapseUnchangedDesc": "แสดงเฉพาะบรรทัดที่เปลี่ยนและบริบทรอบข้างเล็กน้อยใน diff ของไฟล์ โดยซ่อนส่วนที่เหลือไว้ในแถบที่ขยายได้ diff ของ View All Changes จะยุบแบบนี้เสมอ",
+            "externalWorktrees": "worktree ภายนอก",
             "runtime": "runtime",
             "sidebar": "แถบด้านข้าง",
             "terminal": "terminal",
             "agent": "agent",
-            "markdownSourceKw": "source แหล่งที่มา"
+            "command": "command",
+            "markdownDefaultViewDesc": "มุมมองที่ใช้เปิดไฟล์ Markdown คลิกขวาที่ตัวสลับมุมมองในแท็บ Markdown เพื่อเปลี่ยนที่นั่น",
+            "markdownSourceKw": "source แหล่งที่มา",
+            "d9168badd2": "การหน่วงบันทึกอัตโนมัติ",
+            "34cda90656": "ตัวจับเวลาแคช",
+            "b8e1e1ac68": "แผนผังไฟล์ diff เริ่มต้น",
+            "0e030ce4e3": "ไดเรกทอรี workspace",
+            "e2947b3723": "ตัดบรรทัดในตัวแก้ไข",
+            "aa367d753d": "ยุบส่วนที่ไม่เปลี่ยนแปลง",
+            "728a309ce1": "บันทึกรีวิว Markdown",
+            "0f9304f821": "มุมมอง Markdown เริ่มต้น",
+            "aa1c06eb2c": "มุมมอง diff เริ่มต้น",
+            "8ad175042b": "ตรวจการสะกด Rich Markdown",
+            "da5c42780e": "แอปใน Open in"
           }
         },
         "git": {
           "search": {
+            "2b4a72885d": "header rate limit ของ GitLab CLI REST ปัจจุบันเมื่อมี",
+            "1139f61512": "rate limit ปัจจุบันของ GitHub CLI REST, Search และ GraphQL",
             "769ddd7f81": "custom กำหนดเอง",
-            "410e821889": "อัปเดต main ในเครื่องให้เป็นปัจจุบันเสมอ"
+            "5ecd91c5ef": "คำนำหน้าที่เพิ่มในชื่อ branch เมื่อสร้าง worktree",
+            "sourceControlGroupOrderDescription": "เลือกว่าจะแสดง Staged Changes หรือ Changes ก่อนใน Source Control",
+            "compareAgainstUpstreamDescription": "เลือกฐานที่ Source Control ใช้โดยค่าเริ่มต้นเพื่อเปรียบเทียบการเปลี่ยนแปลงที่ commit แล้ว Branch upstream จะตาม branch ปัจจุบันอัตโนมัติ และใช้ branch เริ่มต้นของ repository เมื่อไม่มี upstream ยังเปลี่ยนฐานเปรียบเทียบต่อ worktree ได้จากแผง Git ของ worktree นั้น เป้าหมายของ Pull Request และ rebase ไม่เปลี่ยน",
+            "upstream": "upstream",
+            "jiraIssueKeyCasingDescription": "ตัวพิมพ์ของ issue key ของ Jira ในชื่อ workspace และ branch ที่ Orca แนะนำสำหรับ workspace ใหม่ที่ลิงก์กับ Jira เช่น PROJ-123-fix-login แทน proj-123-fix-login workspace ที่มีอยู่และชื่อที่พิมพ์เองจะไม่เปลี่ยน",
+            "85983bb4f9": "ลำดับกลุ่มใน Source Control",
+            "1ad8060ddc": "ฐานเปรียบเทียบเริ่มต้น",
+            "b7562365cd": "โควตา API ของ GitLab",
+            "410e821889": "อัปเดต main ในเครื่องให้เป็นปัจจุบันเสมอ",
+            "f760fc929e": "ตัวพิมพ์ของ Jira key",
+            "52d52b099d": "โควตา API ของ GitHub",
+            "25eac7e904": "คำนำหน้า branch"
+          }
+        },
+        "input": {
+          "search": {
+            "874d88f4a6": "เปิดโดยค่าเริ่มต้นบน Linux และ macOS โดย Linux ใช้คลิปบอร์ด selection ของระบบ แพลตฟอร์มอื่นใช้บัฟเฟอร์ส่วนตัว",
+            "0e98af0293": "วางจากข้อความที่เลือกด้วยคลิกกลาง"
+          }
+        },
+        "integrations": {
+          "search": {
+            "371ee914d2": "merge request"
           }
         },
         "jira": {
@@ -5956,7 +6698,9 @@
         "mobile": {
           "emulator": {
             "search": {
-              "8ef0f08d36": "runtime"
+              "8ef0f08d36": "runtime",
+              "9595354cff": "กำหนดค่าการรองรับ emulator มือถือสำหรับ Orca และ agent",
+              "f8468700d1": "emulator มือถือ"
             }
           },
           "pane": {
@@ -5970,7 +6714,8 @@
             "search": {
               "7e801801ac": "remote ระยะไกล",
               "59b1d75fd1": "code โค้ด",
-              "5bff6a2ef0": "แถบด้านข้าง"
+              "5bff6a2ef0": "แถบด้านข้าง",
+              "b305668a18": "แสดงปุ่ม Orca Mobile"
             }
           }
         },
@@ -5997,7 +6742,8 @@
           "commands": {
             "search": {
               "89d2a9ad9f": "repo",
-              "0073cf8ce9": "terminal"
+              "0073cf8ce9": "terminal",
+              "fecb031823": "command"
             }
           }
         },
@@ -6007,17 +6753,22 @@
             "f1e1bfa89f": "source แหล่งที่มา",
             "cc11699c3d": "ขั้นสูง",
             "8655e3387b": "hooks hook",
+            "e760e3fae7": ".mcp.json",
             "16dc7a4637": "model context protocol",
             "343f0a508c": "mcp",
             "3c180a251c": "link ลิงก์",
             "c06adcf136": "symlink",
+            "fff8834983": "prompt",
             "3067595d82": "delete ลบ",
             "4f3c0230c2": "sparse",
             "c1075178cf": "badge",
+            "externalWorktrees": "worktree ภายนอก",
             "sidebar": "แถบด้านข้าง",
+            "upstream": "upstream",
             "origin": "origin",
             "runtime": "runtime",
             "810b9f4106": "สคริปต์ setup",
+            "b1b5a4139d": "config ของ MCP",
             "7f380f89ea": "ชื่อที่แสดง",
             "1617bc353d": "สคริปต์ archive"
           }
@@ -6043,12 +6794,14 @@
             "7efd17e816": "ssh",
             "3b12e064a4": "import นำเข้า",
             "f9493b80c0": "server เซิร์ฟเวอร์",
-            "d4bcd497c7": "remote ระยะไกล"
+            "d4bcd497c7": "remote ระยะไกล",
+            "50416e3809": "ทดสอบการเชื่อมต่อ"
           }
         },
         "tasks": {
           "search": {
-            "3d81c26d78": "source แหล่งที่มา"
+            "3d81c26d78": "source แหล่งที่มา",
+            "12d2fdff3c": "ผู้ให้บริการงาน"
           }
         },
         "terminal": {
@@ -6065,7 +6818,13 @@
             "3982d88725": "history ประวัติ",
             "9f2dda133c": "pty",
             "fd752b3cac": "import นำเข้า",
+            "a979df0083": "นำเข้าจาก Ghostty",
+            "warp_import": {
+              "title": "นำเข้าจาก Warp",
+              "description": "นำเข้าธีม Warp เป็นธีม terminal ของ Orca"
+            },
             "yaml_import": {
+              "title": "นำเข้าจาก YAML",
               "keyword_custom": "custom กำหนดเอง"
             },
             "56fff3d113": "memory หน่วยความจำ",
@@ -6073,15 +6832,30 @@
             "103cdb862f": "typography",
             "7341e3d00e": "line height ความสูงบรรทัด",
             "39ea7c0d28": "terminal",
+            "command": "command",
             "agent": "agent",
+            "prompt": "prompt",
             "c1794a43d7": "ความสูงบรรทัด",
+            "bf8746544c": "จัดการเซสชัน",
             "651c993c32": "ชุดฟอนต์"
           }
         },
         "voice": {
           "pane": {
             "search": {
+              "microphoneTitle": "ไมโครโฟน",
               "modelMemoryKeyword": "memory หน่วยความจำ"
+            }
+          }
+        },
+        "source": {
+          "control": {
+            "action": {
+              "recipe": {
+                "options": {
+                  "customCommand": "คำสั่งกำหนดเอง"
+                }
+              }
             }
           }
         },
@@ -6107,6 +6881,7 @@
             "integration": {
               "cards": {
                 "c90f2ef419": "ตรวจสอบอีกครั้ง",
+                "3e7c10d286": "กำลังทดสอบ...",
                 "account_scope_prefix": "ขอบเขตบัญชี",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
               }
@@ -6200,6 +6975,9 @@
         "MobilePairingSetupSection": {
           "step1Title": "การเชื่อมต่อ"
         },
+        "SkillUsageExampleDialog": {
+          "copyFailed": "คัดลอก prompt ไม่สำเร็จ"
+        },
         "RemoteServerUpdateDialog": {
           "retry": "ลองอีกครั้ง",
           "showDetails": "แสดงรายละเอียด",
@@ -6229,7 +7007,11 @@
         },
         "TaskSourceProviderCard": {
           "statusChecking": "กำลังตรวจสอบ…",
-          "statusUnavailable": "ไม่มีสถานะ"
+          "statusUnavailable": "ไม่มีสถานะ",
+          "statusIncomplete": "ต้องตั้งค่า"
+        },
+        "TaskSourceShowInTasksStep": {
+          "shown": "แสดง"
         },
         "RuntimeHostAccessForm": {
           "accessLink": "ลิงก์เข้าถึง",
@@ -6239,7 +7021,8 @@
           "nameLabel": "ชื่อ"
         },
         "VoiceMicrophoneSetting": {
-          "systemDefault": "ค่าเริ่มต้นของระบบ"
+          "systemDefault": "ค่าเริ่มต้นของระบบ",
+          "label": "ไมโครโฟน"
         },
         "artifacts": {
           "title": "artifact",
@@ -6252,7 +7035,8 @@
         },
         "automations": {
           "title": "ระบบอัตโนมัติ",
-          "keywordAgent": "agent"
+          "keywordAgent": "agent",
+          "d92f253d2d": "แสดงปุ่มระบบอัตโนมัติ"
         },
         "AgentAwakeSetting": {
           "on": "เปิด",
@@ -6417,6 +7201,7 @@
           },
           "HostedReviewActions": {
             "2bfaf4379c": "การดำเนินการเพิ่มเติมของ {{value0}}",
+            "d2ca293f3d": "กำลังทำงาน...",
             "draftMoreActions": "การดำเนินการเพิ่มเติมของ {{value0}}"
           },
           "PortsPanel": {
@@ -6468,6 +7253,7 @@
             "15c5d85706": "agent"
           },
           "SourceControlTextGenerationDialogForm": {
+            "914c8f6ac2": "คำสั่งกำหนดเอง",
             "9c14186dd2": "agent"
           },
           "checks": {
@@ -6634,6 +7420,9 @@
           "217beb0658": "GitHub",
           "d6e5dba05a": "ลงชื่อเข้าใช้"
         },
+        "NotificationStep": {
+          "4f6a1da718": "เปิดการตั้งค่าระบบ"
+        },
         "OnboardingFlow": {
           "a249f81538": "Orca"
         },
@@ -6643,6 +7432,8 @@
         "ThemeStep": {
           "b3a99a2d29": "หน้าต่าง",
           "248c812283": "นำเข้า",
+          "ad192706e6": "สว่าง",
+          "fa7b673ea9": "มืด",
           "827ea7b4a2": "ตามระบบ"
         },
         "WindowsTerminalStep": {
@@ -6755,6 +7546,7 @@
       "feature": {
         "wall": {
           "AiCommitPrSettingsCard": {
+            "9ee54037a4": "คำสั่งกำหนดเอง",
             "560d4feb00": "กำหนดเอง",
             "29d119fe95": "agent",
             "bd14e9c42a": "ยังไม่ได้กำหนดค่า"
@@ -6762,6 +7554,10 @@
           "BrowserAnimatedVisual": {
             "6e4616d039": "Claude",
             "0a2bd01c02": "แท็บเบราว์เซอร์ใหม่"
+          },
+          "BrowserUseSkillSetupCard": {
+            "cbc45022d4": "ให้ agent ไปยังหน้าเว็บและตรวจสอบหน้าในเบราว์เซอร์ของ Orca ได้",
+            "d5bb1cd4ba": "skill Browser Use"
           },
           "EditorAnimatedVisual": {
             "f25687c588": "อ้างอิง",
@@ -6828,12 +7624,17 @@
             }
           },
           "FullDiskAccessSetupPrompt": {
-            "bbb3f1e404": "กำลังตรวจสอบ"
+            "bbb3f1e404": "กำลังตรวจสอบ",
+            "48d87edcd2": "ได้รับสิทธิ์",
+            "fa809e8ada": "เปิด Privacy & Security ของ macOS แล้ว",
+            "bfa3402305": "ขอสิทธิ์ไม่ได้",
+            "c566bca278": "Full Disk Access"
           }
         },
         "tips": {
           "FeatureTipActions": {
-            "installing": "กำลังติดตั้ง…"
+            "installing": "กำลังติดตั้ง…",
+            "working": "กำลังทำงาน..."
           },
           "CmdJPaletteFeatureTipVisual": {
             "ab94e16d44": "สร้าง worktree “{{value0}}”"
@@ -6870,6 +7671,9 @@
             "3756cbeca7": "ไว้ทีหลัง",
             "ebceac65a4": "ตั้งค่า"
           },
+          "MobileEmulatorAgentSetupGuideSteps": {
+            "21f5687c07": "skill Orca CLI"
+          },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "ปิด"
           }
@@ -6883,6 +7687,7 @@
           "eafe1aeb53": "รีเซ็ตตัวกรอง"
         },
         "CombinedDiffViewer": {
+          "f786fd54e1": "ในบรรทัด",
           "changedFiles_one": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
           "changedFiles_other": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์"
         },
@@ -7013,6 +7818,7 @@
         },
         "HtmlDocPreview": {
           "documentPathCopied": "คัดลอกแล้ว",
+          "openExternallyControl": "เปิดด้วยแอปเริ่มต้น",
           "dismissAccessRequest": "ปิด"
         },
         "ReviewNotesSendMenu": {
@@ -7022,6 +7828,9 @@
         },
         "PluginBytesCustomEditorSurface": {
           "retry": "ลองอีกครั้ง"
+        },
+        "BinaryFileDefaultAppButton": {
+          "open": "เปิดด้วยแอปเริ่มต้น"
         }
       },
       "diff": {
@@ -7039,6 +7848,7 @@
           "bb7f599ee7": "เปิดการตั้งค่า"
         },
         "DictationPillFailure": {
+          "openSettings": "เปิดการตั้งค่า",
           "retry": "ลองอีกครั้ง"
         }
       },
@@ -7179,17 +7989,23 @@
             "selectAll": "เลือกทั้งหมด"
           },
           "BrowserToolbarMenu": {
+            "64f448fb6e": "ชื่อโปรไฟล์",
             "58f2c81542": "สลับ",
+            "4d2f9f13a7": "สร้างโปรไฟล์ไม่สำเร็จ",
             "569bce8eb1": "สร้าง",
             "bf648471c5": "กำลังสร้าง…",
             "zoom": "ซูม",
             "zoomOut": "ซูมออก",
             "zoomIn": "ซูมเข้า",
-            "appearance": "ลักษณะที่ปรากฏ"
+            "appearance": "ลักษณะที่ปรากฏ",
+            "appearanceLight": "สว่าง",
+            "appearanceDark": "มืด"
           },
           "GrabConfirmationSheet": {
             "26fd87f4df": "คัดลอก",
-            "9098b118ab": "หน้า"
+            "9098b118ab": "หน้า",
+            "accessibleNameOpenQuote": "\"",
+            "eb98a0971a": "\""
           },
           "annotate": {
             "use": {
@@ -7227,6 +8043,9 @@
           "c4b19094c2": "กำหนดการ",
           "e46c1aa9ad": "สร้าง"
         },
+        "AutomationMissedRunGraceField": {
+          "521f77cd58": "1 ชั่วโมง"
+        },
         "AutomationRunHistory": {
           "149c0b49c7": "workspace"
         },
@@ -7246,6 +8065,9 @@
           "tableProject": "โปรเจกต์",
           "tableHost": "host",
           "tableStatus": "สถานะ"
+        },
+        "CreateFromPicker": {
+          "9ce96621f4": "กำลังค้นหา branch..."
         },
         "ExternalAutomationManagers": {
           "92405f1431": "ใช้งานไม่ได้"
@@ -7573,7 +8395,8 @@
         "copy": {
           "f0a4b8c2d1": "PR",
           "c7d1e5f9a8": "GitHub",
-          "c4e8f1a2b9": "MR"
+          "c4e8f1a2b9": "MR",
+          "b3d7e0f1a8": "merge request"
         }
       }
     },
@@ -7648,7 +8471,8 @@
       },
       "theme": {
         "looks": {
-          "activeNow": "ตอนนี้"
+          "activeNow": "ตอนนี้",
+          "themes": "ธีม"
         }
       },
       "agentSurface": {
@@ -7911,6 +8735,7 @@
       "notes": {
         "add": "เพิ่ม",
         "clear": "ล้าง",
+        "discard": "ละทิ้ง",
         "remove": "นำออก",
         "title": "โน้ต",
         "undo": "เลิกทำ",
@@ -8086,6 +8911,7 @@
         "agents": "agent",
         "browser": "เบราว์เซอร์",
         "markdown": "Markdown",
+        "mobileEmulator": "emulator มือถือ",
         "noMatches": "ไม่พบรายการที่ตรงกัน",
         "searchShort": "ค้นหา",
         "terminal": "terminal"
@@ -8143,6 +8969,7 @@
   },
   "dashboard": {
     "sidebar": {
+      "dashboardLabel": "Agent Dashboard",
       "projects": "โปรเจกต์",
       "workspaces": "workspace"
     }
@@ -8450,6 +9277,7 @@
       "196b416429": "เปิด/ปิดแถบด้านข้าง",
       "e0d7e6b665": "เปิด/ปิดแถบด้านข้างขวา",
       "1d2c86248c": "ลบ workspace",
+      "e316152321": "เปิดการตั้งค่า",
       "1d1d2ec47b": "ไปยังไฟล์",
       "f233164080": "ซูมเข้า",
       "2b20f1f14a": "ซูมออก"
@@ -8750,7 +9578,8 @@
         "change": "เปลี่ยน"
       },
       "card": {
-        "dismiss": "ปิด"
+        "dismiss": "ปิด",
+        "goneHeading": "ต้องตั้งค่า"
       },
       "remove": "นำออก",
       "filterAll": "ทั้งหมด",
@@ -8763,6 +9592,7 @@
     "templates": {
       "stateOff": "ปิด",
       "stateNotConnected": "ยังไม่ได้เชื่อมต่อ",
+      "needsSetup": "ต้องตั้งค่า",
       "clearSearch": "ล้างการค้นหา",
       "allCategories": "ทั้งหมด"
     },
@@ -8885,7 +9715,8 @@
     },
     "items": {
       "activity": {
-        "retry": "ลองอีกครั้ง"
+        "retry": "ลองอีกครั้ง",
+        "discard": "ละทิ้ง"
       },
       "chat": {
         "chipLabel": "{{title}}, {{status}}"
@@ -8935,6 +9766,9 @@
     "search": {
       "clear": "ล้างการค้นหา",
       "noMatches": "ไม่พบรายการที่ตรงกัน"
+    },
+    "teamShare": {
+      "discard": "ละทิ้ง"
     },
     "sharingPage": {
       "add": "เพิ่ม"
@@ -9017,7 +9851,8 @@
     "current": "ปัจจุบัน",
     "retry": "ลองอีกครั้ง",
     "preparing": "กำลังเตรียม…",
-    "offerRetry": "ลองอีกครั้ง"
+    "offerRetry": "ลองอีกครั้ง",
+    "browseOnline": "เรียกดู"
   },
   "agentCliUpdate": {
     "mixed": "ผสม",
