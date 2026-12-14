@@ -19875,15 +19875,23 @@
         "unavailableCount_one": "ใช้ไม่ได้ {{count}} รายการ",
         "statusProvisioning": "กำลังจัดเตรียม",
         "statusSuspended": "ระงับอยู่",
-        "statusWaking": "กำลังปลุก"
+        "statusWaking": "กำลังปลุก",
+        "statusAsleep": "หลับอยู่"
+      },
+      "ShortcutKeyCombo": {
+        "07eb4985a1": "แตะสองครั้งที่ {{value0}}"
       },
       "star": {
         "nag": {
           "StarNagToastHost": {
+            "starredThanks": "ให้ดาวแล้ว ขอบคุณ",
+            "githubOpened": "เปิด GitHub แล้ว",
             "opening": "กำลังเปิด…",
             "starring": "กำลังให้ดาว…",
             "openGithub": "เปิด GitHub",
             "starOnGithub": "ให้ดาวบน GitHub",
+            "onboardingCompleted": "เริ่มต้นใช้งานเสร็จแล้ว",
+            "body": "หากชอบ Orca การให้ดาวบน GitHub จะช่วยให้นักพัฒนาคนอื่นค้นพบ Orca",
             "dismiss": "ปิด",
             "later": "ภายหลัง"
           }
@@ -19898,6 +19906,8 @@
         "profiles": {
           "signout": {
             "confirm": {
+              "title": "ออกจากระบบ Orca หรือไม่",
+              "description": "Artifact และ Orca Relay จะใช้ไม่ได้จนกว่าจะลงชื่อเข้าใช้อีกครั้ง โปรเจกต์และ worktree ในเครื่องจะไม่ได้รับผลกระทบ",
               "action": "ลงชื่อออก"
             }
           }
@@ -19905,7 +19915,18 @@
       },
       "linear-issue-attribute-filter-dropdowns": {
         "removeFilter": "นำตัวกรอง {{value0}} ออก",
-        "clearAll": "ล้างตัวกรองทั้งหมด"
+        "teamRequired": "เลือกทีมเพื่อโหลดสถานะ ผู้รับผิดชอบ และ label สำหรับ workspace นี้",
+        "allWorkspacesTitle": "เลือก workspace เดียว",
+        "allWorkspacesBody": "ตัวกรองสถานะ ผู้รับผิดชอบ และ label ใช้ id จาก workspace ของ Linear เพียงแห่งเดียว เลือก workspace เดียวเพื่อกรองตามคุณลักษณะเหล่านั้น",
+        "clearAll": "ล้างตัวกรองทั้งหมด",
+        "partialCoverage": "บางส่วน",
+        "partialCoverageTitle": "บางทีมอาจไม่รวมอยู่ในตัวกรองนี้ เปิดตัวกรองเพื่อดูรายละเอียด"
+      },
+      "linear-issue-attribute-filter-coverage-notice": {
+        "statusPartialTeamCoverage": "กรองสถานะทีม {{value0}} จาก {{value1}} รายการ issue จากทีมที่เหลือจะไม่รวมอยู่ด้วย",
+        "labelsPartialTeamCoverage": "กรอง label ของทีม {{value0}} จาก {{value1}} รายการ issue จากทีมที่เหลือจะไม่รวมอยู่ด้วย",
+        "statusAtIdLimit": "กรองได้มากที่สุด: สถานะทีม {{value0}} รายการ แถวที่เลือกเกินจากนั้นจะไม่รวมอยู่ด้วย",
+        "labelsAtIdLimit": "กรองได้มากที่สุด: label ของทีม {{value0}} รายการ แถวที่เลือกเกินจากนั้นจะไม่รวมอยู่ด้วย"
       },
       "linear-issue-attribute-filter-sections": {
         "status": "สถานะ",
@@ -19913,27 +19934,64 @@
         "assignee": "ผู้รับผิดชอบ",
         "labels": "label",
         "countSelected": "เลือก {{count}} รายการ",
+        "partialCoverageMarker": "· บางส่วน",
+        "selected": "เลือกแล้ว",
+        "searchPriority": "กรองลำดับความสำคัญ…",
+        "searchStatus": "กรองสถานะ…",
+        "searchLabels": "กรอง label…",
+        "searchAssignee": "กรองผู้รับผิดชอบ…",
         "back": "กลับ"
       },
       "browser-pane": {
         "markup": {
           "clear": "ล้างทั้งหมด",
+          "copiedToast": "คัดลอกภาพวาดแล้ว วางลงใน agent ({{value0}})",
+          "copy": "คัดลอกภาพวาด",
+          "drawButton": "วาดบนภาพหน้าจอ",
+          "drawHint": "วาดบนหน้า แล้วคัดลอกภาพวาดไปวางใน agent",
           "drawHintDismiss": "เข้าใจแล้ว",
+          "drawHintTry": "ลองใช้",
+          "errorAttach": "แนบภาพหน้าจอที่วาดไม่ได้",
+          "errorCapture": "จับภาพหน้าเพื่อวาดไม่ได้",
+          "errorUnavailable": "ใช้การวาดบนภาพหน้าจอในหน้านี้ไม่ได้",
           "fontSize": "ขนาดฟอนต์",
+          "hint": "วาดบนหน้า แล้วคัดลอกภาพวาดไปวางใน agent",
           "redo": "ทำซ้ำ",
-          "undo": "เลิกทำ"
+          "style": "สีและความหนา",
+          "textInput": "ข้อความคำอธิบายประกอบ",
+          "tool": {
+            "arrow": "ลูกศร",
+            "ellipse": "วงรี",
+            "eraser": "ยางลบ",
+            "highlight": "ปากกาเน้นข้อความ",
+            "pen": "ปากกา",
+            "rect": "สี่เหลี่ยม",
+            "text": "ข้อความ"
+          },
+          "undo": "เลิกทำ",
+          "widthOption": "{{value0}} px"
+        },
+        "grab": {
+          "errorNotReady": "หน้านี้ยังไม่พร้อมให้เลือกองค์ประกอบ",
+          "errorNotAuthorized": "ถูกปฏิเสธการเข้าถึงเบราว์เซอร์",
+          "errorAlreadyActive": "การเลือกองค์ประกอบทำงานอยู่แล้ว",
+          "errorInjectionFailed": "เริ่มการเลือกองค์ประกอบในหน้านี้ไม่ได้"
         }
       },
       "pluginCatalog": {
         "PluginCatalogLayout": {
           "title": "plugin",
+          "filter": "ตัวกรอง plugin",
           "all": "ทั้งหมด",
+          "searchLabel": "ค้นหา plugin",
+          "searchPlaceholder": "ค้นหา plugin",
           "updates": "อัปเดต",
           "clearSearch": "ล้างการค้นหา",
           "notInstalled": "ยังไม่ได้ติดตั้ง"
         },
         "PluginListGroup": {
-          "showAll": "แสดงเพิ่มอีก {{value0}}"
+          "showAll": "แสดงเพิ่มอีก {{value0}}",
+          "showAllTotal": "แสดง plugin ทั้งหมด {{value0}} รายการ"
         }
       },
       "terminalPane": {
@@ -19942,43 +20000,138 @@
         }
       },
       "WorktreeBaseFallbackDialog": {
+        "title": "สร้าง workspace จาก base ในเครื่องแล้ว",
+        "description": "ref ที่ติดตาม remote \"{{value0}}\" ใช้ไม่ได้ Orca จึงใช้ \"{{value1}}\" ในเครื่องแทน workspace นี้อาจไม่มีการเปลี่ยนแปลงล่าสุดจาก remote",
         "dismiss": "เข้าใจแล้ว"
       },
+      "LinuxPackageInstallRecoveryCard": {
+        "e3de29c86a": "แสดงแพ็กเกจ",
+        "55c86654b7": "คัดลอกคำสั่งติดตั้ง",
+        "53e1559f99": "ต้องติดตั้งเอง",
+        "a7ac6ec78b": "Orca ดาวน์โหลดแพ็กเกจระบบแล้ว ออกจาก Orca ก่อนทำการอัปเดตให้เสร็จจาก terminal",
+        "82c6dbea00": "คัดลอกคำสั่ง ออกจาก Orca แล้วรันใน terminal ของระบบบนคอมพิวเตอร์ที่ติดตั้ง Orca เปิด Orca อีกครั้งเมื่อเสร็จ",
+        "53c4b8e148": "ไม่มี authentication agent ที่ใช้งานได้ตอบรับคำขอติดตั้งแบบใช้สิทธิ์สูง",
+        "c732bcbf8f": "กำลังตรวจสอบแพ็กเกจ...",
+        "aa57fa4f80": "คัดลอกคำสั่งแล้ว ออกจาก Orca แล้วรันใน terminal ของระบบเพื่อติดตั้ง {{value0}} จากนั้นเปิด Orca อีกครั้ง",
+        "b7e7c5bc95": "Orca ตรวจสอบไฟล์ที่ดาวน์โหลดกับข้อมูลเมตาของรุ่นในขณะที่สร้างคำสั่งนี้ ตัวแพ็กเกจระบบไม่ได้ผ่านการตรวจสอบลายเซ็น และ Orca รับรองไฟล์หลังจากนั้นไม่ได้"
+      },
       "pr-check-counts": {
+        "passingChip": "ผ่าน {{value0}}",
         "failingChip": "ล้มเหลว {{value0}}",
         "pendingChip": "รอดำเนินการ {{value0}}",
-        "noChecks": "ไม่พบการตรวจสอบ"
+        "needsActionChip": "ต้องดำเนินการ {{value0}}",
+        "unresolvedChip": "ยังไม่ได้ข้อสรุป {{value0}}",
+        "noChecks": "ไม่พบการตรวจสอบ",
+        "passingSummary": "check ผ่าน {{value0}} จาก {{value1}}"
+      },
+      "BrowserPane": {
+        "streamConnectionLost": "ขาดการเชื่อมต่อกับเซิร์ฟเวอร์ระยะไกล",
+        "streamConnectionUnreachable": "เชื่อมต่อเซิร์ฟเวอร์ระยะไกลไม่ได้",
+        "streamBrowserUnavailable": "ใช้เบราว์เซอร์ระยะไกลไม่ได้ ตรวจสอบการตั้งค่าบนเซิร์ฟเวอร์",
+        "streamRestartFailed": "เริ่มสตรีมเบราว์เซอร์ระยะไกลใหม่ไม่สำเร็จ",
+        "streamCapabilityUnsupported": "runtime ที่เลือกไม่รองรับการสตรีมเบราว์เซอร์ระยะไกล"
       },
       "artifacts": {
         "ArtifactsPage": {
+          "signInAgain": "ลงชื่อเข้าใช้ Orca อีกครั้งเพื่อโหลด artifact",
+          "loadFailed": "โหลด artifact ไม่ได้",
+          "deleteDescription": "“{{name}}” จะไม่สามารถเข้าถึงได้ทางลิงก์สาธารณะอีกต่อไป",
           "delete": "ลบ",
+          "deleteFailed": "ลบ artifact ไม่ได้",
           "title": "artifact",
           "refresh": "รีเฟรช",
           "shareSignInHeading": "ลงชื่อเข้าใช้เพื่อแชร์ artifact",
           "shareSignInCopy": "ใช้บัญชี Orca เพื่ออัปโหลด artifact และจัดการลิงก์สาธารณะ",
           "signIn": "ลงชื่อเข้าใช้ Orca",
+          "empty": "ไม่มี artifact ที่แชร์",
+          "emptyCopy": "เปิดไฟล์ HTML หรือ Markdown แล้วเลือก แชร์เป็น artifact หรือขอให้ agent แชร์",
+          "deleteArtifact": "ลบ artifact",
+          "moreAvailable": "มี artifact เพิ่มเติม",
+          "moreAvailableCopy": "โหลดหน้าถัดไปเพื่อดูต่อ",
+          "loadMoreFailed": "โหลด artifact เพิ่มไม่ได้",
+          "publishingOff": "การเผยแพร่ถูกปิดอยู่",
+          "publishingOffCopy": "ยังไม่มีสิ่งใดบนอุปกรณ์นี้ที่สร้างลิงก์ artifact สาธารณะได้ อนุญาตการเผยแพร่ใน การตั้งค่า → Artifact จากนั้นแชร์จากไฟล์ HTML หรือ Markdown ที่เปิดอยู่ หรือขอให้ agent แชร์",
+          "openArtifactsSettings": "การตั้งค่า artifact",
           "retry": "ลองอีกครั้ง",
-          "signInAgainAction": "ลงชื่อเข้าใช้อีกครั้ง"
+          "reconnectHeading": "ลงชื่อเข้าใช้ Orca อีกครั้ง",
+          "reconnectCopy": "ลงชื่อเข้าใช้อีกครั้งเพื่อดูและจัดการ artifact ที่แชร์ผ่านบัญชี",
+          "signInAgainAction": "ลงชื่อเข้าใช้อีกครั้ง",
+          "unconfiguredCopy": "ยังไม่ได้ตั้งค่าการลงชื่อเข้าใช้บัญชี Orca บนเครื่องนี้",
+          "openAccountSettings": "เปิดการตั้งค่าบัญชี",
+          "deleteManyDescription_one": "artifact {{count}} รายการจะไม่สามารถเข้าถึงได้ทางลิงก์สาธารณะอีกต่อไป",
+          "deleteManyDescription_other": "artifact {{count}} รายการจะไม่สามารถเข้าถึงได้ทางลิงก์สาธารณะอีกต่อไป",
+          "deleteNamedFailed": "ลบ “{{name}}” ไม่ได้",
+          "deleteBatchStopped_one": "ลบ “{{name}}” ไม่ได้ และยังไม่ได้ลบอีก {{count}} รายการ",
+          "deleteBatchStopped_other": "ลบ “{{name}}” ไม่ได้ และยังไม่ได้ลบอีก {{count}} รายการ",
+          "deleted_one": "ลบ artifact แล้ว {{count}} รายการ",
+          "deleted_other": "ลบ artifact แล้ว {{count}} รายการ"
         },
+        "copySuccess": "คัดลอกลิงก์ artifact แล้ว",
+        "copyFailed": "คัดลอกลิงก์ artifact ไม่ได้",
         "copyLink": "คัดลอกลิงก์",
         "openInBrowser": "เปิดในเบราว์เซอร์",
+        "preview": "ตัวอย่าง artifact",
         "previewUnavailable": "ดูตัวอย่างไม่ได้",
-        "ArtifactCollection": {
-          "loadMore": "โหลดเพิ่ม"
+        "previewUnavailableDescription": "เปิด artifact นี้ในเบราว์เซอร์เพื่อดู",
+        "actions": "การดำเนินการของ artifact",
+        "ArtifactActions": {
+          "more": "การดำเนินการเพิ่มเติมของ artifact"
         },
+        "ArtifactCollection": {
+          "loadMore": "โหลดเพิ่ม",
+          "noMatchingArtifacts": "ไม่มี artifact ที่ตรงกัน"
+        },
+        "ArtifactDetailHeader": {
+          "publicLink": "ทุกคนที่มีลิงก์นี้ดูได้"
+        },
+        "updatedAt": "อัปเดตเมื่อ {{when}}",
+        "updatedRecently": "เมื่อเร็ว ๆ นี้",
+        "expiryUnknown": "ไม่ทราบวันหมดอายุ",
         "expired": "ลิงก์หมดอายุแล้ว",
+        "expires": "ลิงก์หมดอายุ {{when}}",
         "ArtifactPublishButton": {
+          "a4a49da6af": "แชร์เป็น artifact",
+          "confirmTitle": "แชร์เป็น artifact",
+          "confirmDescription": "การดำเนินการนี้จะเผยแพร่ไฟล์ปัจจุบันที่ลิงก์ซึ่งทุกคนที่มี URL ดูได้",
           "accountTitle": "บัญชี Orca",
+          "accountDescription": "ลงชื่อเข้าใช้เพื่อสร้างและจัดการลิงก์นี้",
           "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
           "signIn": "ลงชื่อเข้าใช้",
+          "publishingOffTitle": "การแชร์ artifact ถูกปิดอยู่",
+          "publishingOffDescription": "ศึกษาเกี่ยวกับลิงก์สาธารณะและเปิดการแชร์ในการตั้งค่า",
+          "openSettings": "เปิดการตั้งค่า Artifact",
+          "sharing": "กำลังแชร์…",
+          "sharePublicLink": "สร้างลิงก์",
+          "shareAnyway": "แชร์ต่อไป",
+          "publishedDescription": "ทุกคนที่มีลิงก์นี้ดูไฟล์ที่แชร์ได้",
+          "checkingLink": "กำลังตรวจหาลิงก์ที่มีอยู่…",
+          "checkFailed": "ตรวจหาลิงก์ที่มีอยู่ไม่ได้",
           "tryAgain": "ลองอีกครั้ง"
+        },
+        "artifact-publish-flow": {
+          "9a078a0c65": "ใช้การแชร์ artifact ไม่ได้",
+          "bba20daa6d": "ลงชื่อเข้าใช้ Orca แล้วลองอีกครั้ง",
+          "54b1805328": "แชร์ artifact ไม่ได้",
+          "430019efd0": "แชร์ artifact แล้ว",
+          "2fc727c831": "อัปเดต artifact แล้ว",
+          "fbb5018602": "ไฟล์นี้ว่างเปล่า",
+          "6112db5a1c": "artifact นี้ใหญ่เกินกว่าจะแชร์",
+          "e2ed5acd8c": "Orca อ่านไฟล์นี้ไม่ได้ เปิดจาก workspace แล้วลองอีกครั้ง",
+          "visualUnreadable": "อ่านภาพนี้เพื่อแชร์ไม่ได้",
+          "6d475e9b25": "แชร์เป็น artifact ได้เฉพาะไฟล์ HTML และ Markdown ในเครื่อง",
+          "29a406be09": "artifact ต้องมีข้อความ"
         },
         "ArtifactPublishedLinkPanel": {
           "copyLink": "คัดลอกลิงก์",
           "openLink": "เปิดลิงก์",
-          "updating": "กำลังอัปเดต…"
+          "updating": "กำลังอัปเดต…",
+          "update": "อัปเดตเนื้อหาที่แชร์"
+        },
+        "ArtifactDetailDrawer": {
+          "description": "ดูตัวอย่างและจัดการ artifact ที่แชร์นี้"
         },
         "ArtifactListSearchField": {
+          "label": "ค้นหา artifact",
           "placeholder": "ค้นหา...",
           "clear": "ล้างการค้นหา"
         },
@@ -19986,17 +20139,28 @@
           "name": "ชื่อ",
           "type": "พิมพ์",
           "size": "ขนาด",
+          "expires": "หมดอายุ",
           "actions": "การดำเนินการ",
           "selectAll": "เลือกทั้งหมด"
+        },
+        "ArtifactsPageSkeleton": {
+          "loading": "กำลังโหลด artifact"
         },
         "expiredCompact": "หมดอายุแล้ว",
         "typeMarkdown": "Markdown",
         "typeHtml": "HTML",
         "ArtifactListFilterMenu": {
           "clearFilters": "ล้างตัวกรอง",
+          "any": "ทุกเวลา",
           "today": "วันนี้",
+          "pastWeek": "7 วันที่ผ่านมา",
+          "pastMonth": "30 วันที่ผ่านมา",
           "anyExpiry": "ใดก็ได้",
+          "withinWeek": "ภายใน 7 วัน",
           "expired": "หมดอายุแล้ว"
+        },
+        "ArtifactListRow": {
+          "select": "เลือก {{name}}"
         },
         "ArtifactListSelectionBar": {
           "delete": "ลบ",
@@ -20008,39 +20172,116 @@
       "native": {
         "chat": {
           "NativeChatLaunchRetry": {
+            "failed": "เริ่มแชตไม่ได้",
+            "unknown": "ยืนยันการเชื่อมต่อแชตไม่ได้",
             "retry": "ลองอีกครั้ง"
           }
         }
       },
       "ComposerParentWorktreePicker": {
+        "nestUnder": "ซ้อนไว้ใต้",
         "none": "ไม่มี",
         "searchPlaceholder": "ค้นหา workspace...",
         "noMatches": "ไม่มีรายการที่ตรงกัน"
       },
       "browserPane": {
         "workspaceDoc": {
+          "externalLinkTitle": "เปิดลิงก์ไปยัง {{host}} หรือไม่",
           "externalLinkConfirm": "เปิดลิงก์"
         },
         "externalApp": {
-          "confirmLink": "เปิดลิงก์"
+          "title": "เปิด {{app}} หรือไม่",
+          "schemeTitle": "เปิดลิงก์ {{scheme}} นี้หรือไม่",
+          "description": "{{origin}} ต้องการเปิดแอปพลิเคชันอื่น",
+          "anonymousDescription": "หน้าในเบราว์เซอร์ต้องการเปิดแอปพลิเคชันอื่น",
+          "confirm": "เปิด {{app}}",
+          "confirmLink": "เปิดลิงก์",
+          "launchFailed": "เปิดแอปสำหรับลิงก์ {{scheme}} นี้ไม่ได้ อาจยังไม่ได้ติดตั้ง",
+          "localFileDescription": "ไฟล์ในเครื่องต้องการเปิดแอปพลิเคชันอื่น",
+          "tabSiteDescription": "หน้าบน {{site}} ต้องการเปิดแอปพลิเคชันอื่น",
+          "alwaysAllowLocalFiles": "อนุญาตให้ไฟล์ในเครื่องเปิดลิงก์ {{scheme}} เสมอ",
+          "alwaysAllow": "อนุญาตให้ {{site}} เปิดลิงก์ {{scheme}} เสมอ"
         },
         "httpAuth": {
           "title": "ลงชื่อเข้าใช้",
+          "description": "{{origin}} ขอชื่อผู้ใช้และรหัสผ่าน",
+          "insecure": "การเชื่อมต่อกับเว็บไซต์นี้ไม่เป็นส่วนตัว",
+          "retry": "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง",
           "username": "ชื่อผู้ใช้",
           "password": "รหัสผ่าน",
           "confirm": "ลงชื่อเข้าใช้"
+        },
+        "javaScriptDialog": {
+          "title": "{{origin}} แจ้งว่า",
+          "anonymousTitle": "หน้านี้แจ้งว่า",
+          "confirm": "ตกลง",
+          "answer": "คำตอบ"
         }
       },
+      "HostedReviewUnlinkMenuItem": {
+        "label": "ยกเลิกการลิงก์ {{value0}} จาก workspace",
+        "description": "Orca จะซ่อนรายละเอียด {{value0}} {{value1}} สำหรับ workspace นี้ {{value0}} และ branch บน {{value2}} จะไม่เปลี่ยนแปลง"
+      },
       "UnexpectedSignoutCard": {
+        "9f2c1a4b7d": "ออกจากระบบแล้ว",
         "3e8f5c2a91": "ปิด",
+        "7b4d9e1f2a": "ลงชื่อเข้าใช้อีกครั้งเป็น {{value0}} เพื่อกู้คืนการแชร์ Artifact, Orca Relay และการแชร์ skill",
+        "5a1c8d3e6f": "ลงชื่อเข้าใช้อีกครั้งเพื่อกู้คืนการแชร์ Artifact, Orca Relay และการแชร์ skill",
+        "1f6b2c9d4e": "สิ่งที่จะได้กลับคืน",
         "8d2e4f7a1b": "การแชร์ artifact",
+        "2c9a5b6e8d": "เผยแพร่ไฟล์ HTML และ Markdown และจัดการลิงก์ที่แชร์ทั้งหมดจาก Orca",
         "6e3f1a9c5b": "Orca Relay",
         "4b7d2e8f1a": "เชื่อมต่อ Orca Mobile กับเดสก์ท็อปนี้ผ่านเครือข่ายมือถือหรือ Wi-Fi ใดก็ได้",
         "9a4c6b2d7e": "การแชร์ skill",
+        "3d8e5f1b9c": "แชร์ skill ผ่านลิงก์ที่ไม่แสดงในรายการ และติดตั้งบนเครื่องใดก็ได้ที่ใช้",
         "c5b3e8a17d": "ลงชื่อเข้าใช้ Orca"
       },
+      "NativeChatResumeFailureGuidance": {
+        "fallbackShort": "ดำเนินการต่อไม่ได้",
+        "unconfirmedShort": "ยืนยันไม่ได้ว่าทำงานต่อแล้ว",
+        "supersededShort": "มีงานใหม่เข้ามาหลังรีสตาร์ต",
+        "conflictShort": "เปิดในหน้าต่างหรือ terminal อื่น",
+        "ownershipUnknownShort": "ยังไม่พร้อมดำเนินการต่อ",
+        "notAttachedShort": "ไม่ได้เชื่อมต่อใหม่",
+        "dispatchRejectedShort": "agent ปฏิเสธที่จะทำต่อ",
+        "unsupportedShort": "Orca ดำเนินการ agent นี้ต่อไม่ได้",
+        "mayStillRunShort": "agent อาจยังทำงานอยู่",
+        "notSignedInShort": "ยังไม่ได้ลงชื่อเข้าใช้",
+        "notInstalledShort": "ยังไม่ได้ติดตั้ง agent",
+        "conversationGoneShort": "บทสนทนาที่บันทึกไว้หายไปแล้ว",
+        "otherAccountShort": "บทสนทนาอยู่ในบัญชีอื่น",
+        "folderGoneShort": "โฟลเดอร์หายไปแล้ว",
+        "startFailedShort": "agent ไม่ได้เริ่มทำงาน",
+        "commandNotRunnableShort": "คำสั่งในการตั้งค่าไม่ได้เริ่ม agent"
+      },
+      "web": {
+        "preloadApi": {
+          "cursorAccounts": {
+            "hostOnly": "รายละเอียดการลงชื่อเข้าใช้ Cursor อ่านได้เฉพาะบนคอมพิวเตอร์ที่รัน Orca"
+          },
+          "accounts": {
+            "signInHostOnly": "การเพิ่มบัญชีหรือลงชื่อเข้าใช้ใหม่ทำได้เฉพาะในแอปเดสก์ท็อปบนคอมพิวเตอร์ที่รัน Orca",
+            "claudeWslDefaultUnavailable": "การสลับ WSL lane กลับเป็นค่าเริ่มต้นของระบบทำได้เฉพาะในแอปเดสก์ท็อป"
+          },
+          "copilotAccounts": {
+            "hostOnly": "รายละเอียดการลงชื่อเข้าใช้ Copilot CLI อ่านได้เฉพาะบนคอมพิวเตอร์ที่รัน Orca"
+          }
+        }
+      },
       "plainSshTerminal": {
-        "minimize": "ย่อหน้าต่าง"
+        "open": "terminal SSH ธรรมดา",
+        "unmanaged": "SSH ธรรมดา — ไม่ได้จัดการ ไม่ใช่ workspace ของ Orca: agent และแท็บที่นี่ไม่ถูกติดตาม และ terminal นี้จะไม่ถูกกู้คืน การปิดจะสิ้นสุดเซสชัน SSH",
+        "ended": "ssh ออกด้วยรหัส {{code}} ปิดหน้าต่างนี้เมื่ออ่านเสร็จ",
+        "title": "SSH ธรรมดา · {{host}}",
+        "minimize": "ย่อหน้าต่าง",
+        "close": "ปิดและสิ้นสุดเซสชัน",
+        "unknownTarget": "SSH host นี้ไม่ได้บันทึกไว้ใน Orca แล้ว",
+        "notBlocked": "Orca เชื่อมต่อ host นี้ได้อีกครั้งแล้ว ให้ใช้ terminal ของ host แทน SSH ธรรมดามีไว้ใช้เฉพาะเมื่อ Orca ตั้งค่าบน host ไม่ได้",
+        "alreadyOpen": "หน้าต่าง Orca อื่นเปิด terminal SSH ธรรมดาไปยัง host นี้อยู่แล้ว",
+        "endedBySignal": "ssh ถูกหยุด (สัญญาณ {{signal}}) ปิดหน้าต่างนี้เมื่ออ่านเสร็จ",
+        "cancelled": "terminal SSH ธรรมดานี้ถูกปิดก่อนเริ่มทำงาน",
+        "terminalUnavailable": "Orca เปิด terminal ที่นี่ไม่ได้",
+        "openHint": "ทำงานบน host ต่อได้ขณะที่ Orca ตั้งค่าที่นั่นไม่ได้"
       },
       "AgentStateDot": {
         "working": "กำลังทำงาน",
@@ -20054,16 +20295,56 @@
       "issueComments": {
         "you": "ผู้ใช้"
       },
+      "ZoomOverlay": {
+        "uiZoom": "ซูม UI",
+        "editorZoom": "ซูมตัวแก้ไข",
+        "terminalZoom": "ซูม terminal"
+      },
       "issueCopy": {
         "urlCopied": "คัดลอก URL แล้ว",
-        "keyCopied": "คัดลอก key แล้ว"
+        "keyCopied": "คัดลอก key แล้ว",
+        "identifierCopied": "คัดลอกตัวระบุแล้ว",
+        "branchNameCopied": "คัดลอกชื่อ branch แล้ว",
+        "promptCopied": "คัดลอก prompt แล้ว",
+        "urlCopyFailed": "คัดลอก URL ไม่สำเร็จ",
+        "keyCopyFailed": "คัดลอก key ไม่สำเร็จ",
+        "identifierCopyFailed": "คัดลอกตัวระบุไม่สำเร็จ",
+        "branchNameCopyFailed": "คัดลอกชื่อ branch ไม่สำเร็จ",
+        "promptCopyFailed": "คัดลอก prompt ไม่สำเร็จ"
       },
       "prCheckCounts": {
+        "noCheckDetails": "ไม่มีรายละเอียด check",
         "noChecksFound": "ไม่พบการตรวจสอบ",
         "checksFailing_one": "การตรวจสอบล้มเหลว {{count}} รายการ",
         "checksFailing_other": "การตรวจสอบล้มเหลว {{count}} รายการ",
+        "checksNeedAction_one": "check {{count}} รายการต้องดำเนินการ",
+        "checksNeedAction_other": "check {{count}} รายการต้องดำเนินการ",
         "checksPending_one": "check รอดำเนินการ {{count}} รายการ",
-        "checksPending_other": "check รอดำเนินการ {{count}} รายการ"
+        "checksPending_other": "check รอดำเนินการ {{count}} รายการ",
+        "allChecksPassing": "check ผ่านทั้งหมด",
+        "checksPassingOfTotal_one": "check ผ่าน {{passing}} จาก {{count}}",
+        "checksPassingOfTotal_other": "check ผ่าน {{passing}} จาก {{count}}"
+      },
+      "taskPageJiraBoard": {
+        "changeStatusFailed": "เปลี่ยนสถานะไม่สำเร็จ"
+      },
+      "jiraIssue": {
+        "loadStatusChangesFailed": "โหลดการเปลี่ยนสถานะไม่สำเร็จ",
+        "loadCommentsFailed": "โหลดความคิดเห็นไม่สำเร็จ"
+      },
+      "taskPageJiraLinkedIssues": {
+        "someIssuesFailed": "โหลด issue ของ Jira บางรายการที่ลิงก์กับ workspace ไม่ได้ รีเฟรชเพื่อลองอีกครั้ง"
+      },
+      "taskPageJiraLoadState": {
+        "failedToLoadIssues": "โหลด issue ของ Jira ไม่สำเร็จ",
+        "authFailed": "การยืนยันตัวตนกับ Jira ล้มเหลว เชื่อมต่อ Jira ใหม่ในการตั้งค่า แล้วลองอีกครั้ง",
+        "accessDenied": "Jira ปฏิเสธการเข้าถึงการค้นหา issue นี้ ตรวจสอบสิทธิ์ของโปรเจกต์หรือลองใช้ JQL อื่น",
+        "rateLimited": "Jira จำกัดอัตราการค้นหา issue นี้ ลองอีกครั้งในอีกสักครู่",
+        "serverError": "Jira เกิดข้อผิดพลาดฝั่งเซิร์ฟเวอร์ขณะโหลด issue ลองอีกครั้งในอีกสักครู่",
+        "jqlFailed": "Jira รัน JQL นี้ไม่ได้ ตรวจสอบไวยากรณ์แล้วลองอีกครั้ง",
+        "unreachable": "เชื่อมต่อ Jira ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+        "loadFailed": "โหลด issue ของ Jira ไม่ได้ ลองอีกครั้งในอีกสักครู่",
+        "errorWithCode": "ข้อผิดพลาด {{code}}: {{summary}}"
       },
       "cmdJ": {
         "quickActionUnavailable": {
@@ -20076,27 +20357,79 @@
         }
       },
       "plugins": {
+        "list": {
+          "PluginsSectionDescription": {
+            "openWith": "เปิดด้วย (ยกเว้นขณะพิมพ์ในช่องข้อความของ Orca)"
+          }
+        },
+        "pluginInstallCount": {
+          "installs": "ติดตั้ง {{value0}} ครั้ง"
+        },
         "declarative": {
+          "PluginDeclarativeView": {
+            "unsupported": "{{value0}} ไม่มีใน Orca เวอร์ชันนี้"
+          },
           "KeyValue": {
+            "yes": "ใช่",
             "no": "ไม่พบรายการจาก"
           },
           "Skeleton": {
             "loading": "กำลังโหลด"
           },
+          "Table": {
+            "yes": "ใช่",
+            "empty": "ไม่มีแถว",
+            "loading": "กำลังโหลดเพิ่ม…"
+          },
           "Tree": {
             "loading": "กำลังโหลด…"
           }
         },
+        "PluginCommandReplacementRow": {
+          "title": "{{value0}} ทำงานแทน {{value1}} ของ Orca",
+          "conflict": "ไม่ได้ใช้: {{value0}} ที่ติดตั้งก่อนจะแทนที่",
+          "detail": "จากปุ่มลัด แผงคำสั่ง และเมนู หาก plugin ล้มเหลว จะใช้ของ Orca เอง",
+          "switch": "ใช้ {{value0}} แทน {{value1}} ของ Orca"
+        },
+        "pluginNameDisambiguation": {
+          "nameWithPublisher": "{{value0}} ({{value1}})"
+        },
         "PluginCatalogHighlights": {
-          "justNow": "เมื่อสักครู่"
+          "justNow": "เมื่อสักครู่",
+          "added": "เพิ่ม {{value0}} แล้ว",
+          "featured": "แนะนำ",
+          "featuredDetail": "ติดตั้งมากที่สุด หนึ่งรายการต่อหมวดหมู่",
+          "newlyAdded": "เพิ่มใหม่",
+          "newlyAddedDetail": "จากทุกแค็ตตาล็อก"
+        },
+        "PluginsPage": {
+          "close": "ปิด plugin"
+        }
+      },
+      "task-page": {
+        "checksPill": {
+          "pipelinePassed": "pipeline ผ่าน",
+          "pipelineFailed": "pipeline ล้มเหลว",
+          "pipelinePending": "pipeline รอดำเนินการ",
+          "pipelineUnresolved": "pipeline ยังไม่ได้ข้อสรุป"
         }
       },
       "NewWorkspaceComposerFooter": {
         "create": "สร้าง"
       },
       "NativeChatResumeToast": {
+        "resuming_one": "กำลังดำเนินการ agent ต่อ {{count}} ตัว…",
+        "resuming_other": "กำลังดำเนินการ agent ต่อ {{count}} ตัว…",
+        "stoppedOn_one": "agent {{count}} ตัวหยุดทำงานบน {{machine}}",
+        "stoppedOn_other": "agent {{count}} ตัวหยุดทำงานบน {{machine}}",
+        "stoppedUpdate_one": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca อัปเดต",
+        "stoppedUpdate_other": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca อัปเดต",
+        "stoppedRestart_one": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca ปิด",
+        "stoppedRestart_other": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca ปิด",
+        "promptsNotResent": "การดำเนินการต่อจะไม่ส่ง prompt ซ้ำ",
         "details": "รายละเอียด",
         "listLabel": "agent",
+        "untitled": "agent ไม่มีชื่อ",
         "dismiss": "ปิด",
         "retry": "ลองอีกครั้ง",
         "stateNeedsYou": "รอการตอบกลับ",
@@ -23124,6 +23457,9 @@
     "toastFallbacks": {
       "dropPathsTooLarge": "รายการพาธที่วางใหญ่เกินไป"
     },
+    "agentNotes": {
+      "targetSelected": "เลือกแล้ว"
+    },
     "dictation": {
       "cleanupNotice": {
         "dismiss": "ปิด"
@@ -23846,6 +24182,7 @@
     },
     "combinedSearch": {
       "files": "ไฟล์",
+      "text": "ข้อความ",
       "noResults": "ไม่มีผลลัพธ์",
       "searching": "กำลังค้นหา…",
       "noMatches": "ไม่พบรายการที่ตรงกัน"
@@ -24601,7 +24938,8 @@
     "linear": {
       "addAccess": "เพิ่มการเข้าถึง Linear",
       "fetchMore": "fetch เพิ่ม",
-      "connectionFailed": "เชื่อมต่อไม่สำเร็จ"
+      "connectionFailed": "เชื่อมต่อไม่สำเร็จ",
+      "commentsLoadFailed": "โหลดความคิดเห็นไม่สำเร็จ"
     },
     "jira": {
       "connectionFailed": "เชื่อมต่อไม่สำเร็จ"
