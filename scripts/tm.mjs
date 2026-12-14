@@ -8,6 +8,7 @@
 //       <key>\t<English>\t<usage files>
 //   node scripts/tm.mjs apply [work/batch.th.txt] [work/keys.th.txt]
 //     batch.th.txt: <id>\t<Thai>   -> applied to every untranslated key with that English text
+//     --force: also overwrite keys already translated with that English text (for corrections)
 //     keys.th.txt:  <key>\t<Thai>  -> applied to that key only (and its plural sibling)
 //     Entries whose placeholders differ from English are skipped and reported.
 //   node scripts/tm.mjs stats
@@ -145,7 +146,7 @@ function readPairs(file) {
     })
 }
 
-function cmdApply(files) {
+function cmdApply(files, { force = false } = {}) {
   const { en, enFlat, translatable, packFlat } = load()
   const batchFile = files[0] ?? join(WORK, 'batch.th.txt')
   const keysFile = files[1] ?? join(WORK, 'keys.th.txt')
@@ -173,7 +174,8 @@ function cmdApply(files) {
     packFlat.set(key, th)
   }
   for (const key of translatable) {
-    if (packFlat.get(key)) continue
+    // --force re-applies batch lines over keys already translated with the same English (corrections).
+    if (packFlat.get(key) && !force) continue
     const text = sourceText(key, enFlat)
     if (isAmbiguous(text)) continue
     if (memory.has(text)) set(key, memory.get(text))
@@ -225,7 +227,7 @@ if (isMain(import.meta.url)) {
   const [cmd, ...rest] = process.argv.slice(2)
   const args = parseArgs(rest)
   if (cmd === 'export') cmdExport(args)
-  else if (cmd === 'apply') cmdApply(args._)
+  else if (cmd === 'apply') cmdApply(args._, { force: Boolean(args.force) })
   else if (cmd === 'stats') cmdStats()
   else {
     console.error('usage: tm.mjs export|apply|stats')

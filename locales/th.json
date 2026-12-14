@@ -855,7 +855,7 @@
             "3668339495": "นำ {{value0}} ออก",
             "cd8c6c654c": "การตั้งค่าสัตว์เลี้ยง…",
             "ed176ad68f": "นำเข้า bundle .codex-pet…",
-            "59b5955621": "อัปโหลดของคุณเอง…",
+            "59b5955621": "อัปโหลดไฟล์เอง…",
             "0608ad02a2": "เลือกสัตว์เลี้ยง",
             "b75484a01a": "ขนาดสัตว์เลี้ยง",
             "c6aa805b1b": "px",
@@ -1012,12 +1012,12 @@
             "claudeResetEffectFull": "เติมขีดจำกัด 5 ชั่วโมงและรายสัปดาห์ทันที",
             "claudeResetOptionLeft": "เหลือ {{count}}",
             "claudeResetOptionLeftUntil": "เหลือ {{count}} · ใช้ภายใน {{date}}",
-            "claudeConfirmHostReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับ {{account}} บน {{host}} และ{{effect}}",
-            "claudeConfirmHostResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับ {{account}} บน {{host}} และ{{effect}}",
-            "claudeConfirmAccountReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับ {{account}} และ{{effect}}",
-            "claudeConfirmAccountResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับ {{account}} และ{{effect}}",
-            "claudeConfirmActiveReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับบัญชีที่ใช้งานอยู่ และ{{effect}}",
-            "claudeConfirmActiveResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับบัญชีที่ใช้งานอยู่ และ{{effect}}",
+            "claudeConfirmHostReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับ {{account}} บน {{host}} และ {{effect}}",
+            "claudeConfirmHostResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับ {{account}} บน {{host}} และ {{effect}}",
+            "claudeConfirmAccountReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับ {{account}} และ {{effect}}",
+            "claudeConfirmAccountResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับ {{account}} และ {{effect}}",
+            "claudeConfirmActiveReset": "การดำเนินการนี้ใช้ {{kind}} 1 ครั้งสำหรับบัญชีที่ใช้งานอยู่ และ {{effect}}",
+            "claudeConfirmActiveResetCount": "การดำเนินการนี้ใช้ 1 จาก {{count}} {{kind}} สำหรับบัญชีที่ใช้งานอยู่ และ {{effect}}",
             "signedOutAccounts": "ลงชื่อออกแล้ว",
             "addAnotherAccount": "เพิ่มบัญชีอื่น…",
             "staleCodexSessions_one": "เซสชัน Codex {{count}} รายการยังใช้บัญชีเดิม",
@@ -1221,7 +1221,7 @@
               "expired": {
                 "label": "การลงชื่อเข้าใช้หมดอายุ",
                 "apiKey": "API key ของ MiniMax หมดอายุ แทนที่ได้ในการตั้งค่า",
-                "cookie": "session cookie ของ MiniMax หมดอายุ แทนที่ได้ในการตั้งค่า"
+                "cookie": "cookie เซสชันของ MiniMax หมดอายุ แทนที่ได้ในการตั้งค่า"
               }
             },
             "usage": {
