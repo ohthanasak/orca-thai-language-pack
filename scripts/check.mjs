@@ -82,6 +82,33 @@ export function glossaryFindings(english, translation, glossary) {
   return findings
 }
 
+function escapeRegExp(text) {
+  return text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+/** One regex matching any keep-English word or phrase as a whole word, longest first. */
+export function compileKeepEnglish(keepEnglish = {}) {
+  const words = [...(keepEnglish.terms ?? []), ...(keepEnglish.brands ?? [])]
+  if (words.length === 0) return null
+  const alternatives = [...new Set(words)].sort((a, b) => b.length - a.length).map(escapeRegExp)
+  return new RegExp(`(?<![A-Za-z0-9])(?:${alternatives.join('|')})(?![A-Za-z0-9])`, 'giu')
+}
+
+/**
+ * Why a value identical to its English is fine, or null when it looks like copied English.
+ * Fine: nothing but placeholders, numbers, punctuation, paths/commands and keep-English words;
+ * or a settings search keyword (English kept so English queries still match).
+ */
+export function intendedEnglishReason(path, english, keepRe) {
+  if (/\.search\./.test(path)) return 'search-keyword'
+  let rest = stripPlaceholders(english)
+    // file names, paths, URLs, flags, shortcuts: ~/x, /a/b, .env, orca.yaml, --flag, orca://x
+    .replace(/\S*[/\\:@]\S*|\S*\.[A-Za-z0-9]+\b|--?[\w-]+/g, ' ')
+  if (keepRe) rest = rest.replace(keepRe, ' ')
+  if (!/[A-Za-z]{2,}/.test(rest)) return 'terms-only'
+  return null
+}
+
 /**
  * Runs every check. Inputs are parsed JSON objects so tests can pass fixtures.
  * Returns { errors, warnings, coverage } where findings are { path, rule, message }.
@@ -147,7 +174,18 @@ export function runCheck({ en, pack, protectedCopy = { keys: [], prefixes: [] },
   if (result.percent < MIN_COVERAGE) {
     add('warn', '(pack)', 'coverage', `coverage ${result.percent}% is under ${MIN_COVERAGE}%; Orca will not offer this pack as a UI language yet`)
   }
-  return { errors, warnings, coverage: result }
+
+  // Reports that make "100% of translatable" measurable; neither fails the run.
+  const untranslated = [...english].filter((path) => !packFlat.get(path))
+  const keepRe = compileKeepEnglish(glossary.keepEnglish)
+  const identical = { suspect: [], intended: { 'search-keyword': 0, 'terms-only': 0 } }
+  for (const [path, value] of packFlat) {
+    if (!english.has(path) || value !== enFlat.get(path)) continue
+    const reason = intendedEnglishReason(path, value, keepRe)
+    if (reason) identical.intended[reason] += 1
+    else identical.suspect.push({ path, english: value })
+  }
+  return { errors, warnings, coverage: result, untranslated, identical }
 }
 
 function runOrcaValidate() {
@@ -198,6 +236,13 @@ function main() {
     if (result.coverage) {
       const c = result.coverage
       console.log(`\nCoverage: ${c.percent}% (${c.translated}/${c.total} translatable English strings, ${c.exact.toFixed(2)}%)`)
+      console.log(`Untranslated translatable paths: ${result.untranslated.length}${args.has('--untranslated') ? '' : ' (list with --untranslated)'}`)
+      if (args.has('--untranslated')) for (const path of result.untranslated) console.log(`  ${path}`)
+      const id = result.identical
+      console.log(
+        `Identical to English: ${id.suspect.length} to review, ${id.intended['terms-only']} terms/brands/placeholders only, ${id.intended['search-keyword']} search keywords${args.has('--identical') ? '' : ' (list with --identical)'}`
+      )
+      if (args.has('--identical')) for (const { path, english } of id.suspect) console.log(`  ${path}: ${JSON.stringify(english)}`)
     }
     if (orca) console.log(`\norca plugin validate .:\n${orca.output.replace(/^/gm, '  ')}`)
     console.log(result.errors.length === 0 ? '\ncheck passed' : `\ncheck failed: ${result.errors.length} error(s)`)

@@ -1,58 +1,873 @@
 {
   "$comment": "Read by scripts/check.mjs. Human-readable rules live in GLOSSARY.md; keep both in step. Matching ignores case and runs after placeholders/markup are stripped. `en`: regex on the English text that makes the term apply. `required`: the translation must contain one of these (level error|warn). `forbidden`: never allowed anywhere (always error). `avoid`: flagged only when the term applies (level). `unlessEn`: regex on English that switches the term off.",
   "terms": [
-    { "id": "worktree", "en": "\\bworktrees?\\b", "required": [ "worktree" ], "level": "error", "forbidden": [ "เวิร์กทรี", "เวิร์คทรี", "เวอร์กทรี" ] },
-    { "id": "workspace", "en": "\\bworkspaces?\\b", "required": [ "workspace" ], "level": "error", "forbidden": [ "เวิร์กสเปซ", "เวิร์คสเปซ", "เวิร์กสเปส", "เวิร์คสเปส" ] },
-    { "id": "pull-request", "en": "\\b(pull requests?|PRs?)\\b", "required": [ "pull request", "PR" ], "level": "error", "forbidden": [ "พูลรีเควสต์", "พูลรีเควส", "คำขอดึง" ] },
-    { "id": "commit", "en": "\\bcommit(s|ted|ting)?\\b", "required": [ "commit" ], "level": "error", "forbidden": [ "คอมมิต", "คอมมิท" ] },
-    { "id": "diff", "en": "\\bdiffs?\\b", "required": [ "diff" ], "level": "error", "forbidden": [ "ดิฟฟ์" ] },
-    { "id": "branch", "en": "\\bbranch(es)?\\b", "required": [ "branch" ], "level": "error", "forbidden": [ "แบรนช์", "บรานช์", "แบรนซ์" ] },
-    { "id": "repository", "en": "\\b(repositor(y|ies)|repos?)\\b", "required": [ "repository", "repo" ], "level": "error", "forbidden": [ "รีโพสิทอรี", "รีโพซิทอรี", "รีโพ", "ที่เก็บโค้ด" ] },
-    { "id": "merge", "en": "\\bmerg(e|es|ed|ing)\\b", "unlessEn": "\\brepeat", "required": [ "merge" ], "level": "error", "forbidden": [ "เมิร์จ", "เมอร์จ", "เมิร์ช" ] },
-    { "id": "rebase", "en": "\\brebas(e|es|ed|ing)\\b", "required": [ "rebase" ], "level": "error", "forbidden": [ "รีเบส" ] },
-    { "id": "stash", "en": "\\bstash(es|ed|ing)?\\b", "required": [ "stash" ], "level": "error", "forbidden": [ "สแตช", "สแตส" ] },
-    { "id": "push", "en": "\\bpush(es|ed|ing)?\\b", "required": [ "push" ], "level": "warn", "forbidden": [ "พุช", "พุซ" ] },
-    { "id": "pull", "en": "\\bpull(s|ed|ing)?\\b", "unlessEn": "\\bpull requests?\\b", "required": [ "pull" ], "level": "warn", "forbidden": [ "พูล" ] },
-    { "id": "fetch", "en": "\\bfetch(es|ed|ing)?\\b", "required": [ "fetch" ], "level": "warn", "forbidden": [ "เฟตช์", "เฟทช์", "เฟ็ตช์" ] },
-    { "id": "checkout", "en": "\\bcheck(ed)?[ -]?outs?\\b", "required": [ "checkout", "check out" ], "level": "warn", "forbidden": [ "เช็กเอาต์", "เช็คเอาท์", "เช็คเอาต์" ] },
-    { "id": "terminal", "en": "\\bterminals?\\b", "required": [ "terminal" ], "level": "warn", "forbidden": [ "เทอร์มินัล", "เทอมินัล", "เทอร์มินอล" ] },
-    { "id": "agent", "en": "\\bagents?\\b", "required": [ "agent" ], "level": "warn", "forbidden": [ "เอเจนต์", "เอเจนท์", "เอเย่นต์" ] },
-    { "id": "issue", "en": "\\bissues?\\b", "required": [ "issue" ], "level": "warn", "forbidden": [ "อิชชู", "อิสชู", "อิชชิว" ] },
-    { "id": "review", "en": "\\breview(s|ed|ing|er|ers)?\\b", "required": [ "review", "ตรวจทาน" ], "level": "warn", "forbidden": [ "รีวิว" ] },
-    { "id": "hook", "en": "\\bhooks?\\b", "required": [ "hook" ], "level": "warn", "forbidden": [ "ฮุก", "ฮุค" ] },
-    { "id": "plugin", "en": "\\bplug-?ins?\\b", "required": [ "plugin" ], "level": "warn", "forbidden": [ "ปลั๊กอิน", "ปลักอิน" ] },
-    { "id": "skill", "en": "\\bskills?\\b", "required": [ "skill" ], "level": "warn", "forbidden": [ "สกิล" ] },
-    { "id": "prompt", "en": "\\bprompts?\\b", "required": [ "prompt" ], "level": "warn", "forbidden": [ "พรอมต์", "พร้อมต์", "พรอมพ์" ] },
-    { "id": "token", "en": "\\btokens?\\b", "required": [ "token" ], "level": "warn", "forbidden": [ "โทเค็น", "โทเคน" ] },
-    { "id": "ssh", "en": "\\bSSH\\b", "required": [ "SSH" ], "level": "error", "forbidden": [] },
-    { "id": "settings", "en": "\\bsettings\\b", "required": [ "การตั้งค่า", "ตั้งค่า" ], "level": "warn", "forbidden": [ "เซ็ตติ้ง", "เซตติ้ง" ] },
-    { "id": "file", "en": "\\bfiles?\\b", "required": [ "ไฟล์" ], "level": "warn", "forbidden": [ "แฟ้ม" ] },
-    { "id": "folder", "en": "\\bfolders?\\b", "required": [ "โฟลเดอร์" ], "level": "warn", "forbidden": [ "โฟล์เดอร์" ] },
-    { "id": "delete", "en": "\\bdelet(e|es|ed|ing|ion)\\b", "required": [ "ลบ" ], "level": "warn", "forbidden": [] },
-    { "id": "remove", "en": "\\bremov(e|es|ed|ing|al)\\b", "unlessEn": "\\bdelet", "required": [ "นำออก", "/นำ.+ออก/" ], "level": "warn", "avoid": [ "ลบ" ], "forbidden": [] },
-    { "id": "remote", "en": "\\bremote\\b", "required": [ "remote", "ระยะไกล" ], "level": "warn", "forbidden": [ "รีโมท", "รีโมต" ] },
-    { "id": "label", "en": "\\blabels?\\b", "required": [ "label" ], "level": "warn", "forbidden": [ "ป้ายกำกับ", "เลเบล" ] },
-    { "id": "comment", "en": "\\bcomments?\\b", "required": [ "ความคิดเห็น" ], "level": "warn", "forbidden": [ "คอมเมนต์", "คอมเม้นต์", "คอมเม้นท์" ] },
-    { "id": "session", "en": "\\bsessions?\\b", "required": [ "เซสชัน" ], "level": "warn", "forbidden": [ "เซสชั่น", "เซชชั่น" ] },
-    { "id": "pane", "en": "\\bpanes?\\b", "required": [ "บานหน้าต่าง" ], "level": "warn", "forbidden": [] },
-    { "id": "panel", "en": "\\bpanels?\\b", "required": [ "แผง" ], "level": "warn", "forbidden": [ "พาเนล" ] },
-    { "id": "editor", "en": "\\beditors?\\b", "required": [ "ตัวแก้ไข" ], "level": "warn", "forbidden": [ "เอดิเตอร์" ] },
-    { "id": "command-palette", "en": "\\bcommand palette\\b", "required": [ "แผงคำสั่ง" ], "level": "warn", "forbidden": [ "คอมมานด์พาเลต" ] },
-    { "id": "quick-open", "en": "\\bquick open\\b", "required": [ "เปิดด่วน" ], "level": "warn", "forbidden": [] },
-    { "id": "project", "en": "\\bprojects?\\b", "required": [ "โปรเจกต์" ], "level": "warn", "forbidden": [ "โครงการ", "โปรเจค", "โปรเจ็กต์", "โปรเจ็ค" ] },
-    { "id": "automation", "en": "\\bautomations?\\b", "required": [ "ระบบอัตโนมัติ" ], "level": "warn", "forbidden": [ "ออโตเมชัน", "ออโตเมชั่น" ] },
-    { "id": "shortcut", "en": "\\bshortcuts?\\b", "required": [ "ปุ่มลัด" ], "level": "warn", "forbidden": [ "คีย์ลัด", "ช็อตคัต" ] },
-    { "id": "sign-in", "en": "\\bsign(ed|ing|s)?[ -]in\\b", "required": [ "ลงชื่อเข้าใช้" ], "level": "warn", "forbidden": [ "เข้าสู่ระบบ", "ล็อกอิน", "ล็อคอิน" ] },
-    { "id": "dictation", "en": "\\bdictat(e|es|ed|ion|ing)\\b", "required": [ "การพิมพ์ด้วยเสียง", "พิมพ์ด้วยเสียง" ], "level": "warn", "forbidden": [ "ดิกเทชัน" ] }
+    {
+      "id": "worktree",
+      "en": "\\bworktrees?\\b",
+      "required": [
+        "worktree"
+      ],
+      "level": "error",
+      "forbidden": [
+        "เวิร์กทรี",
+        "เวิร์คทรี",
+        "เวอร์กทรี"
+      ]
+    },
+    {
+      "id": "workspace",
+      "en": "\\bworkspaces?\\b",
+      "required": [
+        "workspace"
+      ],
+      "level": "error",
+      "forbidden": [
+        "เวิร์กสเปซ",
+        "เวิร์คสเปซ",
+        "เวิร์กสเปส",
+        "เวิร์คสเปส"
+      ]
+    },
+    {
+      "id": "pull-request",
+      "en": "\\b(pull requests?|PRs?)\\b",
+      "required": [
+        "pull request",
+        "PR"
+      ],
+      "level": "error",
+      "forbidden": [
+        "พูลรีเควสต์",
+        "พูลรีเควส",
+        "คำขอดึง"
+      ]
+    },
+    {
+      "id": "commit",
+      "en": "\\bcommit(s|ted|ting)?\\b",
+      "required": [
+        "commit"
+      ],
+      "level": "error",
+      "forbidden": [
+        "คอมมิต",
+        "คอมมิท"
+      ]
+    },
+    {
+      "id": "diff",
+      "en": "\\bdiffs?\\b",
+      "required": [
+        "diff"
+      ],
+      "level": "error",
+      "forbidden": [
+        "ดิฟฟ์"
+      ]
+    },
+    {
+      "id": "branch",
+      "en": "\\bbranch(es)?\\b",
+      "required": [
+        "branch"
+      ],
+      "level": "error",
+      "forbidden": [
+        "แบรนช์",
+        "บรานช์",
+        "แบรนซ์"
+      ]
+    },
+    {
+      "id": "repository",
+      "en": "\\b(repositor(y|ies)|repos?)\\b",
+      "required": [
+        "repository",
+        "repo"
+      ],
+      "level": "error",
+      "forbidden": [
+        "รีโพสิทอรี",
+        "รีโพซิทอรี",
+        "รีโพ",
+        "ที่เก็บโค้ด"
+      ]
+    },
+    {
+      "id": "merge",
+      "en": "\\bmerg(e|es|ed|ing)\\b",
+      "unlessEn": "\\brepeat",
+      "required": [
+        "merge"
+      ],
+      "level": "error",
+      "forbidden": [
+        "เมิร์จ",
+        "เมอร์จ",
+        "เมิร์ช"
+      ]
+    },
+    {
+      "id": "rebase",
+      "en": "\\brebas(e|es|ed|ing)\\b",
+      "required": [
+        "rebase"
+      ],
+      "level": "error",
+      "forbidden": [
+        "รีเบส"
+      ]
+    },
+    {
+      "id": "stash",
+      "en": "\\bstash(es|ed|ing)?\\b",
+      "required": [
+        "stash"
+      ],
+      "level": "error",
+      "forbidden": [
+        "สแตช",
+        "สแตส"
+      ]
+    },
+    {
+      "id": "push",
+      "en": "\\bpush(es|ed|ing)?\\b",
+      "required": [
+        "push"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "พุช",
+        "พุซ"
+      ]
+    },
+    {
+      "id": "pull",
+      "en": "\\bpull(s|ed|ing)?\\b",
+      "unlessEn": "\\bpull requests?\\b",
+      "required": [
+        "pull"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "พูล"
+      ]
+    },
+    {
+      "id": "fetch",
+      "en": "\\bfetch(es|ed|ing)?\\b",
+      "required": [
+        "fetch"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เฟตช์",
+        "เฟทช์",
+        "เฟ็ตช์"
+      ]
+    },
+    {
+      "id": "checkout",
+      "en": "\\bcheck(ed)?[ -]?outs?\\b",
+      "required": [
+        "checkout",
+        "check out"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เช็กเอาต์",
+        "เช็คเอาท์",
+        "เช็คเอาต์"
+      ]
+    },
+    {
+      "id": "terminal",
+      "en": "\\bterminals?\\b",
+      "required": [
+        "terminal"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เทอร์มินัล",
+        "เทอมินัล",
+        "เทอร์มินอล"
+      ]
+    },
+    {
+      "id": "agent",
+      "en": "\\bagents?\\b",
+      "required": [
+        "agent"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เอเจนต์",
+        "เอเจนท์",
+        "เอเย่นต์"
+      ]
+    },
+    {
+      "id": "issue",
+      "en": "\\bissues?\\b",
+      "required": [
+        "issue"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "อิชชู",
+        "อิสชู",
+        "อิชชิว"
+      ]
+    },
+    {
+      "id": "review",
+      "en": "\\breview(s|ed|ing|er|ers)?\\b",
+      "required": [
+        "review",
+        "ตรวจทาน"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "รีวิว"
+      ]
+    },
+    {
+      "id": "hook",
+      "en": "\\bhooks?\\b",
+      "required": [
+        "hook"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "ฮุก",
+        "ฮุค"
+      ]
+    },
+    {
+      "id": "plugin",
+      "en": "\\bplug-?ins?\\b",
+      "required": [
+        "plugin"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "ปลั๊กอิน",
+        "ปลักอิน"
+      ]
+    },
+    {
+      "id": "skill",
+      "en": "\\bskills?\\b",
+      "required": [
+        "skill"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "สกิล"
+      ]
+    },
+    {
+      "id": "prompt",
+      "en": "\\bprompts?\\b",
+      "required": [
+        "prompt"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "พรอมต์",
+        "พร้อมต์",
+        "พรอมพ์"
+      ]
+    },
+    {
+      "id": "token",
+      "en": "\\btokens?\\b",
+      "required": [
+        "token"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "โทเค็น",
+        "โทเคน"
+      ]
+    },
+    {
+      "id": "ssh",
+      "en": "\\bSSH\\b",
+      "required": [
+        "SSH"
+      ],
+      "level": "error",
+      "forbidden": []
+    },
+    {
+      "id": "settings",
+      "en": "\\bsettings\\b",
+      "required": [
+        "การตั้งค่า",
+        "ตั้งค่า"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เซ็ตติ้ง",
+        "เซตติ้ง"
+      ]
+    },
+    {
+      "id": "file",
+      "en": "\\bfiles?\\b",
+      "required": [
+        "ไฟล์"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "แฟ้ม"
+      ]
+    },
+    {
+      "id": "folder",
+      "en": "\\bfolders?\\b",
+      "required": [
+        "โฟลเดอร์"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "โฟล์เดอร์"
+      ]
+    },
+    {
+      "id": "delete",
+      "en": "\\bdelet(e|es|ed|ing|ion)\\b",
+      "required": [
+        "ลบ"
+      ],
+      "level": "warn",
+      "forbidden": []
+    },
+    {
+      "id": "remove",
+      "en": "\\bremov(e|es|ed|ing|al)\\b",
+      "unlessEn": "\\bdelet",
+      "required": [
+        "นำออก",
+        "/นำ.+ออก/"
+      ],
+      "level": "warn",
+      "avoid": [
+        "ลบ"
+      ],
+      "forbidden": []
+    },
+    {
+      "id": "remote",
+      "en": "\\bremote\\b",
+      "required": [
+        "remote",
+        "ระยะไกล"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "รีโมท",
+        "รีโมต"
+      ]
+    },
+    {
+      "id": "label",
+      "en": "\\blabels?\\b",
+      "required": [
+        "label"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "ป้ายกำกับ",
+        "เลเบล"
+      ]
+    },
+    {
+      "id": "comment",
+      "en": "\\bcomments?\\b",
+      "required": [
+        "ความคิดเห็น"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "คอมเมนต์",
+        "คอมเม้นต์",
+        "คอมเม้นท์"
+      ]
+    },
+    {
+      "id": "session",
+      "en": "\\bsessions?\\b",
+      "required": [
+        "เซสชัน"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เซสชั่น",
+        "เซชชั่น"
+      ]
+    },
+    {
+      "id": "pane",
+      "en": "\\bpanes?\\b",
+      "required": [
+        "บานหน้าต่าง"
+      ],
+      "level": "warn",
+      "forbidden": []
+    },
+    {
+      "id": "panel",
+      "en": "\\bpanels?\\b",
+      "required": [
+        "แผง"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "พาเนล"
+      ]
+    },
+    {
+      "id": "editor",
+      "en": "\\beditors?\\b",
+      "required": [
+        "ตัวแก้ไข"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เอดิเตอร์"
+      ]
+    },
+    {
+      "id": "command-palette",
+      "en": "\\bcommand palette\\b",
+      "required": [
+        "แผงคำสั่ง"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "คอมมานด์พาเลต"
+      ]
+    },
+    {
+      "id": "quick-open",
+      "en": "\\bquick open\\b",
+      "required": [
+        "เปิดด่วน"
+      ],
+      "level": "warn",
+      "forbidden": []
+    },
+    {
+      "id": "project",
+      "en": "\\bprojects?\\b",
+      "required": [
+        "โปรเจกต์"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "โครงการ",
+        "โปรเจค",
+        "โปรเจ็กต์",
+        "โปรเจ็ค"
+      ]
+    },
+    {
+      "id": "automation",
+      "en": "\\bautomations?\\b",
+      "required": [
+        "ระบบอัตโนมัติ"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "ออโตเมชัน",
+        "ออโตเมชั่น"
+      ]
+    },
+    {
+      "id": "shortcut",
+      "en": "\\bshortcuts?\\b",
+      "required": [
+        "ปุ่มลัด"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "คีย์ลัด",
+        "ช็อตคัต"
+      ]
+    },
+    {
+      "id": "sign-in",
+      "en": "\\bsign(ed|ing|s)?[ -]in\\b",
+      "required": [
+        "ลงชื่อเข้าใช้"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "เข้าสู่ระบบ",
+        "ล็อกอิน",
+        "ล็อคอิน"
+      ]
+    },
+    {
+      "id": "dictation",
+      "en": "\\bdictat(e|es|ed|ion|ing)\\b",
+      "required": [
+        "การพิมพ์ด้วยเสียง",
+        "พิมพ์ด้วยเสียง"
+      ],
+      "level": "warn",
+      "forbidden": [
+        "ดิกเทชัน"
+      ]
+    }
   ],
   "style": [
-    { "id": "polite-particle", "level": "error", "pattern": "ครับ|ค่ะ|นะคะ", "message": "no polite particles (ครับ/ค่ะ) in UI text" },
-    { "id": "second-person", "level": "warn", "pattern": "(?<!ขอบ)คุณ(?!ภาพ|สมบัติ|ลักษณะ|ค่า|ประโยชน์|ธรรม|วุฒิ|ูปการ)", "message": "avoid addressing the user with คุณ; use neutral phrasing" },
-    { "id": "ellipsis", "level": "error", "pattern": "\\.\\.\\.", "unlessEnglish": "\\.\\.\\.", "message": "use … (U+2026), not ..." },
-    { "id": "thai-latin-spacing", "level": "warn", "pattern": "[\\u0E01-\\u0E4E][A-Za-z]|[A-Za-z][\\u0E01-\\u0E4E]", "message": "put a space between Thai and English words (สร้าง worktree)" },
-    { "id": "thai-placeholder-spacing", "level": "warn", "pattern": "\\}\\}[\\u0E01-\\u0E4E]|[\\u0E01-\\u0E4E]\\{\\{", "message": "put a space between Thai text and {{placeholders}}" },
-    { "id": "thai-digits", "level": "warn", "pattern": "[\\u0E50-\\u0E59]", "message": "use Arabic digits (1 2 3), not Thai digits" },
-    { "id": "thai-final-period", "level": "warn", "pattern": "[\\u0E01-\\u0E4E]\\.$", "message": "Thai sentences do not end with a period" },
-    { "id": "lowercase-terms", "level": "warn", "flags": "u", "pattern": "(?<![A-Za-z])(Worktree|Workspace|Branch|Commit|Repository|Repo|Rebase|Stash|Diff|Agent|Terminal|Plugin|Skill|Prompt|Token|Hook|Issue|Review|Checkout|Label)s?(?![A-Za-z])", "message": "keep English terms lowercase (worktree ใหม่, not Worktree ใหม่)" }
-  ]
+    {
+      "id": "polite-particle",
+      "level": "error",
+      "pattern": "ครับ|ค่ะ|นะคะ",
+      "message": "no polite particles (ครับ/ค่ะ) in UI text"
+    },
+    {
+      "id": "second-person",
+      "level": "warn",
+      "pattern": "(?<!ขอบ)คุณ(?!ภาพ|สมบัติ|ลักษณะ|ค่า|ประโยชน์|ธรรม|วุฒิ|ูปการ)",
+      "message": "avoid addressing the user with คุณ; use neutral phrasing"
+    },
+    {
+      "id": "ellipsis",
+      "level": "error",
+      "pattern": "\\.\\.\\.",
+      "unlessEnglish": "\\.\\.\\.",
+      "message": "use … (U+2026), not ..."
+    },
+    {
+      "id": "thai-latin-spacing",
+      "level": "warn",
+      "pattern": "[\\u0E01-\\u0E4E][A-Za-z]|[A-Za-z][\\u0E01-\\u0E4E]",
+      "message": "put a space between Thai and English words (สร้าง worktree)"
+    },
+    {
+      "id": "thai-placeholder-spacing",
+      "level": "warn",
+      "pattern": "\\}\\}[\\u0E01-\\u0E4E]|[\\u0E01-\\u0E4E]\\{\\{",
+      "message": "put a space between Thai text and {{placeholders}}"
+    },
+    {
+      "id": "thai-digits",
+      "level": "warn",
+      "pattern": "[\\u0E50-\\u0E59]",
+      "message": "use Arabic digits (1 2 3), not Thai digits"
+    },
+    {
+      "id": "thai-final-period",
+      "level": "warn",
+      "pattern": "[\\u0E01-\\u0E4E]\\.$",
+      "message": "Thai sentences do not end with a period"
+    },
+    {
+      "id": "lowercase-terms",
+      "level": "warn",
+      "flags": "u",
+      "pattern": "(?<![A-Za-z])(Worktree|Workspace|Branch|Commit|Repository|Repo|Rebase|Stash|Diff|Agent|Terminal|Plugin|Skill|Prompt|Token|Hook|Issue|Review|Checkout|Label)s?(?![A-Za-z])",
+      "message": "keep English terms lowercase (worktree ใหม่, not Worktree ใหม่)"
+    }
+  ],
+  "keepEnglish": {
+    "$comment": "Words that may stay in Latin script. check.mjs reports a translation identical to its English only when something besides these words, placeholders, numbers, paths and punctuation is left. Matching ignores case; multi-word entries match as phrases. Search keyword keys (*.search.*) are reported separately because English keywords are kept so English queries still match.",
+    "terms": [
+      "worktree",
+      "worktrees",
+      "workspace",
+      "workspaces",
+      "repository",
+      "repositories",
+      "repo",
+      "repos",
+      "branch",
+      "branches",
+      "base branch",
+      "commit",
+      "commits",
+      "pull request",
+      "pull requests",
+      "PR",
+      "PRs",
+      "MR",
+      "MRs",
+      "merge request",
+      "merge requests",
+      "merge",
+      "rebase",
+      "diff",
+      "diffs",
+      "stash",
+      "checkout",
+      "push",
+      "pull",
+      "fetch",
+      "remote",
+      "origin",
+      "upstream",
+      "main",
+      "HEAD",
+      "issue",
+      "issues",
+      "review",
+      "code review",
+      "reviewer",
+      "check",
+      "checks",
+      "label",
+      "labels",
+      "agent",
+      "agents",
+      "prompt",
+      "prompts",
+      "skill",
+      "skills",
+      "hook",
+      "hooks",
+      "plugin",
+      "plugins",
+      "token",
+      "tokens",
+      "SSH",
+      "host",
+      "hosts",
+      "terminal",
+      "terminals",
+      "shell",
+      "squash",
+      "blame",
+      "symlink",
+      "sparse",
+      "sparse checkout",
+      "distro",
+      "runtime",
+      "cli",
+      "api",
+      "api key",
+      "url",
+      "uri",
+      "json",
+      "yaml",
+      "toml",
+      "html",
+      "css",
+      "markdown",
+      "mdx",
+      "md",
+      "graphql",
+      "rest",
+      "rest api",
+      "http",
+      "https",
+      "oauth",
+      "mcp",
+      "pty",
+      "gpu",
+      "cpu",
+      "id",
+      "ui",
+      "ux",
+      "ai",
+      "llm",
+      "env",
+      "px",
+      "ms",
+      "ok",
+      "beta",
+      "alpha",
+      "tab",
+      "enter",
+      "esc",
+      "escape",
+      "shift",
+      "ctrl",
+      "alt",
+      "cmd",
+      "option",
+      "space",
+      "backspace",
+      "delete",
+      "tmux",
+      "vim",
+      "emacs",
+      "zsh",
+      "bash",
+      "fish",
+      "powershell",
+      "cmd.exe",
+      "git bash",
+      "node",
+      "npm",
+      "pnpm",
+      "yarn",
+      "bun",
+      "python",
+      "docker",
+      "localhost",
+      "stdout",
+      "stderr",
+      "stdin",
+      "args",
+      "argv",
+      "emoji",
+      "regex",
+      "glob",
+      "gitignore",
+      "ssh-agent",
+      "gh",
+      "glab",
+      "git",
+      "sha",
+      "oid",
+      "lfs",
+      "ide",
+      "sdk",
+      "cdp",
+      "vnc",
+      "wsl",
+      "wsl2",
+      "tls",
+      "ssl",
+      "dns",
+      "ip",
+      "tcp",
+      "udp",
+      "ipv4",
+      "ipv6",
+      "vpn",
+      "qr",
+      "pin",
+      "iphone",
+      "ipad",
+      "android",
+      "ios",
+      "macos",
+      "windows",
+      "linux",
+      "ubuntu",
+      "debian"
+    ],
+    "brands": [
+      "Orca",
+      "Orca CLI",
+      "Orca Relay",
+      "Orca Mobile",
+      "GitHub",
+      "GitHub Copilot",
+      "Copilot",
+      "GitLab",
+      "Bitbucket",
+      "Azure DevOps",
+      "Gitea",
+      "Linear",
+      "Jira",
+      "Slack",
+      "Discord",
+      "Telegram",
+      "WhatsApp",
+      "Teams",
+      "Google",
+      "Gmail",
+      "Claude",
+      "Claude Code",
+      "Anthropic",
+      "Codex",
+      "OpenAI",
+      "ChatGPT",
+      "Cursor",
+      "Gemini",
+      "Grok",
+      "xAI",
+      "Antigravity",
+      "agy",
+      "OpenCode",
+      "Qwen",
+      "Qwen Code",
+      "Auggie",
+      "Augment",
+      "Amp",
+      "Droid",
+      "Factory",
+      "Kiro",
+      "Kimi",
+      "DeepSeek",
+      "DeepSeek Harness",
+      "MiMo",
+      "MiMo Code",
+      "Mistral",
+      "Ollama",
+      "OpenRouter",
+      "OpenClaw",
+      "Hermes",
+      "Goose",
+      "Aider",
+      "Cline",
+      "Roo",
+      "Pi",
+      "OMP",
+      "GSD",
+      "Fable",
+      "Opus",
+      "Sonnet",
+      "Haiku",
+      "VS Code",
+      "Visual Studio Code",
+      "Zed",
+      "JetBrains",
+      "Xcode",
+      "Finder",
+      "Explorer",
+      "Chrome",
+      "Chromium",
+      "Safari",
+      "Firefox",
+      "Edge",
+      "Arc",
+      "Brave",
+      "Electron",
+      "Apple",
+      "Microsoft",
+      "Vercel",
+      "Netlify",
+      "Cloudflare",
+      "AWS",
+      "AWS Secrets Manager",
+      "1Password",
+      "Bitwarden",
+      "Doppler",
+      "Infisical",
+      "Keychain",
+      "Tailscale",
+      "ngrok",
+      "Sentry",
+      "PostHog",
+      "Datadog",
+      "Figma",
+      "Notion",
+      "Stably",
+      "Homebrew",
+      "winget",
+      "Scoop",
+      "PowerShell",
+      "Git Bash",
+      "Windows Terminal",
+      "iTerm2",
+      "Ghostty",
+      "WezTerm",
+      "Kitty",
+      "Alacritty",
+      "Warp",
+      "Full Disk Access",
+      "Whisper",
+      "Parakeet",
+      "Muse"
+    ]
+  }
 }
