@@ -362,6 +362,7 @@
       }
     },
     "toolbar": {
+      "annotate": "ใส่คำอธิบายประกอบ",
       "copyAllNotes": "คัดลอกบันทึกทั้งหมด"
     },
     "annotatePalette": {
@@ -12671,7 +12672,8 @@
         },
         "PanZoomImageDialog": {
           "zoomOut": "ซูมออก",
-          "zoomIn": "ซูมเข้า"
+          "zoomIn": "ซูมเข้า",
+          "copiedPng": "คัดลอกเป็น PNG แล้ว"
         },
         "NotesSendMenu": {
           "thisNote": "บันทึกนี้",
@@ -15455,47 +15457,162 @@
         "keepsOwnLogin": "แชตนี้คงการลงชื่อเข้าใช้ Google ของ agy เอง แชตใหม่จะใช้ {{method}}",
         "apiKeyEnvironment": "จากสภาพแวดล้อม",
         "foundGcloud": "การลงชื่อเข้าใช้ gcloud ก็ใช้ได้",
-        "foundKey": "Gemini API key ก็ใช้ได้"
+        "foundKey": "Gemini API key ก็ใช้ได้",
+        "foundKeyAndGcloud": "Gemini API key และการลงชื่อเข้าใช้ gcloud ก็ใช้ได้",
+        "gcloudProject": "โปรเจกต์ {{project}}",
+        "otherWaysMenu": "วิธีลงชื่อเข้าใช้อื่น…",
+        "useGcloudLogin": "ใช้การลงชื่อเข้าใช้ gcloud",
+        "otherWaysLabel": "วิธีลงชื่อเข้าใช้อื่น",
+        "useGateway": "ใช้ gateway ที่กำหนดค่าไว้",
+        "gatewayFound": "กำหนดค่าไว้สำหรับ Antigravity บน host นี้",
+        "askGateway": "ใช้ gateway ของ Antigravity ที่กำหนดค่าไว้แทนไหม"
       },
       "pairedServerAsk": {
+        "always": "อนุญาต {{server}} เสมอ",
+        "deny": "ปฏิเสธ",
+        "once": "อนุญาตครั้งเดียว",
+        "alwaysAllow": "อนุญาตเสมอ",
         "thisServer": "เซิร์ฟเวอร์นี้",
-        "notNow": "ไว้ทีหลัง"
+        "title": "{{from}} ต้องการส่งข้อความถึง {{to}} บนคอมพิวเตอร์นี้",
+        "notNow": "ไว้ทีหลัง",
+        "serverTitle": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม",
+        "serverTitlePills": "ให้ agent บน <server>{{server}}</server> ส่งข้อความถึง bot ที่นี่ไหม"
       },
       "clientAsk": {
-        "pairedComputer": "คอมพิวเตอร์ที่จับคู่"
+        "declined": "ปฏิเสธแล้ว",
+        "delivered": "ส่งถึงแล้ว",
+        "notAnswered": "ไม่ได้ตอบ",
+        "notConnected": "ไม่ได้เชื่อมต่อ",
+        "pairedComputer": "คอมพิวเตอร์ที่จับคู่",
+        "waitingForYou": "รอการตอบกลับ",
+        "waitingOn": "รอการอนุมัติบน {{computer}}"
+      },
+      "dock": {
+        "label": "กล่องข้อความและ prompt"
+      },
+      "googleOffer": {
+        "useAccount": "ใช้ {{email}} สำหรับ Google",
+        "reconnect": "เชื่อมต่อ {{email}} ใหม่",
+        "use": "ใช้ {{email}}",
+        "staysDefault": "{{email}} ยังเป็นค่าเริ่มต้น"
       },
       "workerDock": {
+        "commandOutputPending": "ยังไม่มีผลลัพธ์",
         "copyCommand": "คัดลอกคำสั่ง",
         "retry": "ลองอีกครั้ง",
         "dismiss": "ปิด",
+        "remoteOwner": "หยุดหรือล้างรายการนี้จากคอมพิวเตอร์ที่รันอยู่",
+        "alreadyStopped": "หยุดแล้ว",
+        "cantStop": "หยุดตอนนี้ไม่ได้",
+        "clearAllLabel_one": "ล้าง worker ที่ล้มเหลวทั้งหมด 1 รายการ",
+        "clearAllLabel_other": "ล้าง worker ที่ล้มเหลวทั้งหมด {{count}} รายการ",
+        "loadingWorker": "กำลังโหลด worker…",
+        "resultUnavailable": "ไม่มีผลลัพธ์ของ worker",
+        "subagentResultUnavailable": "ไม่มีผลลัพธ์ของ subagent",
+        "workersRegion": "worker",
+        "subagentsRegion": "subagent",
+        "workersAndSubagentsRegion": "worker และ subagent",
+        "clearName": "ล้าง {{name}}",
+        "stopUnavailable": "หยุด {{name}} · {{title}} ใช้ไม่ได้ · {{reason}}",
+        "stopName": "หยุด {{name}} · {{title}}",
         "stopping": "กำลังหยุด…",
         "clear": "ล้าง",
+        "endedNoDetails": "ไม่มีรายละเอียดความล้มเหลว",
+        "endedSavingNoChat": "ยังบันทึกอยู่ ลองอีกครั้งในอีกสักครู่",
+        "endedFinishedNoChat": "การรันจบแล้ว ไม่มีแชต",
         "showMore": "แสดงเพิ่มเติม",
         "showLess": "แสดงน้อยลง",
+        "coordinator": "รอ coordinator",
         "starting": "กำลังเริ่ม",
+        "saving": "กำลังบันทึกผลลัพธ์…",
+        "unexpected": "หยุดโดยไม่คาดคิด",
         "unavailableState": "ไม่มีสถานะ",
         "needsYou": "รอการตอบกลับ",
+        "worker": "worker",
         "agent": "subagent",
         "command": "คำสั่ง",
+        "workflow": "workflow",
+        "monitor": "ตัวเฝ้าดู",
         "task": "งาน",
+        "workerCount_one": "{{count}} worker",
+        "workerCount_other": "{{count}} worker",
+        "subagentCount_one": "{{count}} subagent",
+        "subagentCount_other": "{{count}} subagent",
         "failedCount": "ล้มเหลว {{count}} รายการ",
         "needsYouCount": "{{count}} รายการรอการตอบกลับ",
+        "runningCount": "กำลังทำงาน {{count}} รายการ",
+        "stopAll": "หยุดทั้งหมด",
+        "clearFailed": "ล้างที่ล้มเหลว",
+        "unlistedDetail": "งานเบื้องหลังบางรายการไม่ได้แสดงที่นี่",
+        "unlisted": "งานเบื้องหลังกำลังทำงาน",
+        "unread": "โหลด worker ไม่ได้",
+        "unreadDetail": "worker จะแสดงที่นี่เมื่อโหลดเสร็จ",
+        "chipLabel": "{{label}} ล่าสุด: {{title}}",
+        "backgroundCommandCount_one": "{{count}} คำสั่งเบื้องหลัง",
+        "backgroundCommandCount_other": "{{count}} คำสั่งเบื้องหลัง",
+        "commandCount_one": "{{count}} คำสั่ง",
+        "commandCount_other": "{{count}} คำสั่ง",
+        "mixedRegion": "worker และคำสั่งเบื้องหลัง",
+        "subagentsAndCommandsRegion": "subagent และคำสั่งเบื้องหลัง",
+        "allMixedRegion": "worker, subagent และคำสั่งเบื้องหลัง",
+        "commandsRegion": "คำสั่งเบื้องหลัง",
+        "stopSubagentsAndCommands": "หยุด subagent และคำสั่ง",
+        "workersKeepRunning": "worker ยังทำงานต่อ",
+        "clearFailedWorkers": "ล้าง worker ที่ล้มเหลว",
+        "mixedCount": "{{workers}} · {{commands}}",
+        "mixedCountSpoken": "{{workers}}, {{commands}}",
+        "elsewhereRow_one": "{{chat}}, worker กำลังทำงาน {{count}} ตัว, เปิดแชต",
+        "elsewhereRowStatic_one": "{{chat}}, worker กำลังทำงาน {{count}} ตัว",
+        "elsewhereRow_other": "{{chat}}, worker กำลังทำงาน {{count}} ตัว, เปิดแชต",
+        "elsewhereRowStatic_other": "{{chat}}, worker กำลังทำงาน {{count}} ตัว",
+        "elsewhereSpoken_one": "worker กำลังทำงานในแชตอื่น {{count}} ตัว",
+        "elsewhereSpoken_other": "worker กำลังทำงานในแชตอื่น {{count}} ตัว",
+        "otherChats": "แชตอื่น",
+        "untitledChat": "แชตไม่มีชื่อ",
         "unknownAgent": "agent"
       },
       "webhookSetup": {
+        "heading": "ตั้งค่า webhook",
+        "keyAndSecret": "key และ signing secret",
+        "copiedReceipt": "✓ คัดลอก URL แล้ว",
+        "signingSecret": "signing secret",
+        "addSecret": "เพิ่ม…",
         "noSecret": "ไม่มี",
         "sampleCall": "ตัวอย่างการเรียก",
+        "sampleNote": "เริ่มการรันจริง",
         "send": "ส่ง"
       },
       "reply": {
+        "showOriginal": "แสดงข้อความต้นฉบับ",
+        "originalUnavailable": "ข้อความใช้ไม่ได้",
+        "cancel": "ยกเลิกการตอบกลับ",
+        "replyingToLabel": "กำลังตอบกลับ {{name}}",
         "action": "ตอบกลับ",
-        "agentFallback": "agent"
+        "repliedTo": "ตอบกลับ {{name}} แล้ว",
+        "repliedToYou": "ตอบกลับข้อความที่ส่งแล้ว",
+        "agentFallback": "agent",
+        "cancelled": "ยกเลิกการตอบกลับแล้ว",
+        "replyingToName": "กำลังตอบกลับ <name>{{name}}</name>",
+        "replyingToYouLabel": "กำลังตอบกลับข้อความที่ส่ง",
+        "replyingToYouName": "กำลังตอบกลับ <name>ข้อความที่ส่ง</name>"
       },
       "harnessSwitch": {
-        "thisServer": "เซิร์ฟเวอร์นี้"
+        "pendingNextTurn": "สลับไปใช้ {{agent}} สำหรับข้อความถัดไป",
+        "queuedMessageSwitchesTo": "ข้อความในคิวจะสลับไปใช้ {{agent}}",
+        "thisServer": "เซิร์ฟเวอร์นี้",
+        "updateHostToSwitchAgents": "การสลับต้องใช้เวอร์ชันใหม่กว่าบน {{host}}",
+        "hostOff": "{{host}} ยังสลับ agent ไม่ได้",
+        "serverOff": "เซิร์ฟเวอร์นี้ยังสลับ agent ไม่ได้",
+        "hostUnreachable": "ติดต่อ {{host}} ไม่ได้ ตอนนี้จึงสลับ agent ไม่ได้"
       },
       "sharedHeld": {
-        "sendAgain": "ส่งอีกครั้ง"
+        "waiting": "กำลังรอคอมพิวเตอร์ของ {{owner}}",
+        "notSent": "ไม่ได้ส่ง",
+        "sendAgain": "ส่งอีกครั้ง",
+        "notHeld": "ส่งอีกครั้งไม่ได้"
+      },
+      "attachment": {
+        "preview": "ดูตัวอย่างไฟล์แนบ"
       },
       "needsYou": {
         "tag": "รอการตอบกลับ"
@@ -15503,29 +15620,120 @@
       "botFold": {
         "count": "อัปเดต {{count}} รายการ",
         "memoryUpdated": "อัปเดตความจำแล้ว",
+        "toolAdded": "เพิ่มเครื่องมือแล้ว",
         "importDone": "นำเข้าเสร็จแล้ว",
         "ran": "เรียกใช้แล้ว",
+        "automationCreated": "สร้างระบบอัตโนมัติแล้ว",
+        "automationUpdated": "อัปเดตระบบอัตโนมัติแล้ว",
         "waitOver": "สิ้นสุดการรอ"
+      },
+      "attachmentPreview": {
+        "tooLarge": "ไฟล์นี้ใหญ่เกินกว่าจะแสดงตัวอย่าง",
+        "loadFailed": "โหลดไฟล์แนบนี้ไม่ได้",
+        "noPreview": "แสดงตัวอย่างไฟล์ประเภทนี้ที่นี่ไม่ได้ บันทึกเพื่อเปิดในแอปอื่น",
+        "loadingProgress": "{{loaded}} จาก {{total}}",
+        "loading": "กำลังโหลดไฟล์แนบ…"
       },
       "notes": {
         "add": "เพิ่ม",
         "addNote": "เพิ่มบันทึก",
+        "annotate": "ใส่คำอธิบายประกอบ",
+        "annotateUnavailable": "วาดบันทึกบนรูปภาพนี้ไม่ได้",
+        "atTime": "เวลา {{time}}",
         "clear": "ล้าง",
+        "closeEditor": "ปิดตัวแก้ไข",
+        "controls": "การควบคุมรูปภาพ",
+        "copied": "คัดลอกเป็น PNG แล้ว",
         "copy": "คัดลอกรูปภาพ",
         "discard": "ละทิ้ง",
+        "discardNew": "ละทิ้งบันทึก {{number}}",
         "download": "ดาวน์โหลด",
+        "editNote": "แก้ไขบันทึก {{number}}: {{text}}",
+        "emptyBox": "ลากเพื่อตีกรอบพื้นที่",
+        "emptyPin": "คลิกเพื่อปักหมุดจุด",
+        "fit": "พอดี",
+        "frameLimit": "ใส่เฟรมวิดีโอได้สูงสุด 8 เฟรมต่อข้อความ ปิดเพื่อเพิ่มบันทึกเหล่านี้ก่อน หรือเพิ่มบันทึกนี้ที่เวลาที่มีบันทึกอยู่แล้ว",
+        "hide": "ซ่อนบันทึก",
+        "hint": "คลิกเพื่อปักหมุด ลากเพื่อตีกรอบ",
+        "imageIndex": "{{index}} / {{total}}",
+        "keepEditing": "แก้ไขต่อ",
+        "markLabel": "บันทึก {{number}}: {{text}}",
+        "markUnadded": "บันทึก {{number}} ยังไม่ได้เพิ่ม",
+        "mediaLabel": "สื่อ คลิกเพื่อปักหมุดจุดหรือลากเพื่อตีกรอบพื้นที่ Enter จะปักหมุดตรงกลาง",
+        "newNote": "บันทึกใหม่",
+        "notAdded": "บันทึก {{number}} ยังไม่ได้เพิ่ม",
+        "notSaved": "การเปลี่ยนแปลงบันทึก {{number}} ยังไม่ได้บันทึก",
+        "noteNumber": "บันทึก {{number}}",
+        "placeholder": "เพิ่มบันทึก",
         "remove": "นำออก",
+        "removeNote": "นำบันทึก {{number}} ออก",
         "removed": "นำออก {{count}} รายการ",
         "removed_one": "นำออก {{count}} รายการ",
         "removed_other": "นำออก {{count}} รายการ",
+        "showNotes": "แสดงบันทึก ({{count}})",
+        "showNotes_one": "แสดงบันทึก ({{count}})",
+        "showNotes_other": "แสดงบันทึก ({{count}})",
+        "stepBlocked": "ปิดหรือล้างบันทึกเพื่อย้ายไปรูปอื่น",
         "title": "โน้ต",
         "undo": "เลิกทำ",
         "zoomIn": "ซูมเข้า",
+        "zoomToggleLabel": "{{current}} — {{action}}",
+        "annotateTooLarge": "รูปภาพนี้ใหญ่เกินกว่าจะวาดบันทึก (เกิน 33 ล้านพิกเซล)",
+        "imageNotReady": "รูปภาพยังไม่พร้อม",
+        "closeNoMessageBox": "ไม่มีกล่องข้อความให้เพิ่มบันทึก",
+        "closeNoImages": "แชตนี้ไม่รับรูปภาพ",
+        "closeEditingQueued": "ทำการแก้ไขในคิวให้เสร็จก่อน",
+        "closeGoal": "เป้าหมายใส่รูปภาพไม่ได้",
+        "closeCommand": "กล่องข้อความมีคำสั่งอยู่",
+        "closeFailed": "เพิ่มรูปภาพที่ทำเครื่องหมายไม่ได้",
+        "closeTooLarge": "ใหญ่เกินกว่าจะวาดบันทึก",
+        "goneNotAdded": "ไม่ได้เพิ่มบันทึกบน {{name}}",
+        "closeAdds": "จะเพิ่มในข้อความเมื่อปิด",
+        "closeAndAdd": "ปิดและเพิ่มบันทึกในข้อความ",
+        "captureFailed": "จับภาพเฟรมนี้ไม่ได้ ปักหมุดอีกครั้งเพื่อลองใหม่",
         "openInEditor": "เปิดในตัวแก้ไข",
-        "play": "เล่น"
+        "videoUnavailable": "เล่นวิดีโอนี้ที่นี่ไม่ได้",
+        "videoLoading": "กำลังโหลดวิดีโอ…",
+        "play": "เล่น",
+        "seek": "ตำแหน่ง",
+        "speed": "ความเร็วในการเล่น {{speed}}×",
+        "noLength": "บันทึกต้องใช้วิดีโอที่ทราบความยาว",
+        "videoControls": "การควบคุมวิดีโอ",
+        "videoNotLocal": "บันทึกบนเฟรมวิดีโอใช้ได้กับวิดีโอใน workspace บนคอมพิวเตอร์นี้ ไม่ใช่บน SSH host หรือเซิร์ฟเวอร์ที่จับคู่",
+        "zoomWhileAnnotating": "บันทึกจะอยู่บนทั้งเฟรม",
+        "seekValue": "{{time}} จาก {{duration}}",
+        "movedToFrame": "กำลังแสดงเฟรมที่ {{time}}",
+        "captureUnreadable": "อ่านวิดีโอที่เวลานี้ไม่ได้",
+        "closeBusy": "กำลังเพิ่มบันทึกอื่นอยู่ ปิดอีกครั้งในอีกสักครู่",
+        "addingNotes": "กำลังเพิ่มบันทึกในข้อความ…",
+        "seekValueNoted": "{{position}}, เฟรมที่มีบันทึก",
+        "smallFrame": "ขยายหน้าต่างเพื่อให้เฟรมคมชัดขึ้น",
+        "captureFull": "ไม่มีที่ว่างสำหรับเฟรมเพิ่ม ปิดเพื่อเพิ่มบันทึกเหล่านี้ แล้วเปิดวิดีโออีกครั้งเพื่อเพิ่มอีก",
+        "captureCovered": "มีบางอย่างบังเฟรมอยู่ ย้ายออกแล้วปักหมุดอีกครั้ง",
+        "capturing": "กำลังจับภาพเฟรมนี้…",
+        "notSeekable": "บันทึกต้องใช้วิดีโอที่เลื่อนตำแหน่งได้",
+        "videoNeedsDesktop": "บันทึกบนเฟรมใช้ได้ในแอปเดสก์ท็อป",
+        "videoAttached": "บันทึกบนเฟรมใช้ไม่ได้กับวิดีโอที่แนบ",
+        "openInEditorAddsNotes": "เปิดในตัวแก้ไขและเพิ่มบันทึกในข้อความ",
+        "copyNotes": "คัดลอกบันทึก",
+        "notesCopied": "คัดลอกบันทึกแล้ว ละทิ้ง จะปิดโดยไม่เพิ่มบันทึกในข้อความ",
+        "notesCopyFailed": "คัดลอกบันทึกไม่ได้"
       },
       "media": {
+        "remoteImageCopied": "คัดลอก URL แล้ว",
+        "copyRemoteImageUrl": "คัดลอก URL ของรูปภาพ",
+        "loadRemoteImage": "โหลดรูปภาพ",
         "openRemoteImageInBrowser": "เปิดในเบราว์เซอร์"
+      },
+      "steer": {
+        "notAnswered": "ไม่ได้ตอบ",
+        "notAnsweredStop": "ไม่ได้ตอบก่อนหยุด",
+        "unread": "steer · รอการอ่าน"
+      },
+      "duration": {
+        "seconds": "{{seconds}} วิ",
+        "minutesSeconds": "{{minutes}} น. {{seconds}} วิ",
+        "hoursMinutesSeconds": "{{hours}} ชม. {{minutes}} น. {{seconds}} วิ"
       }
     },
     "workspace": {
@@ -16209,7 +16417,8 @@
     },
     "orchestration": {
       "workerAutoClose": {
-        "badgeTooltip": "worker ของ orchestration"
+        "badgeTooltip": "worker ของ orchestration",
+        "badge": "worker"
       }
     },
     "bots": {
@@ -16271,7 +16480,9 @@
       "you": "ผู้ใช้",
       "time": {
         "justNow": "เมื่อสักครู่"
-      }
+      },
+      "subagents_one": "{{count}} subagent",
+      "subagents_other": "{{count}} subagent"
     },
     "filters": {
       "active": "ตัวกรอง",
@@ -17380,6 +17591,8 @@
     },
     "activity": {
       "title": "กิจกรรม",
+      "worker": "worker",
+      "workers": "worker",
       "stopWorker": "หยุด {{value0}}",
       "agent": "agent",
       "progress": "ความคืบหน้า",
@@ -17456,6 +17669,7 @@
       "showFewer": "แสดงน้อยลง",
       "showAll": "แสดงทั้งหมด",
       "calls": {
+        "delivered": "ส่งถึงแล้ว",
         "started": "เริ่มเมื่อ",
         "unavailable": "ใช้งานไม่ได้",
         "chat": "แชต"
@@ -17516,6 +17730,7 @@
       },
       "continue": "ดำเนินการต่อ",
       "progress": {
+        "waiting": "รอการตอบกลับ",
         "working": "กำลังทำงาน",
         "you": "ผู้ใช้"
       },
@@ -17637,7 +17852,9 @@
     "needs": {
       "fixConnector": "เปิด {{name}}",
       "openRun": "เปิดการรัน",
-      "pairedAskThisServer": "เซิร์ฟเวอร์นี้"
+      "waiting": "รอการตอบกลับ",
+      "pairedAskThisServer": "เซิร์ฟเวอร์นี้",
+      "pairedServerAccess": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม"
     },
     "upcoming": {
       "needsSignIn": "ต้องลงชื่อเข้าใช้",
@@ -17686,12 +17903,15 @@
       "kindLinear": "issue ของ Linear",
       "kindAutomation": "การรันระบบอัตโนมัติ",
       "kindSide": "แชตข้างเคียง",
+      "waiting": "รอการตอบกลับ",
       "showFewer": "แสดงน้อยลง",
       "needsYou": "รอการตอบกลับ",
       "statusUnknown": "ไม่ทราบสถานะ",
       "title": "แชต",
       "searchRetry": "ลองอีกครั้ง",
+      "runningCount": "กำลังทำงาน {{count}} รายการ",
       "showMoreCount": "แสดงเพิ่มอีก {{count}}",
+      "workers": "worker",
       "needsYouCount": "{{count}} รายการรอการตอบกลับ",
       "filter": {
         "you": "ผู้ใช้"
@@ -17772,7 +17992,8 @@
         "showLess": "แสดงน้อยลง",
         "showMore": "แสดงเพิ่มเติม",
         "next": "รายการถัดไป",
-        "previous": "รายการก่อนหน้า"
+        "previous": "รายการก่อนหน้า",
+        "place": "{{index}} / {{total}}"
       },
       "retry": "ลองอีกครั้ง",
       "snooze": {
@@ -17801,7 +18022,8 @@
     },
     "teamShare": {
       "thisComputer": "คอมพิวเตอร์นี้",
-      "discard": "ละทิ้ง"
+      "discard": "ละทิ้ง",
+      "keepEditing": "แก้ไขต่อ"
     },
     "sharingPage": {
       "add": "เพิ่ม",
