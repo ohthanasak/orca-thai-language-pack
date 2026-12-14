@@ -2552,7 +2552,9 @@
           "08fc23631d": "เบราว์เซอร์"
         },
         "editor": {
+          "51f15c37d3": "เปิดไดเรกทอรีไม่ได้: {{value0}}",
           "f2e00db373": "ไม่พบไฟล์: {{value0}}",
+          "checkRunDetailsUnavailable": "ไม่มีรายละเอียดสำหรับ check นี้",
           "checkRunDetailsLoadFailed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
           "gitOperationTarget": {
             "unresolvedHost": "ไม่ทราบโฮสต์ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง"
@@ -2658,6 +2660,9 @@
       "composerCreateHandoff": {
         "reopen": "เปิดอีกครั้ง"
       },
+      "fileOwnerRuntimeTarget": {
+        "unresolved": "ยืนยันไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
+      },
       "rateLimits": {
         "errors": {
           "claudeUsageUnavailable": "ขณะนี้ไม่มีข้อมูลการใช้งาน Claude",
@@ -2722,6 +2727,12 @@
         "automationsDescription": "กำหนดเวลางานของ agent และเลือกว่าจะแสดงระบบอัตโนมัติในแถบด้านข้างหรือไม่",
         "shareSkillsDescription": "แชร์ skill ด้วยลิงก์ที่ไม่เปิดเผย ทุกคนที่มีลิงก์ติดตั้ง skill ได้"
       },
+      "useAppMenuPaste": {
+        "pasteTooLarge": "ข้อมูลที่วางใหญ่เกินไป"
+      },
+      "useLargeTextControlPaste": {
+        "pasteTooLarge": "ข้อมูลที่วางใหญ่เกินไป"
+      },
       "useMacosTccPromptNotice": {
         "dismiss": "ไม่ต้องแสดงอีก"
       },
@@ -2731,6 +2742,9 @@
       }
     },
     "components": {
+      "railPage": {
+        "closeSearch": "ปิดการค้นหา"
+      },
       "hostPicker": {
         "searchHosts": "ค้นหา host…",
         "noHostsMatch": "ไม่มี host ที่ตรงกัน"
@@ -3021,6 +3035,7 @@
       "LinearIssueMarkdownDescriptionEditor": {
         "d9c47069ef": "Markdown",
         "632096eb1c": "ลิงก์",
+        "340160f4e8": "นำลิงก์ออก",
         "9eaf02ac01": "อ้างอิง",
         "e2a0267c8c": "รายการตรวจสอบ",
         "d6b2f3d35b": "รายการลำดับเลข",
@@ -3277,7 +3292,8 @@
       },
       "NativeChatResumeOnRestartModal": {
         "workspaceSelectedCount": "{{value0}} จาก {{value1}}",
-        "collapseNode": "ยุบ {{value0}}"
+        "collapseNode": "ยุบ {{value0}}",
+        "expandNode": "ขยาย {{value0}}"
       },
       "StarNagCard": {
         "b5e685e4d9": "ปิด"
@@ -3388,6 +3404,7 @@
         "changedFileCount_other": "{{count}} ไฟล์"
       },
       "Terminal": {
+        "5c1d2a32bb": "กำลังโหลดตัวแก้ไข...",
         "37da0d736f": "แท็บเบราว์เซอร์ใหม่"
       },
       "TerminalSearch": {
@@ -3901,11 +3918,13 @@
           },
           "TerminalLinkActionPopover": {
             "openLink": "เปิดลิงก์",
+            "openFile": "เปิดไฟล์",
             "openFolder": "เปิดโฟลเดอร์",
             "openWithDefaultApp": "เปิดด้วยแอปเริ่มต้น",
             "copyLink": "คัดลอกลิงก์",
             "copyFilePath": "คัดลอก path ไฟล์",
             "copied": "คัดลอกแล้ว",
+            "copiedLink": "คัดลอกลิงก์แล้ว",
             "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ",
             "downloadOpenFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
             "openInNewTab": "เปิดในแท็บใหม่"
@@ -3926,13 +3945,15 @@
             "agent": {
               "session": {
                 "fork": {
+                  "373a3103e7": "คัดลอกบริบทแล้ว",
                   "displayName": "fork ของ {{name}}"
                 }
               }
             },
             "drop": {
               "handler": {
-                "0c77693641": "worktree ยังไม่พร้อม — ลองอีกครั้งในอีกสักครู่"
+                "0c77693641": "worktree ยังไม่พร้อม — ลองอีกครั้งในอีกสักครู่",
+                "ce8248b835": "ไม่มีพาธของ worktree"
               }
             }
           },
@@ -3958,6 +3979,9 @@
       },
       "tab": {
         "group": {
+          "TabGroupPanel": {
+            "814fb04c43": "กำลังโหลดตัวแก้ไข..."
+          },
           "AiVaultSessionDropLayer": {
             "openSupportedWorkspace": "เปิด workspace ก่อนทำเซสชันต่อ"
           }
@@ -3966,6 +3990,9 @@
           "BrowserTab": {
             "6e0bc8f3a8": "เปิดในเบราว์เซอร์",
             "5d6e89891f": "ทำสำเนา"
+          },
+          "EditorFileTab": {
+            "3da7445c84": "เปลี่ยนชื่อไฟล์ {{value0}}"
           },
           "EditorFileTabContextMenu": {
             "52ce4f4605": "คัดลอกพาธแบบสัมพัทธ์",
@@ -3992,12 +4019,14 @@
             "splitTerminalDown": "แยก terminal ลงด้านล่าง"
           },
           "TabBar": {
+            "3d5d6c960d": "Markdown ใหม่",
             "4833fb2cbe": "แท็บเบราว์เซอร์ใหม่",
             "d1afac112b": "WSL",
             "efb33546ff": "Git Bash",
             "2148f65e04": "PowerShell"
           },
           "TabBarCreateEntry": {
+            "25dc1cd653": "เปิดไฟล์",
             "2c38630a01": "workspace ไม่มีอยู่แล้ว",
             "4f0d9a71c2": "แท็บไม่มีอยู่แล้ว",
             "d7d496a451": "หน้าเบราว์เซอร์ไม่มีอยู่แล้ว",
@@ -4718,10 +4747,12 @@
       },
       "stats": {
         "ClaudeUsageDailyChart": {
+          "7d2efeff5e": "ผลลัพธ์",
           "d7fb787e6b": "อินพุต",
           "a7902d3c1d": "tokens"
         },
         "ClaudeUsagePane": {
+          "a8b7487ff7": "ผลลัพธ์",
           "faf3444859": "อินพุต",
           "1afc25eb06": "โมเดล",
           "c17bed0416": "โปรเจกต์",
@@ -4731,10 +4762,12 @@
         },
         "CodexUsageDailyChart": {
           "1e6f62d7e3": "การให้เหตุผล",
+          "7b596a88b2": "ผลลัพธ์",
           "99a91d3143": "อินพุต",
           "e4bdcf0071": "tokens"
         },
         "CodexUsagePane": {
+          "bbd20344b8": "ผลลัพธ์",
           "3acc582214": "อินพุต",
           "c2478bcc3c": "โมเดล",
           "1a65900aea": "โปรเจกต์",
@@ -4743,6 +4776,7 @@
           "bf6cf2d4dd": "ไม่ทราบ"
         },
         "OpenCodeUsagePane": {
+          "dfc4513657": "ผลลัพธ์",
           "0f2f266c9d": "อินพุต",
           "08c78441b7": "โมเดล",
           "a4738de041": "โปรเจกต์",
@@ -4771,6 +4805,7 @@
             "utils": {
               "5d66fdd7c2": "input การป้อนข้อมูล",
               "7080aeaebb": "การให้เหตุผล",
+              "33d38e2177": "ผลลัพธ์",
               "c2d7b23d57": "อินพุต"
             }
           }
@@ -4799,6 +4834,7 @@
             },
             "sections": {
               "f6df0d7d6d": "เพิ่มเติม",
+              "7f270458af": "ผลลัพธ์",
               "statusScanning": "กำลังสแกน",
               "statusOff": "ปิด",
               "tokenTotal": "{{tokens}} token"
@@ -13658,9 +13694,13 @@
           },
           "EditorAnimatedVisual": {
             "7a763daf2f": "italic ตัวเอียง",
+            "8268b2376b": "บล็อกโค้ด",
+            "37fa4948ce": "รายการสัญลักษณ์แสดงหัวข้อย่อย",
             "f25687c588": "อ้างอิง",
+            "abbdeea15d": "บล็อกพื้นฐาน",
             "a26a68d30c": "หัวข้อ 2",
-            "722170663a": "หัวข้อ 1"
+            "722170663a": "หัวข้อ 1",
+            "1fb29ad710": "หัวข้อ"
           },
           "FeatureWallBody": {
             "25ec5356d6": "setup"
@@ -13680,11 +13720,13 @@
           "ReviewNotesAnimatedVisual": {
             "5dbd27c4c2": "Codex",
             "09094f25e2": "Claude Code",
+            "294aaff104": "ส่งบันทึกไปที่",
             "ea4e45b71b": "เพิ่มบันทึก",
             "a7a89d8f94": "บรรทัด"
           },
           "ReviewPRViewAnimatedVisual": {
             "7a8b896e11": "ความคิดเห็น",
+            "ca36f7b27c": "ผ่าน",
             "6e3f5223c5": "explorer",
             "ab2901bce6": "การตรวจสอบ",
             "d7f80060ca": "source control",
@@ -13822,143 +13864,379 @@
       "editor": {
         "ChangesModeView": {
           "ef25ae2d09": "ไม่มีการเปลี่ยนแปลงที่ยังไม่ commit",
+          "052c184f24": "ไม่มี diff แบบข้อความสำหรับไฟล์นี้",
+          "7dffb0f563": "ไฟล์ไบนารี",
           "54e0035b15": "กำลังโหลด diff..."
         },
         "CodeBlockCopyButton": {
-          "28921f5bf9": "คัดลอกแล้ว"
+          "28921f5bf9": "คัดลอกแล้ว",
+          "1f9f4def45": "คัดลอกโค้ด"
         },
         "CombinedDiffFileTree": {
+          "f984289373": "ไม่มีไฟล์ที่ตรงกับตัวกรองปัจจุบัน",
           "eafe1aeb53": "รีเซ็ตตัวกรอง",
+          "be119cb9d1": "ไฟล์ที่ดูแล้ว",
+          "c00020f081": "นามสกุลไฟล์",
+          "cd0e0ed79e": "กรองไฟล์ใน diff",
+          "4cc7b83ffe": "กรองไฟล์...",
+          "21783df79f": "ยุบโครงสร้างไฟล์",
           "481e63ca52": "ไฟล์",
+          "resizeFileTree": "ปรับขนาดโครงสร้างไฟล์",
           "39b6b9e4e4": "commit แล้ว"
         },
         "CombinedDiffViewer": {
           "b6c3b84476": "แสดงแผนผังไฟล์",
           "39f8007549": "review conflict",
+          "skippedConflictsExcluded_one": "ไม่ได้รวมการขัดแย้งที่ยังไม่ได้แก้ {{count}} รายการไว้ในมุมมอง diff นี้",
+          "skippedConflictsExcluded_other": "ไม่ได้รวมการขัดแย้งที่ยังไม่ได้แก้ {{count}} รายการไว้ในมุมมอง diff นี้",
+          "820ec01f24": "ไฟล์ที่ขัดแย้งจะตรวจทานแยกกัน",
+          "fd8892b120": "ไม่มีการเปลี่ยนแปลงให้แสดง",
+          "eb5f40e49c": "มุมมอง diff นี้ไม่รวมการขัดแย้งที่ยังไม่ได้แก้ เพราะ diff แบบสองทางปกติไม่ปลอดภัยสำหรับการขัดแย้ง",
           "ec5053c7f5": "เคียงข้างกัน",
           "f786fd54e1": "ในบรรทัด",
           "ea08dae15b": "ยุบทั้งหมด",
           "19c45cfdc0": "ขยายทั้งหมด",
+          "982d14bfa5": "เปิดการเปลี่ยนแปลงทั้งหมด",
+          "3d909843bb": "เปิด diff ของ branch",
+          "a4420ca1f7": "ตัดบรรทัด: เปิด",
+          "dde325ddfe": "ตัดบรรทัด: ปิด",
+          "2e91bc89d1": "ช่องว่าง: เปิด",
+          "2bf19c54ad": "ช่องว่าง: ปิด",
+          "untrackedFiles": "ไฟล์ที่ไม่ได้ติดตาม",
+          "noExtension": "(ไม่มีนามสกุล)",
+          "diffLoadTimedOut": "diff โหลดไม่เสร็จ",
+          "diffLoadFailed": "โหลด diff ไม่ได้",
+          "changedFilesVs_one": "ไฟล์เปลี่ยน {{count}} ไฟล์เทียบกับ {{baseRef}}",
+          "changedFilesVs_other": "ไฟล์เปลี่ยน {{count}} ไฟล์เทียบกับ {{baseRef}}",
+          "changedFilesIn_one": "ไฟล์เปลี่ยน {{count}} ไฟล์ใน {{compareRef}}",
+          "changedFilesIn_other": "ไฟล์เปลี่ยน {{count}} ไฟล์ใน {{compareRef}}",
           "changedFiles_one": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
           "changedFiles_other": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
           "openDiff": "เปิด diff",
-          "openInEditor": "เปิดในตัวแก้ไข"
+          "openInEditor": "เปิดในตัวแก้ไข",
+          "skippedConflictsExcluded": "ไม่ได้รวมการขัดแย้งที่ยังไม่ได้แก้ {{count}} รายการไว้ในมุมมอง diff นี้"
         },
         "ConflictComponents": {
+          "f338288514": "กำลังโหลดเนื้อหาที่ขัดแย้ง...",
           "90d576adb2": "รีเฟรช",
           "c8ca989aea": "แสดงแผนผังไฟล์",
           "58ad5ad431": "ปิด",
-          "28e7db4a90": "source control"
+          "28e7db4a90": "source control",
+          "31931dec46": "snapshot ของ review นี้ไม่มีการขัดแย้งที่ยังไม่ได้แก้เหลืออยู่แล้ว",
+          "992145ff5a": "แก้การขัดแย้งทั้งหมดแล้ว",
+          "6e459867ad": "สถานะต่อเนื่องเฉพาะในเซสชันนี้ Git ไม่ได้รายงานว่าไฟล์นี้ยังไม่ได้ merge แล้ว",
+          "9c2901ef8a": "การขัดแย้งถัดไป",
+          "41d9af2e7a": "การขัดแย้งก่อนหน้า",
+          "da539359b6": "ไม่มีไฟล์ใน working tree ให้แก้ไขสำหรับการขัดแย้งนี้",
+          "unresolvedConflicts_one": "การขัดแย้งที่ยังไม่ได้แก้ {{count}} รายการ",
+          "unresolvedConflicts_other": "การขัดแย้งที่ยังไม่ได้แก้ {{count}} รายการ"
         },
         "ConflictReviewFileTree": {
+          "3449521a8c": "ไม่มีการขัดแย้งใน snapshot นี้",
+          "a54551c5a6": "ยุบโครงสร้างไฟล์",
           "99496bab6e": "ไฟล์",
+          "496e28a932": "หายไปแล้ว",
           "69d4e210bb": "ยังไม่ได้แก้"
         },
         "CsvViewer": {
-          "delimiterTab": "แท็บ"
+          "a233d55b77": "ไฟล์ว่าง",
+          "delimiterComma": "จุลภาค",
+          "delimiterSemicolon": "อัฒภาค",
+          "delimiterTab": "แท็บ",
+          "delimiterAuto": "อัตโนมัติ ({{delimiter}})",
+          "delimiter": "ตัวคั่น",
+          "rowCount_one": "{{formatted}} แถว",
+          "rowCount_other": "{{formatted}} แถว",
+          "columnCount_one": "{{formatted}} คอลัมน์",
+          "columnCount_other": "{{formatted}} คอลัมน์"
         },
+        "DiffNotesSendMenu": {
+          "f1aa04b5cf": "ไฟล์นี้",
+          "8b87612461": "บันทึกทั้งหมดที่ยังไม่ได้ส่ง"
+        },
+        "diffCommentSaveFailed": "บันทึกความคิดเห็นไม่สำเร็จ",
         "DiffSectionBody": {
+          "35d6afb5be": "ไฟล์ไบนารีเปลี่ยนแปลง",
           "cef4cf0ff5": "ลองอีกครั้ง",
-          "f5cf81cec2": "กำลังโหลด diff..."
+          "f5cf81cec2": "กำลังโหลด diff...",
+          "72f71f52eb": "ไม่มี diff แบบข้อความสำหรับไฟล์นี้",
+          "7ce8436458": "ไม่มี diff แบบข้อความสำหรับไฟล์นี้ในการเทียบ branch",
+          "593f2193f6": "ฉบับร่างนี้เกินขีดจำกัดการแสดงผลที่ปลอดภัย แต่ยังบันทึกได้"
         },
         "DiffSectionHeader": {
-          "8915726e93": "คัดลอกพาธ"
+          "8915726e93": "คัดลอกพาธ",
+          "expandSection": "ขยาย {{name}}",
+          "collapseSection": "ยุบ {{name}}"
         },
         "EditorContent": {
+          "56dba34e1a": "(แก้ไขในโหมด source)",
+          "e4b074749d": "Front Matter",
+          "9640d1d3db": "กำลังแสดงตัวอย่างเวอร์ชันที่แก้ไขของ diff นี้ สลับเป็นโหมด source เพื่อตรวจดูการเปลี่ยนแปลง",
+          "78541e254e": "ไฟล์ไบนารีเปลี่ยนแปลง",
           "c88c73a0d3": "กำลังโหลด diff...",
+          "b9de81ba52": "ไฟล์ไบนารี แสดงไม่ได้",
           "b2735221f5": "กำลังโหลด...",
-          "2a512bb46a": "ลองอีกครั้ง"
+          "8608ce4cb1": "ไม่มีตัวอย่าง Markdown สำหรับไฟล์ไบนารี",
+          "37a0e81fa6": "กำลังโหลดตัวอย่าง...",
+          "2a512bb46a": "ลองอีกครั้ง",
+          "39f018b052": "โหลดไฟล์ไม่ได้",
+          "8a0898ae4c": "ไม่มี diff แบบข้อความสำหรับไฟล์นี้",
+          "3c6e71df22": "ไม่มี diff แบบข้อความสำหรับไฟล์นี้ในการเทียบ branch",
+          "6c4f1a8d2e": "ไม่มีรายละเอียดของ check"
         },
         "EditorPanelHeader": {
           "4157f3cbf3": "เปิดตัวอย่าง Markdown",
           "269ce4842b": "คัดลอกพาธแบบสัมพัทธ์",
           "7c08a1f990": "คัดลอกพาธ",
-          "84cdc0794b": "เปลี่ยนชื่อ"
+          "84cdc0794b": "เปลี่ยนชื่อ",
+          "1bb1e226ec": "เปลี่ยนชื่อไฟล์ {{value0}}",
+          "5447c4f68f": "สารบัญ",
+          "146cb5473c": "สารบัญใช้ได้ในโหมด rich หรือโหมดแสดงตัวอย่าง",
+          "e836faacfa": "สลับเป็น diff แบบเทียบข้างกัน",
+          "94756f08ba": "สลับเป็น diff แบบแทรกในบรรทัด",
+          "c98ce191da": "diff นี้ไม่มีไฟล์ฝั่งที่แก้ไขให้เปิด",
+          "9b80bbe1de": "เปิดแท็บไฟล์",
+          "f0fd4174b5": "เปิดแท็บไฟล์เพื่อแก้ไข markdown แบบ rich",
+          "a10d9b8337": "เปิดไฟล์",
+          "2076ecfc9c": "การเปลี่ยนแปลงก่อนหน้า",
+          "631dab0df3": "การเปลี่ยนแปลงถัดไป"
         },
         "EditorPanelActionsMenu": {
           "fileActions": "การดำเนินการกับไฟล์"
         },
         "EditorPanelMarkdownActionsMenu": {
-          "561251019a": "การดำเนินการอื่น"
+          "3e0ce48c24": "ส่งออกเป็น PDF",
+          "561251019a": "การดำเนินการอื่น",
+          "1eef809708": "ตัดบรรทัด",
+          "4dedd55efa": "แสดงช่องว่าง"
+        },
+        "EditorPanelShell": {
+          "e2c4dec350": "กำลังโหลดตัวแก้ไข..."
         },
         "EditorViewToggle": {
+          "b3410cd5e0": "Notebook",
           "e408aa9cd5": "ตาราง",
           "167f45888c": "การเปลี่ยนแปลงที่ยังไม่ commit",
           "4837f3f578": "การเปลี่ยนแปลง",
           "ac3bb87913": "แก้ไข",
           "0d193dc03c": "ตัวอย่าง",
-          "4d6ccb7ba6": "แหล่งที่มา"
+          "aff15f94f5": "ตัวแก้ไขแบบ rich",
+          "4d6ccb7ba6": "แหล่งที่มา",
+          "bcaccaddf1": "ตัวแก้ไขแบบ rich"
         },
         "ImageDiffViewer": {
-          "a651be62b0": "แก้ไขแล้ว"
+          "a651be62b0": "แก้ไขแล้ว",
+          "57aac3979a": "ต้นฉบับ",
+          "fb0ae4f3c0": "ไม่มีตัวอย่าง"
         },
         "ImageViewer": {
           "3c9217f5a6": "ซูมเข้า",
           "be27304574": "ซูมออก",
+          "3ef9551ba2": "กำลังโหลดตัวอย่าง...",
+          "d9d2944855": "โหลดตัวอย่างไฟล์ไม่สำเร็จ",
+          "fitToView": "พอดีกับมุมมอง",
+          "actualSize": "ขนาดจริง",
           "expand": "ขยายรูปภาพ"
+        },
+        "IpynbViewer": {
+          "outputTruncated": "ตัดผลลัพธ์แล้ว: Orca เก็บส่วนต้นของผลลัพธ์ในเซลล์นี้และทิ้งส่วนที่เหลือ หากต้องการเก็บทั้งหมด ให้เขียนลงไฟล์แทน",
+          "outputNotDrawn": "ไม่ได้แสดงผลลัพธ์: notebook นี้มีผลลัพธ์มากเกินกว่าจะแสดง ผลลัพธ์ยังอยู่ในไฟล์"
         },
         "MarkdownPreview": {
           "d737791433": "เพิ่มบันทึกสำหรับ AI",
+          "b1bfc04034": "ข้อความที่เลือก",
           "f37b98999e": "บันทึกนี้",
+          "2b2b31382c": "Front Matter",
+          "322afab6ff": "บันทึก review",
+          "0f9969a159": "ไปที่บันทึก review แรก",
+          "12052c639c": "ปิดการค้นหา",
           "b42c41bd0d": "รายการที่ตรงถัดไป",
           "1febd97f5c": "รายการที่ตรงก่อนหน้า",
+          "ec77985138": "ค้นหาในตัวอย่าง markdown",
+          "517aea303b": "ค้นหาในตัวอย่าง",
+          "f961e94057": "คัดลอกบันทึกสำหรับ agent",
+          "94b520a96a": "คัดลอกบันทึกแล้ว",
           "13f94d760c": "เพิ่มบันทึก",
+          "ddf087d12e": "บันทึกทั้งหมดที่ยังไม่ได้ส่ง",
           "d652c87c91": "กำลังบันทึก…",
           "c5dc92cfe3": "ไม่มีผลลัพธ์",
-          "6c043947ae": "ไม่พบไฟล์: {{value0}}"
+          "6c043947ae": "ไม่พบไฟล์: {{value0}}",
+          "759463a221": "เปิดไดเรกทอรีไม่ได้: {{value0}}",
+          "docLinkAmbiguous": "ลิงก์เอกสารกำกวม",
+          "docLinkNotFound": "ไม่พบเอกสาร",
+          "sshChannelUnavailable": "อุปกรณ์นี้เปิดไฟล์บนโฮสต์ SSH นั้นไม่ได้หากไม่มีเซิร์ฟเวอร์ Orca ที่เชื่อมต่ออยู่"
         },
         "MarkdownTableOfContentsPanel": {
+          "de3928b6e4": "ไม่มีหัวข้อ",
+          "bbe8369097": "ปิดสารบัญ",
+          "4680a4b808": "ยุบถึง H{{value0}}",
           "a5daadd68b": "ขยายทั้งหมด",
-          "97ad46f11f": "ยุบ {{value0}}"
+          "111e66b85d": "ยุบถึงหัวข้อระดับ {{value0}}",
+          "f3de856175": "ขยายหัวข้อทุกระดับ",
+          "0dc7b2f05a": "ยุบตามระดับ",
+          "06357eea60": "สารบัญ",
+          "27d0a9c49a": "สารบัญ",
+          "65b036a6c8": "ขยาย {{value0}}",
+          "97ad46f11f": "ยุบ {{value0}}",
+          "8f4d2c1a9b": "ปรับขนาดสารบัญ"
+        },
+        "MarkdownTemplatePicker": {
+          "22cd94426f": "untitled.md",
+          "6e2e6c04ad": "Markdown ว่าง",
+          "df667919ca": "ไม่มีเทมเพลตที่ตรงกัน",
+          "22fd4890ad": "ค้นหาเทมเพลต...",
+          "7b458e0b7f": "เลือกเทมเพลต Markdown",
+          "1829437fce": "Markdown ใหม่",
+          "newDocumentHeading": "เอกสารใหม่",
+          "templatesHeading": "เทมเพลต"
+        },
+        "DiagramViewerModal": {
+          "title": "ไดอะแกรม"
         },
         "PanZoomImageDialog": {
           "zoomOut": "ซูมออก",
           "zoomIn": "ซูมเข้า",
-          "copiedPng": "คัดลอกเป็น PNG แล้ว"
+          "fit": "พอดีกับหน้าจอ",
+          "copiedPng": "คัดลอกเป็น PNG แล้ว",
+          "copyPngFailed": "คัดลอกรูปภาพไม่ได้",
+          "copyPng": "คัดลอกเป็น PNG",
+          "previous": "รูปภาพก่อนหน้า",
+          "next": "รูปภาพถัดไป"
+        },
+        "MermaidBlock": {
+          "dcc132e691": "ข้อผิดพลาดของไดอะแกรม:",
+          "expand": "ขยายไดอะแกรม",
+          "invalidSyntax": "ไวยากรณ์ mermaid ไม่ถูกต้อง"
+        },
+        "MonacoEditor": {
+          "68cb83f4a7": "เพิ่มบันทึกในข้อความที่เลือก",
+          "fd68ae03b3": "ค้นหาในไฟล์",
+          "largePasteTooLarge": "ข้อมูลที่วางใหญ่เกินไป"
+        },
+        "MonacoGutterContextMenu": {
+          "7b57b1b468": "คัดลอก URL ระยะไกล",
+          "2e0b1cdc05": "คัดลอกพาธสัมพัทธ์ถึงบรรทัด",
+          "4eaa991bde": "คัดลอกพาธถึงบรรทัด"
         },
         "NotesSendMenu": {
+          "44dc5e60a6": "ส่งบันทึก",
           "thisNote": "บันทึกนี้",
-          "noteAlreadySent": "ส่งบันทึกแล้ว"
+          "noteAlreadySent": "ส่งบันทึกแล้ว",
+          "sendNotesToAgent": "ส่งบันทึกให้ agent",
+          "allNotesSent": "ส่งบันทึกทั้งหมดแล้ว"
         },
         "PdfFind": {
           "eeba2547a1": "รายการที่ตรงถัดไป",
           "30de726ad0": "รายการที่ตรงก่อนหน้า",
+          "2fc3ba0ea8": "ค้นหาในหน้า...",
           "d080ab37d6": "ไม่พบรายการที่ตรงกัน",
           "db56fcd6d2": "{{value0}} จาก {{value1}}"
         },
         "PdfViewer": {
+          "3e98d500d2": "ตัวอย่าง PDF",
+          "069ff59932": "ค้นหาใน PDF ({{value0}})",
           "2b6eb1ccd6": "ซูมเข้า",
-          "fa5d096b00": "ซูมออก"
+          "c0119616d6": "พอดีกับความกว้าง",
+          "fa5d096b00": "ซูมออก",
+          "passwordProtected": "PDF นี้มีรหัสผ่านป้องกัน",
+          "loadFailed": "โหลดตัวอย่าง PDF ไม่สำเร็จ",
+          "decodeFailed": "ถอดรหัสเนื้อหา PDF ไม่สำเร็จ"
+        },
+        "ReviewNotesSendMenuContent": {
+          "a49800405b": "agent ใหม่",
+          "03378aea75": "ส่งบันทึกไปที่",
+          "bb9c69a0c9": "ส่งบันทึกแล้ว",
+          "50f7e753ea": "กำลังส่งบันทึก..."
         },
         "RichMarkdownAnnotationOverlay": {
+          "069b5677b8": "ข้อความที่เลือก",
           "6f2f3a6001": "เพิ่มบันทึก review"
         },
         "RichMarkdownCodeBlock": {
           "232d9ed853": "คัดลอกแล้ว",
+          "c72beafc0f": "คัดลอกโค้ด",
+          "74eab1d9b2": "YAML",
+          "5ef5605cb7": "XML",
+          "88d777bc07": "TypeScript",
+          "9e384d48dc": "Swift",
+          "3009f722b9": "SQL",
           "d01f55be57": "shell",
+          "5af8251002": "SCSS",
+          "e72e6b03f4": "Rust",
+          "96182a2f64": "Ruby",
+          "2391f9cda9": "Python",
+          "89d6cc14fb": "Mermaid",
           "983b9576b4": "Markdown",
+          "bcb236e2d8": "Kotlin",
+          "78eba32de4": "JSON",
+          "a209c57063": "JavaScript",
+          "36536ad539": "Java",
           "8c4a3fa02d": "HTML",
           "706fd85738": "GraphQL",
+          "edfcc64182": "Go",
           "bf6ee5caaa": "diff",
+          "026653f21f": "CSS",
+          "4daed43ae3": "C++",
+          "4227cf50fe": "Bash",
           "13822cdfda": "ข้อความธรรมดา"
         },
+        "RichMarkdownDocLinkMenu": {
+          "e17b987473": "↑↓ เลื่อน  ↵ เลือก  esc ปิด",
+          "63ced7cb9b": "ไม่พบเอกสาร",
+          "0e8489bc11": "ลิงก์เอกสาร Markdown",
+          "showingOfTotal": "แสดง {{shown}} จาก {{total}}"
+        },
+        "RichMarkdownEmojiMenu": {
+          "chooseEmoji": "เลือกอีโมจิ"
+        },
         "RichMarkdownErrorBoundary": {
-          "aad0998127": "ลองอีกครั้ง"
+          "aad0998127": "ลองอีกครั้ง",
+          "4a5de9f2f0": "สลับเป็นโหมด source หรือคลิกลองอีกครั้งเพื่อโหลดมุมมอง rich ใหม่",
+          "dfdf1cacd4": "ตัวแก้ไข markdown แบบ rich เกิดข้อผิดพลาดที่ไม่คาดคิดและถูกรีเซ็ตเพื่อให้ส่วนอื่นของ Orca ยังตอบสนองได้"
         },
         "RichMarkdownLinkBubble": {
+          "1c99b726e0": "นำลิงก์ออก",
+          "cdfe166f6f": "แก้ไขลิงก์",
+          "7b0b945fdc": "วางหรือพิมพ์ลิงก์…",
           "copyLink": "คัดลอกลิงก์"
         },
         "RichMarkdownReviewNoteLayer": {
-          "f3ef92952b": "บันทึกนี้"
+          "f3ef92952b": "บันทึกนี้",
+          "9cde7ad994": "คัดลอกบันทึกสำหรับ agent",
+          "117432e2c6": "คัดลอกบันทึกแล้ว",
+          "3ababd949d": "บันทึก review"
+        },
+        "RichMarkdownReviewRailActions": {
+          "8aaf2c4c69": "แสดงบันทึก review",
+          "af02dc2456": "ซ่อนบันทึก review"
         },
         "RichMarkdownSearchBar": {
+          "de68b75bde": "ปิดการค้นหา",
           "f7bcecbe26": "รายการที่ตรงถัดไป",
           "32ae8d7d57": "รายการที่ตรงก่อนหน้า",
+          "158c645829": "ค้นหาในตัวแก้ไข markdown แบบ rich",
+          "98b89276f3": "ค้นหาในตัวแก้ไขแบบ rich",
           "a86958d508": "ไม่มีผลลัพธ์",
-          "fd97c7e585": "แทนที่"
+          "e8c147435f": "ซ่อนการแทนที่",
+          "9cdc38be33": "เปิด/ปิดการแทนที่",
+          "482b637099": "ตรงตัวพิมพ์",
+          "68d090241d": "ตรงทั้งคำ",
+          "fd97c7e585": "แทนที่",
+          "44682b4159": "แทนที่ในตัวแก้ไข markdown แบบ rich",
+          "c2884f5e95": "แทนที่ทั้งหมด",
+          "preservedRichContentReadOnly": "เนื้อหา rich ที่คงไว้เป็นแบบอ่านอย่างเดียวในโหมด rich"
         },
         "RichMarkdownSlashMenu": {
-          "groupAdvanced": "ขั้นสูง"
+          "82c6816ff8": "ไม่พบบล็อก",
+          "dbdd2ad15f": "ค้นหาบล็อก...",
+          "550189b06c": "ค้นหาบล็อก",
+          "2e0400b958": "คำสั่ง slash",
+          "groupHeadings": "หัวข้อ",
+          "groupToggleHeadings": "หัวข้อแบบพับได้",
+          "groupBasicBlocks": "บล็อกพื้นฐาน",
+          "groupAdvanced": "ขั้นสูง",
+          "groupMedia": "สื่อ",
+          "groupOthers": "อื่นๆ"
         },
         "RichMarkdownToolbar": {
           "e935c6b61e": "รูปภาพ",
@@ -13974,13 +14252,44 @@
           "d34a2021c8": "หัวข้อ 2",
           "abb5100a3d": "หัวข้อ 1",
           "b462641ed2": "ข้อความเนื้อหา",
+          "91a843fb43": "บล็อกเพิ่มเติม",
+          "2cd9e0bbb3": "หัวข้อ",
           "b05e14620d": "หัวข้อ 4",
-          "6bbf827ef5": "หัวข้อ 5"
+          "6bbf827ef5": "หัวข้อ 5",
+          "d1bbf9a835": "ส่วนที่พับได้"
         },
         "UntitledFileRenameDialog": {
+          "725868c75d": "เรียกดูโฟลเดอร์",
+          "5e7f0d8a80": "ใช้ตัวเลือกโฟลเดอร์กับไฟล์ระยะไกลไม่ได้",
           "30099dca46": "โฟลเดอร์",
+          "c8ac7868e6": "ชื่อไฟล์",
           "b6ed807cc6": "ชื่อ",
-          "nameEmpty": "ชื่อต้องไม่ว่าง"
+          "description": "ตั้งชื่อไฟล์และเลือกโฟลเดอร์",
+          "674b046582": "บันทึกเป็น",
+          "nameEmpty": "ชื่อต้องไม่ว่าง",
+          "nameHasSeparators": "ชื่อต้องไม่มีตัวคั่นพาธ",
+          "folderEmpty": "พาธโฟลเดอร์ต้องไม่ว่าง",
+          "folderOutsideWorkspace": "โฟลเดอร์ต้องอยู่ใน workspace ปัจจุบัน",
+          "nameTaken": "มีไฟล์ชื่อนั้นอยู่แล้ว",
+          "saveFailed": "บันทึกไฟล์ไม่สำเร็จ"
+        },
+        "export": {
+          "active": {
+            "markdown": {
+              "51c4244904": "ส่งออกไปที่ {{value0}} แล้ว",
+              "d4a901e0ad": "กำลังส่งออก PDF...",
+              "eda2cea3ad": "ส่งออก PDF ไม่สำเร็จ"
+            }
+          }
+        },
+        "markdown": {
+          "rich": {
+            "mode": {
+              "7a8ce7c7da": "แก้ไขได้เฉพาะในโหมดโค้ด เพราะไฟล์นี้มีเชิงอรรถ",
+              "2fd2b44073": "แก้ไขได้เฉพาะในโหมดโค้ด เพราะไฟล์นี้มีลิงก์แบบอ้างอิง",
+              "57128b73e1": "แก้ไขได้เฉพาะในโหมดโค้ด เพราะไฟล์นี้มี HTML, JSX หรือ MDX"
+            }
+          }
         },
         "rich": {
           "markdown": {
@@ -13993,22 +14302,85 @@
             },
             "slash": {
               "commands": {
+                "07e1b32396": "แทรกอีโมจิ Unicode ธรรมดา",
                 "8a30cbaeca": "อีโมจิ",
+                "3324eb391a": "แทรกรูปภาพจากคอมพิวเตอร์",
                 "572be8e524": "รูปภาพ",
+                "ae7d0f3f37": "แทรกสมการ LaTeX แบบแสดงผลแยกบรรทัด",
+                "6993a38ad1": "บล็อกคณิตศาสตร์",
+                "565907cf7a": "แทรกสมการ LaTeX แบบในบรรทัด",
+                "2bf5544faf": "คณิตศาสตร์ในบรรทัด",
+                "0ed9a7b38c": "แทรกบล็อก Mermaid",
+                "e516d3f6e3": "ไดอะแกรม Mermaid",
+                "67faab829b": "แทรกตาราง markdown ขนาด 3x3",
                 "19ea597868": "ตาราง",
+                "fae45ef4d3": "แทรกเส้นคั่นแนวนอน",
                 "ae8377cf6b": "เส้นแบ่ง",
+                "89e327e054": "แทรกบล็อกโค้ด",
+                "624b50cf25": "บล็อกโค้ด",
+                "972ef9aeea": "สร้างส่วนข้อความที่พับได้",
+                "f82c78a2ee": "ข้อความแบบพับได้",
+                "9a7fe896dc": "เริ่มย่อหน้าปกติ",
                 "58abdb9d41": "ย่อหน้า",
+                "d766f44867": "สร้างรายการตรวจสอบ",
+                "d0d2cdfbdb": "รายการตรวจสอบ",
+                "c9b9e826b8": "สร้างรายการแบบไม่เรียงลำดับ",
+                "56ff3237e7": "รายการสัญลักษณ์แสดงหัวข้อย่อย",
+                "8e00aba296": "สร้างรายการแบบเรียงลำดับ",
+                "ed4cf0ebce": "รายการลำดับเลข",
+                "6a3def14de": "แทรกข้อความอ้างอิง",
                 "c4c775778b": "อ้างอิง",
+                "4920740259": "หัวข้อส่วนขนาดเล็ก",
                 "30566ee962": "หัวข้อ 3",
+                "45cf7ceb3f": "หัวข้อส่วนขนาดกลาง",
                 "c209a116b7": "หัวข้อ 2",
+                "3294a2c0cc": "สร้างส่วนที่พับได้โดยมีหัวข้อขนาดใหญ่เป็นสรุป",
+                "41482b15ce": "H1 แบบพับได้",
+                "570611864e": "หัวข้อส่วนขนาดใหญ่",
                 "e66e7f04c6": "หัวข้อ 1",
                 "5f9a0ed7c4": "หัวข้อ 4",
-                "8440fa4acf": "หัวข้อ 5"
+                "01a71dbbdd": "หัวข้อส่วนแบบซ้อน",
+                "8440fa4acf": "หัวข้อ 5",
+                "b287b93c66": "หัวข้อส่วนแบบลึก",
+                "7a2c1f9b04": "H2 แบบพับได้",
+                "b3e5d8a1c6": "สร้างส่วนที่พับได้โดยมีหัวข้อขนาดกลางเป็นสรุป",
+                "2f9d6b4e10": "H3 แบบพับได้",
+                "8c1a3e7d52": "สร้างส่วนที่พับได้โดยมีหัวข้อขนาดเล็กเป็นสรุป",
+                "5e0b9c2a71": "H4 แบบพับได้",
+                "d4f16a8b39": "สร้างส่วนที่พับได้โดยมีหัวข้อแบบซ้อนเป็นสรุป",
+                "21d8c463e5": "H5 แบบพับได้",
+                "dc239b41ad": "สร้างส่วนที่พับได้โดยมีหัวข้อแบบลึกเป็นสรุป"
               }
             }
           }
         },
+        "useContextualCopySetup": {
+          "059bfb0d94": "คัดลอกบริบทแล้ว"
+        },
+        "useLocalImagePick": {
+          "175cb8b8ce": "แทรกรูปภาพไม่สำเร็จ",
+          "91d835dc88": "ไม่มีพาธของ worktree"
+        },
+        "useRichMarkdownReviewData": {
+          "f9d2acd6b0": "บันทึกทั้งหมดที่ยังไม่ได้ส่ง"
+        },
+        "LargeDiffFallback": {
+          "a3c74f8a21": "จำนวนบรรทัดเกินขีดจำกัดการแสดงผลที่ปลอดภัย",
+          "fd92fbde46": "จำนวนตัวอักษรเกินขีดจำกัดการแสดงผลที่ปลอดภัย",
+          "7d424bb761": "diff นี้ใหญ่เกินกว่าจะแสดงได้อย่างปลอดภัย",
+          "28aa2cc90b": "บรรทัดต้นฉบับ",
+          "20857938dd": "บรรทัดที่แก้ไข",
+          "e5f0d2182e": "ตัวอักษร",
+          "877c25a02f": "เหตุผล",
+          "7944ed9fb8": "ไม่ได้นับ",
+          "limitsSummary": "ขีดจำกัด: {{lines}} บรรทัดต่อฝั่ง · รวม {{characters}} ตัวอักษร"
+        },
+        "DiffViewer": {
+          "593f2193f6": "ฉบับร่างนี้เกินขีดจำกัดการแสดงผลที่ปลอดภัย แต่ยังบันทึกได้"
+        },
         "CheckRunDetailsPanel": {
+          "8f2d0f5a91": "ผ่าน",
+          "2f6d8a1c45": "หมดเวลา",
           "5a1c8e3d67": "กลาง",
           "b7f5e2c91a": "รีเฟรช",
           "a54ae21c6f": "สถานะ:",
@@ -14016,20 +14388,35 @@
           "aa8494ae3c": "การตรวจสอบ #",
           "2dd5ddabc4": "workflow #",
           "1f2b980522": "กำลังโหลดรายละเอียดการตรวจสอบ…",
+          "d098e5529a": "ผลลัพธ์",
           "f2fe8a4e8f": "คำอธิบายประกอบ",
           "cdbfda4dec": "คำอธิบายประกอบ",
+          "5e2a9c3f88": "เปิดไฟล์ที่บรรทัดนี้",
           "066fedd446": "job ที่ล้มเหลว",
           "49731703ea": "งาน",
           "ee07b33924": "ไม่ทราบ",
+          "07eccfa397": "ไม่มีรายละเอียดสำหรับ check นี้",
+          "a916648574": "เปิดรายละเอียด",
           "834cb3f23d": "แก้ด้วย AI",
-          "c8f1a2d4e7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม"
+          "c8f1a2d4e7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม",
+          "b3e7f9a1c2": "ไม่มีบริบทสำหรับแก้ check",
+          "d5a8c2f1b9": "เริ่ม AI agent เริ่มต้นเพื่อแก้ check นี้",
+          "e2b4d7c8a1": "เลือก agent สำหรับ check นี้",
+          "f1c9e3a6d4": "เลือก agent เพื่อแก้ check",
+          "actionRequired": "ต้องดำเนินการ",
+          "copyOutput": "คัดลอกผลลัพธ์"
         },
         "CheckRunJobs": {
           "5a8e1d4f23": "·",
+          "copy": "คัดลอก job",
+          "stepsSucceeded_one": "สำเร็จ {{count}}",
+          "stepsSucceeded_other": "สำเร็จ {{count}}",
           "stepsSkipped_one": "ข้าม {{count}} รายการ",
           "stepsSkipped_other": "ข้าม {{count}} รายการ",
           "stepsPending_one": "รอดำเนินการ {{count}}",
-          "stepsPending_other": "รอดำเนินการ {{count}}"
+          "stepsPending_other": "รอดำเนินการ {{count}}",
+          "stepsFailedOfTotal_one": "ขั้นตอนล้มเหลว {{failed}} / {{count}}",
+          "stepsFailedOfTotal_other": "ขั้นตอนล้มเหลว {{failed}} / {{count}}"
         },
         "check": {
           "run": {
@@ -14037,21 +14424,98 @@
               "fix": {
                 "with": {
                   "ai": {
-                    "1a8c4e2b90": "เลือก workspace ก่อนเริ่มการดำเนินการ AI"
+                    "1a8c4e2b90": "เลือก workspace ก่อนเริ่มการดำเนินการ AI",
+                    "4f2d9a8c17": "เลือก repository ก่อนเริ่มการดำเนินการ AI",
+                    "7c3e1b5d42": "เปิด PR หรือ MR ก่อนเริ่มการแก้ไขด้วย AI",
+                    "9b2f6d4a81": "check นี้ไม่ได้ล้มเหลว",
+                    "2ef90c9819": "เริ่ม AI agent สำหรับ check นี้แล้ว"
                   }
                 }
               }
             }
           }
         },
+        "staleViewEdit": {
+          "rejected": "การพิมพ์ล่าสุดในมุมมองนี้ถูกทิ้ง เพราะไฟล์เปลี่ยนในมุมมองอื่น"
+        },
+        "richMarkdownLargeTextPaste": {
+          "tooLarge": "ข้อมูลที่วางใหญ่เกินไป",
+          "stopped": "การวางข้อมูลขนาดใหญ่หยุดก่อนเสร็จ",
+          "cancelled": "ยกเลิกการวางข้อมูลขนาดใหญ่ เพราะเป้าหมายเดิมเปลี่ยนไป"
+        },
         "ExternalFileChangeBanner": {
-          "d1e830fa22": "เลิกทำ"
+          "7c41e90d12": "ไฟล์นี้เปลี่ยนบนดิสก์ขณะที่มีการแก้ไขที่ยังไม่บันทึก เขียนทับ จะแทนที่เนื้อหาบนดิสก์ที่ใหม่กว่า",
+          "3fa2b8d417": "โหลดใหม่จากดิสก์",
+          "a95d02c644": "เก็บการแก้ไขไว้",
+          "overwrite": "เขียนทับ",
+          "keepHint": "เก็บเวอร์ชันที่แก้ไข การบันทึกครั้งถัดไปจะแทนที่เวอร์ชันบนดิสก์",
+          "5c02de9b31": "โหลดใหม่จากดิสก์แล้ว",
+          "d1e830fa22": "เลิกทำ",
+          "90b2ce7d43": "เปรียบเทียบ"
+        },
+        "ExternalFileChangeCompareDialog": {
+          "4b8de20a11": "ไฟล์เปลี่ยนบนดิสก์",
+          "90cc31e4d7": "เวอร์ชันบนดิสก์อยู่ทางซ้าย การแก้ไขที่ยังไม่บันทึกอยู่ทางขวา",
+          "8fe30ab254": "กำลังอ่านไฟล์จากดิสก์...",
+          "e2b1cd0393": "อ่านไฟล์จากดิสก์ไม่ได้: {{value0}}",
+          "b6cf20d514": "ไฟล์บนดิสก์เป็นไบนารี เปรียบเทียบแบบข้อความไม่ได้",
+          "3fa2b8d417": "โหลดใหม่จากดิสก์",
+          "a95d02c644": "เก็บการแก้ไขไว้",
+          "2c8f1e07b9": "กำลังโหลดการเปรียบเทียบ..."
+        },
+        "RichMarkdownEditor": {
+          "citationLinkAvailable": "{{value0}}, ลิงก์ไปที่ {{value1}} กด Enter เพื่อเปิด หรือ Tab สำหรับการดำเนินการกับลิงก์",
+          "citationFallbackLabel": "การอ้างอิง",
+          "citationLinkUnavailable": "{{value0}}, ลิงก์อ้างอิงไม่พร้อมใช้งาน {{value1}}",
+          "tabForCitationActions": "กด Tab เพื่อดูการดำเนินการที่ใช้ได้",
+          "noCitationActions": "ไม่มีการดำเนินการกับลิงก์",
+          "togglePlaceholder": "ข้อความ",
+          "placeholder": "เขียน markdown… พิมพ์ / เพื่อแทรกบล็อก"
+        },
+        "richMarkdownHtmlSuperscriptLink": {
+          "availableAriaLabel": "{{value0}}, ลิงก์ไปที่ {{value1}}",
+          "unavailableAriaLabel": "{{value0}}, ลิงก์อ้างอิงไม่พร้อมใช้งาน"
         },
         "richMarkdownLinkClipboard": {
+          "copiedLink": "คัดลอกลิงก์แล้ว",
           "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ"
+        },
+        "richMarkdownSourceOwningCutFeedback": {
+          "selectLessContent": "เลือกเนื้อหาให้น้อยลง หรือใช้โหมดโค้ดเพื่อตัดการอ้างอิง HTML ที่คงไว้"
+        },
+        "editor": {
+          "save": {
+            "failure": {
+              "notice": {
+                "8c59ce5075": "บันทึกไฟล์ไม่สำเร็จ ลองอีกครั้ง"
+              }
+            },
+            "stale": {
+              "notice": "ไฟล์นี้เปลี่ยนบนดิสก์หลังการแก้ไข ใช้แถบแจ้งเตือนเพื่อเปรียบเทียบ โหลดใหม่ หรือเขียนทับ"
+            },
+            "sectionStale": {
+              "notice": "ไฟล์นี้เปลี่ยนบนดิสก์หลังโหลดส่วนนี้"
+            },
+            "bytesUpdateRequired": "การบันทึกไฟล์ไบนารีที่นี่ต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดตเซิร์ฟเวอร์ Orca แล้วลองอีกครั้ง",
+            "notUtf8": {
+              "notice": "หยุดการบันทึกอัตโนมัติสำหรับ {{name}} ชั่วคราว เพราะไม่ใช่ข้อความ UTF-8 การบันทึกเองจะเขียนใหม่เป็น UTF-8 และแทนที่อักขระที่ไม่ใช่ UTF-8 ที่ถูกต้อง",
+              "refused": "ไฟล์นี้ไม่ใช่ข้อความ UTF-8 จึงไม่ได้บันทึก",
+              "confirm": {
+                "title": "บันทึก {{name}} เป็น UTF-8 ไหม",
+                "description": "ไฟล์นี้ไม่ใช่ข้อความ UTF-8 การบันทึกเป็น UTF-8 จะแทนที่อักขระที่ไม่ใช่ UTF-8 ที่ถูกต้องด้วย � และกู้คืนไบต์เดิมไม่ได้",
+                "action": "บันทึกเป็น UTF-8"
+              }
+            },
+            "deniedByPlugin": "plugin {{plugin}} ปฏิเสธการบันทึกนี้: {{reason}}"
+          }
         },
         "RichMarkdownTableControls": {
           "deleteTable": "ลบตาราง",
+          "tableActions": "การดำเนินการกับตาราง",
+          "addColumn": "เพิ่มคอลัมน์",
+          "addRow": "เพิ่มแถว",
+          "rowActions": "การดำเนินการกับแถว",
+          "columnActions": "การดำเนินการกับคอลัมน์",
           "insertRowAbove": "แทรกแถวด้านบน",
           "insertColumnLeft": "แทรกคอลัมน์ทางซ้าย",
           "insertRowBelow": "แทรกแถวด้านล่าง",
@@ -14059,32 +14523,150 @@
           "deleteRow": "ลบแถว",
           "deleteColumn": "ลบคอลัมน์"
         },
+        "CheckRunAnnotations": {
+          "copy": "คัดลอก annotation"
+        },
         "CheckRunCopyButton": {
           "copied": "คัดลอกแล้ว",
           "failed": "คัดลอกไม่ได้",
           "empty": "ไม่มีอะไรให้คัดลอก"
         },
         "HtmlDocPreview": {
+          "documentTooLargePanel": "เอกสารนี้ใหญ่เกินกว่าจะแสดงตัวอย่าง เปิดในตัวแก้ไขแทน",
+          "documentUnreadablePanel": "Orca อ่านไฟล์นี้จาก workspace ไม่ได้",
+          "multipleAssetsFailedNotice": "โหลดไฟล์ {{count}} ไฟล์ในเอกสารนี้ไม่ได้",
+          "assetTooLargeNotice": "{{path}} ใหญ่เกินกว่าจะโหลดในตัวอย่างนี้",
+          "assetUnsupportedNotice": "workspace นี้ส่ง {{path}} ไปยังตัวอย่างไม่ได้",
+          "assetUnreadableNotice": "Orca อ่าน {{path}} จาก workspace ไม่ได้",
+          "previewAriaLabel": "ตัวอย่าง HTML",
+          "reloadPreviewControl": "โหลดตัวอย่างใหม่",
           "previewUnavailableTitle": "ดูตัวอย่างไม่ได้",
           "copyDocumentPathControl": "คัดลอก path ไฟล์",
           "documentPathCopied": "คัดลอกแล้ว",
+          "workspaceFileChipLabel": "ไฟล์ใน workspace",
+          "previewMenuControl": "ตัวเลือกตัวอย่าง",
+          "openSourceControl": "เปิดไฟล์ต้นฉบับ",
           "openExternallyControl": "เปิดด้วยแอปเริ่มต้น",
-          "dismissAccessRequest": "ปิด"
+          "copyDocumentRelativePathControl": "คัดลอกพาธแบบสัมพัทธ์",
+          "openExternallyUnknownHostError": "เปิด '{{value0}}' ไม่ได้: ไม่ทราบโฮสต์ที่เป็นเจ้าของแล้ว",
+          "downloadBlockedNotice": "ปิดการดาวน์โหลดในตัวอย่างเอกสาร",
+          "directoryAuthorizationFailed": "อนุญาตให้เข้าถึงไดเรกทอรีนี้ไม่ได้",
+          "directoryAccessRequest": "ตัวอย่างนี้ต้องการอ่านไฟล์ใน {{path}}",
+          "dismissAccessRequest": "ปิด",
+          "allowDirectory": "อนุญาตโฟลเดอร์",
+          "directoryAccessRequestOverflow": "{{folders}} และอีก {{count}} รายการ",
+          "directoryAccessRequestMultiple": "ตัวอย่างนี้ต้องการอ่านไฟล์ใน {{folders}}",
+          "allowDirectories": "อนุญาต {{count}} โฟลเดอร์",
+          "editAddressControl": "แก้ไขที่อยู่"
+        },
+        "LargeDiffLoadPrompt": {
+          "a0af0198aa": "diff ขนาดใหญ่จะไม่แสดงผลตามค่าเริ่มต้น",
+          "c3d9f4a712": "ยังไม่ทราบขนาดของ diff นี้ จึงโหลดเมื่อขอ",
+          "f7fa7a40d0": "โหลด diff"
+        },
+        "richMarkdownImageInsertionFeedback": {
+          "importedFileKept": "ยกเลิกการแทรกรูปภาพเพราะปลายทางเปลี่ยนไป ไฟล์ที่นำเข้ายังเก็บไว้",
+          "destinationChanged": "ยกเลิกการแทรกรูปภาพเพราะปลายทางเปลี่ยนไป ลองอีกครั้ง"
+        },
+        "useMarkdownDocuments": {
+          "listFailed": "แสดงรายการเอกสาร Markdown ไม่สำเร็จ"
         },
         "ReviewNotesSendMenu": {
+          "terminalGone": "terminal ไม่พร้อมใช้งานแล้ว",
+          "chatGone": "แชตไม่ได้เปิดอยู่แล้ว",
           "justNow": "เมื่อสักครู่",
           "minutesAgo": "{{minutes}} นาทีที่แล้ว",
-          "hoursAgo": "{{hours}} ชม. ที่แล้ว"
+          "hoursAgo": "{{hours}} ชม. ที่แล้ว",
+          "daysAgo": "{{days}} วันที่แล้ว"
+        },
+        "editorHeader": {
+          "worktreePathCopied": "คัดลอกพาธของ worktree แล้ว",
+          "checkDetails": "รายละเอียด check",
+          "checkDetailsCopied": "คัดลอกรายละเอียด check แล้ว",
+          "filePathCopied": "คัดลอกพาธไฟล์แล้ว"
+        },
+        "editorLabels": {
+          "conflictReview": "review การขัดแย้ง",
+          "stagedDiff": "{{name}} (diff ที่ stage)",
+          "branchDiff": "{{name}} (diff ของ branch)",
+          "commitDiff": "{{name}} (diff ของ commit)",
+          "diff": "{{name}} (diff)",
+          "preview": "{{name}} (ตัวอย่าง)",
+          "allChanges": "การเปลี่ยนแปลงทั้งหมด",
+          "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
+          "branchChanges": "การเปลี่ยนแปลงของ branch ({{baseRef}})",
+          "branchChangesBase": "การเปลี่ยนแปลงของ branch (ฐาน)",
+          "commitWithSubject": "commit {{ref}}: {{subject}}",
+          "commit": "commit {{ref}}",
+          "commitDiffFallback": "diff ของ commit",
+          "stagedChanges": "การเปลี่ยนแปลงที่ stage แล้ว"
+        },
+        "conflictMarkers": {
+          "currentChange": "การเปลี่ยนแปลงปัจจุบัน",
+          "commonAncestor": "บรรพบุรุษร่วม",
+          "incomingChange": "การเปลี่ยนแปลงที่เข้ามา",
+          "endConflict": "สิ้นสุดการขัดแย้ง"
+        },
+        "richMarkdownImageInsert": {
+          "hostUnverified": "ยืนยันไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
+        },
+        "contextualCopy": {
+          "copyContextHint": "คัดลอกบริบท {{shortcut}}"
+        },
+        "EditorPanel": {
+          "diffLoadError": "เกิดข้อผิดพลาดขณะโหลด diff: {{error}}",
+          "siblingFileAlreadyOpen": "ไฟล์ข้างเคียงเปิดอยู่แล้ว ปิดแท็บหนึ่งก่อนกู้คืน",
+          "siblingFileOwnerChanged": "เจ้าของไฟล์ข้างเคียงเปลี่ยนไประหว่างกู้คืนแท็บ",
+          "csvGrewTooLarge": "CSV ใหญ่เกินกว่าจะแก้ไขได้ ฉบับร่างยังเก็บไว้ เปิดไฟล์อีกครั้งเพื่อดูตัวอย่าง"
+        },
+        "PluginCustomEditorFrame": {
+          "loading": "กำลังโหลดตัวแก้ไข…",
+          "unresponsive": "{{value0}} หยุดตอบสนอง สลับเป็น Source เพื่อแก้ไขต่อ",
+          "loadFailed": "โหลด {{value0}} ไม่ได้ สลับเป็น Source เพื่อแก้ไขไฟล์นี้",
+          "editTooLarge": "ไฟล์นี้ใหญ่เกินกว่าที่ {{value0}} จะบันทึกการเปลี่ยนแปลงได้ ใช้ Source แทน",
+          "saveBlocked": "บันทึกการเปลี่ยนแปลงล่าสุดจาก {{value0}} ไม่ได้",
+          "editsHeld": "{{value0}} ส่งการเปลี่ยนแปลงเร็วเกินไป Orca จะนำการเปลี่ยนแปลงล่าสุดไปใช้ในไม่ช้า",
+          "largeFile": "ไฟล์ขนาดใหญ่ อาจใช้เวลาสักครู่"
         },
         "PluginBytesCustomEditorSurface": {
-          "retry": "ลองอีกครั้ง"
+          "retry": "ลองอีกครั้ง",
+          "tooLarge": "{{value0}} ใหญ่เกินกว่าจะเปิดใน {{value1}} ({{value2}} ขีดจำกัดคือ {{value3}})",
+          "unsupported": "{{value0}} อ่านไฟล์นี้จากที่จัดเก็บไม่ได้ อัปเดตเซิร์ฟเวอร์ Orca ที่โฮสต์ไฟล์ หรือสลับเป็น Source",
+          "readFailed": "อ่าน {{value0}} สำหรับ {{value1}} ไม่ได้ {{value2}}"
+        },
+        "richMarkdownBlobImagePaste": {
+          "saveFailed": "บันทึกรูปภาพที่วางไว้ข้างเอกสารไม่ได้ อาจโหลดไม่ขึ้นหลัง Orca เริ่มใหม่"
+        },
+        "PluginEditorNeedsDesktopNotice": {
+          "browser": "{{value0}} ทำงานได้เฉพาะในเฟรมแบบแยก ซึ่งไคลเอนต์เบราว์เซอร์ให้ไม่ได้",
+          "isolationOff": "{{value0}} ทำงานได้เฉพาะในเฟรมแบบแยก และเฟรม plugin แบบแยกปิดอยู่",
+          "heading": "ตัวแก้ไขนี้ต้องใช้แอป Orca บนเดสก์ท็อป",
+          "openSource": "เปิด Source"
+        },
+        "MarkdownDefaultViewContextMenu": {
+          "label": "มุมมอง Markdown เริ่มต้น"
+        },
+        "fileLoadError": {
+          "fileNotFound": "ENOENT: ไม่มีไฟล์หรือไดเรกทอรีนี้ เปิด {{path}}",
+          "pathAccessDenied": "ปฏิเสธการเข้าถึง: พาธชี้ไปนอกไดเรกทอรีที่อนุญาต หากสิ่งนี้บล็อกการทำงานที่ถูกต้อง โปรดแจ้ง issue บน GitHub",
+          "changedDuringRead": "ไฟล์เปลี่ยนบนดิสก์ขณะกำลังโหลด โหลดไฟล์ใหม่เพื่อดูเวอร์ชันล่าสุด",
+          "remotePathIsDirectory": "พาธระยะไกลเป็นไดเรกทอรี",
+          "remotePagedReadUnsupported": "ไฟล์ระยะไกลใหญ่กว่า 512 KB ที่เซิร์ฟเวอร์ Orca นี้ส่งได้ อัปเดตเซิร์ฟเวอร์เพื่อเปิดไฟล์",
+          "remoteFileTooLarge": "ไฟล์ระยะไกลใหญ่เกินกว่าจะเปิดในตัวแก้ไข ({{bytes}} ไบต์)"
         },
         "BinaryFileDefaultAppButton": {
           "downloadFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
-          "open": "เปิดด้วยแอปเริ่มต้น"
+          "open": "เปิดด้วยแอปเริ่มต้น",
+          "downloadOpen": "ดาวน์โหลดและเปิด",
+          "openFailed": "ไม่มีแอปบนคอมพิวเตอร์นี้ที่เปิดไฟล์นี้"
         },
         "MarkdownImageCarousel": {
+          "label": "ภาพหมุนเวียน",
+          "roledescription": "ภาพหมุนเวียน",
           "unavailable": "ใช้รูปภาพไม่ได้"
+        },
+        "fileOwnership": {
+          "remoteExternalFileUnavailable": "ไฟล์ภายนอกในเครื่องใช้ไม่ได้กับ workspace ระยะไกล"
         }
       },
       "diff": {
@@ -14257,6 +14839,7 @@
           "BrowserFind": {
             "5c0c02ae76": "รายการที่ตรงถัดไป",
             "ca7aebbd7f": "รายการที่ตรงก่อนหน้า",
+            "636a69cd66": "ค้นหาในหน้า...",
             "7baca7b1b8": "ไม่พบรายการที่ตรงกัน",
             "fc63f336aa": "{{value0}} จาก {{value1}}"
           },
@@ -14477,6 +15060,7 @@
         "runIdentity": {
           "triggerManual": "รันตอนนี้",
           "triggerScheduled": "ตั้งเวลาแล้ว",
+          "output": "ผลลัพธ์",
           "startedAt": "เริ่ม {{time}}"
         },
         "runTable": {
@@ -18418,7 +19002,8 @@
     "hostSignIn": {
       "copied": "คัดลอกแล้ว",
       "continue": "ดำเนินการต่อ",
-      "copyLink": "คัดลอกลิงก์"
+      "copyLink": "คัดลอกลิงก์",
+      "copyCode": "คัดลอกโค้ด"
     },
     "rename": {
       "action": "เปลี่ยนชื่อ",
