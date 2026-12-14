@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "thai-language-pack",
+  "name": "Thai Language Pack (ภาษาไทย)",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Thai (th) UI translation for Orca. Work in progress: not yet selectable until coverage reaches 80%.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "th",
+        "path": "locales/th.json",
+        "displayName": "ไทย"
+      }
+    ]
+  }
+}

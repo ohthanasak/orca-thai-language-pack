@@ -1,0 +1,19 @@
+{
+  "name": "orca-thai-language-pack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Thai (th) language pack for Orca, plus checkers that keep it in step with Orca's English catalog.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "sync-en": "node scripts/sync-en.mjs",
+    "check": "node scripts/check.mjs",
+    "delta": "node scripts/delta.mjs",
+    "shared-keys": "node scripts/shared-keys.mjs",
+    "validate": "orca plugin validate .",
+    "test": "node --test"
+  }
+}

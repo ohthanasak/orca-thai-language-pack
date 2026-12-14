@@ -1,0 +1,34 @@
+{
+  "common": {
+    "new": "สร้างใหม่",
+    "search": "ค้นหา",
+    "retry": "ลองอีกครั้ง",
+    "copy": "คัดลอก",
+    "close": "ปิด",
+    "save": "บันทึก",
+    "undo": "เลิกทำ"
+  },
+  "dashboardPopout": {
+    "filters": {
+      "review": {
+        "open": "เปิดอยู่",
+        "draft": "ฉบับร่าง",
+        "merged": "merge แล้ว"
+      }
+    }
+  },
+  "auto": {
+    "components": {
+      "sidebar": {
+        "ImportedWorktreesVisibilityLine": {
+          "hiding_one": "กำลังซ่อน worktree ที่พบ {{count}} รายการ",
+          "hiding_other": "กำลังซ่อน worktree ที่พบ {{count}} รายการ"
+        },
+        "WorktreeVisibilityDialog": {
+          "searchHiddenPlaceholder_one": "ค้นหา worktree {{count}} รายการ…",
+          "searchHiddenPlaceholder_other": "ค้นหา worktree {{count}} รายการ…"
+        }
+      }
+    }
+  }
+}
