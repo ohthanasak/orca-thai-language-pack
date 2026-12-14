@@ -321,7 +321,8 @@
       "reload": "โหลดใหม่"
     },
     "sshRoute": {
-      "retry": "ลองอีกครั้ง"
+      "retry": "ลองอีกครั้ง",
+      "showDetails": "แสดงรายละเอียด"
     },
     "userAgentMigration": {
       "openSettings": "เปิดการตั้งค่า"
@@ -376,6 +377,8 @@
     "signInImport": {
       "retry": "ลองอีกครั้ง",
       "importAction": "นำเข้า",
+      "showDetails": "แสดงรายละเอียด",
+      "hideDetails": "ซ่อนรายละเอียด",
       "notNow": "ไว้ทีหลัง"
     },
     "cookieRefresh": {
@@ -1802,101 +1805,527 @@
         "foundUrl": "URL · {{line}}",
         "foundCommand": "คำสั่ง · {{line}}",
         "title": "เซิร์ฟเวอร์ที่กำหนดเอง",
+        "sourceLabel": "URL ของเซิร์ฟเวอร์ คำสั่งเริ่ม หรือ config",
+        "sourceHint": "วาง URL ของเซิร์ฟเวอร์ คำสั่งเริ่ม หรือ config หรือป้อนรายละเอียดเอง",
+        "nameTaken": "มีเซิร์ฟเวอร์ชื่อ {{name}} อยู่แล้ว เลือกชื่ออื่น",
+        "line": "URL คำสั่งเริ่ม หรือ config",
+        "foundTaken": "เพิ่มไว้แล้ว",
         "found_one": "พบ {{count}} เซิร์ฟเวอร์",
         "found_other": "พบ {{count}} เซิร์ฟเวอร์"
       },
+      "empty": {
+        "copied": "คัดลอก {{count}} เซิร์ฟเวอร์จาก {{host}} แล้ว",
+        "title": "ไม่มีเซิร์ฟเวอร์ MCP บน {{host}}",
+        "copyFrom": "คัดลอกจาก {{host}}",
+        "copying": "กำลังคัดลอก…",
+        "copyNote": "คัดลอกที่อยู่และคำสั่งจาก {{host}} key และการลงชื่อเข้าใช้ที่บันทึกไว้จะไม่ถูกคัดลอก",
+        "copied_one": "คัดลอก {{count}} เซิร์ฟเวอร์จาก {{host}} แล้ว",
+        "copied_other": "คัดลอก {{count}} เซิร์ฟเวอร์จาก {{host}} แล้ว",
+        "copiedPartial": "คัดลอก {{copied}} จาก {{total}} เซิร์ฟเวอร์ก่อนเกิดข้อผิดพลาด: {{reason}}",
+        "copyProgress": "กำลังคัดลอกเซิร์ฟเวอร์จาก {{host}} ({{done}} จาก {{total}})… key และการลงชื่อเข้าใช้ที่บันทึกไว้จะไม่ถูกคัดลอก"
+      },
+      "addServer": "เพิ่มเซิร์ฟเวอร์",
+      "toast": {
+        "saved": "บันทึก {{name}} แล้ว",
+        "sharedOn": "{{name}} ใช้โปรเซสเดียวร่วมกัน",
+        "sharedOff": "{{name}} ทำงานหนึ่งครั้งต่อเซสชัน",
+        "signedOut": "ลงชื่อออกจาก {{name}} แล้ว",
+        "removed": "นำ {{name}} ออกแล้ว",
+        "workspaces": "{{name}}: {{workspaces}}",
+        "added": "เพิ่ม {{name}} แล้ว",
+        "addedMany": "เพิ่ม {{count}} เซิร์ฟเวอร์แล้ว",
+        "repoOn": "เปิด {{name}} ใน {{repo}} แล้ว",
+        "repoOff": "ปิด {{name}} ใน {{repo}} แล้ว",
+        "addedMany_one": "เพิ่ม {{count}} เซิร์ฟเวอร์แล้ว",
+        "addedMany_other": "เพิ่ม {{count}} เซิร์ฟเวอร์แล้ว"
+      },
+      "stale": "เซิร์ฟเวอร์นี้ถูกเปลี่ยนจากที่อื่น จึงแสดงสถานะปัจจุบัน",
       "launch": {
+        "title": "การเปิดใช้",
         "command": "คำสั่ง",
         "args": "อาร์กิวเมนต์",
-        "name": "ชื่อ"
+        "env": "สภาพแวดล้อม",
+        "loading": "กำลังอ่านรายละเอียดเซิร์ฟเวอร์…",
+        "argsFixedHint": "อาร์กิวเมนต์เหล่านี้มีอักขระพิเศษหรือการขึ้นบรรทัด จึงแก้ไขในบรรทัดไม่ได้",
+        "name": "ชื่อ",
+        "argsInvalid": "ตรวจหาเครื่องหมายคำพูดที่ไม่ได้ปิดหรือตัวดำเนินการ shell ที่ไม่รองรับ"
       },
       "connection": {
+        "title": "การเชื่อมต่อ",
+        "url": "URL",
         "headers": "header"
       },
+      "shared": {
+        "title": "ใช้โปรเซสเดียวร่วมกันระหว่าง agent",
+        "line": "ใช้หน่วยความจำน้อยลง เซิร์ฟเวอร์ทำงานนอกโฟลเดอร์ workspace"
+      },
+      "status": {
+        "ready": "ยืนยันการเชื่อมต่อแล้ว",
+        "notChecked": "ยังไม่ได้ตรวจสอบ"
+      },
       "signIn": "ลงชื่อเข้าใช้",
+      "signInActions": "การดำเนินการลงชื่อเข้าใช้",
+      "signOut": "ลงชื่อออก",
+      "loading": "กำลังอ่านเซิร์ฟเวอร์ MCP…",
       "remove": {
+        "title": "นำ {{name}} ออกหรือไม่",
+        "line": "เซสชันใหม่บน {{host}} จะไม่มีเซิร์ฟเวอร์นี้ ค่าที่บันทึกไว้และการลงชื่อเข้าใช้จะถูกลบ",
         "confirm": "นำออก",
+        "button": "นำเซิร์ฟเวอร์ออก",
         "removing": "กำลังนำออก…"
       },
+      "found": {
+        "onlyIn": "{{agents}} · {{projects}} เท่านั้น",
+        "move": "ย้ายไปยัง Orca",
+        "actions": "การดำเนินการของ {{name}}",
+        "copy": "คัดลอกไปยัง Orca",
+        "copied": "คัดลอก {{name}} ไปยัง Orca แล้ว",
+        "title": "ใน agent",
+        "summary": "พบ {{count}} เซิร์ฟเวอร์ใน {{agents}}",
+        "moveAll": "ย้ายทั้งหมดไปยัง Orca",
+        "moved": "ย้าย {{name}} ไปยัง Orca แล้ว",
+        "movedMany_one": "ย้าย {{count}} เซิร์ฟเวอร์ไปยัง Orca แล้ว",
+        "movedMany_other": "ย้าย {{count}} เซิร์ฟเวอร์ไปยัง Orca แล้ว",
+        "movedPartial": "ย้าย {{moved}} จาก {{total}} เซิร์ฟเวอร์ก่อนเกิดข้อผิดพลาด: {{reason}}",
+        "summary_one": "พบ {{count}} เซิร์ฟเวอร์ใน {{agents}}",
+        "summary_other": "พบ {{count}} เซิร์ฟเวอร์ใน {{agents}}"
+      },
+      "signedInToast": "ลงชื่อเข้าใช้ {{name}} แล้ว",
+      "pasteRefused": "ที่อยู่นั้นไม่ได้มาจากการลงชื่อเข้าใช้นี้",
       "workspaces": {
-        "title": "workspace"
+        "title": "workspace",
+        "later": "workspace ที่เพิ่มภายหลัง",
+        "botsHint": "บอตต้องเปิด “{{setting}}” ในการตั้งค่าเครื่องมือของแต่ละบอตด้วย"
       },
       "catalog": {
+        "noMatch": "ไม่พบเซิร์ฟเวอร์ที่ตรงกับ “{{query}}”",
+        "search": "ค้นหาเซิร์ฟเวอร์",
         "caption": "เซิร์ฟเวอร์"
       },
+      "add": {
+        "title": "เพิ่มเซิร์ฟเวอร์ MCP"
+      },
+      "catalogLine": {
+        "github": "issue, pull request และการค้นหาโค้ด",
+        "linear": "อ่านและอัปเดต issue และโปรเจกต์"
+      },
       "move": {
-        "confirm": "ย้าย"
+        "title": "ย้าย {{name}} ไปยัง Orca หรือไม่",
+        "allTitle": "ย้าย {{count}} เซิร์ฟเวอร์ไปยัง Orca หรือไม่",
+        "line": "Orca จะใช้รายการใหม่หรือรายการที่มีอยู่ในรายการเซิร์ฟเวอร์ MCP ของ host นี้ และพยายามนำสำเนาที่เข้าเงื่อนไขออกจากการตั้งค่าของ {{agents}} ก่อนนำรายการออกจากไฟล์การตั้งค่า Orca จะสำรองไฟล์นั้นไว้",
+        "allLine": "Orca จะย้ายเซิร์ฟเวอร์ทีละรายการ และหยุดหากมีรายการล้มเหลว สำหรับแต่ละเซิร์ฟเวอร์ Orca จะใช้รายการใหม่หรือรายการที่มีอยู่ในรายการเซิร์ฟเวอร์ MCP ของ host นี้ และพยายามนำสำเนาที่เข้าเงื่อนไขออกจากการตั้งค่าของ {{agents}} ก่อน",
+        "confirm": "ย้าย",
+        "allTitle_one": "ย้าย {{count}} เซิร์ฟเวอร์ไปยัง Orca หรือไม่",
+        "allTitle_other": "ย้าย {{count}} เซิร์ฟเวอร์ไปยัง Orca หรือไม่"
+      },
+      "yours": "ของผู้ใช้",
+      "fromPlugins": "จาก plugin",
+      "unsupported": "เซิร์ฟเวอร์ MCP ใช้ไม่ได้บน {{host}}",
+      "title": "เซิร์ฟเวอร์ MCP",
+      "description": "เซิร์ฟเวอร์ที่ agent ใช้ได้ การเปลี่ยนแปลงมีผลกับเซสชันใหม่",
+      "repo": {
+        "on": "เปิดใน repo นี้",
+        "add": "เพิ่มเซิร์ฟเวอร์สำหรับ repo นี้",
+        "files": "จากไฟล์ของ repo นี้",
+        "open": "เปิด {{file}}",
+        "inheritedDescription": "สืบทอดเซิร์ฟเวอร์ MCP ส่วนกลางที่เปิดสำหรับทุก workspace บน {{host}} สลับเซิร์ฟเวอร์ด้านล่างเพื่อแทนที่ที่นี่",
+        "manageGlobal": "จัดการส่วนกลาง",
+        "scopeInherited": "สืบทอด",
+        "scopeOffHere": "ปิดที่นี่",
+        "scopeOnlyHere": "แทนที่สำหรับโปรเจกต์"
       },
       "refresh": "รีเฟรช",
       "retry": "ลองอีกครั้ง",
-      "checkConnection": "ตรวจสอบการเชื่อมต่อ"
+      "unreadableOnHost": "เปิดการลงชื่อเข้าใช้หรือ key ที่บันทึกไว้บน {{host}} ไม่ได้",
+      "checkingConnection": "กำลังตรวจสอบการเชื่อมต่อ…",
+      "checkConnection": "ตรวจสอบการเชื่อมต่อ",
+      "serverFallbackTitle": "เซิร์ฟเวอร์ MCP",
+      "backToList": "กลับไปที่เซิร์ฟเวอร์ MCP",
+      "openServer": "เปิด {{name}}",
+      "signInStarting": "กำลังเริ่มลงชื่อเข้าใช้…",
+      "signInChecking": "กำลังตรวจสอบ {{app}}…",
+      "unreachable": "เข้าถึง {{host}} ไม่ได้ ตรวจสอบว่าออนไลน์และเชื่อมต่ออยู่ แล้วลองอีกครั้ง",
+      "folder": {
+        "on": "เปิดในโฟลเดอร์นี้",
+        "add": "เพิ่มเซิร์ฟเวอร์สำหรับโฟลเดอร์นี้",
+        "files": "จากไฟล์ของโฟลเดอร์นี้"
+      },
+      "search": {
+        "mcp": "mcp",
+        "protocol": "model context protocol",
+        "tools": "tools เครื่องมือ",
+        "servers": "servers เซิร์ฟเวอร์"
+      }
+    },
+    "pairedServerAccess": {
+      "thisServer": "เซิร์ฟเวอร์นี้",
+      "sectionTitle": "ข้อความจากคอมพิวเตอร์เครื่องอื่น",
+      "tooltip": "อนุญาตให้ agent บนคอมพิวเตอร์เครื่องอื่นส่งข้อความถึงบอตที่นี่ได้เสมอโดยไม่ต้องถาม เมื่อปิด Orca จะถามทุกครั้ง",
+      "switchLabel": "อนุญาตให้ agent บน {{server}} ส่งข้อความถึงบอตที่นี่ได้เสมอ",
+      "updateServer": "อัปเดต Orca บน {{server}}",
+      "sharedAgent": "{{agent}} (ใช้ร่วมกัน)"
     },
     "about": {
       "servers": {
+        "readyCount": "{{value0}} พร้อมแล้ว",
+        "updateAll": "อัปเดตทั้งหมด",
         "title": "เซิร์ฟเวอร์",
+        "otherCount": "อื่นๆ {{value0}}",
+        "confirmOne": "รีสตาร์ต {{name}} หรือไม่",
+        "confirmMany": "รีสตาร์ต {{count}} เซิร์ฟเวอร์หรือไม่",
+        "liveMayDrop": "เซสชันที่ทำงานอยู่อาจหลุด",
+        "sessionsMayDrop": "เซสชันอาจหลุด",
+        "restartCount": "รีสตาร์ต {{count}} รายการหรือไม่",
+        "restartOne": "รีสตาร์ตหรือไม่",
+        "updateOne": "อัปเดต {{name}}",
+        "retryOne": "ลอง {{name}} อีกครั้ง",
+        "retryAll": "ลองทั้งหมดอีกครั้ง",
+        "updateAllNarrow": "อัปเดตทั้งหมด",
+        "retryAllNarrow": "ลองทั้งหมดอีกครั้ง",
+        "manualHelp": "อัปเดต {{name}} ด้วยตนเอง",
+        "updatingCount": "กำลังอัปเดต {{value0}}",
         "failedCount": "{{value0}} ล้มเหลว"
       },
       "action": {
         "check": "ตรวจหา",
         "retry": "ลองอีกครั้ง",
-        "restart": "รีสตาร์ต"
+        "skipDelay": "ข้ามการหน่วงเวลา",
+        "checkHeldNow": "ตรวจหา {{version}} เดี๋ยวนี้ การตั้งค่าหน่วงเวลายังคงเดิม",
+        "restart": "รีสตาร์ต",
+        "checkForUpdates": "ตรวจหาอัปเดต"
+      },
+      "channel": {
+        "unknownVersion": "Orca {{version}} ไม่ใช่รุ่น release จึงเปลี่ยนช่องทางที่นี่ไม่ได้",
+        "title": "ช่องทาง",
+        "switch": "สลับ",
+        "unvetted": "รุ่นที่ยังไม่ผ่านการตรวจอาจเสียหาย อนุญาตให้ลดรุ่นได้"
       },
       "status": {
         "checking": "กำลังตรวจสอบ…",
+        "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
+        "heldUntil": "พัก {{version}} ไว้จนถึง {{date}}",
+        "heldNarrow": "พัก {{version}} ไว้ · {{date}}",
+        "available": "มี {{version}} ให้อัปเดต",
+        "latestForMac": "ล่าสุดสำหรับ Mac เครื่องนี้",
+        "ready": "{{version}} พร้อมแล้ว",
+        "installing": "กำลังติดตั้ง {{version}}…",
+        "installOnQuit": "ออกเพื่อติดตั้ง",
+        "installBlocked": "การติดตั้งถูกบล็อก",
         "updateFailed": "อัปเดตไม่สำเร็จ",
+        "checkFailed": "ตรวจหาไม่สำเร็จ",
         "notes": "โน้ต",
+        "hideDetails": "ซ่อนรายละเอียด",
+        "showDetails": "แสดงรายละเอียด",
         "details": "รายละเอียด",
         "copyDetails": "คัดลอกรายละเอียด",
-        "copied": "คัดลอกแล้ว"
+        "copied": "คัดลอกแล้ว",
+        "copyFailed": "คัดลอกรายละเอียดไม่ได้",
+        "downloadingPercent": "กำลังดาวน์โหลด {{percent}}",
+        "browserBlockGuidance": "ปิดโปรเซสเบราว์เซอร์ (PID {{pids}}) แล้วลองอีกครั้ง เซิร์ฟเวอร์ยังทำงานต่อ",
+        "browserBlockGuidanceMany": "ปิดโปรเซสเบราว์เซอร์ (PID {{pids}}) แล้วลองอีกครั้ง เซิร์ฟเวอร์ยังทำงานต่อ"
       }
     },
     "linkedAccounts": {
+      "unlink": "เลิกลิงก์",
+      "linkAccount": "ลิงก์บัญชี",
+      "anotherAccount": "บัญชีอื่น",
       "link": "ลิงก์",
+      "waiting": "กำลังรอ {{service}}…",
       "none": "ยังไม่ได้ลิงก์",
-      "retry": "ลองอีกครั้ง"
+      "title": "บัญชีที่ลิงก์ไว้",
+      "signedOutOnHost": "ลงชื่อเข้าใช้ Orca บน {{host}} อีกครั้ง",
+      "signedOut": "ลงชื่อเข้าใช้ Orca อีกครั้ง",
+      "unreachable": "เข้าถึง Orca Cloud ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+      "retry": "ลองอีกครั้ง",
+      "unlinkTitle": "เลิกลิงก์ {{name}} บน {{service}} หรือไม่",
+      "unlinkNoteWorkspace": "บอตที่แชร์ให้จะไม่รู้ตัวตนของผู้ใช้ใน workspace นั้น",
+      "unlinkNote": "บอตที่แชร์ให้จะไม่รู้ตัวตนของผู้ใช้บน {{service}}",
+      "slackOff": "ยังลิงก์ Slack ไม่ได้",
+      "unlinkTitleIn": "เลิกลิงก์ {{name}} ใน {{workspace}} หรือไม่"
     },
     "integrations": {
       "gitea": {
+        "invalidServerUrl": "ป้อน URL ของเซิร์ฟเวอร์ Gitea ที่ถูกต้องแบบ http:// หรือ https://",
+        "serverUrlPlaceholder": "https://git.company.com",
+        "serverUrlLabel": "URL ของเซิร์ฟเวอร์ Gitea",
+        "tokenNeedsServerUrlMessage": "ตั้งค่า <tokenEnv>{{tokenEnv}}</tokenEnv> แล้ว ป้อน URL ของเซิร์ฟเวอร์ Gitea ด้านล่าง (หรือตั้งค่า <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>) เพื่อให้ Orca ส่ง token ไปยัง host ของ Gitea เท่านั้น",
+        "configureServerUrlMessage": "repository สาธารณะตรวจพบได้จาก git remote ตั้งค่า <tokenEnv>{{tokenEnv}}</tokenEnv> และป้อน URL ของเซิร์ฟเวอร์ Gitea ด้านล่าง (หรือตั้งค่า <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv>) สำหรับ repository ส่วนตัว",
+        "saveFailed": "บันทึก URL ของเซิร์ฟเวอร์ Gitea ไม่สำเร็จ",
+        "envOverrideNotice": "<baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> ถูกตั้งค่าในสภาพแวดล้อมนี้และแทนที่ URL ที่บันทึกในการตั้งค่า",
+        "remoteHostUnsupported": "อัปเดต Orca บน host นี้หรือตั้งค่า <baseUrlEnv>{{baseUrlEnv}}</baseUrlEnv> เพื่อกำหนด URL ของเซิร์ฟเวอร์ Gitea",
+        "loadFailed": "โหลด URL ของเซิร์ฟเวอร์ Gitea ที่บันทึกไว้สำหรับ host นี้ไม่ได้",
         "retryLoad": "ลองอีกครั้ง"
       }
     },
     "deleteAccount": {
-      "groupTitle": "บัญชี Orca"
+      "groupTitle": "บัญชี Orca",
+      "title": "ลบบัญชี Orca",
+      "description": "ลบบัญชี Orca และข้อมูลบนคลาวด์อย่างถาวร",
+      "triggerButton": "ลบบัญชี…",
+      "keywords": {
+        "deleteAccount": "delete account ลบบัญชี",
+        "removeAccount": "remove account นำบัญชีออก",
+        "erase": "erase ลบ",
+        "closeAccount": "close account ปิดบัญชี",
+        "gdpr": "GDPR"
+      }
+    },
+    "projects": {
+      "showCheckouts": "แสดง checkout ของ {{name}}",
+      "scripts": "สคริปต์",
+      "overviewDescription": "เลือกโปรเจกต์เพื่อกำหนดค่า repository, secret, hook และค่าเริ่มต้นของ workspace"
     },
     "project": {
+      "header": {
+        "repoCount_one": "{{count}} repository",
+        "repoCount_other": "{{count}} repository",
+        "folderCount_one": "{{count}} โฟลเดอร์",
+        "folderCount_other": "{{count}} โฟลเดอร์"
+      },
       "connectors": {
+        "awsRequired": "ระบุภูมิภาค AWS",
+        "awsTitle": "AWS Secrets Manager",
+        "connectAwsTitle": "เชื่อมต่อ AWS Secrets Manager",
+        "awsLocalHelp": "ใช้ aws CLI ที่ลงชื่อเข้าใช้ไว้บนเครื่องนี้",
+        "awsRegionShort": "ภูมิภาค",
+        "awsRegionPlaceholder": "us-east-1",
+        "awsProfileShort": "โปรไฟล์ (ไม่บังคับ)",
+        "verifyCliLabel": "ตรวจสอบการเชื่อมต่อ CLI",
+        "awsVerifyHelp": "เรียกใช้คำสั่งนี้ใน terminal เพื่อยืนยันว่า AWS CLI ลงชื่อเข้าใช้แล้ว:",
+        "copyVerifyCmd": "คัดลอกคำสั่งตรวจสอบ",
+        "opTitle": "1Password",
+        "connectOpTitle": "เชื่อมต่อ 1Password",
+        "opLocalHelp": "ใช้ 1Password CLI (op) ที่ลงชื่อเข้าใช้ไว้บนเครื่องนี้",
+        "installOpCli": "เอกสาร CLI",
+        "opVaultLabel": "vault เริ่มต้น (ไม่บังคับ)",
+        "opVaultPlaceholder": "Engineering",
+        "opAccountShort": "บัญชี (ไม่บังคับ)",
+        "opAccountPlaceholder": "my.1password.com",
+        "opVerifyHelp": "เรียกใช้คำสั่งนี้ใน terminal เพื่อยืนยันว่า 1Password CLI ลงชื่อเข้าใช้แล้ว:",
+        "providersTitle": "ผู้ให้บริการ secret",
+        "providersDesc": "ดึง secret จากตัวจัดการแทนการบันทึกค่าไว้ใน Orca",
+        "cloudSandboxesRole": "cloud sandbox: role",
+        "notSetUp": "ยังไม่ได้ตั้งค่า",
         "manage": "จัดการ",
-        "setUp": "ตั้งค่า"
+        "setUp": "ตั้งค่า",
+        "cloudSandboxesConnect": "cloud sandbox:"
       },
       "env": {
+        "keyPlaceholder": "ENV_NAME",
         "valuePlaceholder": "ค่า",
         "emptyPlain": "ว่างเปล่า",
+        "editValue": "แก้ไขค่า",
+        "remove": "นำตัวแปรสภาพแวดล้อมออก",
+        "removeShort": "นำตัวแปรออก",
+        "importEmpty": "ไม่พบคู่ KEY=VALUE ที่ถูกต้องในข้อความ .env",
+        "importedOne": "เพิ่ม 1 ตัวแปรแล้ว",
+        "importedMany": "เพิ่ม {{count}} ตัวแปรแล้ว",
+        "invalidNameShort": "ใช้ A–Z, 0–9 และ _",
+        "duplicateName": "มี {{key}} อยู่แล้ว",
+        "removedToast": "นำ {{key}} ออกแล้ว",
         "title": "ตัวแปรสภาพแวดล้อม",
+        "descriptionShort": "ค่าที่ไม่ใช่ secret สำหรับ terminal, agent และ hook",
+        "importDotenv": "นำเข้า .env",
+        "emptyState": "ยังไม่มีตัวแปร",
+        "addVariable": "เพิ่มตัวแปร",
         "edit": "แก้ไข"
       },
       "members": {
-        "addMenu": "เพิ่ม"
+        "anchorRemoveDisabled": "repository เริ่มต้นเป็นแกนของโปรเจกต์นี้และนำออกไม่ได้",
+        "lastMemberRemoveDisabled": "โปรเจกต์ต้องมี repository หรือโฟลเดอร์อย่างน้อยหนึ่งรายการ",
+        "badgeFolder": "โฟลเดอร์",
+        "badgeGit": "git",
+        "badgeInitial": "เริ่มต้น",
+        "localOnlyRemote": "git repository ในเครื่อง (ไม่มี remote)",
+        "defaultRemoteLabel": "remote",
+        "defaultRemoteAria": "git remote เริ่มต้น",
+        "defaultRemotePlaceholder": "origin",
+        "defaultBaseBranchLabel": "branch ฐาน",
+        "defaultBaseBranchAria": "branch ฐานเริ่มต้น",
+        "saveFailed": "บันทึกสมาชิกของโปรเจกต์ไม่ได้ ลองอีกครั้ง",
+        "remove": "นำสมาชิกออก",
+        "upgradedToGit": "ตรวจพบ git repository และเพิ่ม {{name}} เป็น git แล้ว",
+        "refreshNoneFound": "ไม่พบ repository ใหม่ในโฟลเดอร์",
+        "refreshAdded_one": "เพิ่ม {{count}} repository จากโฟลเดอร์แล้ว",
+        "refreshAdded_other": "เพิ่ม {{count}} repository จากโฟลเดอร์แล้ว",
+        "title": "repository และโฟลเดอร์",
+        "description": "workspace ใหม่จะรวมสมาชิกเหล่านี้ การเปลี่ยนแปลงในโฟลเดอร์ที่ลิงก์จะใช้ร่วมกัน",
+        "addMenu": "เพิ่ม",
+        "addPlainFolder": "เพิ่ม repository หรือโฟลเดอร์จากดิสก์…",
+        "refreshFolderRepos": "สแกนโฟลเดอร์หา repository…",
+        "connectGitHubRepo": "เชื่อมต่อ repository ของ GitHub…",
+        "connectGitHubRepoSoon": "GitHub App · มาพร้อม Cloud",
+        "linkExistingSubmenu": "ลิงก์ repository ที่มีอยู่"
       },
       "secrets": {
+        "duplicateName": "มี {{name}} อยู่แล้ว",
+        "whitespaceValueError": "ค่า secret ต้องไม่เป็นช่องว่างอย่างเดียว",
+        "addSecret": "เพิ่ม secret",
+        "editDialogTitle": "แก้ไข {{name}}",
+        "setDialogTitle": "ตั้งค่า {{name}}",
+        "savedOnHost": "บันทึกไว้บน {{host}}",
         "nameLabel": "ชื่อ",
+        "addPlaceholder": "DATABASE_URL",
+        "sourceShort": "แหล่งที่มา",
         "sourceValue": "ค่า",
+        "providerAws": "AWS Secrets Manager",
+        "providerOnePassword": "1Password",
+        "valueOptionalLabel": "ค่า (ไม่บังคับ)",
+        "placeholderVaultShort": "วางค่า secret",
         "hideValue": "ซ่อนค่า",
         "showValue": "แสดงค่า",
+        "awsNotSetup": "ยังไม่ได้ตั้งค่า AWS Secrets Manager สำหรับโปรเจกต์นี้",
+        "setupAws": "ตั้งค่า AWS",
+        "awsSecretIdLabel": "ชื่อ secret หรือ ARN",
+        "placeholderAws": "prod/app/secrets หรือ arn:aws:secretsmanager:…",
+        "optionsLabel": "ตัวเลือก",
+        "placeholderAwsJsonKey": "JSON key (ไม่บังคับ)",
+        "placeholderAwsRegion": "ภูมิภาค AWS (ไม่บังคับ)",
+        "opNotSetup": "ยังไม่ได้ตั้งค่า 1Password สำหรับโปรเจกต์นี้",
+        "setupOp": "ตั้งค่า 1Password",
+        "opRefLabelShort": "การอ้างอิง secret",
+        "placeholderOnePasswordVault": "op://{{vault}}/item/field",
+        "placeholderOnePassword": "op://vault/item/field",
+        "opRefFormatHint": "ใช้ op://<vault>/<item>/<field>",
         "localHost": "อุปกรณ์นี้",
+        "notSet": "ยังไม่ได้ตั้งค่า",
+        "savedOnThisDevice": "บันทึกไว้บนอุปกรณ์นี้",
+        "hostEnvPrefix": "env ของ host",
+        "yamlSourceBadge": "orca.yaml",
+        "setValue": "ตั้งค่า",
+        "moreActions": "การดำเนินการของ secret",
+        "clearValue": "ล้างค่า",
+        "removeSecret": "นำ secret ออก",
+        "removeFailed": "นำ secret {{name}} ออกไม่ได้ ลองอีกครั้ง",
+        "removePartialHosts": "นำ {{name}} ออกแล้ว แต่ล้างค่าที่จัดเก็บไว้บน {{hosts}} ไม่ได้",
+        "saveFailed": "บันทึก secret {{name}} ไม่ได้ ลองอีกครั้ง",
+        "declaredInYaml": "ประกาศไว้ใน orca.yaml",
+        "secretsTitle": "secret",
+        "descriptionShort": "ระบุค่าบนแต่ละ host เมื่อ terminal หรือ agent เริ่มทำงาน",
+        "readySummary": "พร้อม {{ready}} จาก {{total}}",
         "docsLink": "เอกสาร",
-        "checkShort": "ตรวจหา"
+        "targetHost": "การผูกบน host",
+        "checkShort": "ตรวจหา",
+        "emptyState": "ยังไม่มี secret",
+        "hostUnsupported": "อัปเดต Orca บน {{host}} เพื่อจัดการ secret ที่นั่น"
       },
       "hub": {
-        "none": "ไม่มี"
+        "general": "ทั่วไป",
+        "members": "repository และโฟลเดอร์",
+        "secrets": "secret และสภาพแวดล้อม",
+        "hooks": "hook และการล้างข้อมูล",
+        "worktrees": "worktree และไฟล์",
+        "hosts": "host และ runtime",
+        "agents": "ความน่าเชื่อถือของ agent และเบราว์เซอร์",
+        "mcp": "เซิร์ฟเวอร์ MCP",
+        "sourceControl": "Source Control และ GitHub",
+        "memberCount_one": "{{count}} สมาชิก",
+        "memberCount_other": "{{count}} สมาชิก",
+        "envCount": "{{count}} env",
+        "secretCount_one": "{{count}} secret",
+        "secretCount_other": "{{count}} secret",
+        "none": "ไม่มี",
+        "generalDesc": "ชื่อที่แสดง ไอคอน โปรเจกต์ Jira และการแสดงในแถบด้านข้าง",
+        "contextGroup": "บริบทของโปรเจกต์",
+        "contextGroupDesc": "โค้ด secret เซิร์ฟเวอร์ MCP และ hook สำหรับ setup ที่มอบให้ workspace บอต และ sandbox",
+        "membersDesc": "git repository และโฟลเดอร์ที่ไม่ใช่ git ที่รวมอยู่ในโปรเจกต์นี้",
+        "secretsDesc": "ชื่อ secret ที่ประกาศไว้และการผูก vault ในเครื่องของ host",
+        "mcpDesc": "สืบทอดเซิร์ฟเวอร์ MCP ส่วนกลาง สลับเพื่อแทนที่สำหรับโปรเจกต์นี้",
+        "hooksDesc": "สคริปต์ setup และ archive, orca.yaml และการล้าง workspace",
+        "workspaceHostsGroup": "workspace และ host",
+        "workspaceHostsGroupDesc": "checkout เฉพาะ host ค่าเริ่มต้นของ worktree และการกำหนดลักษณะในเครื่อง",
+        "worktreesDesc": "path ที่ใช้ร่วมกัน preset ของ sparse checkout และ formatter",
+        "hostsDesc": "การตั้งค่า host และการกำหนดลักษณะ runtime ในเครื่อง",
+        "agentsDesc": "นโยบายความน่าเชื่อถือของโฟลเดอร์และโปรไฟล์เบราว์เซอร์ที่ใช้ร่วมกัน",
+        "sourceControlDesc": "การซิงก์ fork, บัญชี GitHub และการตั้งค่า AI commit"
+      },
+      "general": {
+        "identityDesc": "ชื่อ ไอคอน และค่าเริ่มต้นทั้งโปรเจกต์"
+      },
+      "worktrees": {
+        "defaultsTitle": "ค่าเริ่มต้นของ worktree",
+        "defaultsDesc": "branch เริ่มต้น ไดเรกทอรี และการแสดงผลสำหรับ worktree ใหม่"
+      },
+      "search": {
+        "connector": "connector ตัวเชื่อมต่อ",
+        "secretsManager": "secrets manager ตัวจัดการ secret",
+        "variables": "variables ตัวแปร",
+        "multiRepo": "multi-repo หลาย repo",
+        "members": "members สมาชิก",
+        "repositories": "repositories repository",
+        "folders": "folders โฟลเดอร์"
       }
+    },
+    "projectGroup": {
+      "upgradedToMultiRepo": "อัปเกรด \"{{name}}\" เป็นโปรเจกต์แบบหลาย repo แล้ว",
+      "upgradeUnavailable": "กลุ่มนี้ไม่มี repository ในเครื่องให้อัปเกรด",
+      "upgradeBannerTitle": "อัปเกรดเป็นโปรเจกต์แบบหลาย repo",
+      "upgradeBannerDescription": "แปลงกลุ่มโฟลเดอร์นี้เป็นโปรเจกต์แบบหลาย repo เดียว ที่มี worktree ทำงานประสานกันและ Source Control รวมไว้ที่เดียว hook และ workspace ที่กำหนดเองจะคงไว้",
+      "upgradeButton": "อัปเกรดเป็นโปรเจกต์แบบหลาย repo",
+      "upgradedToMultiRepoSessionRekeyWarning": "อัปเกรด \"{{name}}\" เป็นโปรเจกต์แบบหลาย repo แล้ว แต่ยังลิงก์แชตที่มีอยู่ใหม่ไม่ได้ รีสตาร์ต Orca เพื่อลิงก์ให้เสร็จ"
     },
     "experimental": {
       "bunAotRuntime": {
+        "title": "runtime Bun AOT",
+        "description": "ดาวน์โหลด runtime แบบคอมไพล์ล่วงหน้าเมื่อต้องการ สำหรับตัวช่วยเบื้องหลัง (daemon, scanner, backend) เพื่อลดหน่วยความจำและเวลาเริ่มต้น",
+        "copy": "ดาวน์โหลด runtime ตัวช่วย Bun AOT ที่คอมไพล์แล้วเมื่อต้องการ (~88 MB) และรันตัวช่วยเบื้องหลังของ Orca แบบเนทีฟเพื่อลดการใช้ RAM และเวลาเริ่มต้น ต้องรีสตาร์ต ปิดได้ทุกเมื่อเพื่อกลับไปใช้ runtime Electron มาตรฐาน",
+        "active": "ใช้งานอยู่ในเซสชันนี้",
+        "toggleLabel": "เปิด/ปิด runtime Bun AOT",
+        "restartBanner": "รีสตาร์ต Orca เพื่อใช้การเปลี่ยน runtime",
+        "restarting": "กำลังรีสตาร์ต…",
         "restartNow": "รีสตาร์ตเดี๋ยวนี้",
+        "dialog": {
+          "disableTitle": "รีสตาร์ตเพื่อกลับไปใช้ runtime มาตรฐาน",
+          "readyTitle": "runtime Bun AOT พร้อมแล้ว",
+          "downloadTitle": "กำลังดาวน์โหลด runtime Bun AOT",
+          "disableDesc": "Orca จะสลับกลับไปใช้ runtime ตัวช่วย Electron มาตรฐานเมื่อรีสตาร์ต",
+          "readyDesc": "รีสตาร์ต Orca เพื่อเปิดตัวช่วยเบื้องหลังด้วย runtime Bun AOT ที่คอมไพล์แล้ว",
+          "downloadDesc": "กำลังดึงไบนารีตัวช่วย Bun AOT แบบเนทีฟสำหรับเครื่องนี้ ยกเลิกได้ทุกเมื่อเพื่อใช้ runtime มาตรฐานต่อ"
+        },
+        "verifying": "กำลังตรวจสอบ checksum…",
+        "stalled": "การดาวน์โหลดหยุดชะงัก — ไม่ได้รับข้อมูลเป็นเวลา {{seconds}} วินาที",
+        "failed": "ดาวน์โหลดไม่สำเร็จ",
+        "downloading": "กำลังดาวน์โหลด…",
+        "stalledHint": "การดาวน์โหลดไม่คืบหน้า ลองอีกครั้งหรือยกเลิกตอนนี้แล้วใช้ runtime มาตรฐานต่อ",
+        "later": "รีสตาร์ตภายหลัง",
+        "escapeHatch": "ยกเลิกและใช้ runtime มาตรฐาน",
+        "retry": "ลองดาวน์โหลดอีกครั้ง",
         "kw": {
+          "bun": "bun",
+          "aot": "aot",
+          "runtime": "runtime",
           "memory": "memory หน่วยความจำ",
-          "performance": "performance ประสิทธิภาพ"
+          "performance": "performance ประสิทธิภาพ",
+          "startup": "startup การเริ่มต้น"
         }
+      }
+    },
+    "recoverServer": {
+      "errors": {
+        "busy": "host นี้กำลังอัปเดต ย้อนกลับ หรือกู้คืน ลองอีกครั้งเมื่อเสร็จ",
+        "noActivatedServer": "host นี้ไม่มีเซิร์ฟเวอร์ Orca ที่เปิดใช้งาน",
+        "chatsRunning": "มีแชตทำงานอยู่บนเซิร์ฟเวอร์นี้ ปิดแชตก่อนรีสตาร์ต",
+        "unverifiedRunningChats": "Orca ยืนยันไม่ได้ว่าเซิร์ฟเวอร์ไม่มีแชตที่ทำงานอยู่ ลองอีกครั้งเมื่อ host ตอบกลับ",
+        "terminalCountStale": "จำนวน terminal ไม่เป็นปัจจุบันก่อนหยุด รีสตาร์ตอีกครั้ง",
+        "daemonKeptRunning": "เซิร์ฟเวอร์ Orca ของ host นี้รีสตาร์ตแล้ว แต่ daemon ของ terminal ยังทำงานอยู่เพราะมี terminal เปิดอยู่ขณะหยุด terminal จึงอาจยังเข้าถึงเครือข่ายในเครื่องไม่ได้",
+        "stoppedButDidNotStart": "เซิร์ฟเวอร์ Orca ของ host นี้หยุดแล้วแต่ไม่เริ่มใหม่ ({{outcome}}) เชื่อมต่อใหม่เพื่อเริ่ม",
+        "restartedEndedSshSession": "เซิร์ฟเวอร์ Orca ของ host นี้รีสตาร์ตแล้ว แต่ terminal ยังผูกกับเซสชัน SSH ที่สิ้นสุดแล้ว: daemon ของ terminal ยังทำงานอยู่ หรือการเชื่อมต่อนี้เปิดเซสชัน SSH ใหม่สำหรับทุกคำสั่ง เปิดการใช้การเชื่อมต่อ SSH ซ้ำ",
+        "clearedButDidNotStartDetail": "ล้าง lock แล้ว แต่เซิร์ฟเวอร์ Orca ของ host นี้ไม่เริ่ม: {{detail}}",
+        "clearedButDidNotStartOutcome": "ล้าง lock แล้ว แต่เซิร์ฟเวอร์ Orca ของ host นี้ไม่เริ่ม ({{outcome}}) เชื่อมต่อใหม่เพื่อเริ่ม",
+        "noStaleLockRecovery": "เซิร์ฟเวอร์ Orca ของ host นี้ไม่มีการกู้คืน lock ที่ค้าง",
+        "predatesRecovery": "เซิร์ฟเวอร์ Orca ของ host นี้เก่ากว่าการกู้คืน lock ที่ค้าง",
+        "serverTooOld": "เซิร์ฟเวอร์ Orca ของ host นี้เก่าเกินกว่าที่ Orca จะล้าง lock จากที่นี่ได้",
+        "unreadableAnswer": "เซิร์ฟเวอร์ Orca ของ host นี้ไม่ได้ตอบการตรวจสอบ lock ที่ค้างในรูปแบบที่ Orca เข้าใจ"
+      }
+    },
+    "terminalImport": {
+      "errors": {
+        "fileTooLarge": "ไฟล์ config ใหญ่เกินกว่าจะนำเข้า ({{size}} ไบต์, ขีดจำกัด {{limit}})",
+        "invalidSource": "แหล่งนำเข้า {{appName}} ไม่ถูกต้อง",
+        "notRegularFile": "path ของ config ไม่ใช่ไฟล์ปกติ",
+        "readConfigFallback": "อ่าน config ไม่ได้",
+        "readFailed": "อ่าน config ไม่ได้: {{message}}",
+        "readFileFallback": "อ่านไฟล์ config ไม่ได้"
       }
     }
   },
@@ -2099,6 +2528,7 @@
     "lib": {
       "agent": {
         "catalog": {
+          "760bc6883d": "Codex",
           "0708ed89f1": "Claude"
         }
       },
@@ -2131,7 +2561,9 @@
       },
       "activateAiVaultStructuredSession": {
         "chatOpenDismiss": "ปิด",
-        "chatOpenRetry": "ลองอีกครั้ง"
+        "chatOpenRetry": "ลองอีกครั้ง",
+        "chatOpenShowDetails": "แสดงรายละเอียด",
+        "chatOpenHideDetails": "ซ่อนรายละเอียด"
       },
       "rateLimits": {
         "errors": {
@@ -2152,6 +2584,7 @@
         "8c197f74a1": "เบราว์เซอร์",
         "3fc3db144f": "คำสั่งด่วน",
         "a9fb10afca": "terminal",
+        "13241992bd": "ทั่วไป",
         "ded9e9032f": "รายการตรวจสอบเริ่มต้นใช้งาน",
         "b49abbd2f7": "agent",
         "artifactsTitle": "artifact",
@@ -2243,6 +2676,7 @@
         "f0470c7383": "ขั้นสูง",
         "d6b0a96f32": "เพิ่มโปรเจกต์",
         "969a8bff66": "โปรเจกต์",
+        "23bb365554": "orca.yaml",
         "f660aa1454": "กำลังเชื่อมต่อ",
         "notConnected": "ยังไม่ได้เชื่อมต่อ",
         "connectingHost": "กำลังเชื่อมต่อ…",
@@ -2324,6 +2758,8 @@
         "linearWorktreesColumn": "workspace",
         "gitlabViewIssues": "issue",
         "linearProjectPlaceholder": "โปรเจกต์",
+        "memberCount_one": "{{count}} สมาชิก",
+        "memberCount_other": "{{count}} สมาชิก",
         "groupUnassigned": "ยังไม่ได้มอบหมาย"
       },
       "Terminal": {
@@ -2331,7 +2767,10 @@
       },
       "UpdateCard": {
         "3553a8672f": "รายละเอียด",
-        "a726967bd3": "ปิด"
+        "09a55c39b5": "กำลังติดตั้ง…",
+        "a726967bd3": "ปิด",
+        "5194358929": "ซ่อนรายละเอียด",
+        "8bc9e17d8f": "แสดงรายละเอียด"
       },
       "WorktreeJumpPalette": {
         "ac037cfac2": "ย้าย",
@@ -3349,6 +3788,7 @@
           "da62578d9d": "การใช้งาน"
         },
         "StatsPane": {
+          "7d26110cea": "Codex",
           "85457c02fe": "Claude"
         },
         "UsageOverviewPane": {
@@ -3363,6 +3803,7 @@
         "usage": {
           "overview": {
             "model": {
+              "eb220d193b": "Codex",
               "544d6d4c16": "Claude"
             },
             "sections": {
@@ -3394,7 +3835,10 @@
           "checkNow": "ตรวจสอบอีกครั้ง"
         },
         "SkillFreshnessStatusPill": {
-          "details": "รายละเอียด"
+          "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
+          "details": "รายละเอียด",
+          "checking": "กำลังตรวจสอบ…",
+          "checkFailed": "ตรวจหาไม่สำเร็จ"
         },
         "SkillCard": {
           "01c5a16e01": "เลือก {{value0}}"
@@ -3406,6 +3850,7 @@
           "69236de8d6": "กำลังตรวจสอบ…"
         },
         "SkillInstallTargetFields": {
+          "7a366323e7": "โฟลเดอร์",
           "0e5b43a9e3": "workspace",
           "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้"
         },
@@ -3428,6 +3873,8 @@
         },
         "count": {
           "selected": "เลือก {{count}} รายการ",
+          "deleteFolder_one": "{{count}} โฟลเดอร์",
+          "deleteFolder_other": "{{count}} โฟลเดอร์",
           "skill_one": "{{count}} skill",
           "skill_other": "{{count}} skill"
         },
@@ -3458,7 +3905,8 @@
         },
         "skillPlanOpCopy": {
           "link": "ลิงก์",
-          "needsAttention": "ต้องดำเนินการ"
+          "needsAttention": "ต้องดำเนินการ",
+          "replace": "แทนที่"
         }
       },
       "sidebar": {
@@ -4838,49 +5286,212 @@
       },
       "shared": {
         "MacFolderAccessFixDialog": {
+          "restarting": "กำลังรีสตาร์ต…",
           "restart": "รีสตาร์ต"
         }
       },
       "settings": {
-        "AccountsPane": {
-          "b398b834c9": "ล้าง",
-          "f2a265f8c7": "ค่าเริ่มต้นของระบบ",
-          "26ef4b55be": "Claude",
-          "9baf45d071": "อุปกรณ์นี้",
-          "2358ac71d2": "ค่าเริ่มต้นของ WSL",
-          "8619f9afa9": "WSL",
-          "9dd50d3f75": "ขั้นสูง",
-          "3a30aaf526": "เมื่อสักครู่",
-          "accountScopeRemoteServerUnnamed": "เซิร์ฟเวอร์ระยะไกล",
-          "codexLoginLinkCopied": "คัดลอกแล้ว",
-          "codexLoginLinkCopy": "คัดลอกลิงก์",
-          "opencodeGo": {
-            "apiKey": {
-              "checking": "กำลังตรวจสอบ…"
+        "keep": {
+          "local": {
+            "main": {
+              "up": {
+                "to": {
+                  "date": {
+                    "setting": {
+                      "f4c23aee76": "อัปเดต main ในเครื่องให้เป็นปัจจุบันเสมอ"
+                    }
+                  }
+                }
+              }
             }
           }
         },
+        "AccountsPane": {
+          "locationSaveFailed": "บันทึกตำแหน่งบัญชีไม่ได้ ลองอีกครั้ง",
+          "ae3b21eb6c": "opencode.ai/workspace/wrk_…/go",
+          "51c9104e13": "ดูได้จาก URL หลังลงชื่อเข้าใช้ opencode.ai (เช่น",
+          "b398b834c9": "ล้าง",
+          "316ca4e610": "ลืม cookie",
+          "a122332371": "wrk_… (เว้นว่างเพื่อค้นหาอัตโนมัติ)",
+          "dbdb0b0bd8": "แทนที่ workspace ID",
+          "d70a5287a4": "แทนที่ workspace ID หากการค้นหาอัตโนมัติล้มเหลว (ไม่บังคับ)",
+          "d5267cce63": ") cookie auth ยังใช้ค้นหา workspace ได้ แต่ auth อย่างเดียวไม่พอสำหรับการใช้งาน auth ของ OpenCode Go เป็นแบบเว็บและใช้ร่วมกันระหว่าง terminal ของ Windows และ WSL",
+          "62ab430f94": "วาง header Cookie ทั้งหมดจาก DevTools ของเบราว์เซอร์ → Network → คำขอใดก็ได้ของ opencode.ai รวมถึง __Host-console_session (เช่น",
+          "37b4b4a3f7": "auth=…; __Host-console_session=…",
+          "67e3c33670": "cookie เซสชันของ OpenCode Go",
+          "0335bd31d5": "วาง header Cookie ทั้งหมดของ opencode.ai รวมถึง __Host-console_session เพื่อดึงขีดจำกัดอัตรา",
+          "ea631977b5": "กำหนดค่าผู้ให้บริการ OpenCode Go",
+          "4ac10b4d08": "OpenCode Go",
+          "c2aee76420": "ดึงข้อมูลรับรอง OAuth จาก Gemini CLI ที่ติดตั้งในเครื่องเพื่อยืนยันตัวตนกับ Google สำหรับ {{value0}} ใช้ข้อมูลรับรองที่ออกให้แอป Gemini CLI ไม่ใช่ Orca อาจใช้ไม่ได้หาก Google อัปเดต CLI ใช้ตามความเสี่ยงของผู้ใช้เอง",
+          "96f3649526": "ใช้ข้อมูลรับรองของ Gemini CLI (ทดลอง)",
+          "d676c41fc6": "ดึงข้อมูลรับรอง OAuth จาก Gemini CLI ที่ติดตั้งในเครื่องเพื่อยืนยันตัวตนกับ Google ใช้ข้อมูลรับรองที่ออกให้แอป Gemini CLI ไม่ใช่ Orca อาจใช้ไม่ได้หาก Google อัปเดต CLI ใช้ตามความเสี่ยงของผู้ใช้เอง",
+          "0c7f915b01": "ใช้ข้อมูลรับรองของ Gemini CLI",
+          "973741a871": "เก็บเซสชัน Gemini CLI ที่มีอยู่ไว้ใช้ได้ ข้อมูลรับรอง Gemini ไม่ได้ลงชื่อเข้าใช้ Antigravity ให้",
+          "0c64dc2a64": "Gemini CLI (รุ่นเก่า)",
+          "3d245ef7d9": "Codex รายงานว่าการลงชื่อเข้าใช้นี้ล้าสมัย",
+          "589eba1eee": "ต้องยืนยันตัวตนใหม่",
+          "b4c9450319": "ไม่มีบัญชี Codex ที่จัดการไว้สำหรับ {{value0}} Orca จะใช้การลงชื่อเข้าใช้ Codex ค่าเริ่มต้นของระบบในสภาพแวดล้อมนั้นจนกว่าจะเพิ่มบัญชีที่นี่",
+          "93c47b333a": "ต้องลงชื่อเข้าใช้",
+          "f2a265f8c7": "ค่าเริ่มต้นของระบบ",
+          "94d351af4a": "บัญชี AI",
+          "ef91cfa06b": "Codex",
+          "3fe7862418": "ไม่มีบัญชี Claude ที่จัดการไว้สำหรับ {{value0}} Orca จะใช้การลงชื่อเข้าใช้ Claude ค่าเริ่มต้นของระบบในสภาพแวดล้อมนั้นจนกว่าจะเพิ่มบัญชีที่นี่",
+          "fcc4093fc1": "ใช้การลงชื่อเข้าใช้ Codex บน {{value0}}",
+          "26ef4b55be": "Claude",
+          "2743cdc0af": "อัปเดตบัญชี Claude ไม่สำเร็จ",
+          "f921d32606": "อัปเดตบัญชี Claude แล้ว",
+          "5bf8764953": "อัปเดตบัญชี Codex ไม่สำเร็จ",
+          "9baf45d071": "อุปกรณ์นี้",
+          "2358ac71d2": "ค่าเริ่มต้นของ WSL",
+          "ad47a33f72": "กำลังโหลด WSL",
+          "8619f9afa9": "WSL",
+          "46cf7e7495": "ตำแหน่งบัญชี",
+          "0b4591ff93": "เลือกสภาพแวดล้อมในเครื่องที่จะตรวจสอบ และตำแหน่งที่จะเพิ่มบัญชี Claude และ Codex ที่จัดการใหม่",
+          "0c67a2a1aa": "WSL ใช้ไม่ได้บนเครื่องนี้",
+          "2cd197025c": "เลือกว่าจะตรวจสอบและเพิ่มบัญชีผู้ให้บริการใน {{value0}} หรือ WSL",
+          "fd62f37c24": "การลงชื่อเข้าใช้ Codex บน {{value0}} ล้าสมัย",
+          "e4a28e8894": "ลงชื่อเข้าใช้ Codex บน {{value0}} อีกครั้งก่อนเริ่มเซสชันใหม่",
+          "75ca9b718e": "Codex รายงานว่าบัญชีที่ใช้งานอยู่ต้องลงชื่อเข้าใช้ใหม่ ยืนยันตัวตนอีกครั้งก่อนเริ่มเซสชัน Codex ใหม่",
+          "e05d0ff737": "ใช้การลงชื่อเข้าใช้ Claude บน {{value0}}",
+          "2f24f244a4": "ต้องมี cookie ของ MiniMax",
+          "8e6f0cb1d8": "ไม่ได้บันทึก cookie ของ MiniMax",
+          "8d61637a77": "บันทึก cookie ของ MiniMax แล้ว",
+          "b43e761fe5": "อัปเดต cookie ของ MiniMax ไม่สำเร็จ",
+          "5d63bbfbec": "MiniMax",
+          "33bba5ad83": "วาง cookie เซสชันของ MiniMax เพื่อดึงขีดจำกัดอัตราในเครื่อง",
+          "23afe8f226": "ยังไม่บันทึก",
+          "f38b9cc4bd": "แทนที่",
+          "9dd50d3f75": "ขั้นสูง",
+          "174fb408f9": "ไม่ต้องแก้ค่าเริ่มต้นเหล่านี้ เว้นแต่การรีเฟรชการใช้งาน MiniMax ชี้ไปยัง workspace หรือโมเดลผิด",
+          "bf160bb6c0": "แทนที่ Group ID",
+          "b1e2743313": "ไม่บังคับ เว้นว่างเพื่อใช้ minimax_group_id_v2 จาก cookie",
+          "0747d6391a": "ใช้ Group ID จาก cookie",
+          "4ff2af7524": "ชื่อโมเดลสำหรับการใช้งาน",
+          "5cf4b0f85f": "ชื่อโมเดลคั่นด้วยจุลภาค (ไม่บังคับ) ใช้ general ไว้ เว้นแต่ MiniMax ส่งข้อผิดพลาดเฉพาะโมเดล",
+          "3c92b0d31c": "general",
+          "0d8e77bc40": "เปิดคอนโซล",
+          "0b8c1c7e02": "จัดเก็บในเครื่อง",
+          "43d7a45b97": "วิธีคัดลอก",
+          "b8a4f21c3e": "วาง header Cookie จาก DevTools",
+          "53f7b8c7a2": "รีเฟรชล่าสุด: {{value0}}",
+          "31d24a4e87": "cookie จะหมดอายุเมื่อลงชื่อออกในเบราว์เซอร์",
+          "3a30aaf526": "เมื่อสักครู่",
+          "24560fe830": "เปิด DevTools",
+          "4cab0fa42d": "ไปที่แท็บ Network แล้วเปิด Preserve log",
+          "bee4e63e1c": "โหลดหน้าใหม่",
+          "87f814af6f": "กรองด้วย remains แล้วเลือกคำขอ coding_plan/remains",
+          "435df0ee51": "ใต้ Request Headers ให้คัดลอกค่า Cookie",
+          "7492fb3bba": "วางที่นี่แล้วคลิกบันทึก",
+          "9fec52de4b": "วิธีคัดลอก cookie",
+          "remoteServerFallback": "เซิร์ฟเวอร์ระยะไกล",
+          "loadAccountsFailed": "โหลดบัญชีผู้ให้บริการไม่ได้",
+          "accountScopePrefix": "ขอบเขตบัญชี",
+          "accountScopeRemoteServerUnnamed": "เซิร์ฟเวอร์ระยะไกล",
+          "remoteEmptyClaudeAccounts": "ไม่มีบัญชี Claude ที่จัดการไว้บน {{value0}} ระบบใช้การลงชื่อเข้าใช้ Claude ค่าเริ่มต้น เพิ่มบัญชีบนเซิร์ฟเวอร์นั้น",
+          "remoteEmptyCodexAccounts": "ไม่มีบัญชี Codex ที่จัดการไว้บน {{value0}} ระบบใช้การลงชื่อเข้าใช้ Codex ค่าเริ่มต้น เพิ่มบัญชีบนเซิร์ฟเวอร์นั้น",
+          "codexSystemDefaultCustomProvider": "ผู้ให้บริการแบบกำหนดเอง — ไม่ติดตามการใช้งาน",
+          "codexSystemDefaultNeedsSignIn": "ไม่พบการลงชื่อเข้าใช้ Codex สำหรับ {{value0}}",
+          "codexConfigSyncMissingSource": "Codex ยังใช้การตั้งค่าที่ซิงก์ครั้งล่าสุดเพราะไม่มี {{value0}} กู้คืนไฟล์นั้นเพื่อซิงก์ต่อ",
+          "codexConfigSyncBlankSource": "Codex ยังใช้การตั้งค่าที่ซิงก์ครั้งล่าสุดเพราะ {{value0}} ว่างเปล่า ซึ่งเป็นเรื่องปกติขณะโฟลเดอร์ที่ซิงก์ดาวน์โหลดไม่เสร็จ",
+          "codexConfigSyncManagedHomeUnavailable": "Orca อ่านไฟล์ Codex ของบัญชีนี้ไม่ได้ในขณะนี้ การตั้งค่าจึงอาจไม่ซิงก์ ปกติจะหายเอง — โปรแกรมป้องกันไวรัสหรือเครื่องมือสำรองข้อมูลอาจล็อกไฟล์ชั่วคราว",
+          "codexConfigSyncUnreadableSource": "Codex ยังใช้การตั้งค่าที่ซิงก์ครั้งล่าสุดเพราะอ่าน {{value0}} ไม่ได้ ตรวจสอบสิทธิ์ของไฟล์นั้น",
+          "codexLoginLinkPending": "Codex เปิดลิงก์ลงชื่อเข้าใช้นี้ในเบราว์เซอร์แล้ว คัดลอกลิงก์เพื่อลงชื่อเข้าใช้ที่อื่นให้เสร็จ เช่น หน้าต่างส่วนตัวหรือโปรไฟล์อื่น",
+          "codexLoginLinkCopied": "คัดลอกแล้ว",
+          "codexLoginLinkCopy": "คัดลอกลิงก์",
+          "codexLoginLinkCopyFailed": "คัดลอกลิงก์ไม่ได้",
+          "d6f1b9b6a2": "ต้องมี API key ของ MiniMax",
+          "7c5d8a4e1b": "ไม่ได้บันทึก API key ของ MiniMax",
+          "4d2c7b9e83": "บันทึก API key ของ MiniMax แล้ว",
+          "f8a4b9d210": "endpoint ของ MiniMax",
+          "0b3a9f6c2e": "เลือก host ที่ตรงกับบัญชี ทั้งต่างประเทศ (platform.minimax.io) และจีน (platform.minimaxi.com) รองรับทั้ง cookie เซสชันและ API key",
+          "83b6a1f7c4": "API key ของ MiniMax",
+          "4f2c8a7e1b": "วาง API key ของ MiniMax",
+          "a7b1e3c5d2": "ลืม key",
+          "usageTracking": "กำหนดค่าการติดตามการใช้งาน MiniMax สำหรับบัญชี",
+          "credentialsNotSet": "ยังไม่ได้ตั้งค่าข้อมูลรับรอง",
+          "selectedEndpointStorage": "จัดเก็บในเครื่องและส่งไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน",
+          "endpointOverseas": "ต่างประเทศ (platform.minimax.io)",
+          "endpointChina": "จีน (platform.minimaxi.com)",
+          "openSelectedConsole": "เปิด {{url}} ในเบราว์เซอร์แล้วลงชื่อเข้าใช้",
+          "cookieSelectedEndpoint": "จัดเก็บในเครื่องและส่งไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน",
+          "copySelectedConsoleCookie": "เปิดคอนโซลที่เลือก ลงชื่อเข้าใช้ แล้วคัดลอก header Cookie ของคำขอจาก DevTools (Network → คำขอ remains ใดก็ได้ → Cookie)",
+          "apiKeySelectedEndpoint": "วาง API key จากคอนโซล MiniMax → API keys จัดเก็บในเครื่องและส่งไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน API key มีลำดับความสำคัญเหนือ cookie",
+          "apiKeyInstructions": "คัดลอก API key จากคอนโซล MiniMax → API keys API key ที่บันทึกไว้มีลำดับความสำคัญเหนือ cookie ใช้ลืม key เพื่อกลับไปใช้ cookie",
+          "opencodeGo": {
+            "apiKey": {
+              "description": "แทนที่ (ไม่บังคับ) มิฉะนั้น Orca จะใช้ key ที่ OpenCode บันทึกไว้เมื่อเรียก /connect แล้วจึงใช้ OPENCODE_API_KEY",
+              "label": "API key ของ OpenCode Go",
+              "placeholder": "เว้นว่างเพื่อใช้ key ที่บันทึกโดย /connect หรือ OPENCODE_API_KEY",
+              "help": "ใช้สำหรับการใช้งาน OpenCode Go ในแถบสถานะ cookie เซสชันด้านล่างจำเป็นเฉพาะบัญชีคอนโซลรุ่นเก่า (OpenCode Black)",
+              "checking": "กำลังตรวจสอบ…",
+              "unavailable": "ไม่มีสถานะ",
+              "9447604f08": "API key ของ OpenCode Go"
+            }
+          },
+          "remoteScopeLocalAccountsKeptHostPicker": "บัญชีที่จัดการบนเดสก์ท็อปนี้ไม่เปลี่ยนแปลง เลือกคอมพิวเตอร์เครื่องนี้ในเมนู host ด้านบนของการตั้งค่าเพื่อดู",
+          "apiKeyUpdateFailed": "อัปเดต API key ของ MiniMax ไม่สำเร็จ",
+          "91a1b78e67": "ตำแหน่งบัญชี",
+          "89b9a151c3": "บัญชี Claude",
+          "bd16d363ed": "บัญชี Codex",
+          "4d274a02f0": "cookie เซสชันของ OpenCode Go",
+          "4d41177f74": "cookie เซสชันของ MiniMax",
+          "109431f707": "workspace id ของ OpenCode Go",
+          "340d6f7a85": "แต่ละบัญชีเก็บบริบทการลงชื่อเข้าใช้ในเครื่องของตัวเองใน Orca การยืนยันตัวตนของบัญชีอยู่บนอุปกรณ์นี้"
+        },
         "AdvancedPane": {
           "40b29e0bf3": "รีสตาร์ต",
-          "89958d7edf": "ต้องรีสตาร์ต"
+          "87a2cb2ac8": "Orca ใช้โหมดเครือข่ายนี้เมื่อเริ่มทำงาน",
+          "89958d7edf": "ต้องรีสตาร์ต",
+          "b3ad629640": "ใช้เฉพาะเมื่อ VPN หรือ proxy ขององค์กรทำให้การดาวน์โหลดอัปเดตล้มเหลวด้วยข้อผิดพลาดโปรโตคอล HTTP/2 มีผลกับเครือข่าย Electron ทั้งหมดหลังรีสตาร์ต",
+          "6627e75c92": "อธิบายความเข้ากันได้ของ HTTP/1.1",
+          "e9506d3377": "ความเข้ากันได้ของ HTTP/1.1",
+          "8b7a8df299": "วิธีแก้ปัญหาระดับล่างสำหรับการแก้ไขปัญหากับทีมสนับสนุน",
+          "8d8d8ac599": "ความเข้ากันได้",
+          "network": "เครือข่าย",
+          "networkDescription": "การกำหนดเส้นทางเครือข่ายระดับแอปสำหรับ proxy และสภาพแวดล้อมองค์กร"
         },
         "AgentSkillSetupPanel": {
           "5289300939": "ยังไม่ได้ติดตั้ง",
+          "68a468752e": "กำลังตรวจสอบ…",
           "c689392435": "ตรวจสอบอีกครั้ง",
           "retrySetup": "ลองอีกครั้ง",
+          "installing": "กำลังติดตั้ง…",
+          "hostUnavailable": "Orca ยังติดตั้ง skill บนเครื่องของ workspace นี้ไม่ได้",
+          "replaceWithOrcaCopy": "แทนที่ด้วยของ Orca",
           "copyCommandAria": "คัดลอกคำสั่ง",
           "ed197f59a2": "คัดลอกคำสั่ง",
-          "setupFailed": "setup ไม่สำเร็จ"
+          "failedToCopyCommand": "คัดลอกคำสั่งไม่สำเร็จ",
+          "copiedCommand": "คัดลอกคำสั่งแล้ว",
+          "5f818f12ab": "กำลังเตรียม…",
+          "setupFailed": "setup ไม่สำเร็จ",
+          "runCommandDescription": "กด Enter เพื่อเรียกใช้คำสั่ง",
+          "4c05b9d7cb": "กำลังเตรียม terminal สำหรับ setup",
+          "setupCommandFailed": "คำสั่ง setup จบการทำงานด้วยรหัส {{value0}} ข้อผิดพลาดนี้จะหายไปหลังลองอีกครั้งสำเร็จ"
         },
         "AgentsPane": {
+          "d83834f5e6": "กำลังตรวจหา agent ที่ติดตั้งไว้…",
           "024bd95089": "agents agent",
+          "e8da2af684": "พร้อมให้ติดตั้ง",
+          "ed3e110e61": "ตรวจพบ",
+          "03e1a5081a": "บน {{value0}}",
+          "25a41a9aad": "ตรวจหา agent ที่ติดตั้งบนเซิร์ฟเวอร์นี้อีกครั้ง",
+          "remoteDetectionFailed": "ตรวจหา agent ที่ติดตั้งไว้ไม่ได้ ตรวจสอบการเชื่อมต่อ host แล้วลองอีกครั้ง",
           "retryDetection": "ลองอีกครั้ง",
+          "f9f127d664": "แทนที่ path หรือชื่อไบนารี และแก้ไขอาร์กิวเมนต์การเปิดหรือสภาพแวดล้อมเริ่มต้นของ agent นี้",
           "fe4d630c94": "เอกสาร",
           "5200dac9da": "รีเซ็ต",
           "2e45ca29b6": "คำสั่ง",
+          "1c9a9679ec": "ความพร้อมใช้งานของ {{value0}}",
           "0d9e293a02": "รีเฟรช",
           "c9b33eb5c0": "กำลังรีเฟรช…",
-          "cfb3f35775": "อาร์กิวเมนต์"
+          "13647f9f80": "อ่าน PATH ของ shell อีกครั้งและตรวจหา agent ที่ติดตั้งไว้ใหม่",
+          "cfb3f35775": "อาร์กิวเมนต์",
+          "6f99bf5dd0": "ไม่มีอาร์กิวเมนต์เริ่มต้น",
+          "8fbe1f37c1": "สภาพแวดล้อม",
+          "2d133152fa": "ไม่มีสภาพแวดล้อมเริ่มต้น",
+          "3f1bdf3cb4": "ข้อความสภาพแวดล้อมใหญ่เกินกว่าจะแยกวิเคราะห์อย่างปลอดภัย",
+          "codexSessionSource": "นำเข้าการสนทนา Codex จาก",
+          "codexSessionSourceInfo": "เกี่ยวกับการนำเข้าการสนทนา Codex"
         },
         "AppearancePane": {
           "dc29f3cc0d": "แถบด้านข้าง",
@@ -4942,6 +5553,12 @@
           "bf16ef0af2": "ปิด",
           "3f6892f307": "เปิด"
         },
+        "AdvancedNetworkSettingsSection": {
+          "c46cdbbd4e": "เครือข่าย"
+        },
+        "GeneralUpdateSettingsSection": {
+          "6d27bd46e3": "ตรวจหาอัปเดต"
+        },
         "WarpThemeImportModal": {
           "clear_all": "ล้างทั้งหมด",
           "select_all": "เลือกทั้งหมด",
@@ -4962,6 +5579,9 @@
         },
         "MobileEmulatorExamples": {
           "edf13dd03b": "คัดลอก"
+        },
+        "MobileEmulatorSettingsPane": {
+          "b5e2d93e01": "กำลังตรวจสอบ…"
         },
         "NotificationsPane": {
           "145227ca2b": "เปิดการตั้งค่า"
@@ -4985,8 +5605,10 @@
           "a9a564b7e7": "คัดลอก {{value0}}"
         },
         "RepositoryHooksSection": {
+          "39da2ae12f": "orca.yaml",
           "c9bc1bfd8f": "ขั้นสูง",
           "b113344b6a": "แก้ไข",
+          "673a7fd10e": "กำลังตรวจสอบ…",
           "83dc78202a": "ในเครื่องเท่านั้น",
           "81057d5f71": "กำลังบันทึก…",
           "da37d6f10e": "คัดลอก",
@@ -5001,6 +5623,7 @@
           "custom": "กำหนดเอง"
         },
         "RepositoryPane": {
+          "setupKindFolder": "โฟลเดอร์",
           "cloningHost": "กำลัง clone…",
           "cloneHost": "clone",
           "cloneFromUrl": "clone จาก URL",
@@ -5025,6 +5648,7 @@
           "ffc3b26b26": "ใช้ค่าส่วนกลาง"
         },
         "RuntimeEnvironmentsPane": {
+          "c8791efc45": "ไม่มีสถานะ",
           "5120beaac6": "กำลังตรวจสอบ…",
           "serverAlreadyPaired": "เซิร์ฟเวอร์นี้จับคู่ไว้แล้วในชื่อ {{value0}} จึงอัปเดตการเชื่อมต่อแทน",
           "serverWorkspaceWindowClosed": "ปิดหน้าต่าง workspace แล้ว",
@@ -5047,6 +5671,7 @@
           "2b4474780a": "ลักษณะที่ปรากฏ",
           "c46215ea03": "เบราว์เซอร์",
           "3de4bbb841": "terminal",
+          "7807c11c4d": "ทั่วไป",
           "6d119427ef": "รายการตรวจสอบเริ่มต้นใช้งาน",
           "8afa676615": "agent",
           "23931df7e8": "host ระยะไกล"
@@ -5135,7 +5760,8 @@
           "c65bb9ce63": "ต้องรีสตาร์ต",
           "b96ba13ed1": "หน้าต่าง",
           "292a4c7316": "น้ำเงิน",
-          "8abdab9f7c": "รีสตาร์ตเดี๋ยวนี้"
+          "8abdab9f7c": "รีสตาร์ตเดี๋ยวนี้",
+          "907131d741": "กำลังรีสตาร์ต…"
         },
         "UIZoomControl": {
           "c2c64b24d0": "รีเซ็ต"
@@ -5153,24 +5779,35 @@
         },
         "accounts": {
           "search": {
+            "38d22ff8d6": "แทนที่ workspace ID หากการค้นหาอัตโนมัติล้มเหลว (ไม่บังคับ)",
+            "25591bf95b": "วาง header Cookie ทั้งหมดของ opencode.ai รวมถึง __Host-console_session เพื่อดึงขีดจำกัดอัตรา",
             "8630464352": "cli",
-            "593720c17f": "location ตำแหน่ง"
+            "d819755b02": "ใช้ข้อมูลรับรองของ Gemini CLI",
+            "593720c17f": "location ตำแหน่ง",
+            "5e2101f61f": "ตำแหน่งบัญชี",
+            "f0e6678f99": "cookie เซสชันของ OpenCode Go",
+            "8eef999193": "workspace id ของ OpenCode Go",
+            "54c541fc6e": "บัญชี Codex",
+            "be3a748ebb": "บัญชี Claude"
           }
         },
         "advanced": {
           "search": {
-            "e61ed8ab33": "updates อัปเดต"
+            "e61ed8ab33": "updates อัปเดต",
+            "11eea3da72": "ความเข้ากันได้ของ HTTP/1.1"
           }
         },
         "agents": {
           "search": {
             "d2952dfd74": "location ตำแหน่ง",
             "bb9ad95777": "agent",
+            "f2932bf22b": "ตรวจพบ",
             "dbc8aca6b0": "sleep พัก",
             "affbf130f6": "กำลังทำงาน",
             "ea71995548": "remove นำออก",
             "7e15b89f6e": "server เซิร์ฟเวอร์",
-            "34337ed5c7": "isolate แยก"
+            "34337ed5c7": "isolate แยก",
+            "runtime": "runtime"
           }
         },
         "appearance": {
@@ -5296,6 +5933,7 @@
             "6c2ce8457c": "file explorer ตัวสำรวจไฟล์",
             "e1ee631696": "editor ตัวแก้ไข",
             "84c67d0108": "delete ลบ",
+            "runtime": "runtime",
             "sidebar": "แถบด้านข้าง",
             "terminal": "terminal",
             "agent": "agent",
@@ -5304,7 +5942,8 @@
         },
         "git": {
           "search": {
-            "769ddd7f81": "custom กำหนดเอง"
+            "769ddd7f81": "custom กำหนดเอง",
+            "410e821889": "อัปเดต main ในเครื่องให้เป็นปัจจุบันเสมอ"
           }
         },
         "jira": {
@@ -5315,6 +5954,11 @@
           }
         },
         "mobile": {
+          "emulator": {
+            "search": {
+              "8ef0f08d36": "runtime"
+            }
+          },
           "pane": {
             "search": {
               "b34ad5b3a7": "terminal",
@@ -5359,15 +6003,20 @@
         },
         "repository": {
           "search": {
+            "603c68b68c": "orca.yaml",
             "f1e1bfa89f": "source แหล่งที่มา",
             "cc11699c3d": "ขั้นสูง",
             "8655e3387b": "hooks hook",
+            "16dc7a4637": "model context protocol",
+            "343f0a508c": "mcp",
             "3c180a251c": "link ลิงก์",
             "c06adcf136": "symlink",
             "3067595d82": "delete ลบ",
             "4f3c0230c2": "sparse",
             "c1075178cf": "badge",
             "sidebar": "แถบด้านข้าง",
+            "origin": "origin",
+            "runtime": "runtime",
             "810b9f4106": "สคริปต์ setup",
             "7f380f89ea": "ชื่อที่แสดง",
             "1617bc353d": "สคริปต์ archive"
@@ -5378,6 +6027,7 @@
             "search": {
               "5cd7dca3b8": "remote ระยะไกล",
               "09568ccc65": "server เซิร์ฟเวอร์",
+              "d198440ce3": "runtime",
               "defaultHostKeyword": "default host host เริ่มต้น"
             }
           }
@@ -5444,6 +6094,7 @@
               "integration": {
                 "cards": {
                   "d5b3be8ecd": "ตรวจสอบอีกครั้ง",
+                  "account_scope_prefix": "ขอบเขตบัญชี",
                   "statusUnavailable": "ใช้งานไม่ได้",
                   "statusNotInstalled": "ยังไม่ได้ติดตั้ง"
                 }
@@ -5456,6 +6107,7 @@
             "integration": {
               "cards": {
                 "c90f2ef419": "ตรวจสอบอีกครั้ง",
+                "account_scope_prefix": "ขอบเขตบัญชี",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
               }
             }
@@ -5492,7 +6144,9 @@
           "9b02917027": "รีเซ็ตเป็นค่าเริ่มต้น"
         },
         "AgentRuntimeSetting": {
-          "wsl": "WSL"
+          "wsl": "WSL",
+          "loadingWsl": "กำลังโหลด WSL",
+          "wslUnavailable": "WSL ใช้ไม่ได้บนเครื่องนี้"
         },
         "MobileEmulatorSdkStatus": {
           "8c52684db8": "ล้าง"
@@ -5501,7 +6155,8 @@
           "advanced": "ขั้นสูง"
         },
         "DevToolsPane": {
-          "orcaCloudStatus": "สถานะ"
+          "orcaCloudStatus": "สถานะ",
+          "orcaCloudSignOut": "ลงชื่อออก"
         },
         "EphemeralVmRuntimesSection": {
           "copyCleanup": "คัดลอกคำสั่ง"
@@ -5518,9 +6173,12 @@
             "skill": {
               "install": {
                 "cta": {
+                  "checking": "กำลังตรวจสอบ…",
                   "notInstalled": "ยังไม่ได้ติดตั้ง",
                   "recheck": "ตรวจสอบอีกครั้ง",
-                  "copyCommand": "คัดลอกคำสั่ง"
+                  "copyFailed": "คัดลอกคำสั่งไม่สำเร็จ",
+                  "copyCommand": "คัดลอกคำสั่ง",
+                  "copiedCommand": "คัดลอกคำสั่งแล้ว"
                 }
               }
             }
@@ -5539,11 +6197,19 @@
           "reconnecting": "กำลังเชื่อมต่อใหม่",
           "unavailable": "ใช้งานไม่ได้"
         },
+        "MobilePairingSetupSection": {
+          "step1Title": "การเชื่อมต่อ"
+        },
         "RemoteServerUpdateDialog": {
-          "retry": "ลองอีกครั้ง"
+          "retry": "ลองอีกครั้ง",
+          "showDetails": "แสดงรายละเอียด",
+          "hideDetails": "ซ่อนรายละเอียด"
         },
         "RemoteServerUpdateStatus": {
           "checking": "กำลังตรวจสอบ…",
+          "current": "เป็นเวอร์ชันล่าสุดแล้ว",
+          "downloading": "กำลังดาวน์โหลด…",
+          "restarting": "กำลังรีสตาร์ต…",
           "failed": "อัปเดตไม่สำเร็จ"
         },
         "BrowserLinkPlacementSetting": {
@@ -5562,7 +6228,8 @@
           "setupChecking": "กำลังตรวจสอบ…"
         },
         "TaskSourceProviderCard": {
-          "statusChecking": "กำลังตรวจสอบ…"
+          "statusChecking": "กำลังตรวจสอบ…",
+          "statusUnavailable": "ไม่มีสถานะ"
         },
         "RuntimeHostAccessForm": {
           "accessLink": "ลิงก์เข้าถึง",
@@ -5580,7 +6247,8 @@
           "keywordMarkdown": "Markdown"
         },
         "orcaAccount": {
-          "account": "บัญชี Orca"
+          "account": "บัญชี Orca",
+          "signOut": "ลงชื่อออก"
         },
         "automations": {
           "title": "ระบบอัตโนมัติ",
@@ -5604,6 +6272,11 @@
           "credentials": {
             "dialog": {
               "connectFailed": "เชื่อมต่อไม่สำเร็จ"
+            }
+          },
+          "integration": {
+            "card": {
+              "account_scope_prefix": "ขอบเขตบัญชี"
             }
           }
         },
@@ -5643,7 +6316,10 @@
         "ZcodePlanAccountsSection": {
           "window": {
             "weekly": "รายสัปดาห์"
-          }
+          },
+          "notSaved": "ยังไม่บันทึก",
+          "replace": "แทนที่",
+          "forgetKey": "ลืม key"
         },
         "SettingsHostScopePicker": {
           "label": "host"
@@ -5669,10 +6345,13 @@
           "confirm": "คืนขนาด"
         },
         "serverList": {
+          "hideDetails": "ซ่อนรายละเอียด",
           "details": "รายละเอียด",
           "copyError": "คัดลอกข้อผิดพลาด",
           "connecting": "กำลังเชื่อมต่อ…",
           "thisComputer": "คอมพิวเตอร์เครื่องนี้",
+          "updateAll": "อัปเดตทั้งหมด",
+          "checkForUpdates": "ตรวจหาอัปเดต",
           "retry": "ลองอีกครั้ง",
           "editName": "แก้ไข",
           "setUp": "ตั้งค่า",
@@ -5704,6 +6383,11 @@
         },
         "StatusBarUsageFormatSetting": {
           "reset": "รีเซ็ต"
+        },
+        "DeepSeekAccountsSection": {
+          "notSaved": "ยังไม่บันทึก",
+          "replace": "แทนที่",
+          "forgetKey": "ลืม key"
         },
         "CopilotAccountsSection": {
           "loading": "กำลังโหลด…",
@@ -5773,6 +6457,7 @@
             "pushRecovery": {
               "03d238218c": "รายละเอียด"
             },
+            "rebaseStepUnreadableShort": "ตรวจหาไม่สำเร็จ",
             "rebaseRetryInspect": "ลองอีกครั้ง",
             "scopeNone": "ไม่มี",
             "scopeRetryCommits": "ลองอีกครั้ง"
@@ -5835,7 +6520,17 @@
               "dropdown": {
                 "items": {
                   "statusConflicts": "ขัดแย้ง",
+                  "statusUpToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
                   "statusSignIn": "ลงชื่อเข้าใช้"
+                }
+              },
+              "branch": {
+                "line": {
+                  "total": {
+                    "chip": {
+                      "c8d5b21e07": "แหล่งที่มา"
+                    }
+                  }
                 }
               },
               "conflict": {
@@ -5860,6 +6555,7 @@
             "agents": "agent",
             "selectAllAgents": "เลือกทั้งหมด",
             "clearAgents": "ล้าง",
+            "folder": "โฟลเดอร์",
             "agent": "agent",
             "workspaceScope": "workspace",
             "projectScope": "โปรเจกต์",
@@ -5871,9 +6567,11 @@
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
             "copied": "คัดลอกแล้ว",
-            "copy": "คัดลอก"
+            "copy": "คัดลอก",
+            "folder": "โฟลเดอร์"
           },
           "AiVaultSessionRow": {
+            "recoverableBadge": "ยังไม่บันทึก",
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
@@ -5890,14 +6588,24 @@
               }
             }
           },
+          "AiVaultSessionWorktree": {
+            "activeFolder": "โฟลเดอร์"
+          },
           "AiVaultSessionLimitMenu": {
             "unlimited": "ไม่จำกัด"
+          },
+          "CreateHostedReviewBasePicker": {
+            "205ef284fa": "branch ฐาน"
           }
         }
       },
       "repo": {
         "NestedRepoChecklist": {
           "91b5bcadb6": "เลือกทั้งหมด"
+        },
+        "NestedRepoScanLimitNotice": {
+          "repositories_one": "{{count}} repository",
+          "repositories_other": "{{count}} repository"
         },
         "RepoCombobox": {
           "b3e15f4525": "เพิ่มโปรเจกต์",
@@ -5906,14 +6614,17 @@
         "repo": {
           "icon": {
             "febfbe0cd5": "เครื่องมือ",
+            "ecf63ec3ef": "การเปิดใช้",
             "07012dc113": "agent",
-            "3eba7387ab": "terminal"
+            "3eba7387ab": "terminal",
+            "bed2674f9d": "โฟลเดอร์"
           }
         },
         "ProjectPeek": {
           "undo": "เลิกทำ",
           "styleImage": "รูปภาพ",
-          "openSettings": "เปิดการตั้งค่า"
+          "openSettings": "เปิดการตั้งค่า",
+          "options": "ตัวเลือก"
         }
       },
       "onboarding": {
@@ -5972,6 +6683,7 @@
       "mobile": {
         "MobileHero": {
           "b622eba64d": "กลับ",
+          "dfd2aa9d5d": "เครือข่าย",
           "5410d55d79": "Orca Mobile"
         },
         "MobilePage": {
@@ -6026,7 +6738,8 @@
       "floating": {
         "terminal": {
           "FloatingTerminalOrchestrationDialog": {
-            "05d7aabc20": "ยังไม่ได้ติดตั้ง"
+            "05d7aabc20": "ยังไม่ได้ติดตั้ง",
+            "dfd021ce46": "กำลังตรวจสอบ…"
           },
           "FloatingTerminalPanel": {
             "fc1042e92b": "ย่อหน้าต่าง",
@@ -6064,10 +6777,14 @@
             "522cce9e33": "เพิ่มโปรเจกต์"
           },
           "ReviewNotesAnimatedVisual": {
+            "5dbd27c4c2": "Codex",
             "09094f25e2": "Claude Code"
           },
           "ReviewPRViewAnimatedVisual": {
             "8e715588e4": "ค้นหา"
+          },
+          "ReviewShipAnimatedVisual": {
+            "ce7d5d3a18": "branch ฐาน"
           },
           "WorkbenchAnimatedVisual": {
             "99f5224f1e": "แก้ไข"
@@ -6085,6 +6802,7 @@
             "animated": {
               "visual": {
                 "shared": {
+                  "e7894927a2": "Codex",
                   "9deecb021c": "Claude"
                 }
               }
@@ -6097,7 +6815,8 @@
               },
               "UsagePage": {
                 "0470aaed99": "รายสัปดาห์",
-                "f421abf962": "เซสชัน"
+                "f421abf962": "เซสชัน",
+                "6a4b1d3c38": "Codex"
               }
             }
           },
@@ -6113,6 +6832,9 @@
           }
         },
         "tips": {
+          "FeatureTipActions": {
+            "installing": "กำลังติดตั้ง…"
+          },
           "CmdJPaletteFeatureTipVisual": {
             "ab94e16d44": "สร้าง worktree “{{value0}}”"
           },
@@ -6182,7 +6904,8 @@
         },
         "EditorViewToggle": {
           "e408aa9cd5": "ตาราง",
-          "ac3bb87913": "แก้ไข"
+          "ac3bb87913": "แก้ไข",
+          "4d6ccb7ba6": "แหล่งที่มา"
         },
         "ImageDiffViewer": {
           "a651be62b0": "แก้ไขแล้ว"
@@ -6219,6 +6942,9 @@
         "RichMarkdownLinkBubble": {
           "copyLink": "คัดลอกลิงก์"
         },
+        "RichMarkdownSearchBar": {
+          "fd97c7e585": "แทนที่"
+        },
         "RichMarkdownSlashMenu": {
           "groupAdvanced": "ขั้นสูง"
         },
@@ -6240,6 +6966,7 @@
           "6bbf827ef5": "หัวข้อ 5"
         },
         "UntitledFileRenameDialog": {
+          "30099dca46": "โฟลเดอร์",
           "b6ed807cc6": "ชื่อ",
           "nameEmpty": "ชื่อต้องไม่ว่าง"
         },
@@ -6452,6 +7179,7 @@
             "selectAll": "เลือกทั้งหมด"
           },
           "BrowserToolbarMenu": {
+            "58f2c81542": "สลับ",
             "569bce8eb1": "สร้าง",
             "bf648471c5": "กำลังสร้าง…",
             "zoom": "ซูม",
@@ -6488,6 +7216,7 @@
           "2df8970cd5": "agent",
           "15ea446b93": "เซสชัน",
           "18763ded26": "กำหนดการ",
+          "29baf8f4c2": "แหล่งที่มา",
           "usageUnavailable": "ใช้งานไม่ได้",
           "precheckNone": "ไม่มี"
         },
@@ -6544,6 +7273,9 @@
           "dismiss": "ปิด"
         },
         "hostStatus": {
+          "authority": {
+            "fresh": "เป็นเวอร์ชันล่าสุดแล้ว"
+          },
           "execution": {
             "connecting": "กำลังเชื่อมต่อ",
             "disconnected": "ยังไม่ได้เชื่อมต่อ",
@@ -6565,7 +7297,8 @@
           "filters": "ตัวกรอง",
           "host": "host",
           "status": "สถานะ",
-          "automation": "ระบบอัตโนมัติ"
+          "automation": "ระบบอัตโนมัติ",
+          "remote": "remote"
         },
         "extraAgentArgs": {
           "advanced": "ขั้นสูง"
@@ -6696,6 +7429,15 @@
       "nativeChat": {
         "contextMenu": {
           "copy": "คัดลอก"
+        }
+      },
+      "orca": {
+        "profiles": {
+          "signout": {
+            "confirm": {
+              "action": "ลงชื่อออก"
+            }
+          }
         }
       },
       "linear-issue-attribute-filter-dropdowns": {
@@ -6942,7 +7684,8 @@
       "notices": {
         "plan": "แพ็กเกจ",
         "dismiss": "ปิด",
-        "copyError": "คัดลอกข้อผิดพลาด"
+        "copyError": "คัดลอกข้อผิดพลาด",
+        "orcaStopUnnamedServer": "เซิร์ฟเวอร์ระยะไกล"
       },
       "composer": {
         "send": "ส่ง",
@@ -6953,6 +7696,7 @@
         "skillScopePlugin": "plugin",
         "model": "โมเดล",
         "effort": "ระดับ",
+        "notSet": "ยังไม่ได้ตั้งค่า",
         "optionValue": {
           "none": "ไม่มี",
           "off": "ปิด",
@@ -7005,11 +7749,13 @@
           "failedCount": "{{value0}} ล้มเหลว"
         },
         "stateHeading": {
-          "working": "กำลังทำงาน"
+          "working": "กำลังทำงาน",
+          "unverifiable": "ไม่มีสถานะ"
         },
         "needsYou": "รอการตอบกลับ"
       },
       "agentMessage": {
+        "open": "เปิด {{name}}",
         "kind": {
           "task": "งาน"
         }
@@ -7026,6 +7772,9 @@
         "clearAll": "ล้างทั้งหมด",
         "retry": "ลองอีกครั้ง",
         "showLessRows": "แสดงน้อยลง"
+      },
+      "resumeCommand": {
+        "replace": "แทนที่"
       },
       "hostPermission": {
         "checkAgain": "ตรวจสอบอีกครั้ง"
@@ -7047,6 +7796,8 @@
         "remove": "นำออก"
       },
       "usageLimitActions": {
+        "hideDetails": "ซ่อนรายละเอียด",
+        "showDetails": "แสดงรายละเอียด",
         "copyError": "คัดลอกข้อผิดพลาด"
       },
       "textAttachmentPreview": {
@@ -7056,6 +7807,7 @@
         "copyIdentity": "คัดลอก {{value0}}"
       },
       "botCreateOffer": {
+        "openBot": "เปิด {{name}}",
         "edit": "แก้ไข",
         "rename": "เปลี่ยนชื่อ"
       },
@@ -7066,6 +7818,7 @@
         "retry": "ลองอีกครั้ง"
       },
       "mcp": {
+        "title": "เซิร์ฟเวอร์ MCP",
         "loading": "กำลังโหลด…",
         "retry": "ลองอีกครั้ง",
         "summary": {
@@ -7077,7 +7830,8 @@
           "session": "เซสชัน"
         },
         "status": {
-          "pending": "กำลังเชื่อมต่อ…"
+          "pending": "กำลังเชื่อมต่อ…",
+          "needsAuth": "ต้องลงชื่อเข้าใช้"
         },
         "signIn": {
           "action": "ลงชื่อเข้าใช้"
@@ -7120,6 +7874,7 @@
         "signIn": "ลงชื่อเข้าใช้"
       },
       "pairedServerAsk": {
+        "thisServer": "เซิร์ฟเวอร์นี้",
         "notNow": "ไว้ทีหลัง"
       },
       "workerDock": {
@@ -7129,6 +7884,7 @@
         "clear": "ล้าง",
         "showLess": "แสดงน้อยลง",
         "starting": "กำลังเริ่ม",
+        "unavailableState": "ไม่มีสถานะ",
         "needsYou": "รอการตอบกลับ",
         "command": "คำสั่ง",
         "task": "งาน",
@@ -7142,6 +7898,9 @@
       },
       "reply": {
         "agentFallback": "agent"
+      },
+      "harnessSwitch": {
+        "thisServer": "เซิร์ฟเวอร์นี้"
       },
       "needsYou": {
         "tag": "รอการตอบกลับ"
@@ -7275,6 +8034,7 @@
       },
       "notifications": {
         "server": {
+          "fallbackHost": "เซิร์ฟเวอร์นี้",
           "retry": "ลองอีกครั้ง"
         }
       },
@@ -7511,15 +8271,20 @@
   },
   "sparsePreset": {
     "name": "ชื่อ",
-    "fullShort": "เต็ม"
+    "fullShort": "เต็ม",
+    "editNamed": "แก้ไข {{name}}",
+    "openFolder": "เปิด {{name}}"
   },
   "accounts": {
     "directory": {
       "multiple": "ใช้งานอยู่ {{value0}}",
+      "switch": "สลับ",
       "details": "รายละเอียด",
       "retry": "ลองอีกครั้ง"
     },
     "antigravity": {
+      "chatCopyFailed": "คัดลอกลิงก์ไม่ได้",
+      "chatStarting": "กำลังเริ่มลงชื่อเข้าใช้…",
       "retry": "ลองอีกครั้ง",
       "remove": "นำออก",
       "keyword": {
@@ -7527,12 +8292,14 @@
       },
       "apiKeyRemove": "นำออก",
       "location": "ตำแหน่ง",
+      "environment": "สภาพแวดล้อม",
       "chatCopied": "คัดลอกแล้ว"
     },
     "claude": {
       "systemDefault": "ค่าเริ่มต้นของระบบ",
       "systemDefaultIsSavedDismiss": "ปิด",
       "signIn": "ลงชื่อเข้าใช้",
+      "signInLinkCopyFailed": "คัดลอกลิงก์ไม่ได้",
       "switchSessions": {
         "busy": "กำลังทำงาน",
         "hostAskRestart": "รีสตาร์ต",
@@ -7627,6 +8394,7 @@
   },
   "wslMove": {
     "preview": {
+      "folderBadge": "โฟลเดอร์",
       "checkAgain": "ตรวจสอบอีกครั้ง"
     },
     "orchestrator": {
@@ -7698,6 +8466,9 @@
       "bots": "บอต"
     }
   },
+  "wslDriveProject": {
+    "label": "git"
+  },
   "wslDriveRuntimeAsk": {
     "notNow": "ไว้ทีหลัง"
   },
@@ -7719,6 +8490,7 @@
   "native": {
     "about": {
       "gpu": {
+        "unknownStatus": "ไม่มีสถานะ",
         "unavailable": "ใช้งานไม่ได้"
       }
     },
@@ -7745,8 +8517,16 @@
   },
   "automations": {
     "botTarget": {
+      "channelLabel": "ช่องทาง",
       "linearIssueLabel": "issue ของ Linear",
       "agent": "agent"
+    },
+    "botEvents": {
+      "unnamed": {
+        "githubRepo_one": "1 repository",
+        "githubRepo_other": "{{count}} repository",
+        "githubRepo": "{{count}} repository"
+      }
     }
   },
   "featureWall": {
@@ -7879,13 +8659,19 @@
         "signIn": "ลงชื่อเข้าใช้"
       }
     },
+    "linear": {
+      "account": {
+        "unlink": "เลิกลิงก์"
+      }
+    },
     "github": {
       "connection": {
         "removeConfirm": "นำออก",
         "refresh": "รีเฟรช"
       },
       "account": {
-        "title": "GitHub"
+        "title": "GitHub",
+        "unlink": "เลิกลิงก์"
       }
     },
     "automations": {
@@ -7893,6 +8679,7 @@
       "deleting": "กำลังลบ…"
     },
     "connector": {
+      "actions": "การดำเนินการของ {{name}}",
       "reconnecting": "กำลังเชื่อมต่อใหม่…",
       "failedToStart": "เริ่มไม่สำเร็จ"
     },
@@ -7907,6 +8694,7 @@
         "chat": "แชต"
       },
       "copy": "คัดลอก",
+      "url": "URL",
       "copied": "คัดลอกแล้ว"
     },
     "upNext": {
@@ -7987,6 +8775,7 @@
     },
     "share": {
       "none": "ไม่มี",
+      "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
       "copied": "คัดลอกแล้ว",
       "reload": "โหลดใหม่",
       "all": "ทั้งหมด",
@@ -8029,14 +8818,18 @@
       "projectSection": "โปรเจกต์"
     },
     "needs": {
-      "openRun": "เปิดการรัน"
+      "fixConnector": "เปิด {{name}}",
+      "openRun": "เปิดการรัน",
+      "pairedAskThisServer": "เซิร์ฟเวอร์นี้"
     },
     "upcoming": {
+      "needsSignIn": "ต้องลงชื่อเข้าใช้",
       "tidyEveryDayAfter": "ทุกวันหลัง {{time}}",
       "tidyEveryWeekAfter": "ทุก 7 วันหลัง {{time}}"
     },
     "toolApp": {
       "checkAgain": "ตรวจสอบอีกครั้ง",
+      "needsSignIn": "ต้องลงชื่อเข้าใช้",
       "remove": "นำออก",
       "signIn": "ลงชื่อเข้าใช้",
       "signInMissing": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
@@ -8075,10 +8868,12 @@
       "needsYouCount": "{{count}} รายการรอการตอบกลับ"
     },
     "cloudSignIn": {
-      "signIn": "ลงชื่อเข้าใช้"
+      "signIn": "ลงชื่อเข้าใช้",
+      "needsSignIn": "ต้องลงชื่อเข้าใช้"
     },
     "settingsView": {
       "orcaAccount": "บัญชี Orca",
+      "folder": "โฟลเดอร์",
       "schedule": "กำหนดการ",
       "accountChecking": "กำลังตรวจสอบ…",
       "tidyUpShort": {
