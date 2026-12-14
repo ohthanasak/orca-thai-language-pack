@@ -1,0 +1,167 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { runCheck } from '../scripts/check.mjs'
+import { computeDelta } from '../scripts/delta.mjs'
+import { parseTranslatableChrome } from '../scripts/sync-en.mjs'
+import { placeholders } from '../scripts/lib/catalog.mjs'
+
+const glossary = JSON.parse(readFileSync(new URL('../glossary/terms.json', import.meta.url), 'utf8'))
+
+const en = {
+  common: { save: 'Save', retry: 'Retry', cancel: 'Cancel' },
+  files: {
+    count_one: '{{count}} file',
+    count_other: '{{count}} files',
+    greeting: 'Hello {{name}}, you have {{count, number}} new messages',
+    rich: 'Open <0>{{repo}}</0> in $t(common.retry)',
+    icu: 'Connect to {host}',
+    multiline: 'Line one\nLine two'
+  },
+  worktree: { create: 'Create worktree', removeFolder: 'Remove folder' },
+  auto: { components: { settings: { PluginTrustDialog: { title: 'Trust this plugin?' } } } }
+}
+const protectedCopy = { keys: ['common.cancel'], prefixes: [] }
+
+function check(pack) {
+  return runCheck({ en, pack, protectedCopy, chrome: [], glossary })
+}
+
+const rules = (findings) => findings.map((f) => `${f.rule} ${f.path}`)
+
+test('a clean pack passes and reports coverage like Orca', () => {
+  const result = check({
+    common: { save: 'บันทึก' },
+    files: { count_one: '{{count}} ไฟล์', count_other: '{{count}} ไฟล์' },
+    worktree: { create: 'สร้าง worktree' }
+  })
+  assert.deepEqual(result.errors, [])
+  // 10 translatable English strings (common.cancel and the plugin dialog are protected).
+  assert.equal(result.coverage.total, 10)
+  assert.equal(result.coverage.translated, 4)
+  assert.equal(result.coverage.percent, 40)
+  assert.ok(result.warnings.some((w) => w.rule === 'coverage'))
+})
+
+test('extra key not in English fails', () => {
+  const result = check({ common: { save: 'บันทึก', saveAll: 'บันทึกทั้งหมด' } })
+  assert.deepEqual(rules(result.errors), ['unknown-key common.saveAll'])
+})
+
+test('placeholder mismatch fails: missing, renamed, extra, format, markup, nesting, ICU', () => {
+  const result = check({
+    files: {
+      count_one: 'ไฟล์',
+      count_other: '{{n}} ไฟล์',
+      greeting: 'สวัสดี {{name}} มี {{count}} ข้อความใหม่',
+      rich: 'เปิด <0>{{repo}}</0>',
+      icu: 'เชื่อมต่อกับ host'
+    }
+  })
+  const paths = result.errors.filter((e) => e.rule === 'placeholders').map((e) => e.path).sort()
+  assert.deepEqual(paths, ['files.count_one', 'files.count_other', 'files.greeting', 'files.icu', 'files.rich'])
+  const greeting = result.errors.find((e) => e.path === 'files.greeting')
+  assert.match(greeting.message, /missing \{\{count, number\}\}/)
+  assert.match(greeting.message, /extra \{\{count\}\}/)
+})
+
+test('placeholders may be reordered and markup content may change', () => {
+  const result = check({ files: { rich: '$t(common.retry) ใน <0>{{repo}}</0>' } })
+  assert.deepEqual(result.errors, [])
+})
+
+test('placeholder tokens are a multiset', () => {
+  assert.deepEqual(placeholders('{{a}} {{ a }} <1/> %s {x}'), ['%s', '<1/>', '{x}', '{{a}}', '{{a}}'])
+})
+
+test('adding a newline the English lacks fails; keeping one is fine', () => {
+  const bad = check({ common: { save: 'บันทึก\nเดี๋ยวนี้' } })
+  assert.deepEqual(rules(bad.errors), ['orca-policy common.save'])
+  assert.match(bad.errors[0].message, /line break/)
+  const ok = check({ files: { multiline: 'บรรทัดหนึ่ง\nบรรทัดสอง' } })
+  assert.deepEqual(ok.errors, [])
+})
+
+test('length over max(64, 4x English) fails', () => {
+  const atLimit = check({ common: { retry: 'ก'.repeat(64) } })
+  assert.deepEqual(atLimit.errors, [])
+  const over = check({ common: { retry: 'ก'.repeat(65) } })
+  assert.deepEqual(rules(over.errors), ['orca-policy common.retry'])
+})
+
+test('control and bidi characters fail', () => {
+  const result = check({ common: { save: 'บันทึก‮', retry: 'ลอง\u0007' } })
+  assert.equal(result.errors.filter((e) => e.rule === 'orca-policy').length, 2)
+})
+
+test('protected copy cannot be translated', () => {
+  const result = check({
+    common: { cancel: 'ยกเลิก' },
+    auto: { components: { settings: { PluginTrustDialog: { title: 'เชื่อถือ plugin นี้?' } } } }
+  })
+  assert.deepEqual(rules(result.errors).sort(), [
+    'protected auto.components.settings.PluginTrustDialog.title',
+    'protected common.cancel'
+  ])
+})
+
+test('glossary: forbidden transliteration fails, missing required term fails', () => {
+  const result = check({ worktree: { create: 'สร้างเวิร์กทรี' } })
+  const glossaryErrors = result.errors.filter((e) => e.rule === 'glossary:worktree')
+  assert.equal(glossaryErrors.length, 2)
+  assert.ok(glossaryErrors.some((e) => /forbidden "เวิร์กทรี"/.test(e.message)))
+})
+
+test('glossary: delete and remove stay distinct (warning)', () => {
+  const result = check({ worktree: { removeFolder: 'ลบโฟลเดอร์' } })
+  assert.deepEqual(result.errors, [])
+  assert.ok(result.warnings.some((w) => w.rule === 'glossary:remove' && /reserved/.test(w.message)))
+})
+
+test('style: polite particles and "..." fail; คุณ and Thai–Latin spacing warn', () => {
+  const result = check({
+    common: { save: 'บันทึกค่ะ', retry: 'ลองใหม่...' },
+    worktree: { create: 'คุณสร้างworktree' }
+  })
+  assert.deepEqual(rules(result.errors).sort(), ['style:ellipsis common.retry', 'style:polite-particle common.save'])
+  const warned = rules(result.warnings)
+  assert.ok(warned.includes('style:second-person worktree.create'))
+  assert.ok(warned.includes('style:thai-latin-spacing worktree.create'))
+})
+
+test('คุณภาพ / คุณสมบัติ are not second person', () => {
+  const result = check({ common: { save: 'คุณสมบัติ' } })
+  assert.ok(!result.warnings.some((w) => w.rule === 'style:second-person'))
+})
+
+test('plural pair: _one without _other (and vice versa) fails', () => {
+  const onlyOne = check({ files: { count_one: '{{count}} ไฟล์' } })
+  assert.deepEqual(rules(onlyOne.errors), ['plural-pair files.count_one'])
+  const onlyOther = check({ files: { count_other: '{{count}} ไฟล์' } })
+  assert.deepEqual(rules(onlyOther.errors), ['plural-pair files.count_other'])
+})
+
+test('unsafe keys and non-string values fail', () => {
+  const result = check(JSON.parse('{"common":{"a.b":"x","__proto__":"y","list":["z"]}}'))
+  const messages = result.errors.filter((e) => e.rule === 'structure').map((e) => e.message)
+  assert.ok(messages.some((m) => /contains "\."/.test(m)))
+  assert.ok(messages.some((m) => /reserved/.test(m)))
+  assert.ok(messages.some((m) => /string or object/.test(m)))
+})
+
+test('delta: stale, removed, new and missing keys', () => {
+  const enPrev = { a: 'Open', b: 'Close', gone: 'Old' }
+  const enNow = { a: 'Open file', b: 'Close', c: 'New' }
+  const pack = { a: 'เปิด', b: 'ปิด', gone: 'เก่า' }
+  const delta = computeDelta({ enPrev, en: enNow, pack })
+  assert.deepEqual(delta.stale.map((s) => s.key), ['a'])
+  assert.deepEqual(delta.removed.map((r) => r.key), ['gone'])
+  assert.deepEqual(delta.added.map((a) => a.key), ['c'])
+  assert.deepEqual(delta.missing, ['c'])
+  assert.deepEqual(delta.removedUpstream, ['gone'])
+})
+
+test('sync-en parses the translatable plugin chrome list', () => {
+  const source = "const TRANSLATABLE_PLUGIN_CHROME = new Set([\n  // c\n  'a.b.c',\n  'd.e'\n])"
+  assert.deepEqual(parseTranslatableChrome(source), ['a.b.c', 'd.e'])
+})
