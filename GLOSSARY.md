@@ -2,7 +2,7 @@
 
 Catalog: `locales/th.json`, keyed exactly like Orca's English catalog (`source/en.json`). Missing keys fall back to English at runtime. Orca offers the pack as a UI language only at 80% coverage or more. `npm run check` enforces the machine-checkable rules below from `glossary/terms.json`; keep the two files in step.
 
-Open choices are marked **TBD — owner decides**. Until decided, use the first form listed.
+All term choices below are decided (owner decision, phase 2). `npm run check` enforces the decided forms and rejects the listed variants.
 
 ## Voice
 
@@ -22,7 +22,7 @@ Open choices are marked **TBD — owner decides**. Until decided, use the first 
 - Use `…` (U+2026), never `...`, unless the English text has `...`. No space before `…`: `กำลังโหลด…`. (check: error)
 - Thai sentences do not end with a period. Drop the English final `.`; keep `?` / `!` only when needed. (check: warn)
 - Arabic digits only (`1 2 3`), never Thai digits (`๑ ๒ ๓`).
-- Thai has no letter case. English terms stay lowercase as common nouns (`worktree`, `branch`, `commit`) even at the start of a label; acronyms and product names stay as written (`PR`, `SSH`, `GitHub`). **TBD — owner decides:** capitalize an English term that starts a label (`Worktree ใหม่` vs `worktree ใหม่`).
+- Thai has no letter case. English terms stay lowercase as common nouns (`worktree`, `branch`, `commit`) even at the start of a label (`worktree ใหม่`, not `Worktree ใหม่`); acronyms and product names stay as written (`PR`, `SSH`, `GitHub`). (check: warn on capitalized terms)
 - Quotes in prose: `“…”`. Keep backticks and code quoting as in the source.
 - Thai strings are often shorter than English but wrap badly (no spaces to break on). Prefer short wording in buttons, tabs and badges. Orca rejects any translation longer than max(64, 4× English).
 - Plurals: Thai has only the `other` category, but Orca counts `_one` keys toward coverage. Always fill both `_one` and `_other`, with the same text. Keep `{{count}}` and add a classifier when it reads better: `{{count}} รายการ`, `{{count}} ไฟล์`. (check: error when one of the pair is missing)
@@ -42,12 +42,12 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | merge, rebase, diff, stash   | merge, rebase, diff, stash              | Same word as verb: `merge แล้ว`, `rebase ไปยัง main`.                |
 | checkout                     | checkout                                |                                                                      |
 | push / pull / fetch          | push / pull / fetch                     | `push ไปยัง origin`.                                                |
-| remote (Git) / remote host   | remote / remote host                    | **TBD — owner decides:** adjective "remote" (`ระยะไกล`?).           |
+| remote (Git) / remote host   | remote / remote host                    | Adjective "remote": `ระยะไกล` (`host ระยะไกล`). Never `รีโมต`.       |
 | issue                        | issue                                   |                                                                      |
 | review / code review         | review / code review                    | `ขอ review`.                                                         |
 | check (CI)                   | check                                   |                                                                      |
-| label (issue/PR)             | label                                   | **TBD — owner decides:** `label` vs `ป้ายกำกับ`.                     |
-| approve / comment            | อนุมัติ / ความคิดเห็น                   | **TBD — owner decides:** `comment` vs `ความคิดเห็น`.                 |
+| label (issue/PR)             | label                                   | Never `ป้ายกำกับ`, `เลเบล`.                                            |
+| approve / comment            | อนุมัติ / ความคิดเห็น                   | Never `คอมเมนต์`.                                                     |
 | agent                        | agent                                   | Never `เอเจนต์`.                                                     |
 | prompt / skill / hook        | prompt / skill / hook                   |                                                                      |
 | plugin                       | plugin                                  | Never `ปลั๊กอิน`.                                                    |
@@ -55,20 +55,20 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | SSH / SSH host               | SSH / SSH host                          |                                                                      |
 | terminal / shell             | terminal / shell                        |                                                                      |
 | chat                         | แชต                                     | Royal Institute spelling, not `แชท`.                                 |
-| session                      | เซสชัน                                  | **TBD — owner decides:** `เซสชัน` vs `session`.                      |
+| session                      | เซสชัน                                  | Never `เซสชั่น`.                                                      |
 | tab                          | แท็บ                                    | The keyboard key stays `Tab`.                                        |
-| pane / panel                 | บานหน้าต่าง / แผง                        | **TBD — owner decides.** Keep the two distinct. Split pane: `แยกบานหน้าต่าง`. |
+| pane / panel                 | บานหน้าต่าง / แผง                        | Keep the two distinct. Split pane: `แยกบานหน้าต่าง`. Never `พาเนล`. |
 | sidebar / status bar         | แถบด้านข้าง / แถบสถานะ                  |                                                                      |
-| editor / browser             | ตัวแก้ไข / เบราว์เซอร์                    | **TBD — owner decides:** `ตัวแก้ไข` vs `editor`.                     |
-| command palette / quick open | แผงคำสั่ง / เปิดด่วน                      | **TBD — owner decides.**                                             |
+| editor / browser             | ตัวแก้ไข / เบราว์เซอร์                    | Never `เอดิเตอร์`.                                                    |
+| command palette / quick open | แผงคำสั่ง / เปิดด่วน                      |                                                                      |
 | file / folder / directory    | ไฟล์ / โฟลเดอร์ / ไดเรกทอรี              | Never `แฟ้ม`.                                                        |
-| project                      | โปรเจกต์                                 | **TBD — owner decides:** `โปรเจกต์` vs `โครงการ`.                     |
+| project                      | โปรเจกต์                                 | Never `โครงการ`, `โปรเจค`, `โปรเจ็กต์`.                                |
 | host / server                | host / เซิร์ฟเวอร์                       |                                                                      |
-| automation / task            | ระบบอัตโนมัติ / งาน                      | **TBD — owner decides:** `automation` vs `ระบบอัตโนมัติ`.             |
+| automation / task            | ระบบอัตโนมัติ / งาน                      | Never `ออโตเมชัน`.                                                    |
 | dashboard                    | แดชบอร์ด                                 |                                                                      |
 | settings                     | การตั้งค่า                               | Short label or verb: `ตั้งค่า`.                                       |
-| shortcut / keybinding        | ปุ่มลัด / การกำหนดปุ่ม                   | **TBD — owner decides:** `ปุ่มลัด` vs `คีย์ลัด`.                      |
-| sign in / sign out           | ลงชื่อเข้าใช้ / ออกจากระบบ               | **TBD — owner decides:** `ลงชื่อเข้าใช้` vs `เข้าสู่ระบบ`.             |
+| shortcut / keybinding        | ปุ่มลัด / การกำหนดปุ่ม                   | Never `คีย์ลัด`, `ช็อตคัต`.                                            |
+| sign in / sign out           | ลงชื่อเข้าใช้ / ออกจากระบบ               | Never `เข้าสู่ระบบ`, `ล็อกอิน`.                                        |
 | account / provider / model   | บัญชี / ผู้ให้บริการ / โมเดล               |                                                                      |
 | usage / quota / rate limit   | การใช้งาน / โควตา / ขีดจำกัดอัตรา        |                                                                      |
 | credits / balance            | เครดิต / ยอดคงเหลือ                       |                                                                      |
@@ -77,7 +77,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | enable / disable / default   | เปิดใช้ / ปิดใช้ / ค่าเริ่มต้น              |                                                                      |
 | pin / unread / archive       | ปักหมุด / ยังไม่อ่าน / เก็บถาวร            |                                                                      |
 | environment / sandbox        | สภาพแวดล้อม / sandbox                    |                                                                      |
-| dictation                    | การพิมพ์ด้วยเสียง                         | **TBD — owner decides.**                                             |
+| dictation                    | การพิมพ์ด้วยเสียง                         | Never `ดิกเทชัน`.                                                    |
 | clipboard                    | คลิปบอร์ด                                 |                                                                      |
 | port forwarding              | การส่งต่อพอร์ต                            |                                                                      |
 
