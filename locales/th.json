@@ -3275,6 +3275,7 @@
         "7d08e8be0f": "เริ่ม",
         "af9e877f30": "ไม่มี label",
         "ecbcc83140": "ชื่อโปรเจกต์",
+        "6244a02f46": "เปิดใน Linear",
         "b1eaa18ace": "issue",
         "9c57663908": "มุมมอง",
         "f397d513e3": "กลับ",
@@ -3319,6 +3320,7 @@
         "d00571d9b1": "ป้อนผู้ review",
         "5ebff3a0aa": "ไม่มี",
         "727069bee5": "โปรเจกต์",
+        "1301d376f1": "มอบหมายแล้ว",
         "9cd11ba218": "Jira",
         "11a828abf8": "GitLab",
         "acef77f7ca": "GitHub",
@@ -3715,6 +3717,8 @@
               "7b147907dc": "Linear",
               "a9785c7158": "รีเฟรช",
               "ee3d2caabd": "issue",
+              "aac9a4afc6": "เปิดใน Linear",
+              "93e1f6bfca": "กำลังโหลด",
               "85607ff793": "โปรเจกต์",
               "20b9d09b7d": "ไม่ทราบ",
               "27d91cb1a6": "ใช้ร่วมกัน"
@@ -3877,6 +3881,13 @@
             }
           },
           "terminal": {
+            "agent": {
+              "session": {
+                "fork": {
+                  "displayName": "fork ของ {{name}}"
+                }
+              }
+            },
             "drop": {
               "handler": {
                 "0c77693641": "worktree ยังไม่พร้อม — ลองอีกครั้งในอีกสักครู่"
@@ -3937,7 +3948,8 @@
             "2c38630a01": "workspace ไม่มีอยู่แล้ว",
             "4f0d9a71c2": "แท็บไม่มีอยู่แล้ว",
             "d7d496a451": "หน้าเบราว์เซอร์ไม่มีอยู่แล้ว",
-            "7726ce9970": "แท็บ emulator มือถือไม่มีอยู่แล้ว"
+            "7726ce9970": "แท็บ emulator มือถือไม่มีอยู่แล้ว",
+            "openPage": "เปิดหน้า"
           },
           "TabBarQuickCommandsButton": {
             "196593b6a9": "นำ {{value0}} ออก",
@@ -4641,6 +4653,9 @@
           "UsageOptionsMenu": {
             "title": "ตัวเลือกการใช้งาน",
             "view": "มุมมอง"
+          },
+          "UsageMachineSwitcher": {
+            "localBadge": "ในเครื่อง"
           }
         }
       },
@@ -11865,6 +11880,7 @@
             "b3548e59f4": "แก้ไข",
             "fe2730d050": "คัดลอก {{value0}}",
             "b22b128b2a": "เปิดในเบราว์เซอร์",
+            "36b1b2984a": "ตรวจพบ",
             "a103dae837": "เพิ่ม",
             "6bc058dbe1": "พอร์ต",
             "c7b4702b7b": "workspace",
@@ -12094,7 +12110,8 @@
               },
               "primary": {
                 "action": {
-                  "ed93b4f14f": "commit"
+                  "ed93b4f14f": "commit",
+                  "95550cff15": "push"
                 }
               },
               "branch": {
@@ -12133,6 +12150,7 @@
             "agents": "agent",
             "selectAllAgents": "เลือกทั้งหมด",
             "clearAgents": "ล้าง",
+            "created": "สร้างแล้ว",
             "folder": "โฟลเดอร์",
             "agent": "agent",
             "workspaceScope": "workspace",
@@ -12141,9 +12159,11 @@
             "host": "host"
           },
           "AiVaultSessionDetails": {
+            "userRole": "ผู้ใช้",
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
+            "worktree": "worktree",
             "prompt": "prompt",
             "copyPrompt": "คัดลอก prompt",
             "copied": "คัดลอกแล้ว",
@@ -12153,6 +12173,7 @@
           "AiVaultSessionRow": {
             "recoverableBadge": "ยังไม่บันทึก",
             "copySessionId": "คัดลอก Session ID",
+            "userRole": "ผู้ใช้",
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
@@ -12587,7 +12608,8 @@
           "19c45cfdc0": "ขยายทั้งหมด",
           "changedFiles_one": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
           "changedFiles_other": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
-          "openDiff": "เปิด diff"
+          "openDiff": "เปิด diff",
+          "openInEditor": "เปิดในตัวแก้ไข"
         },
         "ConflictComponents": {
           "90d576adb2": "รีเฟรช",
@@ -12833,6 +12855,9 @@
         "DictationController": {
           "bb7f599ee7": "เปิดการตั้งค่า"
         },
+        "DictationIndicator": {
+          "finish": "เสร็จสิ้น"
+        },
         "DictationPillFailure": {
           "openSettings": "เปิดการตั้งค่า",
           "retry": "ลองอีกครั้ง"
@@ -12858,7 +12883,8 @@
       "contextual": {
         "tours": {
           "ContextualTourOverlaySurface": {
-            "4a9568f773": "กลับ"
+            "4a9568f773": "กลับ",
+            "complete": "เสร็จสิ้น"
           },
           "contextual": {
             "tour": {
@@ -13042,6 +13068,7 @@
         },
         "AutomationEditorDialog": {
           "57b722cbba": "agent",
+          "a2e688226d": "worktree",
           "b28b140eaf": "workspace",
           "02d351877e": "โปรเจกต์",
           "058c23cb3f": "prompt",
@@ -13107,6 +13134,7 @@
         },
         "hostStatus": {
           "authority": {
+            "loading": "กำลังโหลด",
             "fresh": "เป็นเวอร์ชันล่าสุดแล้ว",
             "refreshing": "กำลังรีเฟรช",
             "unavailable": "เชื่อมต่อไม่ได้",
@@ -13139,6 +13167,8 @@
           "host": "host",
           "status": "สถานะ",
           "automation": "ระบบอัตโนมัติ",
+          "noRuns": "ยังไม่มีการรัน",
+          "local": "ในเครื่อง",
           "remote": "remote"
         },
         "extraAgentArgs": {
@@ -13153,6 +13183,9 @@
         "runViewState": {
           "openWorkspace": "เปิด workspace"
         },
+        "runWorkspaceDisplay": {
+          "removed": "นำออกแล้ว"
+        },
         "usage": {
           "tokens_one": "{{tokens}} token",
           "tokens_other": "{{tokens}} token"
@@ -13160,7 +13193,11 @@
         "runNotFound": {
           "openThisAutomation": "เปิดระบบอัตโนมัติ"
         },
+        "recentRuns": {
+          "title": "การรันล่าสุด"
+        },
         "runIdentity": {
+          "triggerManual": "รันตอนนี้",
           "triggerScheduled": "ตั้งเวลาแล้ว"
         },
         "runTable": {
@@ -13180,6 +13217,7 @@
         "ActivityPrototypePage": {
           "e3db9892f6": "ยังไม่มีกิจกรรม",
           "f6396e1f85": "agent",
+          "b29191b3e0": "worktree",
           "8c3b621ddf": "โปรเจกต์",
           "4a3986b200": "สถานะ",
           "770d458144": "จัดกลุ่มตาม",
@@ -13433,6 +13471,9 @@
         "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
         "permission": "ต้องดำเนินการ"
       },
+      "issueComments": {
+        "you": "ผู้ใช้"
+      },
       "prCheckCounts": {
         "noChecksFound": "ไม่พบการตรวจสอบ",
         "checksFailing_one": "การตรวจสอบล้มเหลว {{count}} รายการ",
@@ -13450,6 +13491,9 @@
       },
       "plugins": {
         "declarative": {
+          "Skeleton": {
+            "loading": "กำลังโหลด"
+          },
           "Tree": {
             "loading": "กำลังโหลด…"
           }
@@ -14773,129 +14817,652 @@
         "mcpsTerminal": "จัดการเซิร์ฟเวอร์ MCP ใน terminal",
         "connectTerminal": "เชื่อมต่อผู้ให้บริการใน terminal",
         "statusTerminal": "ดูสถานะใน terminal",
-        "themesTerminal": "เลือกธีมใน terminal"
+        "themesTerminal": "เลือกธีมใน terminal",
+        "diffTerminal": "เปิดตัวดู diff ใน terminal",
+        "editorTerminal": "เปิดตัวแก้ไขใน terminal",
+        "debugTerminal": "ดูข้อมูลดีบักใน terminal",
+        "helpTerminal": "แสดงความช่วยเหลือใน terminal",
+        "forkSessionTerminal": "fork เซสชันใน terminal",
+        "renameSessionTerminal": "เปลี่ยนชื่อเซสชันใน terminal",
+        "timelineTerminal": "เรียกดูไทม์ไลน์ของเซสชันใน terminal",
+        "exportTerminal": "ส่งออกเซสชันใน terminal",
+        "buildSwitch": "สลับไปโหมด Build"
       },
       "transcript": {
         "imageFallback": "รูปภาพ"
       },
+      "commandMarker": {
+        "ran": "เรียกใช้ {{command}} แล้ว"
+      },
+      "runtime": {
+        "readError": "อ่านแชตของ agent จาก runtime ระยะไกลไม่ได้",
+        "tooOld": "runtime ระยะไกลนี้เก่าเกินกว่าจะแสดงประวัติแชตของ agent อัปเดต runtime ระยะไกลเพื่อดู"
+      },
+      "sessionOption": {
+        "noLiveTerminal": "ไม่มี terminal ที่ทำงานอยู่",
+        "commandCanceled": "ยกเลิกคำสั่งของ Chat UI แล้วเพราะตัวเขียนปิด",
+        "commandRejected": "terminal ไม่รับคำสั่ง"
+      },
+      "sessionOptionErrors": {
+        "startOnly": "ตัวเลือกนี้ตั้งได้เฉพาะตอนเริ่มเซสชัน",
+        "modelRejected": "Claude คงโมเดลปัจจุบันไว้",
+        "modelUnverified": "ยืนยันการเปลี่ยนโมเดลไม่ได้ เปิด terminal เพื่อตรวจ",
+        "unknownOption": "ไม่รู้จักตัวเลือกเซสชัน: {{id}}",
+        "agentPickerOnly": "ต้องเปลี่ยนตัวเลือกนี้ในตัวเลือก agent",
+        "toggleBaselineUnknown": "ไม่ทราบค่าปัจจุบัน ให้ใช้การดำเนินการ สลับ แทน",
+        "afterStartOnly": "ตัวเลือกนี้ใช้ได้หลังเริ่มเซสชันเท่านั้น",
+        "valueRequired": "ตัวเลือกนี้ต้องมีค่า",
+        "toggleValueKnown": "ตัวเลือกนี้มีค่าที่ทราบอยู่แล้ว ให้เลือก เปิด หรือ ปิด แทน"
+      },
+      "composerErrors": {
+        "goalObjectiveMissing": "อธิบายเป้าหมายหลัง /goal",
+        "commandUnavailable": "/{{name}} ใช้ไม่ได้ในเซสชันแชต ใช้เมนู slash เพื่อดูคำสั่งที่ใช้ได้",
+        "commandTakesNoArguments": "ใช้ /{{name}} โดยไม่มีอาร์กิวเมนต์",
+        "commandUnsupportedByHost": "host ของแชตนี้ไม่รองรับ /{{name}}",
+        "modelPickerFailed": "เปิดตัวเลือกโมเดลไม่ได้",
+        "effortPickerFailed": "เปิดตัวเลือก effort ไม่ได้",
+        "modelApplyFailed": "ใช้โมเดล {{value}} ไม่ได้",
+        "effortApplyFailed": "ใช้ effort {{value}} ไม่ได้"
+      },
       "githubPeek": {
         "updated": "อัปเดต {{time}}",
-        "retry": "ลองอีกครั้ง"
+        "oneComment": "1 ความคิดเห็น",
+        "comments": "{{count}} ความคิดเห็น",
+        "unavailable": "ดูตัวอย่างไม่ได้",
+        "retry": "ลองอีกครั้ง",
+        "retryKeyHint": "ดูตัวอย่างไม่ได้ กด {{key}} เพื่อลองอีกครั้ง"
+      },
+      "webPeek": {
+        "unavailable": "ไม่มีตัวอย่างสำหรับหน้านี้"
+      },
+      "workers": {
+        "stopUnconfirmed": "Orca ยืนยันไม่ได้ว่า worker หยุดแล้ว",
+        "stopHelperUnconfirmed": "Orca ยืนยันไม่ได้ว่าตัวช่วยของ {{agent}} หยุดแล้ว"
+      },
+      "connectorAsker": {
+        "anApp": "แอปหนึ่ง",
+        "directMessage": "DM ใน {{source}}",
+        "earlierMessages": "ข้อความก่อนหน้าในเธรด {{count}} ข้อความ",
+        "earlierMessages_one": "ข้อความก่อนหน้าในเธรด {{count}} ข้อความ",
+        "earlierMessages_other": "ข้อความก่อนหน้าในเธรด {{count}} ข้อความ",
+        "groupMessage": "DM กลุ่มใน {{source}}",
+        "label": "{{name}} ใน {{place}}",
+        "noAccess": "ไม่มีสิทธิ์เข้าถึง",
+        "open": "เปิดใน {{source}}",
+        "someone": "ผู้ใช้รายหนึ่ง",
+        "via": "{{name}} ผ่าน {{bot}}",
+        "you": "ผู้ใช้"
       },
       "automationSaved": {
+        "resultsInRuns": "ผลลัพธ์ในการรันแต่ละครั้ง",
+        "webhookHint": "ชี้บริการไปที่ URL นี้",
+        "gettingUrl": "กำลังรับ URL…",
+        "editDraft": "เปลี่ยน “{{name}}” ให้",
+        "resultsInEachRun": "ในการรันแต่ละครั้ง",
         "resultsChat": "แชต",
-        "agent": "agent"
+        "noRuns": "ยังไม่มีการรัน",
+        "recentRuns": "การรันล่าสุด",
+        "when": "เมื่อ",
+        "results": "ผลลัพธ์",
+        "agent": "agent",
+        "runNow": "รันตอนนี้",
+        "loading": "กำลังโหลด",
+        "deleted": "ระบบอัตโนมัตินี้ถูกลบแล้ว",
+        "loadFailed": "อ่านระบบอัตโนมัตินี้ไม่ได้",
+        "openFullPage": "เปิดหน้า",
+        "onAgent": "บน {{name}}"
+      },
+      "botContext": {
+        "soul": "ใช้ soul ที่อัปเดตแล้ว",
+        "memory": "ความจำถูกแก้ไขนอกแชตนี้"
+      },
+      "botCreated": {
+        "unnamed": "สร้าง bot แล้ว",
+        "again": "{{name}} เริ่มตั้งค่าอีกครั้ง"
+      },
+      "connectorOffer": {
+        "heading": "เชื่อมต่อบริการ",
+        "connectService": "เชื่อมต่อ {{service}}",
+        "connectedIn": "เชื่อมต่อแล้วใน {{places}}",
+        "addOrg": "เพิ่ม org",
+        "addWorkspace": "เพิ่ม workspace",
+        "githubAsYou": "ยังทำงานใน GitHub ในนามของผู้ใช้ได้ผ่านการลงชื่อเข้าใช้ gh",
+        "linearAsYou": "ยังทำงานใน Linear ในนามของผู้ใช้ได้ผ่านการลงชื่อเข้าใช้ Linear ของผู้ใช้ใน Orca"
       },
       "toolAdded": {
+        "removed": "นำออกแล้ว",
         "remove": "นำออก",
         "added": "เพิ่มแล้ว"
       },
       "usageLimitActions": {
+        "switchAccount": "สลับบัญชี",
+        "addAccount": "เพิ่มบัญชี…",
+        "accountUnavailable": "แชตนี้ย้ายไปบัญชีอื่นไม่ได้ ส่งต่อให้ agent อื่นแทน",
+        "copyTruncated": "ข้อความที่คัดลอกถูกย่อให้ไม่เกิน {{count}} อักขระ",
+        "copyFailed": "คัดลอกข้อผิดพลาดไม่ได้",
+        "cancelAt": "ไม่ต้องทำต่อเวลา {{time}}",
+        "wontContinue": "จะไม่ทำต่ออัตโนมัติ",
+        "autoContinueSettings": "การตั้งค่าการทำต่ออัตโนมัติ",
         "hideDetails": "ซ่อนรายละเอียด",
         "showDetails": "แสดงรายละเอียด",
         "copyError": "คัดลอกข้อผิดพลาด",
-        "more": "การดำเนินการอื่น"
+        "settingsMenu": "การตั้งค่าการทำต่ออัตโนมัติ…",
+        "handOff": "ส่งต่อให้ agent",
+        "more": "การดำเนินการอื่น",
+        "statusUnknown": "ไม่ทราบเวลารีเซ็ต",
+        "statusCanContinueAtAuto": "ทำต่อได้เวลา {{time}} Orca จะทำแชตนี้ต่อเวลา {{autoTime}}",
+        "statusCanContinueAtNoAuto": "ทำต่อได้เวลา {{time}} Orca จะไม่ทำแชตนี้ต่ออัตโนมัติ",
+        "statusCanContinueAt": "ทำต่อได้เวลา {{time}}",
+        "srSummary": "{{sentence}} {{status}}",
+        "accountOutOfQuota": "{{account}} หมดโควตาจนถึง {{time}}",
+        "statusAccountOutOfQuota": "{{account}} หมดโควตาจนถึง {{time}}",
+        "unnamedAccountOutOfQuota": "บัญชีนั้นหมดโควตาจนถึง {{time}}",
+        "statusUnnamedAccountOutOfQuota": "บัญชีนั้นหมดโควตาจนถึง {{time}}",
+        "statusHasUsage": "{{agent}} ใช้งานได้อีกครั้งแล้ว",
+        "statusCanContinueNow": "{{agent}} ทำต่อได้แล้ว",
+        "titleCanContinueNow": "{{agent}} ทำต่อได้แล้ว",
+        "turnOnAutoContinue": "ทำต่ออัตโนมัติเมื่อรีเซ็ต",
+        "titleLimitHit": "{{agent}} ถึงขีดจำกัด",
+        "titleIsBack": "{{agent}} กลับมาแล้ว",
+        "backAt": "กลับมาเวลา {{time}}",
+        "backOn": "กลับมา {{time}}",
+        "autoAt": "อัตโนมัติเวลา {{time}}",
+        "autoOn": "อัตโนมัติ {{time}}",
+        "handOffPreparing": "กำลังเตรียมส่งต่อ…",
+        "dontAutoContinue": "ไม่ต้องทำต่ออัตโนมัติ",
+        "accountOutOfQuotaAuto": "{{account}} หมดโควตาจนถึง {{time}} · อัตโนมัติเวลา {{autoTime}}",
+        "unnamedAccountOutOfQuotaAuto": "บัญชีนั้นหมดโควตาจนถึง {{time}} · อัตโนมัติเวลา {{autoTime}}",
+        "statusUnknownAuto": "ไม่ทราบเวลารีเซ็ต Orca จะทำแชตนี้ต่อเวลา {{time}}",
+        "statusHasUsageAutoScheduled": "{{agent}} ใช้งานได้อีกครั้งแล้ว ตั้งเวลาทำต่ออัตโนมัติไว้แล้ว เปิด การดำเนินการเพิ่มเติม เพื่อยกเลิก",
+        "statusCanContinueNowAutoScheduled": "{{agent}} ทำต่อได้แล้ว ตั้งเวลาทำต่ออัตโนมัติไว้แล้ว เปิด การดำเนินการเพิ่มเติม เพื่อยกเลิก",
+        "statusAccountOutOfQuotaAuto": "{{account}} หมดโควตาจนถึง {{time}} Orca จะทำแชตนี้ต่อเวลา {{autoTime}}",
+        "statusUnnamedAccountOutOfQuotaAuto": "บัญชีนั้นหมดโควตาจนถึง {{time}} Orca จะทำแชตนี้ต่อเวลา {{autoTime}}",
+        "continueAutomatically": "ทำต่ออัตโนมัติ",
+        "switchingAutomatically": "กำลังสลับบัญชีอัตโนมัติ",
+        "continuesAt": "ทำต่อเวลา {{time}}",
+        "switchAccountsAutomatically": "สลับบัญชีอัตโนมัติ",
+        "resumeOnReset": "ทำต่อเมื่อการใช้งานรีเซ็ต",
+        "resumeOnResetAt": "ทำต่อเมื่อการใช้งานรีเซ็ต ({{time}})"
+      },
+      "usageLimitAutoContinue": {
+        "cancelFailed": "ยกเลิกการทำต่ออัตโนมัติไม่ได้ ลองอีกครั้ง",
+        "resumeFailed": "เปิดการทำต่ออัตโนมัติอีกครั้งไม่ได้ ลองอีกครั้ง",
+        "scheduled": "Orca จะทำแชตนี้ต่อเวลา {{time}}"
+      },
+      "botRequest": {
+        "notSentTo": "ไม่ได้ส่งถึง",
+        "asked": "ถาม",
+        "handedTo": "ส่งต่อให้",
+        "paused": "{{bot}} หยุดชั่วคราวอยู่",
+        "botsOff": "bot ปิดอยู่",
+        "couldNotTake": "{{bot}} รับงานนี้ไม่ได้"
       },
       "textAttachmentPreview": {
+        "copiedContents": "คัดลอกเนื้อหาแล้ว",
+        "copyContents": "คัดลอกเนื้อหา",
         "saveFile": "บันทึกไฟล์",
+        "tooLargeToCopy": "ใหญ่เกินกว่าจะคัดลอก",
         "moreActions": "การดำเนินการอื่น",
-        "openInOrcaBrowser": "เปิดในเบราว์เซอร์ของ Orca"
+        "openInOrcaBrowser": "เปิดในเบราว์เซอร์ของ Orca",
+        "openInSystemBrowser": "เปิดในเบราว์เซอร์ของระบบ",
+        "openInEditor": "เปิดในตัวแก้ไข",
+        "copyTooLarge": "ไฟล์นี้ใหญ่เกินกว่าจะคัดลอก ให้บันทึกแทน",
+        "exportError": "ส่งออกไฟล์แนบไม่ได้ ลองอีกครั้ง",
+        "unreadableReply": "อ่านคำตอบของไฟล์แนบไม่ได้ ลองอีกครั้ง",
+        "incompleteReply": "ไฟล์แนบเปลี่ยนไปหรือคำตอบไม่ครบ ปิดแล้วลองอีกครั้ง",
+        "notText": "ไฟล์นี้แสดงตัวอย่างเป็นข้อความไม่ได้ บันทึกเพื่อเปิดในแอปอื่น",
+        "openFailed": "เปิดไฟล์แนบไม่ได้ ลองอีกครั้ง",
+        "hostUpdate": "host นี้ยังเปิดไฟล์แนบที่เป็นข้อความไม่ได้ อัปเดต Orca บน host นั้นแล้วลองอีกครั้ง",
+        "hostUnavailable": "host ของไฟล์แนบใช้ไม่ได้ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+        "connectionChanged": "การเชื่อมต่อเปลี่ยนไป ปิดไฟล์แนบนี้แล้วเปิดใหม่",
+        "readFailed": "อ่านไฟล์แนบนี้บน host ไม่ได้ เชื่อมต่อใหม่แล้วลองอีกครั้ง ไฟล์อาจถูกนำออกหรือเปลี่ยนไป"
       },
+      "settings": "การตั้งค่าแชต",
       "composerWorkspace": {
         "copyFailed": "คัดลอกไม่สำเร็จ",
-        "copyIdentity": "คัดลอก {{value0}}"
+        "copyIdentity": "คัดลอก {{value0}}",
+        "detachedCommit": "commit {{head}} (ไม่ใช่ branch)",
+        "mainCheckout": "checkout หลัก",
+        "turnWorking": "รอให้รอบของแชตนี้เสร็จ",
+        "worktree": "worktree"
+      },
+      "creationChatNotOpened": "worktree พร้อมแล้ว แต่เปิดแชตไม่ได้ ลองอีกครั้งเพื่อเปิดพร้อมข้อความ",
+      "fork": {
+        "action": "fork จากคำตอบนี้",
+        "pending": "กำลัง fork แชตนี้…",
+        "checking": "กำลังตรวจว่าแชตนี้ fork ได้หรือไม่…",
+        "tooltip": "fork จากคำตอบนี้ แชตใหม่จะรวมคำตอบนี้ทั้งหมดจนจบรอบ",
+        "unconfirmed": "{{agent}} ยืนยันการ fork ไม่ได้",
+        "unconfirmedDetail": "อาจเปิดแล้วก็ได้ ตรวจประวัติเซสชันก่อน fork อีกครั้ง",
+        "failed": "{{agent}} fork แชตนี้ไม่ได้",
+        "hostUnsupported": "host นี้รัน Orca รุ่นเก่า อัปเดต Orca บน host แล้วลองอีกครั้ง",
+        "failedDetail": "แชตไม่เปลี่ยนแปลง ลองอีกครั้ง",
+        "commandDescription": "fork แชตนี้จากคำตอบล่าสุด",
+        "commandWorking": "fork ไม่ได้ขณะที่ {{agent}} กำลังตอบ เรียกใช้ /fork อีกครั้งเมื่อตอบเสร็จ",
+        "commandNothing": "ยังไม่มีคำตอบให้ fork",
+        "commandTakesNoText": "ส่ง /fork เพียงอย่างเดียว แล้วพิมพ์ในแชตใหม่",
+        "mark": "fork ·",
+        "markedName": "{{mark}} {{name}}",
+        "accessibleName": "fork: {{name}}",
+        "sourceTooltip": "fork ของ {{name}}",
+        "unknownSourceTooltip": "fork ของแชตอื่น"
+      },
+      "importPlan": {
+        "comes": "ย้ายมาด้วย",
+        "changed": "ย้ายมาพร้อมการเปลี่ยนแปลง",
+        "already": "มีอยู่ที่นี่แล้ว",
+        "stays": "อยู่ใน {{app}} ต่อ",
+        "fromAgain": "จาก {{app}} อีกครั้ง",
+        "from": "จาก {{app}}",
+        "selected": "เลือก {{chosen}} จาก {{total}} · ไม่คัดลอก key และการลงชื่อเข้าใช้",
+        "importOne": "นำเข้า 1 รายการ",
+        "importMany": "นำเข้า {{count}} รายการ",
+        "askedOne": "ขอให้นำเข้า 1 รายการ",
+        "askedMany": "ขอให้นำเข้า {{count}} รายการ"
+      },
+      "importDone": {
+        "heading": "นำเข้าเสร็จแล้ว",
+        "title": "{{name}} ย้ายมาจาก {{app}}",
+        "stayed": "ยังอยู่ใน {{app}}: {{things}} ไม่มีอะไรใน {{app}} เปลี่ยนแปลง",
+        "unchanged": "ไม่มีอะไรใน {{app}} เปลี่ยนแปลง",
+        "paused": "หยุดระบบอัตโนมัติชั่วคราวไว้เพื่อไม่ให้ทำงานซ้ำ เปิดใช้เมื่อปิด bot เดิมใน {{app}} แล้ว"
       },
       "botCreateOffer": {
+        "heading": "bot ใหม่",
+        "takesOverOne": "รับช่วง 1 workspace",
+        "takesOverMany": "รับช่วง {{count}} workspace",
+        "created": "สร้างแล้ว",
+        "createdTookOverOne": "สร้างแล้ว · รับช่วง 1 workspace",
+        "createdTookOverMany": "สร้างแล้ว · รับช่วง {{count}} workspace",
+        "askedOne": "ขอให้รับช่วง 1 workspace",
+        "askedMany": "ขอให้รับช่วง {{count}} workspace",
+        "tookOverSome": "รับช่วง {{taken}} จาก {{count}} workspace",
+        "tookOverOne": "รับช่วง 1 workspace แล้ว",
+        "tookOverMany": "รับช่วง {{count}} workspace แล้ว",
+        "watches": "เฝ้าดู",
+        "reports": "รายงาน",
+        "takesOver": "รับช่วง",
+        "template": "เทมเพลต",
+        "nameTaken": "มี bot ชื่อ {{name}} อยู่แล้ว",
         "openBot": "เปิด {{name}}",
         "edit": "แก้ไข",
-        "rename": "เปลี่ยนชื่อ"
+        "rename": "เปลี่ยนชื่อ",
+        "create": "สร้าง bot",
+        "originTemplate": "จาก {{template}} เสนอโดย {{bot}}",
+        "origin": "เสนอโดย {{bot}}",
+        "createdAskedOne": "สร้างแล้ว · ขอให้รับช่วง 1 workspace",
+        "createdAskedMany": "สร้างแล้ว · ขอให้รับช่วง {{count}} workspace",
+        "createdTookOverSome": "สร้างแล้ว · รับช่วง {{taken}} จาก {{count}} workspace",
+        "deleted": "สร้างแล้วจึงลบ",
+        "does": "ทำ",
+        "willPropose": "จะเสนอ",
+        "details": "รายละเอียดของ {{name}}",
+        "runsOn": "ทำงานบน {{agent}}",
+        "runsOnLike": "ทำงานบน {{agent}} เหมือน {{bot}}",
+        "asksFor": "ขอใช้ {{agent}}",
+        "agentUnavailable": "ขอใช้ {{agent}} · {{reason}} แก้ไขเพื่อเลือก agent",
+        "agentOff": "ปิดอยู่ในการตั้งค่า agent",
+        "pairedComputer": "คอมพิวเตอร์ที่จับคู่",
+        "recover": "ตรวจการสร้าง"
       },
       "usage": {
+        "description": "แสดงการใช้งานของบัญชี Codex ของแชตนี้",
+        "loading": "กำลังโหลดการใช้งาน Codex…",
+        "failed": "โหลดการใช้งาน Codex ไม่ได้ ลองอีกครั้ง",
+        "codexVersion": "Codex เวอร์ชันนี้ไม่รายงานการใช้งาน อัปเดต Codex",
+        "apiKeyAuth": "การใช้งาน Codex ใช้ไม่ได้กับ API key ลงชื่อเข้าใช้ Codex ด้วยบัญชี ChatGPT เพื่อดูการใช้งาน",
         "title": "การใช้งาน Codex",
-        "retry": "ลองอีกครั้ง"
+        "account": "บัญชีที่แชตนี้ใช้",
+        "retry": "ลองอีกครั้ง",
+        "resetFailed": "รีเซ็ตขีดจำกัดของ Codex ไม่ได้ ลองอีกครั้ง",
+        "confirmReset": "จะใช้เครดิตรีเซ็ตขีดจำกัดอัตราของ Codex หนึ่งเครดิตสำหรับ {{account}} และรีเซ็ตขีดจำกัดการใช้งานปัจจุบันทันที",
+        "sharedAccount": "บัญชีที่ใช้ร่วมกันปัจจุบัน",
+        "outcome": {
+          "reset": "รีเซ็ตขีดจำกัดของ Codex แล้ว",
+          "nothingToReset": "ตอนนี้ไม่มีอะไรให้รีเซ็ต",
+          "noCredit": "บัญชีนี้ไม่มีเครดิตรีเซ็ตของ Codex เหลือแล้ว",
+          "alreadyRedeemed": "เครดิตรีเซ็ตนั้นถูกใช้ไปแล้ว"
+        }
       },
       "mcpApp": {
-        "retry": "ลองอีกครั้ง"
+        "loading": "กำลังโหลดแอป {{server}}",
+        "retry": "ลองอีกครั้ง",
+        "unavailable": "แอป {{server}} ใช้ไม่ได้"
       },
       "mcp": {
         "title": "เซิร์ฟเวอร์ MCP",
         "loading": "กำลังโหลด…",
+        "notRunning": "เชื่อมต่อเมื่อส่งข้อความถัดไป",
+        "readFailed": "โหลดไม่ได้",
         "retry": "ลองอีกครั้ง",
+        "empty": "ยังไม่ได้ตั้งค่าสำหรับแชตนี้",
+        "unreported": "{{agent}} ไม่รายงานสถานะการเชื่อมต่อ",
         "reconnect": "เชื่อมต่อใหม่",
+        "toggle": "ใช้ {{name}}",
+        "actionFailed": "ทำรายการนั้นไม่ได้ ลองอีกครั้ง",
         "summary": {
-          "failed": "ล้มเหลว {{count}} รายการ"
+          "connected": "เชื่อมต่อแล้ว {{count}} รายการ",
+          "needsAuth_one": "ต้องลงชื่อเข้าใช้ {{count}} รายการ",
+          "needsAuth_other": "ต้องลงชื่อเข้าใช้ {{count}} รายการ",
+          "failed": "ล้มเหลว {{count}} รายการ",
+          "signingIn": "กำลังลงชื่อเข้าใช้ {{name}}"
         },
         "source": {
           "project": "โปรเจกต์",
+          "local": "ในเครื่อง",
+          "user": "ผู้ใช้",
           "plugin": "plugin",
           "session": "เซสชัน"
         },
         "status": {
+          "tools_one": "{{count}} เครื่องมือ",
+          "tools_other": "{{count}} เครื่องมือ",
           "pending": "กำลังเชื่อมต่อ…",
-          "needsAuth": "ต้องลงชื่อเข้าใช้"
+          "needsAuth": "ต้องลงชื่อเข้าใช้",
+          "failedReason": "ล้มเหลว: {{error}}",
+          "notStarted": "ยังไม่เริ่ม",
+          "needsAuthAfterSend": "ต้องลงชื่อเข้าใช้ ส่งข้อความเพื่อลงชื่อเข้าใช้ที่นี่",
+          "orcaRemoved": "นำออกแล้ว: จะเริ่มใหม่เมื่อส่งข้อความถัดไป",
+          "orcaChanged": "เปลี่ยนแล้ว: จะเริ่มใหม่เมื่อส่งข้อความถัดไป"
         },
         "signIn": {
-          "action": "ลงชื่อเข้าใช้"
+          "action": "ลงชื่อเข้าใช้",
+          "waiting": "กำลังรอการลงชื่อเข้าใช้…",
+          "waitingBrowser": "กำลังรอเบราว์เซอร์…",
+          "remote": "หลังลงชื่อเข้าใช้ เบราว์เซอร์จะไปที่หน้าที่โหลดไม่ขึ้น คัดลอกที่อยู่ของหน้านั้นแล้ววางที่นี่",
+          "external": "ทำให้เสร็จในหน้าที่เปิดขึ้น",
+          "finish": "เสร็จสิ้น",
+          "openAgain": "เปิดอีกครั้ง",
+          "addressLabel": "ที่อยู่หน้าลงชื่อเข้าใช้",
+          "unfinished": "การลงชื่อเข้าใช้ยังไม่เสร็จ ทำให้เสร็จในหน้าที่เปิดขึ้น แล้วกด เสร็จสิ้น",
+          "pastePlaceholder": "http://localhost:…"
         },
         "manage": "จัดการเซิร์ฟเวอร์ MCP",
-        "checking": "กำลังตรวจสอบ…"
+        "stillFailing": "ยังล้มเหลวหลังเชื่อมต่อใหม่",
+        "checking": "กำลังตรวจสอบ…",
+        "notAvailable": "ใช้ไม่ได้สำหรับแชตนี้"
+      },
+      "cardKindHidden": {
+        "description": "เปลี่ยนได้ทุกเมื่อใน",
+        "settingsLink": "การตั้งค่า > Chat UI > กิจกรรมของรอบ",
+        "failed": "บันทึกไม่ได้ ปิดได้ที่ การตั้งค่า > Chat UI > กิจกรรมของรอบ"
+      },
+      "ciResultLine": {
+        "failingLead": "CI ล้มเหลวบน",
+        "greenLead": "CI ผ่านบน",
+        "at": "ที่",
+        "hide": "ไม่ต้องแสดงบรรทัดผล CI",
+        "hidden": "Orca จะไม่แสดงบรรทัดผล CI อีกต่อไป"
+      },
+      "openedPullRequests": {
+        "one": "เปิด {{name}} แล้ว",
+        "hide": "ไม่ต้องแสดง pull request ที่เปิด",
+        "hidden": "Orca จะไม่แสดง pull request ที่เปิดอีกต่อไป",
+        "many_one": "เปิด pull request {{count}} รายการ",
+        "many_other": "เปิด pull request {{count}} รายการ"
+      },
+      "explicitChatWindows": "แชตของ agent นี้ยังใช้ไม่ได้บน Windows เปิดใน terminal แทน",
+      "splitRight": "แยกไปทางขวา",
+      "splitDown": "แยกลงด้านล่าง",
+      "sideChat": {
+        "description": "ถามคำถามข้างเคียงใน fork ข้างแชตนี้",
+        "argumentHint": "<question>",
+        "pill": "แชตข้างเคียง",
+        "placeholder": "ถามคำถามข้างเคียง",
+        "notReady": "แชตข้างเคียงยังไม่พร้อม ลองอีกครั้งในอีกสักครู่",
+        "replyRunning": "ใช้ได้เมื่อคำตอบนี้เสร็จ",
+        "noReply": "ใช้ได้หลังคำตอบแรก",
+        "textOnly": "แชตข้างเคียงรับเฉพาะข้อความ นำไฟล์แนบออกแล้วส่งอีกครั้ง",
+        "questionNotSent": "{{agent}} ไม่ได้รับคำถาม",
+        "questionNotSentDetail": "คำถามยังอยู่ในแชตนี้ ส่ง /btw อีกครั้งเพื่อลองใหม่",
+        "questionUnconfirmed": "{{agent}} ยืนยันไม่ได้ว่าแชตข้างเคียงได้รับคำถามแล้ว",
+        "questionUnconfirmedDetail": "ตรวจแชตข้างเคียงก่อนถามอีกครั้ง คำถามยังอยู่ในแชตนี้"
       },
       "offerCard": {
         "notNow": "ไว้ทีหลัง",
-        "dismiss": "ปิด"
+        "dismiss": "ปิด",
+        "notSent": "ส่งรายการนั้นให้ bot ไม่ได้ ลองอีกครั้ง",
+        "maybeSent": "ยืนยันไม่ได้ว่า bot ได้รับรายการนี้ แต่อาจได้รับแล้ว"
       },
       "tidyUp": {
+        "tidiedMemory": "จัดระเบียบความจำแล้ว",
         "changes_one": "{{count}} การเปลี่ยนแปลง",
-        "changes_other": "{{count}} การเปลี่ยนแปลง"
+        "changes_other": "{{count}} การเปลี่ยนแปลง",
+        "reviewChanges_one": "ตรวจทานการเปลี่ยนแปลง {{count}} รายการ",
+        "reviewChanges_other": "ตรวจทานการเปลี่ยนแปลง {{count}} รายการ",
+        "turnedOff_one": "ปิดการจัดระเบียบแล้ว: การจัดระเบียบ {{count}} ครั้งล่าสุดล้มเหลว {{error}}",
+        "turnedOff_other": "ปิดการจัดระเบียบแล้ว: การจัดระเบียบ {{count}} ครั้งล่าสุดล้มเหลว {{error}}"
       },
+      "lookAround": {
+        "turnedOff_one": "ปิดการสำรวจแล้ว: การสำรวจ {{count}} ครั้งล่าสุดล้มเหลว เปิดอีกครั้งได้ในการตั้งค่า",
+        "turnedOff_other": "ปิดการสำรวจแล้ว: การสำรวจ {{count}} ครั้งล่าสุดล้มเหลว เปิดอีกครั้งได้ในการตั้งค่า"
+      },
+      "tookOver": "รับช่วง {{workspace}} แล้ว",
       "memoryUpdated": {
         "added": "เพิ่มแล้ว",
+        "removed": "นำออกแล้ว",
+        "noteChanged": "บันทึกเปลี่ยนแปลง",
+        "indexChanged": "MEMORY.md เปลี่ยนแปลง",
+        "openMemory": "เปิดความจำ",
+        "title": "อัปเดตความจำแล้ว",
         "summaryChanges_one": "{{count}} การเปลี่ยนแปลง",
         "summaryChanges_other": "{{count}} การเปลี่ยนแปลง",
+        "summaryAdded_one": "เพิ่ม {{count}} รายการ",
+        "summaryAdded_other": "เพิ่ม {{count}} รายการ",
         "summaryRemoved_one": "นำออก {{count}} รายการ",
         "summaryRemoved_other": "นำออก {{count}} รายการ",
+        "summaryNotesChanged_one": "บันทึกเปลี่ยนแปลง {{count}} รายการ",
+        "summaryNotesChanged_other": "บันทึกเปลี่ยนแปลง {{count}} รายการ",
         "summarySeparator": ","
       },
       "automationRun": {
+        "waitOver": "สิ้นสุดการรอ",
         "scheduled": "ตั้งเวลาแล้ว",
+        "runNow": "รันตอนนี้",
         "github": "GitHub",
+        "slack": "Slack",
         "linear": "Linear",
+        "webhook": "Webhook",
+        "gmail": "Gmail",
+        "calendar": "ปฏิทิน",
         "instructions": "คำสั่ง",
+        "event": "เหตุการณ์",
+        "couldNotStart": "เริ่มไม่ได้",
+        "deadlineReached": "ถึงกำหนดเวลาแล้ว",
+        "due": "ครบกำหนด {{time}}",
+        "dueRan": "ครบกำหนด {{due}} รันเมื่อ {{ran}}",
+        "reused": "ใช้ {{what}} ซ้ำ",
+        "reusedFrom": "ใช้เหตุการณ์ซ้ำ: {{what}} · จาก {{time}}",
+        "whatOn": "{{what}} บน {{where}}",
+        "whatIn": "{{what}} ใน {{where}}",
+        "whatAt": "{{what}} · {{where}}",
+        "factsAt": "{{facts}} · {{time}}",
+        "someoneWrote": "มีผู้เขียน",
+        "personWrote": "{{name}} เขียน",
+        "callerSent": "ผู้เรียกส่ง",
+        "external": "เนื้อหาภายนอก · ส่งให้ bot เป็นข้อมูล ไม่ใช่คำสั่ง",
+        "shortened": "ย่อเหลือ 4,096 อักขระตามที่ส่งให้ bot",
+        "memberAccess": "{{name}} อยู่ในรายชื่อ ผู้ที่ถามได้ ตอนที่รัน",
+        "someMemberAccess": "มีผู้อยู่ในรายชื่อ ผู้ที่ถามได้ ส่งรายการนี้ตอนที่รัน",
+        "otherAccess": "ไม่อยู่ในรายชื่อ ผู้ที่ถามได้ หรือไม่ทราบสิทธิ์",
+        "ownerAccess": "จากเจ้าของ bot",
+        "sampleCall": "ตัวอย่างการเรียก",
+        "firstCall": "การเรียกครั้งแรก",
+        "webhookCall": "การเรียก webhook",
         "openOnGitHub": "เปิดบน GitHub",
+        "openInSlack": "เปิดใน Slack",
+        "openInLinear": "เปิดใน Linear",
         "openLink": "เปิดลิงก์",
+        "accessibleName": "การรันระบบอัตโนมัติ {{label}}: {{name}} {{reason}}",
+        "accessibleNameAt": "การรันระบบอัตโนมัติ {{label}}: {{name}} {{reason}} {{time}}",
+        "accessibleNameNoReason": "การรันระบบอัตโนมัติ {{label}}: {{name}}",
+        "accessibleNameNoReasonAt": "การรันระบบอัตโนมัติ {{label}}: {{name}} {{time}}",
+        "copyInstructions": "คัดลอกคำสั่ง",
+        "copyEvent": "คัดลอกเหตุการณ์",
         "openAutomation": "เปิดระบบอัตโนมัติ",
+        "sendAgain": "ส่งอีกครั้ง",
+        "sentAgain": "ส่งอีกครั้งแล้ว",
+        "showAll": "แสดงทั้งหมด",
         "showLess": "แสดงน้อยลง",
         "what": {
           "github": {
+            "issue_opened": "เปิด issue แล้ว",
+            "pr_opened": "เปิด pull request แล้ว",
+            "pr_pushed": "push",
             "comment": "ความคิดเห็น",
+            "review_comment": "ความคิดเห็น review",
+            "mentioned": "การกล่าวถึง",
             "review_requested": "ขอ review แล้ว",
+            "assigned": "มอบหมายแล้ว",
+            "ci_failed": "CI ล้มเหลว",
+            "ci_finished": "CI เสร็จแล้ว",
+            "ci_passed": "CI ผ่าน",
             "pr_conflicted": "ขัดแย้ง",
-            "pr_ready": "พร้อมให้ review"
+            "pr_ready": "พร้อมให้ review",
+            "labeled": "ติด label แล้ว",
+            "issue_closed": "ปิด issue แล้ว",
+            "deploy_finished": "deploy เสร็จแล้ว",
+            "security_alert": "การแจ้งเตือนความปลอดภัย",
+            "workflow_finished": "workflow ทำงานเสร็จแล้ว"
           },
           "slack": {
-            "message": "ข้อความ"
-          }
+            "mentioned": "การกล่าวถึง",
+            "message": "ข้อความ",
+            "reaction": "รีแอ็กชัน"
+          },
+          "linear": {
+            "assigned": "มอบหมายแล้ว",
+            "mentioned": "การกล่าวถึง",
+            "issue_created": "สร้าง issue แล้ว",
+            "issue_moved": "ย้าย issue แล้ว"
+          },
+          "gmail": {
+            "new_email": "อีเมลใหม่"
+          },
+          "calendar": {
+            "starting_soon": "การประชุมกำลังจะเริ่ม"
+          },
+          "other": "เหตุการณ์"
         },
+        "afterThirtyDays": "หลังจาก 30 วัน",
         "couldNotFinish": "ทำไม่เสร็จ",
+        "createdAutomation": "สร้างระบบอัตโนมัติแล้ว",
         "finished": "เสร็จแล้ว",
-        "thenLine": "จากนั้น"
+        "happened": "เกิดขึ้น",
+        "noDeadline": "ไม่มีกำหนดเวลา",
+        "noReplyBy": "ไม่มีการตอบกลับภายใน {{time}}",
+        "nothingBy": "ไม่มีอะไรภายใน {{time}}",
+        "replied": "{{actor}} ตอบกลับ",
+        "rowAccessibleName": "{{label}}: {{name}} {{details}}",
+        "thenAt": "ทำงานครั้งเดียวเวลา {{time}}",
+        "thenLine": "จากนั้น",
+        "thenOnce": "ทำงานครั้งเดียวเมื่อเกิดขึ้น",
+        "thenOnceBy": "ทำงานครั้งเดียว หรือเวลา {{time}} หากไม่มีอะไรเข้ามา",
+        "until": "จนถึง {{time}}",
+        "updatedAutomation": "อัปเดตระบบอัตโนมัติแล้ว",
+        "waitsFor": "รอ"
       },
       "slackMirror": {
-        "retry": "ลองอีกครั้ง"
+        "ownDm": "โพสต์ใน DM ของผู้ใช้กับ {{bot}} ด้วย",
+        "theirDm": "โพสต์ใน DM ของ {{name}} กับ {{bot}} ด้วย",
+        "someonesDm": "โพสต์ใน DM กับ {{bot}} ด้วย",
+        "channel": "โพสต์ในเธรด {{channel}} ด้วย",
+        "thread": "โพสต์ในเธรด Slack ด้วย",
+        "offUnavailable": "เฉพาะใน Orca · ใช้เธรดไม่ได้",
+        "offNotInChannel": "เฉพาะใน Orca · ไม่ได้อยู่ใน channel",
+        "off": "เฉพาะใน Orca",
+        "shortDm": "DM ใน Slack",
+        "shortChannel": "เธรด {{channel}}",
+        "shortThread": "เธรด Slack",
+        "headingDm": "DM ใน Slack",
+        "headingChannel": "เธรด Slack ใน {{channel}}",
+        "headingThread": "เธรด Slack",
+        "detailUnavailable": "เธรด Slack นี้ถูกลบหรือ channel ถูกเก็บถาวรแล้ว",
+        "detailRemovedFrom": "{{bot}} ถูกนำออกจาก {{channel}}",
+        "detailRemoved": "{{bot}} ถูกนำออกจาก channel",
+        "detailFallback": "โพสต์เป็น {{bot}} พร้อมชื่อผู้ใช้ อัปเดตใน Slack เพื่อโพสต์ในชื่อผู้ใช้เอง",
+        "detailOwnDm": "ข้อความที่ส่งและคำตอบของ {{bot}} มีเพียงผู้ใช้ที่เห็น DM นี้ การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "detailTheirDm": "ข้อความที่ส่งและคำตอบของ {{bot}} {{name}} เห็นใน DM ของตน การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "detailSomeonesDm": "ข้อความที่ส่งและคำตอบของ {{bot}} ผู้ที่อยู่ใน DM นี้จะเห็น การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "detailThread": "ข้อความที่ส่งและคำตอบของ {{bot}} ทุกคนใน channel เห็นได้ การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "detailExternal": "ข้อความที่ส่งและคำตอบของ {{bot}} ทุกคนใน {{channel}} เห็นได้ รวมถึงคนนอก workspace การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "detailChannel": "ข้อความที่ส่งและคำตอบของ {{bot}} ทุกคนใน {{channel}} เห็นได้ การเรียกเครื่องมือและ worker อยู่ใน Orca",
+        "posting": "กำลังโพสต์ไปยัง Slack…",
+        "failedFile": "ไม่ได้โพสต์ไปยัง Slack · ไฟล์ใหญ่เกินไป",
+        "failedEmpty": "ไม่ได้โพสต์ไปยัง Slack · ไม่มีอะไรให้โพสต์",
+        "failedTooLong": "ไม่ได้โพสต์ไปยัง Slack · ข้อความยาวเกินไป",
+        "failed": "ไม่ได้โพสต์ไปยัง Slack",
+        "delete": "ลบจาก Slack",
+        "postedFrom": "โพสต์ไปยัง {{place}} จาก Orca แล้ว",
+        "retry": "ลองอีกครั้ง",
+        "rewindStays": "ข้อความที่อยู่ใน Slack แล้วจะยังอยู่ที่นั่น",
+        "switch": "โพสต์แชตนี้ไปยัง Slack",
+        "tooltipOff": "ข้อความที่ส่งอยู่ใน Orca เท่านั้น",
+        "tooltipOn": "ข้อความที่ส่งและคำตอบของ {{bot}} จะโพสต์ในเธรด Slack นี้ด้วย"
       },
       "typedBy": {
-        "anotherComputer": "คอมพิวเตอร์เครื่องอื่น"
+        "anotherComputer": "คอมพิวเตอร์เครื่องอื่น",
+        "fromVia": "จาก {{name}} ผ่าน {{computer}}",
+        "fromViaPhone": "จาก {{name}} พิมพ์บน {{phone}} ผ่าน {{computer}}"
       },
       "eventRow": {
         "showLess": "แสดงน้อยลง",
         "showMore": "แสดงเพิ่มเติม"
       },
       "signInNotice": {
-        "signIn": "ลงชื่อเข้าใช้"
+        "signedIn": "ลงชื่อเข้าใช้แล้ว ส่งอีกครั้ง",
+        "notSent": "ไม่ได้ส่ง: {{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
+        "notSignedIn": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
+        "notSignedInOnAccount": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{account}}",
+        "notSignedInOnHost": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{host}}",
+        "switchedAccountNotSignedIn": "Orca สลับแชตนี้ไปที่ {{account}} ซึ่งยังไม่ได้ลงชื่อเข้าใช้",
+        "opensAntigravitySettings": "เปิด การตั้งค่า → บัญชี → Antigravity",
+        "signIn": "ลงชื่อเข้าใช้",
+        "signsInClaudeAccount": "ลงชื่อเข้าใช้บัญชี Claude นี้",
+        "signsInCodexAccount": "ลงชื่อเข้าใช้บัญชี Codex นี้",
+        "runsCommand": "เรียกใช้ {{command}} ใน terminal",
+        "thenSlashCommand": "ลงชื่อเข้าใช้ แล้วพิมพ์ {{slashCommand}}",
+        "signsInAgy": "ลงชื่อเข้าใช้ agy ด้วย Google ในเบราว์เซอร์"
+      },
+      "antigravityAuth": {
+        "chipLabel": "Antigravity ลงชื่อเข้าใช้ด้วย {{method}} เปลี่ยน",
+        "verifyGoogleAccount": "ยืนยันบัญชี Google",
+        "googleVerificationHelp": "ความช่วยเหลือในการยืนยันกับ Google",
+        "chipTitle": "Antigravity ลงชื่อเข้าใช้ด้วย {{method}}",
+        "menuTitle": "Antigravity ลงชื่อเข้าใช้ด้วย",
+        "detected": "ตรวจพบ",
+        "settings": "การตั้งค่าการลงชื่อเข้าใช้…",
+        "switched": "ตอนนี้ Antigravity ใช้ {{method}}",
+        "switchFailed": "Orca เปลี่ยนวิธีที่ Antigravity ลงชื่อเข้าใช้ไม่ได้ ลองอีกครั้ง",
+        "otherWays": "ลงชื่อเข้าใช้ด้วย API key หรือ gcloud แทนได้",
+        "moreOptions": "ตัวเลือกเพิ่มเติม…",
+        "useApiKey": "ใช้ Gemini API key",
+        "useGoogle": "ใช้การลงชื่อเข้าใช้ Google",
+        "apiKeySaved": "บันทึกไว้ใน Orca",
+        "googleFound": "เคยลงชื่อเข้าใช้ด้วย Google บน host นี้แล้ว",
+        "askApiKeyEnvironment": "ใช้ Gemini API key ที่พบในสภาพแวดล้อมแทนไหม",
+        "askApiKeySaved": "ใช้ Gemini API key ที่บันทึกไว้ใน Orca แทนไหม",
+        "askGcloud": "ใช้การเข้าสู่ gcloud (โปรเจกต์ {{project}}) แทนไหม",
+        "askGoogle": "ใช้การลงชื่อเข้าใช้ Google แทนไหม",
+        "noSubscription": "บัญชี Google นี้ไม่มีการสมัครใช้ Antigravity",
+        "ineligible": "บัญชี Google นี้ใช้ Antigravity ไม่ได้",
+        "signedOut": "Antigravity ยังไม่ได้ลงชื่อเข้าใช้",
+        "refused": "Google ปฏิเสธข้อมูลรับรองของแชตนี้",
+        "usageLimit": "การลงชื่อเข้าใช้นี้ถึงขีดจำกัดการใช้งานแล้ว",
+        "signInGoogle": "ลงชื่อเข้าใช้ด้วย Google",
+        "yourAgyVersion": "agy · v{{version}}",
+        "runsOn": "ทำงานบน: {{program}}",
+        "keepsOwnLogin": "แชตนี้คงการลงชื่อเข้าใช้ Google ของ agy เอง แชตใหม่จะใช้ {{method}}",
+        "apiKeyEnvironment": "จากสภาพแวดล้อม",
+        "foundGcloud": "การลงชื่อเข้าใช้ gcloud ก็ใช้ได้",
+        "foundKey": "Gemini API key ก็ใช้ได้"
       },
       "pairedServerAsk": {
         "thisServer": "เซิร์ฟเวอร์นี้",
         "notNow": "ไว้ทีหลัง"
+      },
+      "clientAsk": {
+        "pairedComputer": "คอมพิวเตอร์ที่จับคู่"
       },
       "workerDock": {
         "copyCommand": "คัดลอกคำสั่ง",
@@ -14917,6 +15484,7 @@
       },
       "webhookSetup": {
         "noSecret": "ไม่มี",
+        "sampleCall": "ตัวอย่างการเรียก",
         "send": "ส่ง"
       },
       "reply": {
@@ -14926,12 +15494,18 @@
       "harnessSwitch": {
         "thisServer": "เซิร์ฟเวอร์นี้"
       },
+      "sharedHeld": {
+        "sendAgain": "ส่งอีกครั้ง"
+      },
       "needsYou": {
         "tag": "รอการตอบกลับ"
       },
       "botFold": {
         "count": "อัปเดต {{count}} รายการ",
-        "ran": "เรียกใช้แล้ว"
+        "memoryUpdated": "อัปเดตความจำแล้ว",
+        "importDone": "นำเข้าเสร็จแล้ว",
+        "ran": "เรียกใช้แล้ว",
+        "waitOver": "สิ้นสุดการรอ"
       },
       "notes": {
         "add": "เพิ่ม",
@@ -14947,6 +15521,7 @@
         "title": "โน้ต",
         "undo": "เลิกทำ",
         "zoomIn": "ซูมเข้า",
+        "openInEditor": "เปิดในตัวแก้ไข",
         "play": "เล่น"
       },
       "media": {
@@ -14985,6 +15560,7 @@
       }
     },
     "agentSessionContinuation": {
+      "handOffToAnotherAgent": "ส่งต่อให้ agent",
       "agent": "agent",
       "context": "บริบท",
       "copyPrompt": "คัดลอก prompt"
@@ -15638,7 +16214,8 @@
     },
     "bots": {
       "toolSignIn": {
-        "address": "ที่อยู่"
+        "address": "ที่อยู่",
+        "finish": "เสร็จสิ้น"
       }
     },
     "contextualTours": {
@@ -15691,6 +16268,7 @@
     "title": "agent",
     "settingsTooltip": "การตั้งค่าบอร์ด",
     "card": {
+      "you": "ผู้ใช้",
       "time": {
         "justNow": "เมื่อสักครู่"
       }
@@ -15722,6 +16300,9 @@
     }
   },
   "featureTips": {
+    "sessionSearch": {
+      "demoRoleUser": "ผู้ใช้"
+    },
     "gotIt": "เข้าใจแล้ว",
     "chatUiHere": {
       "openSettings": "เปิดการตั้งค่า",
@@ -16231,6 +16812,7 @@
       "location": "ตำแหน่ง",
       "environment": "สภาพแวดล้อม",
       "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+      "signInGoogle": "ลงชื่อเข้าใช้ด้วย Google",
       "chatCopied": "คัดลอกแล้ว"
     },
     "claude": {
@@ -16270,6 +16852,9 @@
     "search": {
       "clear": "ล้างการค้นหา",
       "clearButton": "ล้าง"
+    },
+    "automaticSwitch": {
+      "title": "สลับบัญชีอัตโนมัติ"
     },
     "rowMenu": {
       "moreActions": "การดำเนินการอื่น",
@@ -16376,6 +16961,7 @@
       "startAnother": "เริ่ม workspace ใหม่"
     },
     "prompt": {
+      "template": "เทมเพลต",
       "preview": "ตัวอย่าง"
     },
     "transitions": {
@@ -16616,6 +17202,7 @@
   "runtime": {
     "health": {
       "mixed": "ผสม",
+      "local": "ในเครื่อง",
       "connecting": "กำลังเชื่อมต่อ",
       "error": "ต้องดำเนินการ",
       "update": "ต้องอัปเดต",
@@ -16663,6 +17250,7 @@
     },
     "botTarget": {
       "channelLabel": "ช่องทาง",
+      "when": "เมื่อ",
       "linearIssueLabel": "issue ของ Linear",
       "never": "ไม่เลย",
       "agent": "agent"
@@ -16746,6 +17334,10 @@
       "colorWhite": "ขาว",
       "computer": "host",
       "agent": "agent",
+      "watches": "เฝ้าดู",
+      "does": "ทำ",
+      "reports": "รายงาน",
+      "takesOver": "รับช่วง",
       "purposeLabel": "ตัวตน",
       "validation": {
         "identityTooLong": "ยาวเกินไป"
@@ -16768,7 +17360,8 @@
       "hostWaking": "กำลังปลุก…"
     },
     "section": {
-      "title": "บอต"
+      "title": "บอต",
+      "newBot": "bot ใหม่"
     },
     "slack": {
       "connection": {
@@ -16804,6 +17397,8 @@
     "connectors": {
       "manage": "จัดการ",
       "clearSearch": "ล้างการค้นหา",
+      "addOrg": "เพิ่ม org",
+      "addWorkspace": "เพิ่ม workspace",
       "tab": "ตัวเชื่อมต่อ",
       "add": "เพิ่ม",
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
@@ -16844,6 +17439,7 @@
     "automations": {
       "title": "ระบบอัตโนมัติ",
       "next": "ถัดไป",
+      "runNow": "รันตอนนี้",
       "deleting": "กำลังลบ…"
     },
     "connector": {
@@ -16858,6 +17454,7 @@
       },
       "checksLabel": "การตรวจสอบ",
       "showFewer": "แสดงน้อยลง",
+      "showAll": "แสดงทั้งหมด",
       "calls": {
         "started": "เริ่มเมื่อ",
         "unavailable": "ใช้งานไม่ได้",
@@ -16865,6 +17462,9 @@
       },
       "copy": "คัดลอก",
       "url": "URL",
+      "card": {
+        "title": "Webhook"
+      },
       "copied": "คัดลอกแล้ว"
     },
     "upNext": {
@@ -16873,7 +17473,12 @@
       "title": "คำแนะนำ"
     },
     "firstScreen": {
+      "stepCreate": "สร้าง bot",
       "tryAgain": "ลองอีกครั้ง"
+    },
+    "waits": {
+      "noDeadline": "ไม่มีกำหนดเวลา",
+      "until": "จนถึง {{time}}"
     },
     "groups": {
       "loadEarlierMessages": "โหลดข้อความก่อนหน้า",
@@ -16883,12 +17488,14 @@
       "deleteConfirm": "ลบกลุ่ม",
       "deleteGroup": "ลบกลุ่ม",
       "create": "สร้าง",
+      "you": "ผู้ใช้",
       "thisComputer": "คอมพิวเตอร์เครื่องนี้",
       "retryOpen": "ลองอีกครั้ง",
       "tabKey": "แท็บ",
       "items": {
         "filterBot": "บอต"
-      }
+      },
+      "notStarted": "ยังไม่เริ่ม"
     },
     "google": {
       "thisComputer": "คอมพิวเตอร์นี้",
@@ -16899,7 +17506,9 @@
       },
       "hostChoice": {
         "continue": "ดำเนินการต่อ"
-      }
+      },
+      "createBotToSetUp": "bot ใหม่",
+      "useAnotherSignIn": "ลงชื่อเข้าใช้ด้วย Google"
     },
     "googleSetup": {
       "receipt": {
@@ -16907,11 +17516,13 @@
       },
       "continue": "ดำเนินการต่อ",
       "progress": {
-        "working": "กำลังทำงาน"
+        "working": "กำลังทำงาน",
+        "you": "ผู้ใช้"
       },
       "step": {
         "openInBrowser": "เปิดในเบราว์เซอร์"
       },
+      "otherAccount": "สลับบัญชี",
       "action": {
         "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
         "turnOn": "เปิดใช้",
@@ -16941,6 +17552,7 @@
         "dismiss": "ปิด",
         "goneHeading": "ต้องตั้งค่า"
       },
+      "openAgain": "เปิดอีกครั้ง",
       "reconnect": "เชื่อมต่อใหม่",
       "remove": "นำออก",
       "filterAll": "ทั้งหมด",
@@ -16956,6 +17568,7 @@
       "stateOff": "ปิด",
       "stateNotConnected": "ยังไม่ได้เชื่อมต่อ",
       "needsSetup": "ต้องตั้งค่า",
+      "useNamed": "ใช้ {{name}}",
       "use": "ใช้",
       "clearSearch": "ล้างการค้นหา",
       "allCategories": "ทั้งหมด",
@@ -16998,6 +17611,7 @@
       "mcp": {
         "advanced": "ขั้นสูง"
       },
+      "addedCount": "เพิ่ม {{count}} รายการ",
       "addedCaption": "เพิ่มแล้ว",
       "chip": {
         "all": "ทั้งหมด",
@@ -17068,15 +17682,20 @@
       }
     },
     "chats": {
+      "kindSlack": "เธรด Slack",
       "kindLinear": "issue ของ Linear",
       "kindAutomation": "การรันระบบอัตโนมัติ",
+      "kindSide": "แชตข้างเคียง",
       "showFewer": "แสดงน้อยลง",
       "needsYou": "รอการตอบกลับ",
       "statusUnknown": "ไม่ทราบสถานะ",
       "title": "แชต",
       "searchRetry": "ลองอีกครั้ง",
       "showMoreCount": "แสดงเพิ่มอีก {{count}}",
-      "needsYouCount": "{{count}} รายการรอการตอบกลับ"
+      "needsYouCount": "{{count}} รายการรอการตอบกลับ",
+      "filter": {
+        "you": "ผู้ใช้"
+      }
     },
     "cloudSignIn": {
       "signIn": "ลงชื่อเข้าใช้",
@@ -17106,7 +17725,8 @@
       "activity": {
         "noComments": "ยังไม่มีความคิดเห็น",
         "retry": "ลองอีกครั้ง",
-        "discard": "ละทิ้ง"
+        "discard": "ละทิ้ง",
+        "you": "ผู้ใช้"
       },
       "chat": {
         "moreItems": "+อีก {{count}} รายการ",
@@ -17166,6 +17786,9 @@
         "change": "เปลี่ยน",
         "send": "ส่ง",
         "sending": "กำลังส่ง…"
+      },
+      "assignee": {
+        "you": "ผู้ใช้"
       }
     },
     "search": {
@@ -17173,6 +17796,7 @@
       "noMatches": "ไม่พบรายการที่ตรงกัน"
     },
     "usageLimit": {
+      "continuesAt": "ทำต่อเวลา {{time}}",
       "stoppedCount": "หยุดแล้ว {{count}} รายการ"
     },
     "teamShare": {
