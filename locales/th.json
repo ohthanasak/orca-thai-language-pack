@@ -439,6 +439,9 @@
       "retry": "ลองอีกครั้ง"
     }
   },
+  "githubChecks": {
+    "retrying": "กำลังลองใหม่…"
+  },
   "settings": {
     "chat": {
       "permissionsAgentsLink": "การตั้งค่า → agent",
@@ -3110,6 +3113,7 @@
         "f8728aa4f9": "บันทึก",
         "2688050e4b": "ชื่อ",
         "f0470c7383": "ขั้นสูง",
+        "dccd26d4e4": "เลือกโปรเจกต์",
         "d6b0a96f32": "เพิ่มโปรเจกต์",
         "969a8bff66": "โปรเจกต์",
         "23bb365554": "orca.yaml",
@@ -3350,6 +3354,7 @@
         "8396825a14": "การดำเนินการ",
         "c1d1600362": "เปิดในเบราว์เซอร์",
         "b6329379ca": "เริ่ม workspace ใหม่",
+        "5b6b2af943": "กำลังลองใหม่…",
         "a7396b05c6": "การตรวจสอบ",
         "f6fa3c97d0": "ผู้ review",
         "8aba10579d": "ผู้รับผิดชอบ",
@@ -3887,73 +3892,218 @@
         "quick": {
           "commands": {
             "TerminalQuickCommandActionToggle": {
+              "b0d58e37ed": "prompt ของ agent",
+              "b5ea4d64f6": "คำสั่ง terminal",
               "terminal_short": "terminal",
               "agent_short": "agent"
             },
+            "TerminalQuickCommandAppendEnterSwitch": {
+              "e4e5fed3b3": "เปิด/ปิดการกด Enter ต่อท้าย",
+              "c936c2d6d2": "ส่งทันทีแทนการแทรกข้อความอย่างเดียว",
+              "5fa607d807": "กด Enter ต่อท้าย",
+              "767e4be3e3": "กด Enter ต่อท้าย — รันทันที"
+            },
             "TerminalQuickCommandDialog": {
               "925b8e0f6e": "ขั้นสูง",
+              "79af0c0841": "npm run dev",
+              "577a342c7d": "ขอให้ agent ตรวจสอบ workspace นี้",
+              "026cfb232a": "ไม่รองรับคำสั่ง prompt",
               "346d409ab2": "เลือก agent",
               "0adba8fa0c": "agent",
               "ec8f081919": "การดำเนินการ",
+              "ed04233b3e": "รายการที่บันทึกไว้จะแสดงในเมนูแถบแท็บเพื่อรันได้ในคลิกเดียว",
               "dc921c17ee": "prompt",
               "5b3f634a55": "เพิ่มคำสั่งด่วน",
-              "command_label": "คำสั่ง"
+              "f9b184fc16": "แก้ไขคำสั่งด่วน",
+              "command_label": "คำสั่ง",
+              "agent_toolbar_hint": "รองรับ /goal, skill และพาธ",
+              "agent_footer_hint": "prompt หลายบรรทัดใช้ได้ แต่ควรกระชับ",
+              "resize_hint": "ลากมุมเพื่อปรับขนาด",
+              "length_over_limit": "ยาวเกินกว่าจะบันทึก",
+              "length_count": "{{value0}} / {{value1}} ตัวอักษร",
+              "prompt_over_host_limit": "ยาวเกินไปสำหรับโฮสต์นี้ อัปเดต Orca บนโฮสต์เพื่อบันทึก prompt ที่ยาวขึ้น",
+              "size_count": "{{value0}} / {{value1}}"
+            },
+            "TerminalQuickCommandDialogFooter": {
+              "8dff838dea": "บันทึก ({{value0}})"
             },
             "TerminalQuickCommandLabelField": {
+              "66ea254301": "เริ่ม dev server",
               "db17f1e41e": "label"
             },
             "TerminalQuickCommandScopeField": {
+              "2db6edede7": "การบันทึกจะคงขอบเขตโปรเจกต์เดิมไว้ เว้นแต่เลือกขอบเขตอื่น",
+              "2496523a6f": "เลือกโปรเจกต์",
+              "2264edd5d3": "โปรเจกต์ไม่อยู่ในรายการ",
               "3834d24243": "โปรเจกต์",
-              "b83efc79e2": "ส่วนกลาง"
+              "b83efc79e2": "ส่วนกลาง",
+              "c25cf350ef": "ขอบเขต"
             }
           }
         },
         "pane": {
           "MobileDriverOverlay": {
+            "c6460cf584": "ดึงการควบคุมกลับ",
+            "c44659e09f": "โทรศัพท์กำลังควบคุม",
+            "c7e4a2b8f1": "โทรศัพท์กำลังควบคุมอยู่",
+            "4b7e1c9a20": "ยังปรับขนาดสำหรับโทรศัพท์อยู่",
+            "9d2f6a3e58": "เซสชันบนโทรศัพท์จบแล้ว กู้คืนเพื่อให้พอดีกับหน้าต่างนี้",
             "1e5c8b7d43": "คืนขนาด",
+            "6a3d9f2c71": "กู้คืนทั้งหมด",
+            "8c1a5e9f36": "หยุดการพิมพ์บนเดสก์ท็อปชั่วคราว ผลลัพธ์ยังแสดงต่อเนื่อง",
+            "2f7b4d1e95": "ดึงการควบคุมกลับทั้งหมด",
             "3a9c5f7e12": "ย่อหน้าต่าง"
           },
           "TerminalAgentSessionForkDialog": {
             "17fc841e59": "คัดลอกบริบท",
+            "0c8a8629b1": "fork จะแสดงเป็น workspace ของตัวเอง ไม่ใช่รายการย่อยที่ซ้อนอยู่ agent ใหม่จะได้รับ transcript แบบจำกัดเป็นฉบับร่างที่แก้ไขได้",
+            "620461df22": "fork ระดับบนสุด",
+            "619b5a35d2": "สร้าง fork ของ workspace ระดับบนสุดและเริ่มแท็บ agent ใหม่พร้อมบริบทที่เก็บไว้",
+            "64e292e8e3": "fork เซสชัน agent",
+            "9d25de2920": "สร้าง fork",
             "2b10412cfc": "กำลังสร้าง..."
           },
           "TerminalContextMenu": {
+            "b4cdd9314e": "ล้างหน้าจอ",
+            "resetTerminal": "รีเซ็ต terminal",
+            "8c17d6786d": "ปิดบานหน้าต่าง",
+            "copyTerminalId": "คัดลอก ID ของ terminal",
+            "2cf85a6a55": "คัดลอก ID ของบานหน้าต่าง",
+            "39809d152f": "ตั้งชื่อ…",
+            "clearPaneTitle": "ล้างชื่อบานหน้าต่าง",
+            "06c2b0f043": "ปรับขนาดบานหน้าต่างให้เท่ากัน",
+            "98bccf4fa2": "แยก terminal ลงด้านล่าง",
+            "20e565d865": "แยก terminal ไปทางขวา",
+            "8a7ddb8b8a": "fork เซสชัน agent…",
+            "0a82b0608c": "เพิ่มคำสั่งด่วน…",
+            "9528a65ef8": "ไม่มีคำสั่งด่วน",
             "3ce594a4a0": "ส่วนกลาง",
             "ec85df5914": "คำสั่งด่วน",
             "0a917b591a": "วาง",
             "f3eeb1de13": "คัดลอก",
             "selectAll": "เลือกทั้งหมด",
-            "c2f0b72b8d": "แทรก"
+            "c2f0b72b8d": "แทรก",
+            "925f49f210": "ขยายบานหน้าต่าง",
+            "df766809e0": "ยุบบานหน้าต่าง",
+            "cff67afad1": "คัดลอกบริบท",
+            "15dd899676": "เพิ่มใน {{value0}}…"
           },
           "TerminalErrorToast": {
             "e4aa243f8c": "รีสตาร์ต daemon",
-            "retry": "ลองอีกครั้ง"
+            "retry": "ลองอีกครั้ง",
+            "retrying": "กำลังลองใหม่…",
+            "retryUnavailable": "ลองใหม่แล้วแต่ยังเชื่อมต่อไม่ได้ ลองอีกครั้งในอีกสักครู่",
+            "openNewTerminal": "เปิด terminal ใหม่",
+            "a7e2fd2699": "แจ้ง issue",
+            "5c8ce20be6": "หากยังเกิดขึ้นอีก โปรด",
+            "cc6d997c65": "เริ่ม daemon ของ terminal ใหม่จากที่นี่เพื่อล้างสถานะ daemon ที่ค้าง",
+            "ownerUnknown": "Orca ยืนยันเจ้าของ terminal นี้ไม่ได้",
+            "42b283ecfc": "Orca เชื่อมต่อ terminal นี้ใหม่อย่างปลอดภัยไม่ได้ เพราะโฮสต์ยืนยันเซสชันที่บันทึกไว้ไม่ได้ Orca ไม่ได้เปลี่ยนเซสชันที่บันทึกไว้ คลิก ลองใหม่ เพื่อลองเชื่อมต่อตอนนี้ หากยังเชื่อมต่อไม่ได้ ให้เปิด terminal ใหม่",
+            "e16012e31e": "daemon ของ terminal ที่เป็นเจ้าของเซสชันนี้ปิดไปแล้ว จึงกู้คืนเซสชันและประวัติการเลื่อนไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
+            "sessionUnavailable": "Orca เชื่อมต่อกลับเข้าเซสชัน terminal ของบานหน้าต่างนี้บนโฮสต์ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
+            "ownerHostMismatch": "เซสชันที่บันทึกไว้ของ terminal นี้เป็นของการเชื่อมต่อโฮสต์อื่น Orca จึงเชื่อมต่อกลับที่นี่ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
+            "sourceRestoring": "กำลังเชื่อมต่อ terminal นี้ใหม่ — กำลังกู้คืนผลลัพธ์ เซสชันยังทำงานอยู่",
+            "remoteTerminalClosed": "terminal ระยะไกลถูกปิดแล้ว",
+            "ptyAllocationLimit": "ระบบจัดสรรอุปกรณ์ pty เพิ่มไม่ได้ ปิด terminal ที่ไม่ได้ใช้ใน Orca หรือโปรแกรมอื่น แล้วลองอีกครั้ง",
+            "terminalProcessLimit": "ระบบเริ่มโปรเซส terminal เพิ่มไม่ได้ ปิด terminal ที่ไม่ได้ใช้หรือออกจากโปรเซสที่ไม่ได้ใช้ แล้วลองอีกครั้ง",
+            "hostTerminalCap": "โฮสต์รัน terminal ครบจำนวนที่ Orca อนุญาตแล้ว ปิด terminal ที่ไม่ต้องการแล้วลองอีกครั้ง",
+            "title": "ปัญหาของ terminal",
+            "errorTitle": "ข้อผิดพลาดของ terminal",
+            "copyErrorDetails": "คัดลอกรายละเอียดข้อผิดพลาด",
+            "wslBridgeDistroMissing": "ไฟล์ของโปรเจกต์นี้อยู่ใน distro นั้น หากนำออกไปแล้ว ให้ติดตั้งใหม่หรือนำเข้า หรือนำโปรเจกต์ออกจาก Orca",
+            "ownerUnaskedDaemon": "บริการ terminal รุ่นเก่าอาจยังรัน terminal นี้อยู่ Orca จึงไม่เริ่มอีกชุด ออกจาก Orca แล้วเปิดใหม่เพื่อลองเชื่อมต่อใหม่",
+            "retryStillHeld": "ยังถูกถืออยู่ ออกจาก Orca แล้วเปิดใหม่",
+            "retryRunningElsewhere": "เซสชัน agent นี้ทำงานอยู่ในแท็บอื่นแล้ว"
           },
           "TerminalProcessExitOverlay": {
+            "capacityTitle": "ถึงขีดจำกัดคอนโซลของ Git Bash",
+            "capacityDetail": "Git Bash ถึงขีดจำกัด 128 คอนโซลแล้ว ปิด terminal Git Bash ที่ไม่ได้ใช้ แล้วเริ่ม terminal นี้ใหม่",
+            "failedTitle": "terminal ปิดแล้ว",
+            "failedDetail": "โปรเซส shell จบด้วยรหัส {{code}} ผลลัพธ์ยังเก็บไว้",
             "restart": "รีสตาร์ต"
+          },
+          "TerminalPane": {
+            "ac112e9036": "นำชื่อออก",
+            "f984ab2a30": "นำชื่อบานหน้าต่างออก: {{value0}}",
+            "cc5a2dc706": "แก้ไขชื่อบานหน้าต่าง: {{value0}}",
+            "7dbbfcbecc": "ชื่อบานหน้าต่าง"
           },
           "TerminalLinkActionPopover": {
             "openLink": "เปิดลิงก์",
             "openFile": "เปิดไฟล์",
+            "switchWorkspace": "สลับ workspace",
+            "openInFinder": "เปิดใน Finder",
             "openFolder": "เปิดโฟลเดอร์",
             "openWithDefaultApp": "เปิดด้วยแอปเริ่มต้น",
+            "switchTerminal": "สลับ terminal",
+            "openTaskTerminal": "เปิด terminal ของงาน",
+            "systemBrowser": "เบราว์เซอร์ของระบบ",
+            "orcaBrowser": "เบราว์เซอร์ของ Orca",
+            "terminalLinkSettings": "การตั้งค่าลิงก์ใน terminal",
             "copyLink": "คัดลอกลิงก์",
             "copyFilePath": "คัดลอก path ไฟล์",
             "copied": "คัดลอกแล้ว",
             "copiedLink": "คัดลอกลิงก์แล้ว",
+            "copiedFilePath": "คัดลอกพาธไฟล์แล้ว",
             "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ",
+            "copyFilePathFailed": "คัดลอกพาธไฟล์ไม่สำเร็จ",
+            "downloadOpenWithDefaultApp": "ดาวน์โหลดและเปิดด้วยแอปเริ่มต้น",
+            "download": "ดาวน์โหลด…",
+            "downloadAlreadyLocal": "'{{value0}}' อยู่บนคอมพิวเตอร์นี้แล้ว",
+            "downloadFolderUnsupported": "ดาวน์โหลดโฟลเดอร์ '{{value0}}' จากโฮสต์นี้ไม่ได้",
             "downloadOpenFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
-            "openInNewTab": "เปิดในแท็บใหม่"
+            "openLinkInThisGroupRefused": "เปิดลิงก์ในกลุ่มนี้ไม่ได้",
+            "openInThisGroupRefused": "เปิด {{value0}} ในกลุ่มนี้ไม่ได้",
+            "openInNewTab": "เปิดในแท็บใหม่",
+            "openFailed": "เปิด '{{value0}}' ไม่สำเร็จ"
           },
           "TerminalSessionStateSaveFailureDialog": {
-            "ae20d0ffc2": "ปิด"
+            "6bee0c8f17": "ตัววิเคราะห์พื้นที่ดิสก์",
+            "ae20d0ffc2": "ปิด",
+            "38c282a2c4": "ตัววิเคราะห์จะเปิดจากที่นี่โดยตรง และเปิดภายหลังได้จากเมนูกล่องเครื่องมือมุมซ้ายล่างโดยเลือก Space Analyzer"
+          },
+          "zcode": {
+            "missing": {
+              "tui": {
+                "title": "ZCode รุ่นนี้ไม่มี UI แบบ terminal",
+                "description": "ติดตั้ง hook ของ Orca ถูกต้องแล้ว แต่ zcode ใน PATH เปิดเซสชันไม่ได้ แอป ZCode บนเดสก์ท็อปรวม runtime ของ agent ไว้โดยไม่มี UI แบบ terminal ติดตั้ง zcode ที่มี TUI แล้วรัน zcode นอก Orca เพื่อยืนยัน"
+              }
+            }
           },
           "osc52": {
             "clipboard": {
+              "blocked": {
+                "toast": {
+                  "97c98f1afe": "เปิดการตั้งค่า",
+                  "7cf51f74fd": "เปิดการเขียนคลิปบอร์ดจาก TUI ในการตั้งค่า terminal เพื่อคัดลอกจาก SSH, Zellij, tmux, Neovim, fzf หรือ Grok",
+                  "89eaa3e80b": "การเขียนคลิปบอร์ดจาก terminal ถูกบล็อก"
+                }
+              },
+              "default": {
+                "on": {
+                  "notice": {
+                    "title": "การเขียนคลิปบอร์ดจาก TUI เปิดตามค่าเริ่มต้นแล้ว",
+                    "description": "ตอนนี้ Zellij, tmux, Neovim และโปรแกรม terminal อื่นคัดลอกไปยังคลิปบอร์ดได้แล้ว ปิดได้ในการตั้งค่า terminal",
+                    "action": "เปิดการตั้งค่า"
+                  }
+                }
+              },
               "failed": {
                 "toast": {
+                  "62a0af2cb4": "ยืนยันการคัดลอกจาก terminal ไปยังคลิปบอร์ดไม่ได้",
+                  "fdd3e7e977": "แอป terminal ขอคัดลอก แต่ Orca ยืนยันไม่ได้ว่าข้อมูลถึงคลิปบอร์ดของระบบ",
+                  "de286dcfe1": "การคัดลอกจาก terminal ต้องคลิก",
+                  "84c938ffa2": "เบราว์เซอร์บล็อกการคัดลอกจากแอป terminal คลิก คัดลอก เพื่อนำข้อความไปไว้ในคลิปบอร์ด",
                   "a73165c6c5": "คัดลอก"
                 }
+              }
+            }
+          },
+          "stale": {
+            "agent": {
+              "row": {
+                "ad991ece5c": "บานหน้าต่างของ agent ไม่พร้อมใช้งานแล้ว",
+                "090d607412": "stale-agent-row-{{value0}}"
               }
             }
           },
@@ -3961,7 +4111,16 @@
             "agent": {
               "session": {
                 "fork": {
+                  "2317900211": "คัดลอกบริบทของ fork ไม่สำเร็จ",
+                  "88e34d00eb": "เปิด fork ของเซสชันระดับบนสุดใน workspace ใหม่แล้ว",
+                  "fd3d12a1e1": "สร้าง workspace ของ fork ไม่สำเร็จ",
+                  "38e41edc6e": "fork workspace นี้เป็น git worktree ไม่ได้",
+                  "f867385bb5": "ไม่พบ workspace ต้นทางของ fork นี้",
+                  "046e8d853c": "ไม่มีบริบทของ terminal ให้ fork",
+                  "c00421d320": "คัดลอกบริบทของ fork แล้ว เปิด agent แล้ววางเพื่อเริ่ม fork",
+                  "f62b40e2c7": "ไม่มีบริบทของ terminal ให้คัดลอก",
                   "373a3103e7": "คัดลอกบริบทแล้ว",
+                  "3fc568a49d": "คัดลอกบริบทไม่สำเร็จ",
                   "displayName": "fork ของ {{name}}"
                 }
               }
@@ -3969,29 +4128,172 @@
             "drop": {
               "handler": {
                 "0c77693641": "worktree ยังไม่พร้อม — ลองอีกครั้งในอีกสักครู่",
-                "ce8248b835": "ไม่มีพาธของ worktree"
+                "ce8248b835": "ไม่มีพาธของ worktree",
+                "internalTooManyPaths": "รายการที่ลากมาวางมีพาธมากเกินกว่าจะวางใน terminal ได้อย่างปลอดภัย",
+                "internalPathsTooLarge": "รายการพาธที่ลากมาวางใหญ่เกินกว่าจะวางใน terminal ได้อย่างปลอดภัย",
+                "internalHostMismatch": "ลากไฟล์จากโฮสต์เดียวกับ terminal นี้มาวาง",
+                "writeTimeout": "ยกเลิกการวางไฟล์: terminal ไม่รับพาธก่อนหมดเวลาความปลอดภัย",
+                "writeRejected": "ยกเลิกการวางไฟล์: terminal รับพาธไม่ได้",
+                "skippedSymlinks_one": "ข้าม symlink {{count}} รายการ",
+                "skippedSymlinks_other": "ข้าม symlink {{count}} รายการ",
+                "skippedItems_one": "ข้าม {{count}} รายการ",
+                "skippedItems_other": "ข้าม {{count}} รายการ",
+                "failedUploads_one": "อัปโหลด {{count}} ไฟล์ไม่สำเร็จ",
+                "failedUploads_other": "อัปโหลด {{count}} ไฟล์ไม่สำเร็จ",
+                "uploadingFiles_one": "กำลังอัปโหลด {{count}} ไฟล์ไปยัง runtime…",
+                "uploadingFiles_other": "กำลังอัปโหลด {{count}} ไฟล์ไปยัง runtime…",
+                "uploadingFilesToRemote_one": "กำลังอัปโหลด {{count}} ไฟล์ไปยังระยะไกล…",
+                "uploadingFilesToRemote_other": "กำลังอัปโหลด {{count}} ไฟล์ไปยังระยะไกล…"
+              }
+            }
+          },
+          "use": {
+            "terminal": {
+              "pane": {
+                "context": {
+                  "menu": {
+                    "a29b9faa01": "คัดลอก ID ของบานหน้าต่างแล้ว",
+                    "pane": {
+                      "id": {
+                        "copy": {
+                          "failed": "คัดลอก ID ของบานหน้าต่างไม่ได้"
+                        }
+                      }
+                    },
+                    "terminal": {
+                      "id": {
+                        "copied": "คัดลอก ID ของ terminal แล้ว",
+                        "copy": {
+                          "failed": "คัดลอก ID ของ terminal ไม่ได้"
+                        }
+                      }
+                    }
+                  }
+                }
               }
             }
           },
           "TerminalSshReconnectOverlay": {
-            "connectFailed": "เชื่อมต่อ SSH ไม่สำเร็จ"
+            "authFailed": "การยืนยันตัวตนกับ {{value0}} ล้มเหลว เชื่อมต่ออีกครั้งเพื่อทำเซสชัน terminal นี้ต่อ",
+            "reconnectFailed": "การเชื่อมต่อ SSH กับ {{value0}} ล้มเหลว เชื่อมต่ออีกครั้งเพื่อทำเซสชัน terminal นี้ต่อ",
+            "connecting": "กำลังเชื่อมต่อกับ {{value0}} terminal นี้จะทำงานต่อเมื่อโฮสต์พร้อมใช้งาน",
+            "connected": "เชื่อมต่อ SSH แล้ว",
+            "disconnected": "terminal นี้กำลังรอ {{value0}} เชื่อมต่อเพื่อทำเซสชัน SSH นี้ต่อ",
+            "connectFailed": "เชื่อมต่อ SSH ไม่สำเร็จ",
+            "title": "ต้องเชื่อมต่อ SSH",
+            "removedTitle": "นำโฮสต์ SSH ออกแล้ว",
+            "removedBody": "โฮสต์ SSH ของ workspace นี้ถูกนำออกแล้ว จึงเชื่อมต่อไม่ได้อีก นำ workspace ออกเพื่อล้าง — ไฟล์ระยะไกลจะไม่ถูกแตะต้อง",
+            "removeWorkspaceButton": "นำ workspace ออก"
           },
           "TerminalRemoteRuntimeReconnectBanner": {
+            "pairingRefusedTitle": "โฮสต์นี้ไม่ยอมรับคอมพิวเตอร์นี้แล้ว",
+            "pairingRefusedBody": "Orca จับคู่กับโฮสต์ผ่าน SSH อีกครั้งไม่ได้ ไม่มีอะไรบนโฮสต์ถูกหยุด เชื่อมต่อใหม่เพื่อลองอีกครั้ง",
+            "disconnectedTitle": "runtime ระยะไกลหลุดการเชื่อมต่อ",
+            "disconnectedBody": "หยุดการลองใหม่อัตโนมัติแล้ว เชื่อมต่อใหม่เพื่อทำเซสชัน terminal นี้ต่อ",
             "reconnectButton": "เชื่อมต่อใหม่",
-            "signInButton": "ลงชื่อเข้าใช้"
+            "signInTitle": "กำลังรอการลงชื่อเข้าใช้ SSH",
+            "signInBody": "terminal นี้จะทำงานต่อเองเมื่อลงชื่อเข้าใช้โฮสต์แล้ว",
+            "signInButton": "ลงชื่อเข้าใช้",
+            "serverRestartingTitle": "{{server}} กำลังเริ่มใหม่",
+            "serverRestartingBody": "Orca จะเชื่อมต่อใหม่เมื่อเซิร์ฟเวอร์กลับมา และ terminal จะทำงานต่อเมื่อนั้น",
+            "streamStalledTitle": "terminal หยุดตอบสนอง",
+            "streamStalledBody": "{{server}} หยุดส่งผลลัพธ์ของ terminal นี้ Orca กำลังเชื่อมต่อกลับโดยอัตโนมัติ",
+            "sessionEndedTitle": "กำลังเชื่อมต่อ terminal กลับ",
+            "sessionEndedBody": "{{server}} ปิดสตรีมของ terminal นี้ Orca กำลังเชื่อมต่อกลับโดยอัตโนมัติ",
+            "waitingTitle": "กำลังรอ {{server}}",
+            "waitingBody": "Orca จะเชื่อมต่อ terminal นี้กลับเมื่อเซิร์ฟเวอร์เสนอให้อีกครั้งหรือการเชื่อมต่อเปลี่ยน เชื่อมต่อใหม่เพื่อลองตอนนี้",
+            "downFor": "ขัดข้องมา {{duration}}",
+            "tailscaleHint": "ตรวจสอบเส้นทางของ Tailscale:",
+            "fallbackServerName": "เซิร์ฟเวอร์",
+            "connectionLostTitle": "กำลังเชื่อมต่อใหม่กับ {{server}}",
+            "connectionLostBody": "การเชื่อมต่อกับเซิร์ฟเวอร์หลุด Orca กำลังลองใหม่โดยอัตโนมัติ และ terminal จะทำงานต่อเมื่อกลับมา",
+            "reattachingBody": "Orca กำลังเชื่อมต่อ terminal นี้กลับไปยัง {{server}} โดยอัตโนมัติ",
+            "serverReplacedTitle": "โฮสต์นี้รันเซิร์ฟเวอร์ Orca ตัวอื่น",
+            "serverReplacedBody": "Orca เชื่อมต่อกับโฮสต์ด้วยผู้ใช้ SSH คนอื่น หรือเซิร์ฟเวอร์ถูกติดตั้งใหม่ การเชื่อมต่อใหม่จึงกู้คืน terminal นี้ไม่ได้ ลืมเซิร์ฟเวอร์นี้ในการตั้งค่า แล้วเชื่อมต่อโฮสต์ SSH เพื่อจับคู่กับเซิร์ฟเวอร์ปัจจุบัน",
+            "serverReplacedButton": "เปิดการตั้งค่าเซิร์ฟเวอร์"
           },
           "TerminalQuickCommandsSubmenu": {
             "3ccc7981bb": "host ใช้ไม่ได้",
             "54f29b7c0d": "กำลังโหลดโฮสต์…"
           },
+          "TerminalRestoringPlaceholder": {
+            "restoring": "กำลังกู้คืน terminal…"
+          },
           "AgentLaunchPaneNotice": {
             "agent": "agent",
+            "commandNotFound": "{{agent}} เริ่มไม่ได้เพราะไม่พบคำสั่งบนเครื่องนี้",
             "copyPrompt": "คัดลอก prompt",
-            "notStarted": "{{agent}} เริ่มไม่ได้"
+            "exitedDuringStart": "{{agent}} ปิดไปขณะกำลังเริ่ม",
+            "gitBashConsoleCapacity": "Git Bash รายงานว่าถึงขีดจำกัด 128 terminal ที่เปิดอยู่บนเครื่องนี้ขณะเริ่ม {{agent}} ปิด terminal Git Bash บางตัวแล้วลองอีกครั้ง",
+            "notStarted": "{{agent}} เริ่มไม่ได้",
+            "restoreWorkspace": "กู้คืนโฟลเดอร์ workspace หรือเปิด workspace ที่พร้อมใช้งาน แล้วลองอีกครั้ง",
+            "tryInTerminal": "รันใน terminal ในโฟลเดอร์นี้เพื่อดูสาเหตุ แล้วลองอีกครั้ง",
+            "unconfirmed": "ยืนยันไม่ได้ว่า {{agent}} เริ่มแล้ว ตรวจสอบ terminal ก่อนลองอีกครั้ง",
+            "workspaceGone": "{{agent}} เริ่มไม่ได้เพราะ workspace ไม่พร้อมใช้งานแล้ว"
+          },
+          "TerminalSleepingPaneOverlay": {
+            "pausedDetail": "หยุดการกู้คืนอัตโนมัติชั่วคราวเพราะโฮสต์หยุดโดยไม่คาดคิด เซสชันถูกบันทึกไว้แล้ว",
+            "liveCapDetail": "มี agent ทำงานบนโฮสต์นี้มากพอแล้ว เซสชันถูกบันทึกไว้แล้ว",
+            "pressureDetail": "โฮสต์มีภาระงานสูง เซสชันถูกบันทึกไว้แล้ว",
+            "deadlineDetail": "โฮสต์กำลังกู้คืน terminal อื่นอยู่ เซสชันถูกบันทึกไว้แล้ว",
+            "title": "หลับอยู่ — คลิกเพื่อทำงานต่อ",
+            "resumeAutomaticRestores": "ทำการกู้คืนอัตโนมัติต่อ"
           },
           "WslHostUnavailableBanner": {
             "turnOn": "เปิดใช้"
-          }
+          },
+          "RemoteViewportHeldChip": {
+            "sizedElsewhere": "ปรับขนาดสำหรับหน้าต่างอื่น",
+            "fitHere": "ปรับให้พอดีที่นี่"
+          },
+          "legacyRelayBridge": {
+            "unreachable": "terminal นี้ยังทำงานบนโฮสต์ภายใต้ Orca เวอร์ชันเก่า กำลังเชื่อมต่อใหม่…"
+          },
+          "linkOpenHints": {
+            "fileMac": "⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อใช้แอปเริ่มต้น",
+            "fileMacActions": "คลิกเพื่อดูการดำเนินการ, ⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อใช้แอปเริ่มต้น",
+            "fileOther": "Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อใช้แอปเริ่มต้น",
+            "fileOtherActions": "คลิกเพื่อดูการดำเนินการ, Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อใช้แอปเริ่มต้น",
+            "handleMac": "⌘+คลิกเพื่อสลับ terminal",
+            "handleMacActions": "คลิกเพื่อดูการดำเนินการ หรือ ⌘+คลิกเพื่อสลับ terminal",
+            "handleOther": "Ctrl+คลิกเพื่อสลับ terminal",
+            "handleOtherActions": "คลิกเพื่อดูการดำเนินการ หรือ Ctrl+คลิกเพื่อสลับ terminal",
+            "orcaFileMac": "⌘+คลิกเพื่อเปิดใน Orca",
+            "orcaFileMacActions": "คลิกเพื่อดูการดำเนินการ หรือ ⌘+คลิกเพื่อเปิดใน Orca",
+            "orcaFileOther": "Ctrl+คลิกเพื่อเปิดใน Orca",
+            "orcaFileOtherActions": "คลิกเพื่อดูการดำเนินการ หรือ Ctrl+คลิกเพื่อเปิดใน Orca",
+            "urlInvertOrcaMac": "⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อเปิดใน Orca",
+            "urlInvertOrcaMacActions": "คลิกเพื่อดูการดำเนินการ, ⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อเปิดใน Orca",
+            "urlInvertOrcaOther": "Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อเปิดใน Orca",
+            "urlInvertOrcaOtherActions": "คลิกเพื่อดูการดำเนินการ, Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อเปิดใน Orca",
+            "urlOrcaOnlyMac": "⇧⌘+คลิกเพื่อเปิดใน Orca",
+            "urlOrcaOnlyOther": "Shift+Ctrl+คลิกเพื่อเปิดใน Orca",
+            "urlSystemMac": "⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "urlSystemMacActions": "คลิกเพื่อดูการดำเนินการ, ⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "urlSystemOnlyMac": "⇧⌘+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "urlSystemOnlyOther": "Shift+Ctrl+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "urlSystemOther": "Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "urlSystemOtherActions": "คลิกเพื่อดูการดำเนินการ, Ctrl+คลิกเพื่อเปิด หรือ Shift+Ctrl+คลิกเพื่อใช้เบราว์เซอร์ของระบบ",
+            "worktreeFinderMac": "⌘+คลิกเพื่อสลับ workspace หรือ ⇧⌘+คลิกเพื่อเปิดใน Finder",
+            "worktreeFinderMacActions": "คลิกเพื่อดูการดำเนินการ, ⌘+คลิกเพื่อสลับ workspace หรือ ⇧⌘+คลิกเพื่อเปิดใน Finder",
+            "worktreeFolderOther": "Ctrl+คลิกเพื่อสลับ workspace หรือ Shift+Ctrl+คลิกเพื่อเปิดโฟลเดอร์",
+            "worktreeFolderOtherActions": "คลิกเพื่อดูการดำเนินการ, Ctrl+คลิกเพื่อสลับ workspace หรือ Shift+Ctrl+คลิกเพื่อเปิดโฟลเดอร์",
+            "worktreeMac": "⌘+คลิกเพื่อสลับ workspace",
+            "worktreeMacActions": "คลิกเพื่อดูการดำเนินการ หรือ ⌘+คลิกเพื่อสลับ workspace",
+            "worktreeOther": "Ctrl+คลิกเพื่อสลับ workspace",
+            "worktreeOtherActions": "คลิกเพื่อดูการดำเนินการ หรือ Ctrl+คลิกเพื่อสลับ workspace"
+          },
+          "pasteErrors": {
+            "imagePasteFailed": "วางรูปภาพไม่สำเร็จ: {{detail}}",
+            "operationTimeout": "ยกเลิกการวาง: terminal ไม่รับการวางก่อนหมดเวลาความปลอดภัย",
+            "payloadTooLarge": "วางไม่สำเร็จ: ข้อความในคลิปบอร์ดใหญ่เกินกว่าจะวางใน terminal ได้อย่างปลอดภัย",
+            "ptyWriterUnavailable": "วางไม่สำเร็จ: terminal ยังไม่พร้อมรับการวางขนาดใหญ่",
+            "staleTarget": "ยกเลิกการวาง: โฟกัสของ terminal เปลี่ยนก่อนเริ่มวาง",
+            "targetDisconnected": "ยกเลิกการวาง: terminal หลุดการเชื่อมต่อก่อนวางเสร็จ"
+          },
+          "startFailedWithReason": "เริ่ม terminal ไม่ได้: {{reason}}",
+          "unknownStartError": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ",
+          "sshConnectFailedDetail": "การเชื่อมต่อ SSH ล้มเหลว: {{message}}"
         }
       },
       "tab": {
@@ -4776,6 +5078,7 @@
           "1afc25eb06": "โมเดล",
           "c17bed0416": "โปรเจกต์",
           "8d18bbb771": "รีเฟรช",
+          "f61cffb9c8": "ขอบเขต",
           "dd29209b21": "ตัวกรอง",
           "cfe2282ffa": "ไม่ทราบ"
         },
@@ -4791,6 +5094,7 @@
           "c2478bcc3c": "โมเดล",
           "1a65900aea": "โปรเจกต์",
           "3022cda443": "รีเฟรช",
+          "6d68e8399a": "ขอบเขต",
           "1af1a39b2f": "ตัวกรอง",
           "bf6cf2d4dd": "ไม่ทราบ"
         },
@@ -4800,6 +5104,7 @@
           "08c78441b7": "โมเดล",
           "a4738de041": "โปรเจกต์",
           "603cd138dc": "รีเฟรช",
+          "40d283c837": "ขอบเขต",
           "01583b30aa": "ตัวกรอง",
           "362231082f": "ไม่ทราบ"
         },
@@ -13973,6 +14278,9 @@
           "custom-option": "{{address}} (กำหนดเอง)",
           "custom-section": "กำหนดเอง"
         },
+        "MobileRelayMintFailureNotice": {
+          "retrying": "กำลังลองใหม่…"
+        },
         "DesktopPairingNotificationToast": {
           "dismiss": "ปิด",
           "revokedTitle": "สิทธิ์เข้าถึงถูกเพิกถอน",
@@ -14088,6 +14396,8 @@
             "b68c92fbdc": "เริ่ม workspace"
           },
           "WorkbenchAnimatedVisual": {
+            "ca2cfbf188": "แยก terminal ลงด้านล่าง",
+            "e370fa8c2b": "แยก terminal ไปทางขวา",
             "99f5224f1e": "แก้ไข",
             "000106adfe": "claude"
           },
@@ -15186,6 +15496,9 @@
             "7baca7b1b8": "ไม่พบรายการที่ตรงกัน",
             "fc63f336aa": "{{value0}} จาก {{value1}}"
           },
+          "BrowserMobileDriverOverlay": {
+            "a6914ee43f": "ดึงการควบคุมกลับ"
+          },
           "BrowserPane": {
             "ac39b9366b": "ส่ง",
             "781d6459ad": "ลองอีกครั้ง",
@@ -16039,6 +16352,11 @@
         },
         "PluginListGroup": {
           "showAll": "แสดงเพิ่มอีก {{value0}}"
+        }
+      },
+      "terminalPane": {
+        "useManualTerminalWorktreeParking": {
+          "cannotPark": "terminal เหล่านี้พักไว้อย่างปลอดภัยไม่ได้"
         }
       },
       "WorktreeBaseFallbackDialog": {
@@ -19646,6 +19964,7 @@
       "gotIt": "เข้าใจแล้ว"
     },
     "paneTopBanner": {
+      "openNewTerminal": "เปิด terminal ใหม่",
       "learnMore": "ดูข้อมูลเพิ่มเติม",
       "dontShowAgain": "ไม่ต้องแสดงอีก",
       "dismiss": "ปิด"
