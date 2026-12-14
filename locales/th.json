@@ -15582,19 +15582,58 @@
           "a8fb43cf1c": "ดำเนินการต่อ",
           "b622eba64d": "กลับ",
           "65b3f2e8bc": "กำลังสร้าง…",
+          "27735e5f4e": "QR สำหรับจับคู่",
           "010dddcf27": "คัดลอกรหัสจับคู่",
+          "4c1df4eba7": "สแกนไม่ได้ใช่ไหม",
           "85067b9e06": "รีเฟรชอินเทอร์เฟซเครือข่าย",
           "dfd2aa9d5d": "เครือข่าย",
+          "3960f5c339": "ขั้นตอนที่ 2 จาก 2",
+          "3241f3c26a": "QR สำหรับติดตั้ง",
+          "aa97420ba4": "คัดลอกลิงก์ติดตั้ง",
+          "ac1eb64952": "Android",
+          "711e6f4b47": "iOS",
+          "e75647ace0": "สแกน QR ดาวน์โหลดนี้ด้วยกล้องโทรศัพท์ หากมี Orca Mobile แล้ว ให้ไปที่ขั้นตอนที่ 2 เพื่อดู QR สำหรับจับคู่",
+          "0d9b33299e": "ดาวน์โหลดแอป",
+          "92ddfdfa1f": "ขั้นตอนที่ 1 จาก 2",
+          "ff48d9d520": "จับคู่อุปกรณ์อื่น",
+          "f9cbf4bb53": "เพิกถอนอุปกรณ์",
           "34f878d04f": "เพิกถอน {{value0}}",
           "94829abdb1": "จับคู่แล้ว",
+          "266c18c105": "เปิด Orca Mobile เพื่อทำต่อจากที่ค้างไว้ หรือจับคู่อุปกรณ์อื่น",
           "5410d55d79": "Orca Mobile",
+          "10d27b4cba": "เริ่มต้นใช้งาน",
+          "da1d5e5ed0": "มีให้ใช้บน",
+          "ec0607bf66": "แพลตฟอร์มมือถือที่รองรับ",
+          "b4ccce5cb7": "ควบคุม Orca จากโทรศัพท์ ตรวจดู agent ตรวจทานการเปลี่ยนแปลง และเริ่มงานได้แม้ไม่ได้อยู่ที่โต๊ะ",
+          "cd4e5e816f": "workspace อยู่ในกระเป๋าเสมอ",
+          "a6cffbbb0b": "สร้างรหัส",
+          "e59a252eca": "สร้างรหัสใหม่",
+          "d0b52871ce": "จับคู่โทรศัพท์แล้ว",
+          "051978a785": "จับคู่โทรศัพท์แล้ว",
           "pairingQrError": "แสดงรหัสจับคู่นี้เป็น QR code ไม่ได้ ให้คัดลอกไปวางใน Orca Mobile แทน",
+          "noRelayCode": "ไม่มีรหัสจับคู่",
+          "noPairingCode": "ไม่มีรหัสจับคู่",
+          "qrSignInRequired": "ลงชื่อเข้าใช้เพื่อสร้างรหัสจับคู่ Relay",
+          "qrRenderFailed": "แสดง QR ไม่ได้ — คัดลอกรหัสด้านล่าง",
+          "qrGeneratePrompt": "สร้างรหัสจับคู่เพื่อดำเนินการต่อ",
           "pairingCodeReady": "รหัสจับคู่พร้อมแล้ว",
-          "directAddressHint": "ไม่บังคับ เลือกที่อยู่ Wi‑Fi หรือ Tailscale ที่โทรศัพท์ควรใช้เมื่ออยู่ใกล้ — มักเร็วกว่า Relay และ Relay ยังใช้ได้เมื่ออยู่ห่าง"
+          "pairThisMac": "จับคู่ Mac เครื่องนี้",
+          "pairThisPc": "จับคู่ PC เครื่องนี้",
+          "pairThisComputer": "จับคู่คอมพิวเตอร์เครื่องนี้",
+          "directAddressDisclosure": "การเชื่อมต่อในเครื่อง",
+          "directAddressHint": "ไม่บังคับ เลือกที่อยู่ Wi‑Fi หรือ Tailscale ที่โทรศัพท์ควรใช้เมื่ออยู่ใกล้ — มักเร็วกว่า Relay และ Relay ยังใช้ได้เมื่ออยู่ห่าง",
+          "androidHelp": {
+            "guide": "คู่มือการติดตั้ง"
+          },
+          "openAppAndScan": "เปิด Orca Mobile แตะ <strong>Pair Desktop</strong> แล้วสแกนรหัส"
         },
         "MobilePage": {
+          "e17393c6a3": "ตัวอย่างบนโทรศัพท์",
           "baea63c445": "คัดลอกลิงก์ไม่สำเร็จ",
+          "fad833de8d": "คัดลอกลิงก์ติดตั้งแล้ว",
           "6a66e38943": "คัดลอกรหัสจับคู่ไม่สำเร็จ",
+          "3c1f7168bb": "คัดลอกรหัสจับคู่แล้ว",
+          "4c8bd11c1a": "สร้างรหัสจับคู่ไม่สำเร็จ",
           "4e1eb5d55c": "เพิกถอนอุปกรณ์ไม่สำเร็จ",
           "255372e6e8": "เพิกถอนอุปกรณ์แล้ว",
           "diagnosticsCopied": "คัดลอกข้อมูลวินิจฉัยแล้ว",
@@ -15602,48 +15641,147 @@
         },
         "MobilePageToolbar": {
           "ad2284a9e2": "ปิด · Esc",
-          "c669abcf8f": "ซ่อนจากแถบด้านข้าง"
+          "9883b58693": "ปิด Orca Mobile",
+          "fb5f28330e": "แสดงในแถบด้านข้าง",
+          "c669abcf8f": "ซ่อนจากแถบด้านข้าง",
+          "e1c7b4a92d": "กำหนดค่าได้ใน การตั้งค่า > มือถือ",
+          "f3d8e5b71a": "เพิ่มทางลัดกลับไปที่แถบด้านข้าง"
+        },
+        "PhoneCarousel": {
+          "96d651cb87": "เซสชัน terminal",
+          "93217b41c1": "รายการ worktree",
+          "89c7713645": "หน้าจอหลักของ Orca Mobile"
+        },
+        "mobile": {
+          "platform": {
+            "copy": {
+              "downloadApk": "ดาวน์โหลด APK",
+              "openAppStore": "เปิด App Store"
+            }
+          }
         },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "งาน",
+            "19c212e25e": "MacBook Pro",
+            "2f1a1d10c4": "เดสก์ท็อป",
             "af761a0c0d": "การตั้งค่า",
             "5d94e8ddcc": "Orca",
+            "dc1f3f5535": "กลับไปทำต่อ",
+            "c2a0215163": "รอการป้อนข้อมูล",
+            "0c14dac908": "2 นาที",
             "609517273b": "กำลังทำงาน",
             "005afbad3d": "ตอนนี้",
+            "04a94cadee": "40 worktree · ใช้งานอยู่ 5",
+            "b5308d5e2c": "M1 Mini",
+            "aefd110ea5": "จับคู่เดสก์ท็อป",
             "d08ee9c466": "workspace ใหม่",
-            "eda5c8d01b": "ระบบอัตโนมัติ"
+            "aa44b4a6b2": "ดู issue และ review",
+            "eda5c8d01b": "ระบบอัตโนมัติ",
+            "cd2ad5b641": "ตั้งเวลางานของ agent และดูการรัน"
           },
           "TerminalSlide": {
             "0bb39f8fe6": "ส่ง",
+            "69334b4b10": "การพิมพ์ด้วยเสียง",
+            "29f2d13839": "พิมพ์คำสั่ง…",
             "fa22927f13": "วาง",
+            "985373052e": "สลับเป็นโหมดโทรศัพท์",
             "606aa93192": "ไฟล์",
+            "94febb0976": "source control",
+            "8d6516312d": "2 terminal · claude ทำงานอยู่",
             "8fd998acd3": "กลับ"
           },
           "WorktreeListSlide": {
+            "22971156df": "repo",
             "17f9e0d226": "ล่าสุด",
             "0e3e809a4b": "ตัวกรอง",
-            "cefd048225": "กลับ"
+            "b4271864bd": "MacBook Pro",
+            "cefd048225": "กลับ",
+            "previewAwaitingPermission": "รอสิทธิ์ · sudo apt install",
+            "previewInvestigatingQueue": "claude · กำลังตรวจสอบคิวการแจ้งเตือนของ macOS…",
+            "previewRefactorMock": "claude · กำลัง refactor mock v3 ให้ใช้หน้าจอจริง…"
           }
         },
         "CustomNetworkAddressDialog": {
+          "title": "ที่อยู่เครือข่ายที่กำหนดเอง",
+          "description": "ประกาศที่อยู่ที่โทรศัพท์เข้าถึงได้ เช่น ชื่อโฮสต์ Tailscale ที่อยู่ IP หรือ URL ของ reverse proxy",
           "label": "ที่อยู่",
-          "use": "ใช้ที่อยู่"
+          "placeholder": "home.example.com:8443 หรือ https://example.com/orca",
+          "hint": "ป้อนที่อยู่ IPv4/IPv6 ชื่อโฮสต์ หรือ URL แบบเต็มของ HTTP(S)/WebSocket จะใส่พอร์ตหรือไม่ก็ได้",
+          "use": "ใช้ที่อยู่",
+          "confirmationError": "ที่อยู่นี้สร้างรหัสจับคู่ที่สแกนได้ไม่ได้ ตรวจสอบที่อยู่แล้วลองอีกครั้ง"
         },
         "NetworkInterfacePicker": {
+          "no-address-selected": "ยังไม่ได้เลือกที่อยู่",
+          "trigger-label": "ที่อยู่เครือข่ายที่จะประกาศ",
           "custom-option": "{{address}} (กำหนดเอง)",
-          "custom-section": "กำหนดเอง"
+          "add-custom": "เพิ่มที่อยู่ที่กำหนดเอง…",
+          "custom-section": "กำหนดเอง",
+          "remove-custom": "นำ {{address}} ออก"
+        },
+        "WindowsFirewallNotice": {
+          "repair-success": "Windows Firewall อนุญาต Orca Mobile บนเครือข่ายส่วนตัวแล้ว",
+          "repair-failed": "อัปเดตกฎของ Windows Firewall ไม่ได้",
+          "public-title": "Windows ระบุว่าเครือข่ายนี้เป็นเครือข่ายสาธารณะ",
+          "missing-title": "อนุญาตการเชื่อมต่อจากโทรศัพท์ผ่าน Windows Firewall",
+          "public-description": "เปลี่ยนเครือข่าย Wi-Fi ที่เชื่อถือได้นี้เป็นแบบส่วนตัวก่อนอนุญาตการเชื่อมต่อของ Orca Mobile",
+          "missing-description": "Windows อาจบล็อกเซิร์ฟเวอร์จับคู่ เพิ่มกฎสำหรับแอป Orca นี้และพอร์ต TCP {{port}} บนเครือข่ายส่วนตัว",
+          "open-settings": "เปิดการตั้งค่าเครือข่าย",
+          "waiting": "กำลังรอ Windows…",
+          "allow": "อนุญาตการเชื่อมต่อจากโทรศัพท์",
+          "repair-unverified": "ยืนยันการเข้าถึงผ่าน Windows Firewall ไม่ได้",
+          "blocked-title": "Windows อาจกำลังบล็อก Orca Mobile",
+          "blocked-description": "กฎ Block ขาเข้าที่มีอยู่อาจมีผลเหนือข้อยกเว้นสำหรับการจับคู่ การซ่อมแซมจะนำกฎ TCP ที่ขัดกันของแอป Orca นี้ออก แล้วอนุญาตพอร์ต {{port}} บนเครือข่ายส่วนตัว",
+          "repair": "ซ่อมแซมการเข้าถึงผ่านไฟร์วอลล์",
+          "relay-note": "การจับคู่ยังใช้งานได้ผ่าน Orca Relay — การอนุญาตนี้เพียงเพิ่มการเชื่อมต่อในเครื่องที่เร็วกว่า"
         },
         "MobileRelayMintFailureNotice": {
-          "retrying": "กำลังลองใหม่…"
+          "retryingTitle": "กำลังลอง Orca Relay ใหม่…",
+          "unavailableTitle": "Orca Relay ใช้ไม่ได้บนเดสก์ท็อปนี้",
+          "title": "สร้างรหัสจับคู่ Relay ไม่ได้",
+          "retryingBody": "กำลังสร้างรหัสจับคู่ใหม่ อาจใช้เวลาสักครู่เมื่อเชื่อมต่อระยะไกล",
+          "unavailableBody": "ใช้ LAN เพื่อจับคู่ผ่าน Tailscale หรือ Wi‑Fi เดียวกัน",
+          "body": "ลองใหม่ หรือใช้ LAN เพื่อจับคู่ผ่าน Tailscale หรือ Wi‑Fi เดียวกัน",
+          "useLan": "ใช้ LAN",
+          "retrying": "กำลังลองใหม่…",
+          "retry": "ลอง Relay ใหม่",
+          "copyDiagnostics": "คัดลอกข้อมูลวินิจฉัย",
+          "reconnectTitle": "เซสชันบัญชี Orca หมดอายุแล้ว",
+          "reconnectBody": "ลงชื่อเข้าใช้อีกครั้งเพื่อใช้ Orca Relay หรือใช้ LAN เพื่อจับคู่ผ่าน Tailscale หรือ Wi‑Fi เดียวกัน",
+          "notEntitledTitle": "บัญชี Orca นี้ไม่รวม Orca Relay",
+          "signInTitle": "Orca Relay ต้องใช้บัญชี Orca",
+          "signInBody": "ลงชื่อเข้าใช้ที่ การตั้งค่า > บัญชี Orca เพื่อใช้ Orca Relay หรือใช้ LAN เพื่อจับคู่ผ่าน Tailscale หรือ Wi‑Fi เดียวกัน",
+          "rateLimitedBody": "Orca Relay ไม่ว่าง รอสักครู่แล้วลองใหม่ หรือใช้ LAN เพื่อจับคู่ผ่าน Tailscale หรือ Wi‑Fi เดียวกัน"
+        },
+        "relayClockSkewMessage": {
+          "message": "นาฬิกาของคอมพิวเตอร์คลาดเคลื่อนประมาณ {{seconds}} วินาที เปิดการตั้งเวลาอัตโนมัติแล้วลองใหม่"
         },
         "DesktopPairingNotificationToast": {
           "dismiss": "ปิด",
           "revokedTitle": "สิทธิ์เข้าถึงถูกเพิกถอน",
+          "revokedOfferBody": "ลิงก์จับคู่นี้ใช้ไม่ได้แล้ว",
+          "revokedDeviceBody": "{{deviceName}} ถูกตัดการเชื่อมต่อและเชื่อมต่อไม่ได้อีกแล้ว",
+          "cliMobileTitle": "สร้างลิงก์จับคู่มือถือแล้ว",
+          "cliRuntimeTitle": "สร้างลิงก์เข้าถึงระยะไกลแล้ว",
+          "pairedMobileTitle": "จับคู่โทรศัพท์แล้ว",
+          "pairedRuntimeTitle": "จับคู่ไคลเอนต์ระยะไกลแล้ว",
           "cliBadge": "CLI",
           "localBadge": "คอมพิวเตอร์เครื่องนี้",
+          "relayBadge": "Relay",
+          "cliBody": "สร้างจาก command line บนคอมพิวเตอร์นี้ เพิกถอนหากไม่ได้รัน <code>orca pair</code>",
+          "pairedLoopbackBody": "{{deviceName}} เชื่อมต่อจากคอมพิวเตอร์นี้ เพิกถอนการเข้าถึงหากไม่ได้คาดไว้",
+          "pairedPublicBody": "{{deviceName}} เชื่อมต่อจากเครือข่ายภายนอก เพิกถอนการเข้าถึงหากไม่ได้คาดไว้",
+          "pairedRelayBody": "{{deviceName}} เชื่อมต่อผ่าน Orca Relay",
+          "pairedLocalNetworkBody": "{{deviceName}} เชื่อมต่อบนเครือข่ายในเครื่อง",
+          "revokeError": "เพิกถอนการเข้าถึงไม่ได้ เปิดการตั้งค่าเพื่อตรวจทานอุปกรณ์ที่เชื่อมต่ออยู่",
           "manage": "จัดการ",
-          "revoke": "เพิกถอน"
+          "revoking": "กำลังเพิกถอน…",
+          "revoke": "เพิกถอน",
+          "publicBadge": "เครือข่ายภายนอก",
+          "defaultDeviceName": "อุปกรณ์หนึ่งเครื่อง",
+          "tailnetBadge": "Tailnet",
+          "pairedTailnetBody": "{{deviceName}} เชื่อมต่อผ่าน Tailnet",
+          "okay": "ตกลง"
         }
       },
       "gitlab": {
@@ -17772,6 +17910,7 @@
           "state": {
             "working": "กำลังทำงาน",
             "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
+            "waiting": "รอการป้อนข้อมูล",
             "permission": "ต้องดำเนินการ"
           },
           "filtersSection": "ตัวกรอง",
@@ -18091,6 +18230,7 @@
       "AgentStateDot": {
         "working": "กำลังทำงาน",
         "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
+        "waiting": "รอการป้อนข้อมูล",
         "permission": "ต้องดำเนินการ"
       },
       "issueComments": {
@@ -21804,6 +21944,9 @@
     "attentionDeprecated": {
       "badge": "ทดลอง",
       "gotIt": "เข้าใจแล้ว"
+    },
+    "windowsFontWeight": {
+      "okay": "ตกลง"
     }
   },
   "fileExplorer": {
