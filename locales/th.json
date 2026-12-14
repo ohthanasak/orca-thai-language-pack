@@ -3375,6 +3375,8 @@
       },
       "UpdateCard": {
         "3553a8672f": "รายละเอียด",
+        "44324ef542": "บันทึกประจำรุ่น",
+        "aad383aecc": "บันทึกประจำรุ่น",
         "09a55c39b5": "กำลังติดตั้ง…",
         "a726967bd3": "ปิด",
         "5194358929": "ซ่อนรายละเอียด",
@@ -4828,7 +4830,8 @@
           "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้"
         },
         "SkillShareReviewContent": {
-          "6d6233a3a4": "คัดลอกลิงก์"
+          "6d6233a3a4": "คัดลอกลิงก์",
+          "f0c0411549": "บันทึกประจำรุ่น"
         },
         "SkillBundleInstallOutcome": {
           "01c5a12e03": "ไม่เปลี่ยนแปลง"
@@ -4859,6 +4862,9 @@
           "file_one": "{{count}} ไฟล์",
           "file_other": "{{count}} ไฟล์"
         },
+        "share": {
+          "releaseNotesVersion": "บันทึกประจำรุ่น"
+        },
         "description": {
           "showLess": "แสดงน้อยลง",
           "showMore": "แสดงเพิ่มเติม"
@@ -4881,6 +4887,9 @@
         "SkillSharedLinkRow": {
           "moreActions": "การดำเนินการอื่นสำหรับ {{name}}"
         },
+        "SkillSharedLinksView": {
+          "loading": "กำลังโหลดลิงก์ที่แชร์…"
+        },
         "managedInstall": {
           "remove": "นำออก",
           "scopeGlobal": "ทุกที่",
@@ -4894,6 +4903,7 @@
         "skillPlanOpCopy": {
           "installFor": "ติดตั้งสำหรับ {{value0}}",
           "link": "ลิงก์",
+          "linked": "ลิงก์แล้ว",
           "needsAttention": "ต้องดำเนินการ",
           "replace": "แทนที่",
           "replacedWithBackup": "แทนที่แล้ว · บันทึกสำเนาเดิมเป็นข้อมูลสำรองแล้ว",
@@ -11871,6 +11881,7 @@
             "71026ca2cb": "กำลังรีเฟรช…",
             "b6ce28da5b": "{{value0}} #{{value1}} เปิดอยู่แล้ว",
             "192e686e57": "เปิดบน {{value0}}",
+            "fdb27637f2": "กำลังเผยแพร่…",
             "786e3c143f": "ลบ",
             "review": {
               "retry": "ลองอีกครั้ง"
@@ -12250,6 +12261,7 @@
         },
         "repo": {
           "icon": {
+            "d202c659a3": "การออกแบบ",
             "febfbe0cd5": "เครื่องมือ",
             "ecf63ec3ef": "การเปิดใช้",
             "07012dc113": "agent",
@@ -12273,7 +12285,8 @@
           "27743304b1": "Linear",
           "c1547656f0": "กำลังตรวจสอบ…",
           "217beb0658": "GitHub",
-          "d6e5dba05a": "ลงชื่อเข้าใช้"
+          "d6e5dba05a": "ลงชื่อเข้าใช้",
+          "0b4a7d23ab": "กำลังลงชื่อเข้าใช้"
         },
         "NotificationStep": {
           "3bede04483": "ส่งการแจ้งเตือนทดสอบ",
@@ -12533,7 +12546,8 @@
           "agents": {
             "orchestration": {
               "UsageAccountsCard": {
-                "29d0653961": "ลงชื่อเข้าใช้"
+                "29d0653961": "ลงชื่อเข้าใช้",
+                "945865332e": "กำลังลงชื่อเข้าใช้"
               },
               "UsagePage": {
                 "0470aaed99": "รายสัปดาห์",
@@ -13141,6 +13155,11 @@
           "92405f1431": "ใช้งานไม่ได้",
           "automationCount_one": "{{count}} ระบบอัตโนมัติ",
           "automationCount_other": "{{count}} ระบบอัตโนมัติ"
+        },
+        "automation": {
+          "templates": {
+            "39ed39280a": "ความพร้อมของ release"
+          }
         },
         "AutomationProjectCombobox": {
           "addProject": "เพิ่มโปรเจกต์"
@@ -17068,6 +17087,7 @@
       "environment": "สภาพแวดล้อม",
       "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
       "signInGoogle": "ลงชื่อเข้าใช้ด้วย Google",
+      "chatCancelSignIn": "ยกเลิกการลงชื่อเข้าใช้",
       "chatCopied": "คัดลอกแล้ว"
     },
     "claude": {
@@ -17172,6 +17192,7 @@
   "workspace": {
     "links": {
       "prReference": "PR #{{number}}",
+      "linkedResult": "ลิงก์แล้ว",
       "clearSearch": "ล้างการค้นหา",
       "notes": "โน้ต",
       "terminal": "terminal",
@@ -17229,6 +17250,9 @@
     }
   },
   "workspaceSpace": {
+    "compact": {
+      "linked": "ลิงก์แล้ว"
+    },
     "changes": {
       "empty": "ไม่พบไฟล์ที่ตรงกัน"
     }
@@ -18858,70 +18882,636 @@
         "firstChat": "ให้รายงานบั๊กหรือลิงก์ issue แล้ว bot จะเริ่ม agent ใน workspace ใหม่ที่จดวิธีจำลองบั๊ก แล้วรายงานสาเหตุ จะเขียนการแก้ไขหลังได้รับความเห็นชอบเท่านั้น",
         "watches": "รายงานบั๊กที่ส่งให้ และ issue ใน Linear ที่ได้รับมอบหมาย",
         "does": "จำลองบั๊กใน workspace ใหม่ หาจุดเริ่มต้น และเสนอการแก้ไข",
-        "reports": "ที่นี่ เมื่อจำลองบั๊กได้และพบสาเหตุ"
+        "reports": "ที่นี่ เมื่อจำลองบั๊กได้และพบสาเหตุ",
+        "example1": "จำลอง ORC-640 บน Windows ได้: การวางทำให้บรรทัดสุดท้ายหายเมื่อไม่มีขึ้นบรรทัดใหม่",
+        "example2": "สาเหตุ: ตัวบอกจุดสิ้นสุดการวางถูกส่งก่อนชิ้นข้อมูลสุดท้าย เริ่มแก้ไขไหม",
+        "events": {
+          "linear-assigned": {
+            "trigger": "เมื่อ issue ใน Linear ถูกมอบหมาย",
+            "action": "ตรวจสอบ"
+          }
+        }
+      },
+      "dependency-updates": {
+        "name": "อัปเดต dependency",
+        "line": "ตรวจหาแพ็กเกจที่ล้าสมัยและมีช่องโหว่ และเสนอการอัปเกรด",
+        "firstChat": "แสดงแพ็กเกจที่ล้าสมัยและมีช่องโหว่ใน repo ที่เลือก เรียงจากเร่งด่วนที่สุด หลังได้รับความเห็นชอบ agent จะเปิด pull request หนึ่งรายการต่อกลุ่ม",
+        "watches": "แพ็กเกจใน repo ที่เลือก",
+        "does": "แสดงคำแนะนำด้านความปลอดภัยและแพ็กเกจที่ล้าสมัย เรียงจากเร่งด่วนที่สุด และอัปเกรดทีละกลุ่มต่อ pull request เมื่อได้รับความเห็นชอบ",
+        "reports": "ที่นี่ ทุกวันจันทร์ 9:00",
+        "example1": "คำแนะนำด้านความปลอดภัย 1 รายการ: http-client 6.19 มีการแก้ไขระดับรุนแรงสูงใน 6.21",
+        "example2": "อัปเกรดย่อย 4 รายการรวมใน pull request เดียวได้",
+        "schedules": {
+          "weekly-check": {
+            "when": "ทุกวันจันทร์ 9:00",
+            "what": "คำแนะนำด้านความปลอดภัยใหม่และเวอร์ชันหลัก"
+          }
+        }
+      },
+      "unreviewed-work": {
+        "name": "งานของ agent ที่ยังไม่ได้ review",
+        "line": "รายการประจำวันของงาน agent ที่เสร็จแล้วแต่ยังไม่มีใครดู",
+        "firstChat": "แสดง workspace ที่ agent ทำเสร็จพร้อมการเปลี่ยนแปลงที่ยังไม่ได้ review หรือยังไม่ได้เปิดเป็น pull request Orca แจ้งอยู่แล้วเมื่อ agent รอการตอบกลับ รายการนี้ครอบคลุมงานที่เสร็จแล้ว",
+        "watches": "workspace ใน Orca",
+        "does": "แสดง workspace ที่ agent ทำเสร็จพร้อมการเปลี่ยนแปลงที่ไม่มีใคร review หรือเปิด pull request",
+        "reports": "ที่นี่ วันธรรมดา 9:00",
+        "example1": "mobile-pairing เสร็จเมื่อวานพร้อม diff 340 บรรทัด ยังไม่มี pull request",
+        "example2": "เสร็จอีก 2 รายการในสัปดาห์นี้",
+        "schedules": {
+          "daily-list": {
+            "when": "วันธรรมดา 9:00",
+            "what": "งานที่เสร็จแล้วรอการ review"
+          }
+        }
       },
       "workspace-cleanup": {
-        "name": "การล้าง workspace"
+        "name": "การล้าง workspace",
+        "line": "หา workspace ที่เสร็จแล้วหรือถูกทิ้งไว้ และเสนอให้นำออก",
+        "firstChat": "แสดง workspace ที่ pull request ถูก merge แล้วหรือไม่เปลี่ยนแปลงมาสองสัปดาห์ พร้อมการเปลี่ยนแปลงที่ยังไม่ commit จะนำออกเฉพาะรายการที่เลือก",
+        "watches": "workspace ใน Orca และ pull request ของแต่ละรายการ",
+        "does": "แสดง workspace ที่เสร็จแล้วหรือถูกทิ้งไว้ พร้อมการเปลี่ยนแปลงที่ยังไม่ commit และนำออกเฉพาะรายการที่เลือก",
+        "reports": "ที่นี่ ทุกวันศุกร์ 16:00",
+        "example1": "workspace 6 รายการเสร็จแล้ว: pull request ถูก merge ในสัปดาห์นี้",
+        "example2": "โฟลเดอร์ 2 รายการไม่เปลี่ยนแปลงตั้งแต่ 20 ตุลาคม",
+        "schedules": {
+          "weekly-list": {
+            "when": "ทุกวันศุกร์ 16:00",
+            "what": "workspace ที่พร้อมนำออก"
+          }
+        }
       },
       "security-check": {
+        "name": "ตรวจความปลอดภัย",
+        "line": "ตรวจการเปลี่ยนแปลงที่ merge แล้วหา secret ที่รั่วไหลและโค้ดที่เสี่ยง",
+        "firstChat": "review pull request ที่ merge ในสัปดาห์ที่แล้วใน repo ที่เลือก และแสดงสิ่งที่ควรตรวจซ้ำ พร้อมไฟล์และบรรทัด",
+        "watches": "pull request ที่ merge แล้วใน repo ที่เลือก",
+        "does": "ตรวจหา secret ที่รั่วไหล injection การยืนยันตัวตนที่ขาด และค่าเริ่มต้นที่ไม่ปลอดภัย",
+        "reports": "ที่นี่ ทุกวันจันทร์ 9:00 น. และเมื่อมีการ merge pull request",
+        "example1": "#4133 บันทึก header ของคำขอทั้งหมด รวมถึง token สำหรับยืนยันตัวตน",
+        "example2": "สัปดาห์นี้ไม่มีอย่างอื่น",
+        "schedules": {
+          "weekly-review": {
+            "when": "ทุกวันจันทร์ 9:00",
+            "what": "การเปลี่ยนแปลงที่ merge ในสัปดาห์"
+          }
+        },
         "events": {
           "pr-merged": {
-            "trigger": "เมื่อ pull request ถูก merge"
+            "trigger": "เมื่อ pull request ถูก merge",
+            "action": "ตรวจ"
+          }
+        }
+      },
+      "release": {
+        "name": "ความพร้อมของ release",
+        "line": "ติดตามสิ่งที่บล็อก release ถัดไป",
+        "firstChat": "เก็บรายการความพร้อมสั้นๆ: check ที่ล้มเหลว pull request ที่รอ review และสิ่งที่บล็อกอยู่",
+        "watches": "pull request, check และ workspace",
+        "does": "เก็บรายการความพร้อมสั้นๆ: check ที่ล้มเหลว pull request ที่รอ review และสิ่งที่บล็อกอยู่",
+        "reports": "ที่นี่ เช้าวันธรรมดา",
+        "example1": "1.5 ถูกบล็อกโดย check ที่ล้มเหลวหนึ่งรายการ: typecheck บน #4121",
+        "example2": "pull request สองรายการยังต้อง review: #4108, #4130",
+        "schedules": {
+          "readiness-list": {
+            "when": "วันธรรมดา 9:00",
+            "what": "รายการความพร้อม"
+          }
+        }
+      },
+      "release-notes": {
+        "name": "บันทึกประจำรุ่น",
+        "line": "ร่างบันทึกของ release ถัดไปจาก pull request ที่ merge แล้ว",
+        "firstChat": "หา tag ของ release ล่าสุดแล้วร่างบันทึกเป็นสามกลุ่ม: ใหม่ แก้ไข เปลี่ยนแปลง แก้ไขได้ที่นี่",
+        "watches": "pull request ที่ merge ตั้งแต่ release ล่าสุด",
+        "does": "ร่างบันทึกประจำรุ่นสำหรับผู้ใช้เป็นสามกลุ่ม: ใหม่ แก้ไข เปลี่ยนแปลง",
+        "reports": "ที่นี่ เมื่อขอ",
+        "example1": "ร่างสำหรับ 1.5: ใหม่ 4 แก้ไข 9 เปลี่ยนแปลง 2",
+        "example2": "การเปลี่ยนแปลงใหญ่ที่สุด: bot แชร์ skill ได้"
+      },
+      "ci-failures": {
+        "name": "CI ที่ล้มเหลว",
+        "line": "อธิบาย check ที่ล้มเหลวและเก็บรายการ check ที่ไม่เสถียร",
+        "firstChat": "อ่านการรัน check ในสองสัปดาห์ที่ผ่านมาและแสดงรายการที่ไม่เสถียร แล้วอธิบาย check ที่ล้มเหลวแต่ละรายการบน pull request ที่เปิดอยู่ จะเริ่มแก้ไขหลังได้รับความเห็นชอบเท่านั้น",
+        "watches": "การรัน check ใน repo ที่เลือก",
+        "does": "แยก check ที่ไม่เสถียรออกจากความล้มเหลวจริง อธิบายความล้มเหลวแต่ละรายการ และเก็บรายการ check ที่ไม่เสถียร",
+        "reports": "ที่นี่ ทุกวันจันทร์ 9:00 น. และเมื่อ check ล้มเหลว",
+        "needsSetup": "GitHub ยังกรองความล้มเหลวตาม branch ไม่ได้ bot จึงดูทุกความล้มเหลวใน repo และข้ามรายการที่ไม่เกี่ยวข้อง แต่ละรายการใช้หนึ่งรอบ",
+        "example1": "#4130 typecheck: export ที่เปลี่ยนชื่อ ตกหล่นจุดเรียกสองจุด แก้ได้ใน commit เดียว",
+        "example2": "ไม่เสถียรที่สุดในสัปดาห์นี้: เทสต์ terminal-resize ล้มเหลว 4 จาก 30 ครั้ง",
+        "schedules": {
+          "flaky-list": {
+            "when": "ทุกวันจันทร์ 9:00",
+            "what": "check ที่ไม่เสถียร"
+          }
+        },
+        "events": {
+          "check-failed": {
+            "trigger": "เมื่อ check ล้มเหลว",
+            "action": "บอกว่าไม่เสถียรหรือล้มเหลวจริง"
+          }
+        }
+      },
+      "deploy-watch": {
+        "name": "เฝ้าดู deploy",
+        "line": "โพสต์สิ่งที่เปลี่ยนในแต่ละ deploy และแจ้ง deploy ที่ล้มเหลว",
+        "firstChat": "ให้ที่อยู่ของระบบอัตโนมัติสำหรับเครื่องมือ deploy เรียก แล้วสรุปแต่ละ deploy จาก pull request ที่ปล่อยไป",
+        "watches": "การเรียกจากเครื่องมือ deploy",
+        "does": "สรุปแต่ละ deploy จาก pull request ที่ปล่อยไป และแจ้ง deploy ที่ล้มเหลว",
+        "reports": "ที่นี่ หลังแต่ละ deploy",
+        "needsSetup": "ไม่มีตัวเชื่อมต่อเครื่องมือ deploy: ต้องเพิ่มที่อยู่ของระบบอัตโนมัติในเครื่องมือ deploy เอง",
+        "example1": "deploy production 14:02: pull request 5 รายการ รวมถึงการแก้การลองใหม่ของ relay",
+        "example2": "deploy staging ล้มเหลวที่ migrate: มีคอลัมน์อยู่แล้ว",
+        "events": {
+          "deploy-called": {
+            "trigger": "เมื่อเครื่องมือ deploy เรียก",
+            "action": "สรุป deploy"
+          }
+        }
+      },
+      "support": {
+        "name": "คัดแยกคำถามซัพพอร์ต",
+        "line": "เก็บรายการคำถามที่ยังไม่มีใครตอบ",
+        "firstChat": "แสดงคำถามที่ยังไม่มีคำตอบใน channel ของ Slack ที่เลือก พร้อมลิงก์ และระบุว่ารายการใดมี issue แล้ว",
+        "watches": "channel ของ Slack ที่เลือก",
+        "does": "แสดงคำถามที่ยังไม่มีคำตอบพร้อมลิงก์ และระบุว่ารายการใดมี issue ใน Linear แล้ว",
+        "reports": "ที่นี่ ทุก 2 ชั่วโมงในวันธรรมดา",
+        "example1": "คำถามใหม่ 3 รายการใน #help ตั้งแต่ 11:00 น. เก่าที่สุด: SSH ระยะไกลหลุดบ่อย 2 ชั่วโมง",
+        "example2": "“ส่งออก bot ได้ไหม” มี SUP-212 แล้ว",
+        "schedules": {
+          "unanswered": {
+            "when": "วันธรรมดา ทุก 2 ชั่วโมงตั้งแต่ 9:00 ถึง 17:00",
+            "what": "คำถามที่ยังไม่มีคำตอบ"
+          }
+        }
+      },
+      "feedback": {
+        "name": "สรุปความคิดเห็น",
+        "line": "เปลี่ยนความคิดเห็นเป็นรายการธีมประจำสัปดาห์",
+        "firstChat": "จัดกลุ่มความคิดเห็นในเดือนที่ผ่านมาใน channel ที่เลือกเป็นธีม พร้อมจำนวนและคำพูดอ้างอิง",
+        "watches": "channel ความคิดเห็นใน Slack",
+        "does": "จัดกลุ่มความคิดเห็นเป็นธีมพร้อมคำพูดอ้างอิงและจำนวน และลิงก์ issue ใน Linear ที่มีอยู่",
+        "reports": "ที่นี่ ทุกวันจันทร์ 9:00",
+        "example1": "ธีมอันดับหนึ่ง: การวางใน terminal บน Windows 7 คน ลิงก์กับ ORC-640",
+        "example2": "ใหม่สัปดาห์นี้: 3 คนขอส่งออก bot",
+        "schedules": {
+          "weekly-themes": {
+            "when": "ทุกวันจันทร์ 9:00",
+            "what": "ธีมประจำสัปดาห์"
+          }
+        }
+      },
+      "bug-intake": {
+        "name": "รับรายงานบั๊ก",
+        "line": "เปลี่ยนรายงานบั๊กใน Slack เป็น issue ที่ติดตามได้พร้อมขั้นตอนจำลอง",
+        "firstChat": "อ่าน channel ที่เลือกและร่าง issue สำหรับรายงานบั๊กใหม่แต่ละรายการ จะสร้างหลังได้รับอนุมัติเท่านั้น",
+        "watches": "channel ของ Slack ที่ใช้รายงานบั๊ก",
+        "does": "ร่าง issue ใน Linear พร้อมขั้นตอนจำลองสำหรับรายงานบั๊กแต่ละรายการ และสร้างเมื่อได้รับอนุมัติ",
+        "reports": "ที่นี่ เมื่อมีการรายงานบั๊ก",
+        "example1": "ร่างแล้ว: “Terminal ค้างหลัง sleep บน macOS 27” ขั้นตอนจากเธรด",
+        "example2": "อาจซ้ำกับ ORC-702",
+        "events": {
+          "bug-posted": {
+            "trigger": "เมื่อมีคนโพสต์ใน channel รายงานบั๊ก",
+            "action": "ร่าง issue"
           }
         }
       },
       "issue-triage": {
+        "name": "คัดแยก issue ใน GitHub",
+        "line": "ติด label ให้ issue ใหม่ หารายการซ้ำ และขอรายละเอียดที่ขาด",
+        "firstChat": "ดู issue ใหม่ในสัปดาห์ที่แล้วใน repo ที่เลือก และเสนอ label และรายการซ้ำที่นี่",
+        "watches": "issue ใหม่ใน repo ที่เลือก",
+        "does": "เสนอ label และรายการซ้ำ และแสดงรายละเอียดที่ขาดสำหรับ issue ใหม่แต่ละรายการ",
+        "reports": "ที่นี่ เมื่อมีการเปิด issue",
+        "example1": "#2210: bug, windows, ซ้ำกับ #2188",
+        "example2": "#2214 ไม่มีเวอร์ชันหรือขั้นตอน ขอรายละเอียดไหม",
         "events": {
           "issue-opened": {
-            "trigger": "เมื่อมีการเปิด issue"
+            "trigger": "เมื่อมีการเปิด issue",
+            "action": "เสนอ label และรายการซ้ำ"
+          }
+        }
+      },
+      "briefing": {
+        "name": "สรุปโปรเจกต์",
+        "line": "สรุปรายสัปดาห์ของโปรเจกต์ที่เลือก",
+        "firstChat": "เขียนสิ่งที่เปลี่ยน สิ่งที่ถูกบล็อก และสิ่งที่ต้องตัดสินใจสำหรับโปรเจกต์ที่เลือก",
+        "watches": "โปรเจกต์ใน Linear และ repo ใน GitHub",
+        "does": "เขียนสิ่งที่เปลี่ยน สิ่งที่ถูกบล็อก และสิ่งที่ต้องตัดสินใจ",
+        "reports": "ที่นี่ ทุกวันศุกร์ 15:00",
+        "example1": "Mobile v2: ปิด issue 6 รายการ รอการออกแบบ 2 รายการ",
+        "example2": "ต้องตัดสินใจ: ORC-902 ข้อความขอสิทธิ์การแจ้งเตือน push",
+        "schedules": {
+          "weekly-brief": {
+            "when": "ทุกวันศุกร์ 15:00",
+            "what": "สรุป"
+          }
+        }
+      },
+      "docs-upkeep": {
+        "name": "ดูแลเอกสาร",
+        "line": "แจ้งเอกสารที่ไม่ตรงกับโค้ดที่ merge แล้ว",
+        "firstChat": "อ่าน pull request ที่ merge ในสัปดาห์ที่แล้ว และแสดงหน้าเอกสารที่ตอนนี้เขียนไม่ถูกต้อง",
+        "watches": "pull request ที่ merge แล้วและเอกสารใน repo ที่เลือก",
+        "does": "แสดงหน้าเอกสารที่ไม่ตรงกับสิ่งที่ merge แล้ว พร้อมบรรทัดที่ไม่ถูกต้อง",
+        "reports": "ที่นี่ ทุกวันพุธ 10:00",
+        "example1": "docs/remote.md ยังบอกว่า SSH ต้องเริ่มใหม่ แต่ #4108 นำสิ่งนั้นออกแล้ว",
+        "example2": "อีก 1 หน้ายังกล่าวถึงชื่อการตั้งค่าเดิม",
+        "schedules": {
+          "weekly-docs": {
+            "when": "ทุกวันพุธ 10:00",
+            "what": "เอกสารที่ต้องอัปเดต"
+          }
+        }
+      },
+      "spec-drafts": {
+        "name": "ร่างสเปก",
+        "line": "เปลี่ยนการสนทนาเป็นสเปกสั้นๆ ที่แชร์ได้",
+        "firstChat": "ให้เธรด Slack หรือเอกสาร แล้ว bot จะร่างสเปกหนึ่งหน้าและถามเรื่องที่ยังค้างอยู่",
+        "watches": "เธรด Slack และเอกสารที่ส่งให้",
+        "does": "ร่างสเปกหนึ่งหน้า: ปัญหา การตัดสินใจ ขอบเขต คำถามที่ยังเปิดอยู่",
+        "reports": "ที่นี่ เมื่อขอ",
+        "example1": "ร่าง: “Bot sharing v2” การตัดสินใจ 3 ข้อ คำถามที่ยังเปิดอยู่ 2 ข้อ",
+        "example2": "บันทึกเป็นเอกสารใน Drive แล้ว"
+      },
+      "backlog-cleanup": {
+        "name": "ล้าง backlog",
+        "line": "หา issue ที่ค้าง ซ้ำ และไม่มีเจ้าของ",
+        "firstChat": "แสดง issue ที่ไม่มีความเคลื่อนไหว 60 วัน รายการที่น่าจะซ้ำ และ issue ที่ไม่มีเจ้าของ สำหรับทีมที่เลือก",
+        "watches": "issue ใน Linear ของทีมที่เลือก",
+        "does": "แสดง issue ที่ค้าง รายการที่น่าจะซ้ำ และ issue ที่ไม่มีเจ้าของ",
+        "reports": "ที่นี่ วันที่ 1 ของทุกเดือน",
+        "example1": "issue 14 รายการไม่มีความเคลื่อนไหวตั้งแต่สิงหาคม",
+        "example2": "ORC-511 และ ORC-688 ดูเหมือนเป็นบั๊กเดียวกัน",
+        "schedules": {
+          "monthly-list": {
+            "when": "วันที่ 1 ของทุกเดือน 9:00",
+            "what": "รายการที่ต้องล้าง"
+          }
+        }
+      },
+      "incident-notes": {
+        "name": "บันทึกเหตุการณ์ขัดข้อง",
+        "line": "เก็บไทม์ไลน์ใน channel เหตุการณ์ขัดข้องและร่างรายงานสรุป",
+        "firstChat": "ติดตาม channel เหตุการณ์ขัดข้องที่เลือกและเธรด เก็บไทม์ไลน์พร้อมเวลา และร่างรายงานแบบไม่กล่าวโทษเมื่อจบเหตุการณ์",
+        "watches": "channel เหตุการณ์ขัดข้องที่เลือกและเธรด",
+        "does": "เก็บไทม์ไลน์พร้อมเวลา แล้วร่างรายงานแบบไม่กล่าวโทษ",
+        "reports": "ที่นี่ ระหว่างและหลังเหตุการณ์ขัดข้อง",
+        "example1": "14:02 แจ้งเตือนทำงาน 14:09 เริ่ม rollback 14:21 ข้อผิดพลาดกลับสู่ปกติ",
+        "example2": "ร่างรายงานพร้อมแล้ว",
+        "events": {
+          "incident-posted": {
+            "trigger": "เมื่อมีคนโพสต์ใน channel เหตุการณ์ขัดข้อง",
+            "action": "เพิ่มในไทม์ไลน์"
+          }
+        }
+      },
+      "oncall-handoff": {
+        "name": "ส่งต่อเวร on-call",
+        "line": "สรุปรายสัปดาห์ของการแจ้งเตือน เหตุการณ์ขัดข้อง และงานติดตามที่ยังเปิดอยู่",
+        "firstChat": "อ่าน channel การแจ้งเตือนและ issue เหตุการณ์ขัดข้องในสัปดาห์ที่ผ่านมา แล้วเขียนการส่งต่อเวร",
+        "watches": "channel การแจ้งเตือนและ issue เหตุการณ์ขัดข้อง",
+        "does": "สรุปการแจ้งเตือนและเหตุการณ์ขัดข้องของสัปดาห์ และแสดงงานติดตามที่ยังเปิดอยู่",
+        "reports": "ที่นี่ ทุกวันศุกร์ 16:00",
+        "needsSetup": "ไม่มีตัวเชื่อมต่อเครื่องมือ paging: อ่านการแจ้งเตือนได้เฉพาะที่โพสต์ใน Slack",
+        "example1": "การแจ้งเตือน 12 รายการ เหตุการณ์ขัดข้อง 2 รายการ การแจ้งเตือนดิสก์บน cell-3 ทำงาน 5 ครั้ง",
+        "example2": "งานติดตาม 3 รายการยังเปิดอยู่",
+        "schedules": {
+          "weekly-handoff": {
+            "when": "ทุกวันศุกร์ 16:00",
+            "what": "การส่งต่อเวร"
+          }
+        }
+      },
+      "followup": {
+        "name": "คำตอบที่ค้างอยู่",
+        "line": "เตือนคำตอบที่ยังค้างอยู่",
+        "firstChat": "หาคำถามที่ยังไม่ได้ตอบ และสิ่งที่รับปากว่าจะทำ ในเธรด Slack และความคิดเห็นใน issue",
+        "watches": "เธรด Slack และความคิดเห็นใน Linear",
+        "does": "หาคำถามที่ยังไม่ได้ตอบ และสิ่งที่รับปากว่าจะทำ",
+        "reports": "ที่นี่ ทุกวัน 16:00",
+        "example1": "บอกเพื่อนร่วมทีมว่า “พรุ่งนี้จะตรวจ” ใน #design เมื่อ 2 วันก่อน",
+        "example2": "ORC-881 มีคำถามที่รอคำตอบตั้งแต่เมื่อวาน",
+        "schedules": {
+          "daily-owed": {
+            "when": "ทุกวัน 16:00",
+            "what": "สิ่งที่ยังค้างอยู่"
+          }
+        }
+      },
+      "standup": {
+        "name": "บันทึก standup ประจำวัน",
+        "line": "สิ่งที่ทำและที่ agent ทำเมื่อวาน และสิ่งที่จะทำต่อ",
+        "firstChat": "เขียนบันทึกของเมื่อวานจาก workspace, pull request ที่ merge แล้ว และ issue ที่ย้าย แล้วคัดลอกไปไว้ที่ทีมอ่าน",
+        "watches": "workspace, pull request และ issue",
+        "does": "เขียนบันทึกของเมื่อวานและแผนของวันนี้",
+        "reports": "ที่นี่ วันธรรมดา 9:00",
+        "example1": "เมื่อวาน: merge #4121 การลองใหม่ของ relay agent ทำ workspace เสร็จ 2 รายการ",
+        "example2": "วันนี้: ORC-702, review #4130",
+        "schedules": {
+          "daily-notes": {
+            "when": "วันธรรมดา 9:00",
+            "what": "บันทึก standup"
+          }
+        }
+      },
+      "email-digest": {
+        "name": "สรุปอีเมล",
+        "line": "วันละสองครั้ง อีเมลที่ต้องตอบกลับ",
+        "firstChat": "อ่านกล่องจดหมายของวันนี้และแสดงอีเมลที่ต้องตอบกลับ เรียงจากใหม่สุด จะไม่ส่งอีเมลเด็ดขาด",
+        "watches": "กล่องจดหมาย",
+        "does": "แสดงอีเมลที่ต้องตอบกลับ เรียงจากใหม่สุด ไม่ส่งอีเมล",
+        "reports": "ที่นี่ วันธรรมดา 9:00 และ 14:00",
+        "example1": "ต้องตอบ 2 รายการ: วันที่ security review และคำถามเรื่องใบแจ้งหนี้",
+        "example2": "ข้ามจดหมายข่าว 14 ฉบับ",
+        "schedules": {
+          "morning": {
+            "when": "วันธรรมดา 9:00",
+            "what": "อีเมลที่ต้องตอบกลับ"
+          },
+          "afternoon": {
+            "when": "วันธรรมดา 14:00",
+            "what": "อีเมลที่ต้องตอบกลับ"
+          }
+        }
+      },
+      "meeting-prep": {
+        "name": "เตรียมประชุม",
+        "line": "ก่อนการประชุมแต่ละครั้ง issue, pull request และเอกสารที่เกี่ยวข้อง",
+        "firstChat": "ดูปฏิทินของวันนี้และเขียนบันทึกเตรียมสั้นๆ สำหรับการประชุมแต่ละครั้ง",
+        "watches": "ปฏิทิน",
+        "does": "ก่อนการประชุมแต่ละครั้ง แสดง issue, pull request และเอกสารที่เกี่ยวข้อง",
+        "reports": "ที่นี่ ก่อนการประชุมแต่ละครั้ง",
+        "example1": "Mobile sync เวลา 11:00: ORC-902 ต้องตัดสินใจ #4130 รอการตอบกลับ",
+        "example2": "เอกสาร: “Push permission copy”",
+        "events": {
+          "meeting-soon": {
+            "trigger": "15 นาทีก่อนการประชุม",
+            "action": "บันทึกเตรียมประชุม"
           }
         }
       }
     },
     "options": {
+      "title": "ตัวเลือก bot",
+      "activeFilters_one": "ตัวเลือก bot (ใช้ตัวกรอง {{count}} รายการ)",
+      "activeFilters_other": "ตัวเลือก bot (ใช้ตัวกรอง {{count}} รายการ)",
       "sortBy": "เรียงตาม",
       "sortManual": "กำหนดเอง",
       "sortSmart": "กิจกรรม agent",
       "sortRecent": "ล่าสุด",
-      "sortName": "ชื่อ"
+      "sortName": "ชื่อ",
+      "sortManualDescription": "ลาก bot เพื่อจัดเรียง bot ใหม่จะอยู่ด้านบน",
+      "sortSmartDescription": "bot ที่ต้องการการตอบกลับก่อน แล้วเรียงตามกิจกรรมล่าสุด",
+      "hidePaused": "ซ่อน bot ที่หยุดชั่วคราว",
+      "hidePoppedOut": "ซ่อน bot ที่แยกหน้าต่างออกไป",
+      "hideShared": "ซ่อน agent ที่แชร์",
+      "hideSleepingBots": "ซ่อน bot ที่หลับอยู่",
+      "hideSleepingBotsAria": "ซ่อน bot ที่ไม่มีอะไรทำงาน ไม่ได้รอการตอบกลับ และไม่มีรายการยังไม่อ่าน",
+      "hideSleepingWorkers": "ซ่อน worker ที่หลับอยู่",
+      "hideSleepingWorkersAria": "ซ่อน workspace ของ worker ของ bot ที่ไม่มีอะไรทำงาน",
+      "noneMatch": "ไม่มี bot ที่ตรงกับตัวกรองเหล่านี้"
     },
     "share": {
+      "shareBot": "แชร์ bot…",
+      "shareCopy": "ส่งสำเนา…",
       "none": "ไม่มี",
+      "noPurpose": "ยังไม่มีจุดประสงค์",
+      "updatedAt": "อัปเดตเมื่อ {{date}}",
       "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
+      "changedSince": "bot เปลี่ยนไปตั้งแต่",
       "copied": "คัดลอกแล้ว",
+      "linkStatusUnavailable": "ตรวจลิงก์แชร์ไม่ได้",
+      "linkNoLongerAvailable": "ลิงก์แชร์นี้ใช้ไม่ได้แล้ว",
+      "publishedJustNow": "เผยแพร่เมื่อสักครู่",
+      "nextUpdate": "อัปเดตถัดไป",
+      "sameLink": "ไปที่ลิงก์เดิม สำเนาที่ทำไว้แล้วจะคงเดิม",
       "reload": "โหลดใหม่",
+      "movedHere": "ลิงก์นี้ถูกอัปเดตจากที่อื่น",
       "updating": "กำลังอัปเดต…",
+      "publishing": "กำลังเผยแพร่…",
+      "previewChanged": "ตัวอย่างเปลี่ยนไป ตรวจทานก่อนเผยแพร่",
+      "manageSharing": "จัดการการแชร์…",
+      "secretFoundTitle": "พบ secret",
+      "secretWhere": "{{flag}} ใน {{where}} บรรทัด {{line}}",
+      "goToLine": "ไปที่บรรทัด",
+      "openFailed": "Orca เปิดไฟล์นี้ไม่ได้",
+      "description": "ทุกคนที่มีลิงก์ทำสำเนาได้",
+      "removeSecret": "นำ secret ออกเพื่อเผยแพร่",
+      "updateLink": "อัปเดตลิงก์",
+      "publishLink": "เผยแพร่ลิงก์",
+      "signInToPublish": "ลงชื่อเข้าใช้เพื่อเผยแพร่",
+      "cancelSignIn": "ยกเลิกการลงชื่อเข้าใช้",
+      "flagOnLine": "{{flag}} ในบรรทัด {{line}}",
       "all": "ทั้งหมด",
+      "memoryLimit": "ไม่เกิน {{count}} ไฟล์",
+      "linkCopied": "คัดลอกลิงก์แล้ว",
+      "webhookNotShared": "webhook · ไม่แชร์",
+      "commandNotShared": "คำสั่ง · ไม่แชร์",
+      "fileLinkNotShared": "มี symlink หรือ hard link · ไม่แชร์",
+      "outsideSkill": "จากนอก {{project}}",
+      "outsideSkillWith": "จากนอก {{project}} · {{description}}",
+      "tooLargeNotShared": "ใหญ่เกินไป · ไม่แชร์",
+      "unreadableNotShared": "อ่านไม่ได้ · ไม่แชร์",
+      "overLimitNotShared": "เกินขีดจำกัดของ skill · ไม่แชร์",
       "notShared": "ไม่ได้แชร์",
+      "includeMemory": "รวมความจำ",
+      "countOf": "{{picked}} จาก {{all}}",
       "add": "เพิ่ม",
+      "isShared": "แชร์ {{name}} แล้ว",
+      "updatedJustNow": "อัปเดตเมื่อสักครู่",
+      "manageLinks": "จัดการลิงก์",
       "copyLink": "คัดลอกลิงก์",
       "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
+      "openLink": "เปิดลิงก์ของ {{name}}",
+      "loadingLinks": "กำลังโหลดลิงก์ที่แชร์…",
+      "noLinks": "ไม่มีลิงก์ bot แชร์ bot ได้จากการตั้งค่าของ bot",
       "receive": {
+        "fromLinkMenu": "จากลิงก์…",
         "fromLink": "จากลิงก์",
+        "pasteDescription": "วางลิงก์ที่มีคนแชร์มา",
         "link": "ลิงก์",
-        "continue": "ดำเนินการต่อ"
+        "continue": "ดำเนินการต่อ",
+        "have": "มี bot นี้อยู่แล้ว",
+        "haveDetail": "{{name}} · สร้างเมื่อ {{date}}",
+        "stopped": "ลิงก์นี้ใช้ไม่ได้แล้ว",
+        "stoppedDetail": "ขอลิงก์ใหม่จากผู้ที่แชร์",
+        "linkPlaceholder": "https://app.orca.dev/bots/share/…"
       },
+      "notIncluded": "ไม่ได้รวมไว้",
+      "copy": {
+        "sharedBy": "แชร์โดย {{who}}",
+        "viewOriginal": "ดูต้นฉบับ",
+        "originalGone": "ใช้ไม่ได้แล้ว",
+        "copiedFrom": "คัดลอกจาก {{who}}"
+      },
+      "duplicateSkill": "ชื่อเดียวกัน ใน {{folder}} · ไม่แชร์",
+      "sharedBy": "แชร์โดย {{name}}",
+      "sharedWith": "แชร์กับ {{names}}",
+      "ownersComputer": "คอมพิวเตอร์ของ {{name}}",
+      "requestFailed": "ตอบคำขอไม่ได้ ลองอีกครั้ง",
+      "accept": "ยอมรับ",
       "decline": "ปฏิเสธ",
       "invite": {
-        "uses": "ใช้งาน"
+        "invitedYou": "{{owner}} เชิญ",
+        "view": "ดูคำเชิญ",
+        "sharedWithYou": "{{owner}} แชร์ให้",
+        "uses": "ใช้งาน",
+        "ownWorkspace": "จะได้แชต terminal และแท็บเบราว์เซอร์ของตัวเองบนคอมพิวเตอร์ของ {{owner}} โดยใช้บัญชีของ {{owner}}",
+        "everyoneSeesChats": "ทุกคนที่มีสิทธิ์เข้าถึงจะเห็นแชตทั้งหมดของ {{name}}",
+        "pausesThere": "จะหยุดชั่วคราวขณะที่คอมพิวเตอร์นั้นปิด"
       }
     },
     "apps": {
+      "signingIn": "กำลังลงชื่อเข้าใช้",
       "composio": {
-        "searchCaption": "แอปของ Composio"
+        "browseAll": "เรียกดูแอปของ Composio",
+        "searchCaption": "แอปของ Composio",
+        "allCaption": "แอปทั้งหมดของ Composio",
+        "withComposio": "ผ่าน Composio",
+        "accountTitle": "เชื่อมต่อบัญชี Composio",
+        "accountThenApp": "ทำครั้งเดียวสำหรับ bot ทุกตัว จากนั้นลงชื่อเข้าใช้ {{app}} ในหน้าของ Composio",
+        "accountThenCatalog": "ทำครั้งเดียวสำหรับ bot ทุกตัว จากนั้นเลือกจากแอปทั้งหมดของ Composio",
+        "keyStored": "เก็บไว้บนคอมพิวเตอร์นี้ bot ไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+        "addKey": "เพิ่ม key และทำต่อ",
+        "keyStoredOnHost": "เก็บไว้บน {{host}} bot ไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+        "signsIn": "ลงชื่อเข้าใช้ผ่านบัญชี Composio",
+        "changeKeyTitle": "เปลี่ยน key ของ Composio",
+        "replacesKeyEnding": "แทนที่ key ที่ลงท้ายด้วย {{hint}} สำหรับ bot ทุกตัว",
+        "replacesKey": "แทนที่ key ที่บันทึกไว้สำหรับ bot ทุกตัว",
+        "newKeyNeeds": "key ใหม่ต้องมี <permission/>",
+        "replaceKey": "แทนที่ key และทำต่อ"
+      },
+      "closeKeepsSigningIn": "การลงชื่อเข้าใช้ทำต่อในเบราว์เซอร์",
+      "openPageAgain": "เปิดหน้าอีกครั้ง",
+      "webhooks": {
+        "title": "เพิ่ม webhook",
+        "line": "เหตุการณ์จากเครื่องมือหรือสคริปต์ใดก็ได้",
+        "how": "{{bot}} จะตั้งค่านี้ร่วมกันในแชต: ถามว่าอะไรควรเริ่มการทำงาน แล้วให้ที่อยู่สำหรับเรียก"
       },
       "custom": {
-        "name": "กำหนดเอง"
+        "title": "เพิ่มแอปด้วย URL",
+        "line": "เซิร์ฟเวอร์ MCP ใดก็ได้ที่ {{bot}} ควรใช้",
+        "failedLine": "{{app}} อยู่บน {{bot}} แต่ยังไม่ได้ลงชื่อเข้าใช้ ลองอีกครั้ง หรือนำออกที่ การตั้งค่า › เครื่องมือ",
+        "done": "{{app}} อยู่บน {{bot}} แล้ว",
+        "doneLine": "{{bot}} ใช้เครื่องมือของแอปได้ตั้งแต่รอบถัดไป",
+        "name": "กำหนดเอง",
+        "rowLine": "เซิร์ฟเวอร์ MCP ใดก็ได้"
       },
+      "couldNotSignIn": "ลงชื่อเข้าใช้ {{app}} ไม่ได้",
       "back": "กลับ",
+      "paste": {
+        "title": "ลงชื่อเข้าใช้บนคอมพิวเตอร์อื่นอยู่ใช่ไหม",
+        "line": "ลงชื่อเข้าใช้ {{app}} ที่นั่น แล้วคัดลอกที่อยู่ของหน้าที่โหลดไม่ขึ้น",
+        "remoteSignIn": "การลงชื่อเข้าใช้ระยะไกล"
+      },
+      "signInAllow": "ลงชื่อเข้าใช้ {{app}} และอนุญาตการเข้าถึง",
       "viaComposio": "ผ่าน Composio",
+      "appsCaption": "แอป",
+      "searchComposio": "ค้นหาแอปของ Composio",
+      "searchAdded": "ค้นหาแอปที่เพิ่มแล้ว",
+      "search": "ค้นหาแอป",
+      "filters": "ตัวกรองแอป",
+      "categories": "หมวดหมู่",
+      "addByUrl": "เพิ่มด้วย URL",
+      "noMatch": "ไม่มีแอปที่ตรงกับ “{{query}}”",
+      "noMatchMine": "ไม่มีอะไรบน {{bot}} ที่ตรงกับ “{{query}}”",
+      "noMatchCategory": "ไม่มีอะไรใน {{category}} ที่ตรงกับ “{{query}}”",
+      "searchAll": "ค้นหาแอปทั้งหมด",
       "category": {
         "coding": "เขียนโค้ด",
         "chat": "แชต",
-        "monitoring": "กำลังเฝ้าดู"
+        "monitoring": "กำลังเฝ้าดู",
+        "docs": "เอกสารและโปรเจกต์",
+        "mail": "อีเมลและการประชุม",
+        "sales": "การขายและซัพพอร์ต",
+        "design": "การออกแบบ"
+      },
+      "line": {
+        "github": "การกล่าวถึงและเหตุการณ์ใน issue และ PR",
+        "slack": "ข้อความและการกล่าวถึง",
+        "linear": "issue ที่ได้รับมอบหมายและการกล่าวถึง",
+        "vercel": "ตรวจ deploy และอ่าน log",
+        "sentry": "ตรวจข้อผิดพลาดและเหตุการณ์เบื้องหลัง",
+        "datadog": "ค้นหา log, metric และ monitor",
+        "posthog": "query ข้อมูลวิเคราะห์ผลิตภัณฑ์และ feature flag",
+        "cloudflare": "จัดการ Workers, DNS และส่วนอื่นของบัญชี",
+        "supabase": "query ฐานข้อมูลและจัดการโปรเจกต์",
+        "neon": "รัน SQL และจัดการ branch ของ Postgres",
+        "netlify": "deploy เว็บไซต์และตรวจ build",
+        "gitlab": "อ่านและอัปเดต issue และ merge request",
+        "context7": "เอกสารและตัวอย่างล่าสุดของไลบรารีโค้ด",
+        "atlassian": "issue ของ Jira และหน้าของ Confluence",
+        "notion": "ค้นหา อ่าน และแก้ไขหน้า",
+        "stripe": "ค้นหาการชำระเงิน ลูกค้า และการสมัครสมาชิก",
+        "clickup": "จัดการงาน รายการ และเอกสาร",
+        "airtable": "query และแก้ไข base ตาราง และระเบียน",
+        "todoist": "เพิ่ม จัดเรียง และทำงานให้เสร็จ",
+        "zapier": "เรียกใช้การดำเนินการในแอปที่ตั้งค่าไว้ใน Zapier",
+        "granola": "ค้นหาบันทึกและ transcript การประชุม",
+        "intercom": "ค้นหาการสนทนา ผู้ติดต่อ และบทความ",
+        "discord": "channel เธรด และข้อความส่วนตัว",
+        "telegram": "กลุ่ม หัวข้อ และข้อความส่วนตัว",
+        "lark": "กลุ่ม เธรด และข้อความส่วนตัว"
       },
       "mcp": {
-        "advanced": "ขั้นสูง"
+        "adding": "กำลังเพิ่ม {{app}}…",
+        "addTitle": "เพิ่ม {{app}}",
+        "advanced": "ขั้นสูง",
+        "hostInvalid": "กรอกชื่อ host เช่น {{example}}",
+        "datadog": {
+          "siteLabel": "ไซต์ Datadog"
+        },
+        "gitlab": {
+          "hostLabel": "ที่อยู่ GitLab (ไม่บังคับ)",
+          "hostHint": "สำหรับ self-managed หรือ Dedicated เว้นว่างไว้สำหรับ GitLab.com"
+        },
+        "intercom": {
+          "siteLabel": "ภูมิภาคของ Intercom"
+        },
+        "place": {
+          "unitedStates": "สหรัฐอเมริกา",
+          "usEast": "US East",
+          "usWest": "US West",
+          "usCentral": "US Central",
+          "europe": "ยุโรป",
+          "japan": "ญี่ปุ่น",
+          "australia": "ออสเตรเลีย",
+          "unitedKingdom": "สหราชอาณาจักร"
+        },
+        "elsewhereTitle": "{{app}} อยู่บน {{bot}} แล้ว",
+        "elsewhereLine": "เพิ่มไว้ที่ {{place}} นำออกใน จัดการ เพื่อเพิ่มอีกรายการ",
+        "elsewhereOther": "นำออกใน จัดการ เพื่อเพิ่มอีกรายการ"
+      },
+      "unsupported": "ยังไม่รองรับแอปนี้",
+      "cantReach": "ติดต่อ {{app}} ไม่ได้",
+      "accessNotAllowed": "ไม่ได้รับอนุญาตให้เข้าถึง",
+      "signInExpired": "การลงชื่อเข้าใช้หมดอายุแล้ว",
+      "composioLine": {
+        "outlook": "อีเมล ปฏิทิน และผู้ติดต่อ",
+        "microsoft_teams": "แชต channel และการประชุม",
+        "notion": "หน้า ฐานข้อมูล และความคิดเห็น",
+        "jira": "issue โปรเจกต์ และ sprint",
+        "hubspot": "ผู้ติดต่อ บริษัท ดีล และ ticket",
+        "salesforce": "บัญชี ลีด และโอกาสการขาย",
+        "asana": "งาน โปรเจกต์ และความคิดเห็น",
+        "airtable": "base ตาราง และระเบียน",
+        "zendesk": "ticket ผู้ใช้ และบทความศูนย์ช่วยเหลือ",
+        "figma": "ไฟล์ ความคิดเห็น และคอมโพเนนต์",
+        "stripe": "การชำระเงิน ลูกค้า และใบแจ้งหนี้",
+        "dropbox": "ไฟล์และโฟลเดอร์",
+        "one_drive": "ไฟล์และโฟลเดอร์",
+        "confluence": "หน้า space และความคิดเห็น",
+        "clickup": "งาน รายการ และเอกสาร",
+        "monday": "บอร์ด รายการ และอัปเดต",
+        "intercom": "การสนทนา ผู้ติดต่อ และบทความ",
+        "zoom": "การประชุม การบันทึก และ transcript",
+        "calendly": "กิจกรรม ผู้ได้รับเชิญ และลิงก์การจอง",
+        "trello": "บอร์ด รายการ และการ์ด",
+        "sentry": "issue เหตุการณ์ และ release",
+        "box": "ไฟล์และโฟลเดอร์",
+        "miro": "บอร์ด โน้ตแปะ และเฟรม",
+        "reddit": "โพสต์ ความคิดเห็น และ subreddit"
       },
       "addedCount": "เพิ่ม {{count}} รายการ",
       "addedCaption": "เพิ่มแล้ว",
@@ -18930,33 +19520,76 @@
         "composio": "Composio",
         "more": "เพิ่มเติม"
       },
-      "setUp": "ตั้งค่า"
+      "setUpNamed": "ตั้งค่า {{name}}",
+      "setUp": "ตั้งค่า",
+      "couldNotConnect": "เชื่อมต่อ {{app}} ไม่ได้"
     },
     "panel": {
       "more": "เพิ่มเติม",
+      "projectRepoCount": "{{count}} repo",
+      "linkedProjectSubtitle": "บริบทของโปรเจกต์ที่ลิงก์",
+      "contextRepos": "repository",
+      "contextNoRepos": "โปรเจกต์แยกเดี่ยว (ยังไม่มี repo)",
       "contextEnvVars": "ตัวแปรสภาพแวดล้อม",
+      "contextEnvCount": "สืบทอด {{count}} รายการ",
       "contextNone": "ไม่มี",
+      "contextSecrets": "secret ของโปรเจกต์",
+      "contextSecretsGranted": "อนุญาตแล้ว {{granted}} จาก {{total}}",
+      "contextSkills": "skill ของโปรเจกต์",
+      "contextSkillsLinked": "ลิงก์แล้ว",
       "contextInstructions": "คำสั่ง",
+      "contextMcp": "เซิร์ฟเวอร์ MCP ของโปรเจกต์",
+      "manageInBotSettings": "จัดการในการตั้งค่า bot",
+      "openProjectSettings": "เปิดการตั้งค่าโปรเจกต์",
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
       "needYou_other": "{{count}} รายการรอการตอบกลับ",
+      "showNeedYou_one": "แสดงแผง · {{count}} รายการต้องการการตอบกลับ",
+      "showNeedYou_other": "แสดงแผง · {{count}} รายการต้องการการตอบกลับ",
       "working_one": "กำลังทำงาน {{count}}",
       "working_other": "กำลังทำงาน {{count}}",
       "working": "กำลังทำงาน {{count}}",
       "settings": {
         "title": "การตั้งค่า"
       },
+      "tomorrowAt": "พรุ่งนี้ {{time}}",
+      "idleNext": "ว่าง · ครั้งถัดไป {{when}} · {{name}}",
+      "runningNamed": "กำลังรัน {{name}}",
+      "nextAt": "ครั้งถัดไป {{when}}",
       "runsOn": "ทำงานบน {{host}}",
       "projectSection": "โปรเจกต์"
     },
     "needs": {
+      "access": "{{person}} ขอสิทธิ์เข้าถึง",
+      "chat": "แชตกับ {{name}}",
+      "connector": "{{name}} ต้องการให้ลงชื่อเข้าใช้อีกครั้งหรือแก้ไข",
       "fixConnector": "เปิด {{name}}",
       "openRun": "เปิดการรัน",
       "permission": "ต้องการสิทธิ์",
+      "runSignIn": "รันไม่ได้จนกว่าจะลงชื่อเข้าใช้",
       "waiting": "รอการตอบกลับ",
+      "signIn": "{{name}} ต้องการให้ลงชื่อเข้าใช้",
+      "signInAgain": "{{name}} ต้องการให้ลงชื่อเข้าใช้อีกครั้ง",
+      "actionFor": "{{action}}: {{title}}",
+      "worker": "worker: {{name}}",
+      "permissionTool": "สิทธิ์ · {{tool}}",
+      "whereItRuns": "{{need}} · เปิดในที่ที่ทำงานอยู่",
+      "pairedAsk": "{{from}} ต้องการส่งข้อความถึง {{name}}",
       "pairedAskThisServer": "เซิร์ฟเวอร์นี้",
       "pairedServerAccess": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม"
     },
     "upcoming": {
+      "empty": "ขอให้ {{name}} ในแชตรันบางอย่างตามกำหนดเวลาหรือเมื่อมีบางอย่างเกิดขึ้น",
+      "every2hWindow": "{{from}} ถึง {{to}} ทุก 2 ชั่วโมง",
+      "every4hWindow": "{{from}} ถึง {{to}} ทุก 4 ชั่วโมง",
+      "lookFirst": "หลังแชตแรก · จากนั้น {{every}}",
+      "morningsAt": "ทุกเช้าเวลา {{time}}",
+      "tidyUp": "จัดระเบียบความจำ",
+      "today": "วันนี้เวลา {{time}}",
+      "tomorrow": "พรุ่งนี้เวลา {{time}}",
+      "twiceDailyAt": "วันละสองครั้ง {{first}} และ {{second}}",
+      "weekdays": "วันธรรมดา {{schedule}}",
+      "lastNeededSignIn": "การรันล่าสุดหยุดเพื่อรอการลงชื่อเข้าใช้",
+      "lookAroundSettings": "การตั้งค่าการสำรวจ",
       "needsSignIn": "ต้องลงชื่อเข้าใช้",
       "tidyEveryDayAfter": "ทุกวันหลัง {{time}}",
       "tidyEveryWeekAfter": "ทุก 7 วันหลัง {{time}}"
@@ -19135,6 +19768,11 @@
     },
     "failures": {
       "groupNeedsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้"
+    },
+    "tools": {
+      "signInFailure": {
+        "denied": "ไม่ได้รับอนุญาตให้เข้าถึง"
+      }
     },
     "teamShare": {
       "thisComputer": "คอมพิวเตอร์นี้",
