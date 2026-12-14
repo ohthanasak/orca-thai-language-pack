@@ -2555,15 +2555,39 @@
       "slices": {
         "browser": {
           "d175274b6d": "แท็บเบราว์เซอร์ใหม่",
-          "08fc23631d": "เบราว์เซอร์"
+          "08fc23631d": "เบราว์เซอร์",
+          "remoteCookieImportUnavailable": "นำเข้าไฟล์คุกกี้ด้วยตนเองไม่ได้ขณะที่ runtime ระยะไกลทำงานอยู่"
         },
         "editor": {
+          "dcb521ed29": "ไฟล์นี้อยู่ในสถานะการขัดแย้ง แต่ไม่มีไฟล์ใน working tree ให้แก้ไข",
+          "conflictPlaceholderGuidance": "แก้การขัดแย้งใน Git หรือคืนค่าด้านใดด้านหนึ่งก่อนเปิดอีกครั้ง",
           "51f15c37d3": "เปิดไดเรกทอรีไม่ได้: {{value0}}",
           "f2e00db373": "ไม่พบไฟล์: {{value0}}",
           "checkRunDetailsUnavailable": "ไม่มีรายละเอียดสำหรับ check นี้",
           "checkRunDetailsLoadFailed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
+          "checkRunDetailsRepoUnavailable": "ไม่มีรายละเอียด repository สำหรับ check นี้",
           "gitOperationTarget": {
             "unresolvedHost": "ไม่ทราบโฮสต์ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง"
+          }
+        },
+        "github": {
+          "f129c42773": "GitHub ไม่ได้ส่งความคิดเห็นใหม่กลับมา",
+          "683a21264b": "แถวไม่มี owner/repo/number",
+          "83f9b126ad": "กำหนด Issue Type ได้เฉพาะกับ issue",
+          "f963485d37": "ไม่พบแถว",
+          "a967f23983": "ยังไม่ได้โหลดมุมมองโปรเจกต์",
+          "87020f6605": "แถวไม่มี owner/repo/number — แก้ไขรายการต้นทางไม่ได้",
+          "d49ef4b944": "บันทึกการตั้งค่าแหล่งที่มาของ issue ไม่สำเร็จ"
+        },
+        "sparse": {
+          "presets": {
+            "ef13e994e6": "ต้องโหลด preset ก่อนบันทึก",
+            "6ed7d6010a": "นำ preset ออกไม่สำเร็จ",
+            "ee434d7941": "นำ preset ออกแล้ว",
+            "c96b770172": "บันทึก preset ไม่สำเร็จ",
+            "811be06b57": "อัปเดต preset ไม่สำเร็จ",
+            "0696d13e56": "บันทึก preset แล้ว",
+            "e10f097822": "อัปเดต preset แล้ว"
           }
         },
         "store": {
@@ -2573,25 +2597,187 @@
             }
           }
         },
+        "workspace": {
+          "cleanup": {
+            "9d6e531da6": "workspace ไม่มีอยู่แล้ว",
+            "changedSinceConfirmation": "workspace เปลี่ยนไปหลังการยืนยัน รีเฟรชเพื่อตรวจทานก่อนนำออก",
+            "hostCollision": "ข้อผิดพลาด: workspace นี้มีอยู่บนหลาย host ที่ path เดียวกัน",
+            "hostUnresolved": "Orca บอกไม่ได้ว่า host ใดเป็นเจ้าของ workspace นี้ รีเฟรชโปรเจกต์แล้วตรวจทานอีกครั้ง",
+            "gitStatusUnavailable": "Orca ตรวจสอบสถานะ git ของ workspace นี้ไม่ได้ ลองอีกครั้ง หรือลบจากแถบด้านข้างหรือรายการโปรเจกต์ของ host นั้น",
+            "gitStatusUnavailableOlderPeer": "Orca จับคู่ความล้มเหลวของสถานะ git นี้กับ host ไม่ได้ อัปเดต peer รุ่นเก่าที่เชื่อมต่ออยู่ หรือลบ workspace จากแถบด้านข้างหรือรายการโปรเจกต์ของ host นั้น",
+            "forceNeedsApproval": "ตรวจทานและยืนยัน workspace นี้ก่อนบังคับลบ",
+            "agentStartedSinceConfirmation": "มี agent ทำงานอยู่ใน workspace นี้ ลบอีกครั้งเพื่อตรวจทานการหยุด agent"
+          }
+        },
         "worktrees": {
+          "localBaseRefRefreshFailedDetailDirtyNamed": "worktree ที่ {{value0}} (ที่ checkout {{value1}} ในเครื่องไว้) มีการเปลี่ยนแปลงที่ยังไม่ commit ให้ commit, stash หรือละทิ้งการเปลี่ยนแปลงเหล่านั้น แล้วอัปเดต {{value1}} ในเครื่องเอง",
+          "localBaseRefRefreshFailedDetailDirty": "worktree ที่ checkout {{value0}} ในเครื่องไว้มีการเปลี่ยนแปลงที่ยังไม่ commit ให้ commit, stash หรือละทิ้งการเปลี่ยนแปลงเหล่านั้น แล้วอัปเดต {{value0}} ในเครื่องเอง",
+          "localBaseRefRefreshFailedDetailNotFastForward": "{{value0}} ในเครื่องไม่มีอยู่ หรือ fast-forward จาก base ระยะไกลอย่างเรียบร้อยไม่ได้ ตรวจหา commit ที่มีเฉพาะในเครื่องก่อนอัปเดตเอง",
+          "localBaseRefRefreshFailedDetailError": "Git แจ้งข้อผิดพลาดขณะอัปเดต {{value0}} ในเครื่อง ตรวจ repo ว่ามี ref ที่ถูกล็อกหรือสถานะ worktree ผิดปกติหรือไม่ แล้วอัปเดต {{value0}} ในเครื่องเอง",
+          "localBaseRefShallowHistoryTitle": "ไม่ได้อัปเดต {{value0}} ในเครื่อง: shallow clone",
+          "localBaseRefShallowHistoryNamed": "\"{{value0}}\" สร้างจาก {{value1}} และไม่ได้รับผลกระทบ Orca อัปเดต branch {{value2}} ในเครื่องไม่ได้ด้วย เพราะ clone นี้มีเฉพาะประวัติล่าสุด Git จึงยืนยันไม่ได้ว่า {{value2}} ในเครื่องเพียงแค่ตามหลังอยู่ หากต้องการแก้ปัญหานี้สำหรับทุก workspace ใหม่ ให้รันหนึ่งครั้ง:",
+          "localBaseRefShallowHistory": "workspace สร้างจาก {{value0}} และไม่ได้รับผลกระทบ Orca อัปเดต branch {{value1}} ในเครื่องไม่ได้ด้วย เพราะ clone นี้มีเฉพาะประวัติล่าสุด Git จึงยืนยันไม่ได้ว่า {{value1}} ในเครื่องเพียงแค่ตามหลังอยู่ หากต้องการแก้ปัญหานี้สำหรับทุก workspace ใหม่ ให้รันหนึ่งครั้ง:",
+          "localBaseRefRefreshTurnOff": "ปิดการตรวจสอบ",
+          "localBaseRefRefreshTurnOffHelp": "ปิดการตรวจสอบทำอะไร",
+          "localBaseRefRefreshDisableTooltip": "หยุดตรวจสอบ {{value0}}",
+          "localBaseRefRefreshTurnOffTooltip": "ปิดการตั้งค่า {{value0}} ของ Orca แล้ว Orca จะหยุดอัปเดต {{value1}} ในเครื่องเมื่อสร้าง workspace และคำเตือนนี้จะไม่แสดงอีก workspace ใหม่ไม่ได้รับผลกระทบ เปิดกลับได้ทุกเมื่อใน การตั้งค่า › git",
+          "localBaseRefUnshallow": "Unshallow",
+          "localBaseRefUnshallowFailed": "เปิด terminal สำหรับ workspace นี้ไม่ได้",
+          "localBaseRefUnshallowFailedDescription": "รัน {{value0}} ใน terminal ของ repository นี้แทน",
+          "localBaseRefRefreshTurnedOff": "Orca จะไม่อัปเดต {{value0}} ในเครื่องอีก",
+          "localBaseRefRefreshTurnedOffDescription": "เปิดกลับได้ใน การตั้งค่า › {{value0}}",
+          "localBaseRefRefreshTurnOffFailed": "ปิด {{value0}} ไม่ได้",
+          "c6cf133786": "workspace นี้ใช้ไม่ได้แล้ว",
+          "runtimeScopeForbiddenTitle": "การเชื่อมต่อนี้มีสิทธิ์เข้าถึงแบบจำกัด (มือถือ)",
+          "runtimeScopeForbiddenDescription": "workspace ใช้ไม่ได้กับการจับคู่แบบขอบเขตมือถือ เชื่อมต่อใหม่ด้วยลิงก์เข้าถึงผ่านเบราว์เซอร์จาก การตั้งค่า → Runtime Environments → แชร์เซิร์ฟเวอร์ Orca นี้",
+          "a17f4d2e93": "อัปเดต workspace นี้ไม่ได้",
+          "preservedBranchCleanupHostAmbiguous": "มีการเก็บกวาด branch ที่รักษาไว้หลายรายการรออยู่สำหรับ \"{{value0}}\" ให้ระบุ host",
+          "metadata": {
+            "worktree": {
+              "meta": {
+                "persist": {
+                  "877e3638d8": "อัปเดต runtime ระยะไกลเพื่อเปลี่ยน issue ที่ลิงก์กับ workspace นี้",
+                  "4367540861": "อัปเดต runtime ระยะไกลเพื่อลิงก์ issue ของ Linear",
+                  "dismissRenameError": "อัปเดต runtime ระยะไกลเพื่อปิดข้อผิดพลาดการตั้งชื่ออัตโนมัติ",
+                  "github": {
+                    "pr": {
+                      "suppression": "อัปเดต runtime ระยะไกลเพื่อยกเลิกการลิงก์ pull request ของ GitHub"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "createdWithoutParentNesting": "สร้างแล้วโดยไม่ได้ซ้อนใต้ \"{{value0}}\"",
+          "createdWithoutParentNestingUnnamed": "สร้างแล้วโดยไม่ได้ซ้อนใต้ workspace แม่ที่เลือก",
+          "createdWithoutParentNestingDetail": "workspace แม่ไม่มีอยู่แล้ว กำหนดได้จากเมนู workspace",
+          "localBaseRefNotUpdated": "ไม่ได้อัปเดต {{value0}}",
+          "localBaseRefNotUpdatedDirty": "มีการเปลี่ยนแปลงที่ยังไม่ commit ใน {{value0}}",
+          "localBaseRefNotUpdatedNotFastForward": "มี commit ที่มีเฉพาะในเครื่องบน {{value0}}",
+          "localBaseRefNotUpdatedError": "ข้อผิดพลาดของ Git",
+          "localBaseRefLocalOnlyCommits_one": "มี {{count}} commit ที่มีเฉพาะใน {{value0}} ในเครื่อง",
+          "localBaseRefLocalOnlyCommits_other": "มี {{count}} commit ที่มีเฉพาะใน {{value0}} ในเครื่อง",
           "localBaseRefSyncing": "กำลังซิงค์…",
+          "localBaseRefSyncTooltip_one": "ย้าย {{count}} commit ไปยัง branch ใหม่ แล้วทำให้ตรงกับ {{value0}}",
+          "localBaseRefSyncTooltip_other": "ย้าย {{count}} commit ไปยัง branch ใหม่ แล้วทำให้ตรงกับ {{value0}}",
+          "localBaseRefStopChecking": "หยุดตรวจสอบ {{value0}}",
+          "localBaseRefSynced": "ซิงก์ {{value0}} แล้ว",
+          "localBaseRefSyncedMoved_one": "branch ใหม่ {{value0}} มี {{count}} commit ของผู้ใช้",
+          "localBaseRefSyncedMoved_other": "branch ใหม่ {{value0}} มี {{count}} commit ของผู้ใช้",
+          "localBaseRefSyncedDetail": "ตอนนี้ {{value0}} ตรงกับ {{value1}} แล้ว",
           "localBaseRefUndo": "เลิกทำ",
+          "localBaseRefUndoing": "กำลังเลิกทำ…",
+          "localBaseRefSyncFailed": "ไม่ได้ซิงก์ {{value0}}",
+          "localBaseRefSyncChanged": "{{value0}} ในเครื่องเปลี่ยนไปหลังการตรวจสอบนี้",
+          "localBaseRefSyncCheckedOut": "ตอนนี้ checkout {{value0}} อยู่",
+          "localBaseRefUndoFailed": "ไม่ได้คืนค่า {{value0}}",
+          "localBaseRefUndoUncertainTitle": "ยืนยันการคืนค่า {{value0}} ไม่ได้",
+          "localBaseRefUndoChanged": "{{value0}} ย้ายไปหลังการซิงก์",
+          "localBaseRefUndoFailedKept": "commit ของผู้ใช้ยังอยู่บน {{value0}}",
+          "localBaseRefSyncedCheckedOutAfter": "ไฟล์ใน checkout {{value0}} ที่เปิดอยู่ไม่ได้เปลี่ยนแปลง",
+          "localBaseRefRestored": "คืนค่า {{value0}} แล้ว",
+          "localBaseRefRestoredKept": "commit ของผู้ใช้ยังอยู่บน {{value0}}",
+          "localBaseRefSyncUncertainTitle": "ยืนยันการซิงก์ {{value0}} ไม่ได้",
+          "localBaseRefSyncUncertainNamed": "{{value0}} อาจมี commit ของผู้ใช้อยู่",
+          "localBaseRefSyncUncertain": "commit ของผู้ใช้อาจอยู่ใน branch ใหม่ที่ขึ้นต้นด้วย {{value0}}-backup",
           "localBaseRefChecking": "กำลังตรวจสอบ…",
-          "localBaseRefCheckAgain": "ตรวจสอบอีกครั้ง"
+          "localBaseRefCheckAgain": "ตรวจสอบอีกครั้ง",
+          "localBaseRefSyncBusy": "Orca ยังซิงก์รายการอื่นไม่เสร็จ ลองอีกครั้ง",
+          "localBaseRefUndoUncertain": "{{value0}} ยังมี commit ของผู้ใช้อยู่",
+          "localBaseRefSyncUnverifiable": "Orca ยืนยันไม่ได้ว่า {{value0}} ว่างอยู่",
+          "localBaseRefSyncNotEligible": "{{value0}} ในเครื่องไม่เข้าเกณฑ์การซิงก์แล้ว",
+          "localBaseRefUndoUnavailable": "เลิกทำไม่ได้แล้ว"
         },
         "repos": {
+          "2975400634": "อัปเดตเซิร์ฟเวอร์ Orca เพื่อเปิดโฟลเดอร์ที่ไม่ใช่ Git บน runtime นี้",
+          "b7e14472ae": "เพิ่มโฟลเดอร์ไม่สำเร็จ",
+          "e649269645": "ใช้ เพิ่มโปรเจกต์ เพื่อป้อน path บน host ที่เลือก",
+          "c6e022ddfc": "เพิ่มโปรเจกต์ไม่สำเร็จ",
+          "90d129b48b": "เพิ่มโฟลเดอร์แล้ว",
+          "8bb3ad7935": "เพิ่มโปรเจกต์แล้ว",
           "a8e4b3af5b": "เพิ่มโปรเจกต์นี้ไว้แล้ว",
-          "presenceProfileOverflow": "{{names}} และอีก {{count}} รายการ"
+          "6d3318e813": "นำเข้า repository ไม่สำเร็จ",
+          "3be0f7df04": "เปิดโฟลเดอร์บน runtime ที่เลือกไม่ได้",
+          "15cf5319ec": "ตรวจสอบ {{path}} บน {{hostName}} แล้ว แต่ host นั้นไม่ได้รายงานโฟลเดอร์ที่ใช้ได้",
+          "2dcd706774": "มีโปรเจกต์นี้อยู่ในโปรไฟล์อื่นด้วย",
+          "presenceProfileOverflow": "{{names}} และอีก {{count}} รายการ",
+          "removeProjectFailed": "นำโปรเจกต์ออกไม่สำเร็จ",
+          "wslFilesystemBoundaryTitle": "โปรเจกต์นี้จัดเก็บบนไดรฟ์ Windows",
+          "wslFilesystemBoundaryDescription": "Git ของโปรเจกต์นี้รันใน {{distro}} ซึ่งเข้าถึงไดรฟ์ Windows ผ่านบริดจ์ระบบไฟล์ของ WSL คาดว่า git จะช้ากว่าสำเนาที่จัดเก็บภายใน {{distro}} ประมาณ 20 เท่า",
+          "wslMappedDriveBoundaryTitle": "{{name}} คือไฟล์ของ {{distro}} เอง ที่เปิดผ่านอักษรไดรฟ์",
+          "wslMappedDriveBoundaryDescription": "{{drive}} แมปไปยัง {{distro}} ผ่านการแชร์เครือข่าย Git ของโปรเจกต์นี้รันใน {{gitDistro}} ผ่าน /mnt/{{letter}} ซึ่งช้า และจะล้มเหลวหากไม่ได้เมานต์ไดรฟ์นั้นไว้ที่นั่น",
+          "wslMappedDriveBoundaryNoHost": "เพิ่มจาก \\\\wsl.localhost\\{{distro}} แทน เพื่อรัน Git บน path ของตัวเอง",
+          "moveProjectFailed": "ย้ายโปรเจกต์ไม่ได้",
+          "moveToGroupOtherHost": "ย้ายโปรเจกต์ไปยังกลุ่มไม่ได้",
+          "moveToGroupOtherHostDesc": "คอมพิวเตอร์ที่รันโปรเจกต์นี้ไม่มีกลุ่มนี้ โปรเจกต์เข้าร่วมได้เฉพาะกลุ่มที่บันทึกไว้บนคอมพิวเตอร์ของตัวเอง",
+          "pendingRemovalRefused": "เซิร์ฟเวอร์ยังเก็บโปรเจกต์ที่นำออกไปขณะออฟไลน์ไว้",
+          "removeProjectHostUnreachable": "เชื่อมต่อเซิร์ฟเวอร์ของโปรเจกต์ไม่ได้ นำออกจากเดสก์ท็อปนี้ตอนนี้ แล้ว Orca จะนำออกจากเซิร์ฟเวอร์เมื่อเชื่อมต่อใหม่",
+          "removeProjectLocallyNow": "นำออกจากเดสก์ท็อปนี้ตอนนี้",
+          "removeProjectHostDisconnected": "เซิร์ฟเวอร์ของโปรเจกต์ตัดการเชื่อมต่ออยู่ นำออกจากเดสก์ท็อปนี้ตอนนี้ แล้ว Orca จะนำออกจากเซิร์ฟเวอร์เมื่อเชื่อมต่อใหม่"
+        },
+        "settings": {
+          "e12dab333b": "สลับเซิร์ฟเวอร์ไม่สำเร็จ"
+        },
+        "ui": {
+          "66e3bd7ce6": "ส่งไปที่ {{value0}} แล้ว",
+          "53883b7bc3": "ส่งไปที่ {{value0}} ไม่ได้"
+        },
+        "jira": {
+          "856083302c": "การเชื่อมต่อ Jira ถูกแทนที่ด้วยคำขอที่ใหม่กว่า"
         },
         "orca": {
           "profiles": {
-            "a37b5e6d37": "ลงชื่อออกจาก Orca แล้ว"
+            "612f7f6861": "สร้างโปรไฟล์ไม่สำเร็จ",
+            "319d7cf39b": "สร้างโปรไฟล์คลาวด์แล้ว",
+            "d6e764e7db": "เชื่อมต่อโปรไฟล์นี้ใหม่",
+            "f0c9e11a6d": "สร้างโปรไฟล์คลาวด์ไม่สำเร็จ",
+            "8b8fa73174": "ยังไม่ได้กำหนดค่าการลงชื่อเข้าใช้ Orca Cloud",
+            "33290e88ed": "เชื่อมต่อโปรไฟล์ไม่สำเร็จ",
+            "9fcb07a796": "เชื่อมต่อโปรไฟล์แล้ว",
+            "2f6c78a039": "รีเฟรชการยืนยันตัวตนของโปรไฟล์ไม่สำเร็จ",
+            "a37b5e6d37": "ลงชื่อออกจาก Orca แล้ว",
+            "83600521e7": "ออกจากระบบไม่สำเร็จ",
+            "76deec8f58": "สลับองค์กรไม่สำเร็จ",
+            "7d4bc516ee": "สลับโปรไฟล์ไม่สำเร็จ",
+            "f518e89aa5": "มีโปรเจกต์นี้อยู่ในโปรไฟล์นั้นแล้ว",
+            "f03ae7f27b": "โอนโปรเจกต์ไม่สำเร็จ",
+            "signInTimedOut": "การลงชื่อเข้าใช้หมดเวลา",
+            "authStatusFailed": "ยืนยันสถานะการลงชื่อเข้าใช้องค์กรไม่ได้"
           }
         },
         "runtime": {
           "status": {
+            "runtimeHostDisconnectedDescription": "ตรวจสอบว่า Orca ทำงานอยู่บนเซิร์ฟเวอร์นี้และการเชื่อมต่อเครือข่ายใช้งานได้ แล้วลองอีกครั้ง",
+            "runtimeHostUnreachableNamed": "เชื่อมต่อ {{hostName}} ไม่ได้",
+            "runtimeHostUnreachable": "เชื่อมต่อเซิร์ฟเวอร์ Orca ไม่ได้",
             "tryAgain": "ลองอีกครั้ง"
           }
+        },
+        "terminal": {
+          "quick": {
+            "command": {
+              "hosts": {
+                "5b7d781d67": "บันทึกคำสั่งด่วนไม่สำเร็จ"
+              }
+            }
+          }
+        },
+        "terminalQuickCommandHosts": {
+          "saveFailed": "บันทึกคำสั่งด่วนไม่สำเร็จ"
+        }
+      },
+      "pluginNewFile": {
+        "unavailable": "{{value0}} ใช้ไม่ได้แล้ว เปิด plugin ของรายการนี้อีกครั้ง",
+        "failed": "สร้างไฟล์ไม่ได้"
+      },
+      "projects": {
+        "syncPartialWarning": "อัปเดตการตั้งค่าโปรเจกต์แล้ว แต่ซิงก์ไปยัง {{hosts}} ไม่ได้"
+      },
+      "worktrees": {
+        "removalErrors": {
+          "ambiguous": "ตัวตนของ workspace กำกวมระหว่าง host รีเฟรชโปรเจกต์แล้วลองอีกครั้ง",
+          "hostChanged": "workspace นี้ไม่ได้อยู่บน host ที่ยืนยันไว้แล้ว รีเฟรชแล้วตรวจทานอีกครั้ง",
+          "unfinished": "การลบยังไม่เสร็จ ลองอีกครั้ง"
         }
       }
     },
