@@ -18560,31 +18560,124 @@
           },
           "ContextualTourOverlaySurface": {
             "4a9568f773": "กลับ",
+            "4f86e2a10b": "ข้ามทัวร์",
+            "d974f32a83": "ปิดทัวร์",
             "complete": "เสร็จสิ้น"
           },
           "ContextualTourProgressDots": {
+            "dcd6e6b03e": "ขั้นตอนที่ {{value0}} จาก {{value1}}",
             "stepOfTotal": "{{current}} จาก {{total}}"
           },
           "contextual": {
             "tour": {
               "overlay": {
                 "measurement": {
-                  "38b3155418": "ถัดไป"
+                  "38b3155418": "ถัดไป",
+                  "automations": {
+                    "intro": {
+                      "title": "ระบบอัตโนมัติคืออะไร",
+                      "body": "ระบบอัตโนมัติจะรันงานของ agent ตามกำหนดเวลา เพิ่มระบบอัตโนมัติได้โดยคลิกปุ่มนี้"
+                    },
+                    "results": {
+                      "title": "ดูผลลัพธ์",
+                      "body": "การรันจะแสดงว่าระบบอัตโนมัติรันเมื่อใด เกิดอะไรขึ้น และตรวจดูผลลัพธ์ได้ที่ไหน"
+                    }
+                  },
+                  "client": {
+                    "hosted": {
+                      "browser": {
+                        "intro": {
+                          "title": "หน้านี้แสดงผลบนเดสก์ท็อป",
+                          "body": "ตอนนี้แท็บเบราว์เซอร์ระยะไกลแสดงผลบนอุปกรณ์นี้ การรับส่งข้อมูลเครือข่ายยังคงผ่าน host ระยะไกล"
+                        }
+                      }
+                    }
+                  }
                 }
               },
               "step": {
                 "copy": {
+                  "workspace": {
+                    "board": {
+                      "plan": {
+                        "title": "วางแผนงานบนบอร์ด",
+                        "body": "ใช้บอร์ดเมื่อต้องการดู workspace ตามสถานะแทนตามโปรเจกต์"
+                      },
+                      "lanes": {
+                        "title": "ย้ายงานผ่านคอลัมน์",
+                        "body": "ลาก workspace ระหว่างคอลัมน์เมื่อสถานะเปลี่ยน"
+                      }
+                    },
+                    "creation": {
+                      "project": {
+                        "title": "เลือกโปรเจกต์",
+                        "body": "Orca แยกแต่ละงานไว้ใน worktree ของตัวเอง โดยแตก branch จาก base"
+                      },
+                      "name": {
+                        "title": "ตั้งชื่อ หรือเริ่มจากงานที่มีอยู่",
+                        "body": "เริ่มจากงานที่ลิงก์ไว้เพื่อใช้ชื่อ issue หรือ PR แบบสั้น หรือเว้นว่างไว้เพื่อตั้งชื่ออัตโนมัติจากข้อความแรกถึง agent"
+                      },
+                      "agent": {
+                        "title": "เลือก agent ที่จะเริ่มงาน",
+                        "body": "เลือก agent ที่จะเปิดเมื่อสร้าง worktree นี้"
+                      }
+                    }
+                  },
                   "agent": {
                     "sessions": {
                       "split": {
+                        "title": "แยกบานหน้าต่าง terminal",
+                        "body": "เปิดบานหน้าต่าง terminal ที่สองด้วย {terminal.splitRight} หรือคลิกขวาที่บานหน้าต่างเพื่อดูตัวเลือกการแยก",
                         "action": "แยก terminal"
+                      },
+                      "parallel": {
+                        "title": "เริ่มงานอื่นแบบขนาน",
+                        "body": "แต่ละ worktree มี branch ของตัวเอง งานที่ทำขนานกันจึงแยกจากกัน"
                       }
                     }
                   },
                   "browser": {
+                    "annotate": {
+                      "title": "ทำเครื่องหมายความคิดเห็นด้านดีไซน์ตรงจุด",
+                      "body": "ใส่คำอธิบายองค์ประกอบและส่งโน้ตเหล่านั้นให้ agent"
+                    },
+                    "logins": {
+                      "title": "คงการลงชื่อเข้าใช้ไว้",
+                      "body": "นำการลงชื่อเข้าใช้ที่มีอยู่เข้ามาใน Orca เพื่อลงชื่อเข้าใช้ได้ทันที"
+                    },
                     "extensions": {
                       "intro": {
+                        "title": "นำส่วนขยาย Chrome มาใช้",
+                        "everydayTitle": "เครื่องมือเบราว์เซอร์ที่ใช้ประจำ ใน Orca",
+                        "body": "ติดตั้งจาก Chrome Web Store และปักหมุดไว้ข้างแถบที่อยู่",
+                        "action": "เปิด Web Store",
                         "secondaryAction": "เข้าใจแล้ว"
+                      }
+                    }
+                  },
+                  "tasks": {
+                    "source": {
+                      "title": "เลือกแหล่งที่มาของงาน",
+                      "body": "สลับระหว่างผู้ให้บริการที่เชื่อมต่อไว้และตัวกรองโปรเจกต์โดยไม่ต้องเปลี่ยนหน้า"
+                    },
+                    "filter": {
+                      "title": "กรองเฉพาะงานที่ต้องการ",
+                      "body": "ใช้ preset และการค้นหาเพื่อจำกัด issue, review, merge request หรืองาน"
+                    },
+                    "start": {
+                      "title": "เริ่มจากรายการงาน",
+                      "body": "ใช้ เริ่ม หรือ เปิด บนงาน issue review หรือ merge request เพื่อนำบริบทเข้ามาใน workspace"
+                    }
+                  },
+                  "floating": {
+                    "workspace": {
+                      "repos": {
+                        "title": "รัน agent ข้ามทุก repo",
+                        "body": "agent ที่นี่ทำงานในโฟลเดอร์ใดก็ได้ที่เลือก ชี้ไปที่ไดเรกทอรีเหนือบริการต่าง ๆ เพื่อทำงานข้ามทุก repo พร้อมกัน"
+                      },
+                      "scratchpad": {
+                        "title": "หรือใช้เป็นพื้นที่ร่าง",
+                        "body": "เปิด agent, terminal ชั่วคราว โน้ต และแท็บเบราว์เซอร์ โดยไม่ทำให้ worktree ที่กำลังโฟกัสรก"
                       }
                     }
                   },
@@ -18592,7 +18685,8 @@
                     "hosted": {
                       "browser": {
                         "intro": {
-                          "action": "เข้าใจแล้ว"
+                          "action": "เข้าใจแล้ว",
+                          "secondaryAction": "การตั้งค่าเบราว์เซอร์"
                         }
                       }
                     }
@@ -18680,50 +18774,147 @@
             "7baca7b1b8": "ไม่พบรายการที่ตรงกัน",
             "fc63f336aa": "{{value0}} จาก {{value1}}"
           },
+          "BrowserImportHintButton": {
+            "05e675fe96": "ซ่อนคำแนะนำ",
+            "4f5ffaa6a1": "นำเข้าข้อมูลเบราว์เซอร์"
+          },
           "BrowserMobileDriverOverlay": {
-            "a6914ee43f": "ดึงการควบคุมกลับ"
+            "a6914ee43f": "ดึงการควบคุมกลับ",
+            "f4ecd61552": "แท็บนี้กำลังถูกควบคุมจากโทรศัพท์ นำกลับมาเพื่อใช้บนเดสก์ท็อป",
+            "d9768ec642": "หยุดรับอินพุตของเบราว์เซอร์ชั่วคราว",
+            "20539eca03": "มือถือกำลังควบคุมเบราว์เซอร์นี้",
+            "7c31b0da94": "นำแท็บนี้กลับมาไม่ได้ ตรวจสอบเซสชันบนโทรศัพท์ แล้วลองอีกครั้ง"
           },
           "BrowserPane": {
+            "1ded0d3168": "คัดลอกภาพหน้าจอ",
+            "f30d2d35a7": "ถ่ายภาพหน้าจอแล้ว",
+            "c2ef0359b9": "คัดลอกเนื้อหา",
+            "f2d0c22d67": "ลบคำอธิบายประกอบ {{value0}}",
+            "95af781091": "ส่งความคิดเห็นให้ agent",
             "ac39b9366b": "ส่ง",
+            "366bf5d62c": "แท็บใหม่",
             "781d6459ad": "ลองอีกครั้ง",
             "2fdca7df09": "ปิด",
+            "0f41bf80c7": "เปิดในเบราว์เซอร์เริ่มต้น",
+            "ec75d0c412": "เปิด devtools ของเบราว์เซอร์",
             "fc9be38f6f": "ใส่หมายเหตุองค์ประกอบของหน้า",
             "fdfc7fe0ef": "จับองค์ประกอบของหน้า",
+            "1b179ab561": "คัดลอก URL ของหน้า",
+            "f7ab83f7ed": "เปิดหน้าในเบราว์เซอร์เริ่มต้น",
             "0e080d820e": "โหลดใหม่",
+            "a1f3c2e4b5": "โหลดใหม่แบบเต็ม",
             "250a9b3e42": "ส่งต่อ",
             "40edfa75cb": "กลับ",
+            "efb0e8f7f3": "คัดลอกที่อยู่ลิงก์",
+            "8ce4f6b12e": "เปิดลิงก์ในเบราว์เซอร์เริ่มต้น",
+            "b5b87d6cbb": "เปิดลิงก์ในเบราว์เซอร์ Orca",
+            "87eb75f7d2": "ป้อน URL แบบ http(s) หรือ localhost ที่ถูกต้อง",
+            "e48569ac6d": "เข้าถึงเว็บไซต์นี้ไม่ได้",
+            "bbe8f15e83": "บานหน้าต่างนี้แสดงผลจากเซิร์ฟเวอร์ runtime ที่ใช้งานอยู่",
             "90d021f2ad": "เพิ่ม",
+            "0cb3bd6221": "เจตนาของคำอธิบายประกอบ",
+            "532bac48c5": "อธิบายสิ่งที่ agent ควรเปลี่ยนตรงนี้...",
+            "d2a7092e6e": "ความคิดเห็นของคำอธิบายประกอบ",
+            "b472c5fe03": "เพิ่มคำอธิบายประกอบในเบราว์เซอร์",
+            "b5ba6085de": "คำถาม",
             "143204e423": "เปลี่ยน",
             "b71dc3d930": "เชื่อมต่อใหม่",
+            "168350ae6a": "คลิกหรือวางเมาส์บนองค์ประกอบ แล้วกด C เพื่อคัดลอก หรือ S เพื่อถ่ายภาพหน้าจอ",
+            "777b5bc4ec": "คลิกองค์ประกอบเพื่อเพิ่มความคิดเห็นให้ agent",
+            "b733a91bd9": "เพิ่มความคิดเห็นสำหรับองค์ประกอบที่เลือก",
+            "4328a0a062": "จับไม่สำเร็จ: {{value0}}",
+            "759f32af29": "กำลังดาวน์โหลด",
+            "4300f38145": "กำลังดาวน์โหลดจาก {{value0}}{{value1}}",
+            "572046436a": "เบราว์เซอร์ระยะไกล",
+            "b313a7275b": "กำลังเปิดเบราว์เซอร์ระยะไกล",
+            "9f6f2e8c19": "ไม่มีพาธของไฟล์ที่ดาวน์โหลด",
+            "0c79b7634d": "เปิดไฟล์ที่ดาวน์โหลดไม่ได้ อาจถูกย้ายหรือลบไปแล้ว",
+            "397d9dc923": "แสดงไฟล์ที่ดาวน์โหลดไม่ได้ อาจถูกย้ายหรือลบไปแล้ว",
+            "39c04fed61": "หยุดดาวน์โหลดชั่วคราว",
+            "5c3d530a68": "ดาวน์โหลดแล้ว",
+            "6e776f9ef9": "ดาวน์โหลดไม่สำเร็จ",
             "2a4c4b8e1f": "คัดลอก",
+            "fileUrlUnsupported": "แท็บเบราว์เซอร์นี้เปิดไฟล์ในเครื่องไม่ได้ ใช้ \"เปิดตัวอย่างด้านข้าง\" บนไฟล์แทน",
+            "addToDictionary": "เพิ่มลงในพจนานุกรม",
             "undo": "เลิกทำ",
             "redo": "ทำซ้ำ",
             "cut": "ตัด",
             "paste": "วาง",
-            "selectAll": "เลือกทั้งหมด"
+            "pasteAndMatchStyle": "วางและจับคู่สไตล์",
+            "pasteAsPlainText": "วางเป็นข้อความธรรมดา",
+            "selectAll": "เลือกทั้งหมด",
+            "openImageInNewTab": "เปิดรูปภาพในแท็บใหม่",
+            "saveImage": "บันทึกรูปภาพ",
+            "copyImage": "คัดลอกรูปภาพ",
+            "copyImageAddress": "คัดลอกที่อยู่รูปภาพ",
+            "searchSelection": "ค้นหา “{{value1}}” ใน {{value0}}",
+            "inspect": "ตรวจสอบองค์ประกอบ",
+            "devToolsTitle": "DevTools",
+            "devToolsDockRight": "ชิดขวา",
+            "devToolsDockBottom": "ชิดล่าง",
+            "devToolsUndock": "เปิดในหน้าต่างแยก",
+            "devToolsClose": "ปิด DevTools",
+            "e852e20cea": "คัดลอกแล้ว กด S เพื่อถ่ายภาพหน้าจอ หรือเลือกองค์ประกอบอื่น",
+            "074f0ed10b": "คำอธิบายประกอบ {{value0}} รายการพร้อมแล้ว เลือกองค์ประกอบอื่นหรือคัดลอกความคิดเห็นทั้งหมด",
+            "a2164a6e5a": "คำอธิบายประกอบ {{value0}} รายการพร้อมแล้ว เลือกองค์ประกอบอื่นหรือคัดลอกความคิดเห็นทั้งหมด"
           },
           "BrowserToolbarMenu": {
             "64f448fb6e": "ชื่อโปรไฟล์",
+            "67e9b9fcd6": "โปรไฟล์เบราว์เซอร์ใหม่",
             "58f2c81542": "สลับ",
+            "a38f217b46": "การสลับโปรไฟล์จะโหลดหน้านี้ใหม่ ข้อมูลในฟอร์มที่ยังไม่บันทึกจะหายไป",
+            "fe683eb3b4": "สลับโปรไฟล์",
+            "a771c2b6c8": "การตั้งค่าเบราว์เซอร์…",
+            "e5d31de1a9": "ขนาด viewport",
+            "cf7cdc67ef": "โปรไฟล์ใหม่…",
+            "7b838540c7": "เมนูเบราว์เซอร์",
+            "a7a86702b3": "สร้างและสลับไปที่โปรไฟล์ {{value0}} แล้ว",
             "4d2f9f13a7": "สร้างโปรไฟล์ไม่สำเร็จ",
+            "3ccd29d771": "สลับไปที่โปรไฟล์ {{value0}} แล้ว",
             "569bce8eb1": "สร้าง",
             "bf648471c5": "กำลังสร้าง…",
+            "53bbe3dab4": "นำเข้า cookie {{value0}} รายการจากไฟล์แล้ว",
+            "c5f0e4d3b2a1": "นำเข้า cookie {{value0}} รายการจาก {{value1}} ({{value2}}) แล้ว",
+            "d6a1f5e4c3b2": "นำเข้า cookie {{value0}} รายการจาก {{value1}} แล้ว",
             "zoom": "ซูม",
             "zoomOut": "ซูมออก",
             "zoomIn": "ซูมเข้า",
             "resetZoom": "รีเซ็ตการซูม",
             "appearance": "ลักษณะที่ปรากฏ",
+            "appearanceMatchOrca": "ตาม Orca",
             "appearanceLight": "สว่าง",
-            "appearanceDark": "มืด"
+            "appearanceDark": "มืด",
+            "fitWidth": "พอดีความกว้าง",
+            "zoomPercent": "ซูม {{value0}}%"
           },
           "GrabConfirmationSheet": {
+            "314a0aaa5b": "แนบให้ AI",
+            "7095e98362": "คัดลอกภาพหน้าจอ",
             "26fd87f4df": "คัดลอก",
+            "effd75e330": "บริบทใกล้เคียง",
             "7d1480fbf1": "HTML",
             "9098b118ab": "หน้า",
             "accessibleNameOpenQuote": "\"",
             "eb98a0971a": "\"",
+            "d053db279d": "role=",
+            "a759d8f866": "องค์ประกอบที่เลือก",
+            "9c6ce0632a": "ภาพหน้าจอขององค์ประกอบที่เลือก",
+            "50f7114f99": "ตรวจทานก่อนแนบ บริบทของหน้าที่จับมาอาจมีเนื้อหาเว็บไซต์ที่มองเห็นได้",
             "f3575229df": "จับ",
             "405bb315da": "ไม่มีชื่อ"
+          },
+          "browser": {
+            "address": {
+              "bar": {
+                "suggestions": {
+                  "87fcdd0da9": "ค้นหาด้วย {{value0}}"
+                },
+                "placeholder": "ค้นหาหรือป้อน URL"
+              }
+            }
+          },
+          "download": {
+            "savedToRemote": "บันทึกไปที่ {{value1}} บน {{value2}} แล้ว"
           },
           "annotate": {
             "use": {
@@ -18731,12 +18922,55 @@
                 "page": {
                   "grab": {
                     "annotations": {
-                      "0c7b9b2b7a": "คัดลอกแล้ว"
+                      "0c7b9b2b7a": "คัดลอกแล้ว",
+                      "c937229f19": "ถ่ายภาพหน้าจอแล้ว",
+                      "1f5cb19034": "เพิ่มคำอธิบายประกอบแล้ว",
+                      "limitReached": "ถึงขีดจำกัดคำอธิบายประกอบ {{limit}} รายการแล้ว ส่ง ลบ หรือล้างบางรายการเพื่อเพิ่มอีก"
+                    }
+                  }
+                }
+              }
+            },
+            "browser": {
+              "page": {
+                "annotation": {
+                  "tray": {
+                    "09a7c1df70": "แก้ไขคำอธิบายประกอบ {{value0}}",
+                    "449d2c2629": "เจตนาของคำอธิบายประกอบ",
+                    "includePageDetails": "รวมรายละเอียดของหน้า",
+                    "copyFeedback": "คัดลอกความคิดเห็น",
+                    "copyFeedbackWithPageDetails": "คัดลอกความคิดเห็นพร้อมรายละเอียดของหน้า"
+                  }
+                }
+              }
+            }
+          },
+          "navigate": {
+            "use": {
+              "browser": {
+                "page": {
+                  "navigation": {
+                    "downloads": {
+                      "8683b84b9e": "หน้าเบราว์เซอร์ยังไม่พร้อมรับไฟล์ที่วาง",
+                      "22272f2784": "วางไฟล์บนหน้าเบราว์เซอร์ ไม่ใช่บนแถบเครื่องมือ"
                     }
                   }
                 }
               }
             }
+          },
+          "BrowserExtensionSidePanelDock": {
+            "close": "ปิดแผงด้านข้าง",
+            "resize": "ปรับขนาดแผงด้านข้าง"
+          },
+          "remoteCommandFailed": "คำสั่งเบราว์เซอร์ระยะไกลล้มเหลว"
+        },
+        "webauthn": {
+          "account": {
+            "fallback": "Passkey",
+            "title": "เลือก passkey",
+            "description": "เลือกบัญชีที่จะใช้กับคีย์ความปลอดภัยนี้",
+            "site": "เว็บไซต์"
           }
         }
       },
@@ -19306,9 +19540,12 @@
       },
       "agent": {
         "AgentCombobox": {
+          "19522e25ee": "จัดการ agent",
+          "986f946354": "terminal เปล่า",
           "579c768bde": "ไม่มี agent ที่ตรงกับการค้นหา",
           "48c6a5a9b4": "ค้นหา agent...",
-          "9c6b59fe58": "ตั้งเป็นค่าเริ่มต้น"
+          "9c6b59fe58": "ตั้งเป็นค่าเริ่มต้น",
+          "1b0d6965fa": "ค่าเริ่มต้นปัจจุบัน"
         },
         "AgentSettingsDialog": {
           "50cdb57c03": "จัดการ agent AI ตั้งค่าเริ่มต้น และปรับแต่งคำสั่ง",
@@ -19317,47 +19554,109 @@
       },
       "activity": {
         "ActivityPrototypePage": {
+          "cf780197a1": "เลือก agent เพื่อดูกิจกรรม",
           "e3db9892f6": "ยังไม่มีกิจกรรม",
+          "1b633f5c1e": "กำลังเชื่อมต่อ terminal...",
+          "8de7c5beaa": "ใช้ terminal ไม่ได้",
+          "866083500b": "ลากเพื่อปรับขนาด",
+          "443690186e": "ปรับขนาดรายการเธรดกิจกรรม",
+          "7cd632006b": "ไม่มีกิจกรรมของ agent ที่ตรงกับตัวกรองเหล่านี้",
+          "a2b4437bfb": "กิจกรรม {{value0}}",
+          "023ff75afe": "ทำเครื่องหมายว่าอ่านทั้งหมด",
+          "f70e4bec47": "โหมดกะทัดรัด",
+          "db8a1878b5": "ตัวเลือกรายการเธรด",
+          "d1a88df9a8": "แสดงเฉพาะเธรดที่ยังไม่อ่าน",
           "f6396e1f85": "agent",
           "b29191b3e0": "worktree",
           "8c3b621ddf": "โปรเจกต์",
           "4a3986b200": "สถานะ",
           "770d458144": "จัดกลุ่มตาม",
+          "groupAgentActivityBy": "จัดกลุ่มกิจกรรมของ agent ตาม",
+          "795cbf26e2": "กรอง...",
+          "4616ea39fd": "ไปที่ workspace",
+          "markThreadRead": "ทำเครื่องหมายเธรดว่าอ่านแล้ว",
+          "59b131fbd9": "ทำเครื่องหมายเธรดว่ายังไม่อ่าน",
           "5651b216c6": "โปรเจกต์ที่ไม่รู้จัก",
+          "22b22034bc": "ใช้ terminal แบบแยกเดี่ยวในกิจกรรมไม่ได้",
+          "afdc2139a8": "terminal ของ agent ปิดแล้ว เปิด terminal ใหม่ใน workspace นี้เพื่อทำต่อ",
+          "clearCompleted": "ล้างรายการที่เสร็จแล้ว",
           "none": "ไม่มี",
           "search": "ค้นหา",
+          "showUnreadOnly": "แสดงเฉพาะที่ยังไม่อ่าน",
+          "showChildAgents": "แสดง agent ลูก",
+          "activityOptions": "ตัวเลือกกิจกรรม",
           "showSearch": "แสดงการค้นหา",
+          "interrupted": "ถูกขัดจังหวะ",
           "state": {
             "working": "กำลังทำงาน",
             "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
             "waiting": "รอการป้อนข้อมูล",
+            "unverifiable": "ไม่มีการอัปเดตล่าสุด",
+            "unconfirmed": "ยืนยันไม่ได้",
             "permission": "ต้องดำเนินการ"
           },
           "filtersSection": "ตัวกรอง",
-          "viewSection": "มุมมอง"
+          "viewSection": "มุมมอง",
+          "threadListOptionsActiveFilters_one": "ตัวเลือกรายการเธรด (ใช้ตัวกรอง {{count}} รายการ)",
+          "threadListOptionsActiveFilters_other": "ตัวเลือกรายการเธรด (ใช้ตัวกรอง {{count}} รายการ)",
+          "activityOptionsFilterCount_one": "ตัวเลือกกิจกรรม (ตัวกรอง {{count}} รายการ)",
+          "activityOptionsFilterCount_other": "ตัวเลือกกิจกรรม (ตัวกรอง {{count}} รายการ)"
         },
         "clearCompleted": {
-          "undo": "เลิกทำ"
+          "undo": "เลิกทำ",
+          "cleared_one": "ล้าง agent ที่เสร็จแล้ว {{count}} ตัว",
+          "cleared_other": "ล้าง agent ที่เสร็จแล้ว {{count}} ตัว"
+        },
+        "standaloneWorktree": {
+          "floatingTerminal": "terminal แบบลอย",
+          "standaloneTerminal": "terminal แบบแยกเดี่ยว"
         },
         "ActivityTitlebarControls": {
-          "d6a8de3934": "agents agent"
+          "d6a8de3934": "agents agent",
+          "dc708f3eff": "ปิด agent",
+          "unreadCount_one": "ยังไม่อ่าน {{count}}",
+          "unreadCount_other": "ยังไม่อ่าน {{count}}"
         },
         "ActivityScopeFilterControls": {
+          "resetScope": "แสดง host และโปรเจกต์ทั้งหมด",
           "hideAutomationCreated": "ซ่อนรายการที่สร้างโดยระบบอัตโนมัติ",
-          "hideCliCreated": "ซ่อนรายการที่สร้างจาก CLI"
+          "hideCliCreated": "ซ่อนรายการที่สร้างจาก CLI",
+          "hideOtherClientsAria": "ซ่อน agent ใน workspace ที่สร้างจาก Orca client อื่นบนเซิร์ฟเวอร์ระยะไกลที่แชร์กัน",
+          "hideOtherClients": "ซ่อน agent ของ client อื่น"
+        },
+        "ActivityThreadHoverCard": {
+          "jumpToWorkspace": "ไปที่ workspace"
+        },
+        "ActivityThreadRow": {
+          "clearNotification": "ล้างการแจ้งเตือน"
         },
         "ActivityThreadContextMenu": {
+          "copyTitle": "คัดลอกชื่อเรื่อง",
           "copyPath": "คัดลอกพาธ",
           "markRead": "ทำเครื่องหมายว่าอ่านแล้ว",
           "markUnread": "ทำเครื่องหมายว่ายังไม่อ่าน",
-          "agentSection": "agent"
+          "goToWorkspace": "ไปที่ workspace",
+          "clear": "ล้างออกจากรายการ",
+          "agentSection": "agent",
+          "markManyRead_one": "ทำเครื่องหมาย agent {{count}} ตัวว่าอ่านแล้ว",
+          "markManyRead_other": "ทำเครื่องหมาย agent {{count}} ตัวว่าอ่านแล้ว",
+          "markManyUnread_one": "ทำเครื่องหมาย agent {{count}} ตัวว่ายังไม่อ่าน",
+          "markManyUnread_other": "ทำเครื่องหมาย agent {{count}} ตัวว่ายังไม่อ่าน",
+          "clearMany_one": "ล้าง agent {{count}} ตัวออกจากรายการ",
+          "clearMany_other": "ล้าง agent {{count}} ตัวออกจากรายการ",
+          "clearMany": "ล้าง agent {{count}} ตัวออกจากรายการ",
+          "markManyRead": "ทำเครื่องหมาย agent {{count}} ตัวว่าอ่านแล้ว",
+          "markManyUnread": "ทำเครื่องหมาย agent {{count}} ตัวว่ายังไม่อ่าน"
         }
       },
       "confirmation": {
         "skip": {
           "saved": "ครั้งหน้าจะข้ามการยืนยันนี้",
           "savedDescription": "เปลี่ยนได้ในการตั้งค่า",
-          "openSettings": "เปิดการตั้งค่า"
+          "openSettings": "เปิดการตั้งค่า",
+          "preference": {
+            "0b0cb6e3f9": "บันทึกค่ากำหนดการยืนยันไม่ได้"
+          }
         }
       },
       "jira": {
@@ -19368,8 +19667,28 @@
             "3d81bf3ab3": "API token",
             "e91b9a4073": "you@example.com",
             "2849ddb295": "อีเมล Atlassian",
+            "70fcd360c4": "https://example.atlassian.net",
+            "e176f9d0c5": "URL ไซต์ Jira Cloud",
+            "d785c42b8b": "ใช้ URL ไซต์ Jira Cloud, อีเมล Atlassian และ API token เพื่อเรียกดู issue",
+            "8388bdea2b": "เชื่อมต่อไซต์ Jira",
+            "2e2b69e48e": "ใช้ URL หลักของ Jira ที่โฮสต์เอง และ personal access token เพื่อเรียกดู issue",
+            "b67e919bd5": "ประเภทอินสแตนซ์ Jira",
+            "17787d6e4b": "Atlassian Cloud",
+            "bc7a831773": "โฮสต์เอง",
+            "3489e186d6": "URL ไซต์ Jira",
+            "cbc27fa599": "https://jira.example.com",
+            "730d973bae": "Personal access token",
+            "8b9c7b9e7b": "personal access token ของ Jira",
+            "ccfb086d3e": "สร้าง personal access token ในโปรไฟล์ Jira ที่ Personal Access Tokens",
+            "1d947a07ab": "ใช้ URL หลักของ Jira ที่โฮสต์เอง ชื่อผู้ใช้ และรหัสผ่านเพื่อเรียกดู issue",
+            "f49708c369": "วิธียืนยันตัวตนของ Jira",
+            "84a810dd0e": "ชื่อผู้ใช้และรหัสผ่าน",
             "8d1223fa5c": "ชื่อผู้ใช้",
-            "70035652d7": "รหัสผ่าน"
+            "be9eba0a1b": "ชื่อผู้ใช้",
+            "70035652d7": "รหัสผ่าน",
+            "c50abbf340": "รหัสผ่านบัญชี Jira",
+            "d8737db691": "ใช้ชื่อผู้ใช้และรหัสผ่านบัญชี Jira Server หรือ Data Center",
+            "createTokenInSettings": "สร้าง token ใน <link>การตั้งค่าบัญชี Atlassian</link>"
           }
         }
       },
@@ -19455,6 +19774,7 @@
             "minutesAgo": "{{count}} นาทีที่แล้ว",
             "hoursAgo": "{{count}} ชั่วโมงที่แล้ว",
             "daysAgo": "{{count}} วันที่แล้ว",
+            "monthsAgo": "{{count}} เดือนที่แล้ว",
             "yearsAgo": "{{count}} ปีที่แล้ว"
           }
         }
@@ -19463,8 +19783,16 @@
         "routing": {
           "preference": {
             "dialog": {
+              "keep": {
+                "orca": {
+                  "button": "ใช้ Orca ต่อ"
+                }
+              },
               "orca": {
                 "button": "เปิดใน Orca"
+              },
+              "system": {
+                "button": "ใช้เบราว์เซอร์ของระบบ"
               }
             }
           }
@@ -19474,19 +19802,80 @@
         "project": {
           "source": {
             "combobox": {
+              "noProjects": "ไม่มีโปรเจกต์",
               "allProjects": "โปรเจกต์ทั้งหมด",
               "searchProjects": "ค้นหาโปรเจกต์…",
               "noMatches": "ไม่พบโปรเจกต์ที่ตรงกับการค้นหา",
+              "chooseSource": "เลือกแหล่งที่มาของงาน",
               "hostCount_other": "{{count}} host",
               "hostCount_one": "{{count}} host",
               "hostCount": "{{value0}} host"
             }
           }
+        },
+        "page": {
+          "hooks": {
+            "use": {
+              "task": {
+                "page": {
+                  "jira": {
+                    "create": {
+                      "dialog": {
+                        "jiraRequiredFieldsLoadFailed": "โหลดฟิลด์ที่จำเป็นของ Jira ไม่สำเร็จ"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       },
+      "taskPageEmptyState": {
+        "noProjectSourcesTitle": "ยังไม่ได้เลือกแหล่งโปรเจกต์",
+        "noProjectSourcesDescription": "เลือกแหล่งโปรเจกต์อย่างน้อยหนึ่งรายการเพื่อให้ Orca รู้ว่าจะ fetch งานจาก host/บัญชีใด",
+        "noMatchingGitHubWorkTitle": "ไม่มีงาน GitHub ที่ตรงกัน",
+        "changeQueryDescription": "เปลี่ยนคำค้นหาหรือล้างคำค้นหา",
+        "noGitLabIssuesTitle": "ไม่มี issue ของ GitLab",
+        "noGitLabIssuesDescription": "ไม่มี issue ของ GitLab ที่ตรงกับตัวกรองนี้",
+        "noGitLabMrsTitle": "ไม่มี merge request ของ GitLab",
+        "noGitLabMrsDescription": "ไม่มี MR ของ GitLab ที่ตรงกับตัวกรองนี้",
+        "noGitLabWorkTitle": "ไม่มีงาน GitLab",
+        "noGitLabWorkDescription": "ไม่มีงาน GitLab ที่ตรงกับตัวกรองนี้"
+      },
       "taskSourceContextSummary": {
+        "sourceUnavailable": "แหล่ง {{value0}} ใช้ไม่ได้: {{value1}}",
+        "someSourceHostsUnavailable": "host ของแหล่ง {{value0}} บางรายการใช้ไม่ได้: {{value1}}",
+        "reconnectOrUpdateTitle": "เชื่อมต่อใหม่หรืออัปเดต {{value0}} เพื่อโหลดแหล่งนี้",
+        "providerSourceTitle": "แหล่ง {{provider}}",
+        "hostTitle": "host: {{hosts}}",
+        "accountTitle": "บัญชี: {{accounts}}",
+        "sourceTitle": "แหล่ง: {{source}}",
+        "sourceHostCount_other": "host ของแหล่ง {{count}} รายการ",
+        "noHost": "ไม่มี host",
         "projectCount_other": "{{count}} โปรเจกต์",
-        "projectCount_one": "{{count}} โปรเจกต์"
+        "selectedProject": "โปรเจกต์ที่เลือก",
+        "selectedProjectCount_other": "โปรเจกต์ที่เลือก {{count}} รายการ",
+        "currentAccount": "บัญชีปัจจุบัน",
+        "statusCheckingCapabilities": "กำลังตรวจสอบความสามารถของเซิร์ฟเวอร์",
+        "statusServerUpdateForTaskSources": "ต้องอัปเดตเซิร์ฟเวอร์สำหรับแหล่งที่มาของงาน",
+        "statusProviderAuthNeeded": "ต้องยืนยันตัวตนกับผู้ให้บริการ",
+        "statusSourceToolUnavailable": "ใช้เครื่องมือของแหล่งไม่ได้",
+        "statusProviderUnsupported": "host นี้ไม่รองรับผู้ให้บริการนี้",
+        "statusServerUpdateNeeded": "ต้องอัปเดตเซิร์ฟเวอร์",
+        "unavailableCount_other": "ใช้ไม่ได้ {{count}} รายการ",
+        "statusAuthNeeded": "ต้องยืนยันตัวตน",
+        "statusConnecting": "กำลังเชื่อมต่อ",
+        "statusConnectionIssue": "ปัญหาการเชื่อมต่อ",
+        "hostStatus": "{{host}} {{status}}",
+        "availabilityTitle": "ความพร้อมใช้งาน: {{hosts}}",
+        "projectCount_one": "{{count}} โปรเจกต์",
+        "selectedProjectCount_one": "โปรเจกต์ที่เลือก {{count}} รายการ",
+        "sourceHostCount_one": "host ของแหล่ง {{count}} รายการ",
+        "unavailableCount_one": "ใช้ไม่ได้ {{count}} รายการ",
+        "statusProvisioning": "กำลังจัดเตรียม",
+        "statusSuspended": "ระงับอยู่",
+        "statusWaking": "กำลังปลุก"
       },
       "star": {
         "nag": {
@@ -19657,6 +20046,9 @@
         "working": "กำลังทำงาน",
         "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
         "waiting": "รอการป้อนข้อมูล",
+        "interrupted": "ถูกขัดจังหวะ",
+        "unverifiable": "ไม่มีการอัปเดตล่าสุด",
+        "unconfirmed": "ยืนยันไม่ได้",
         "permission": "ต้องดำเนินการ"
       },
       "issueComments": {
@@ -23878,7 +24270,9 @@
     "activity": {
       "working": "กำลังทำงาน",
       "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
-      "permission": "ต้องการสิทธิ์"
+      "permission": "ต้องการสิทธิ์",
+      "interrupted": "ถูกขัดจังหวะ",
+      "unconfirmed": "ยืนยันไม่ได้"
     }
   },
   "tabHoverCard": {
