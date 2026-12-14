@@ -24832,9 +24832,21 @@
       "openedBeforeUpdateBody": "terminal นี้เปิดก่อนที่ Orca จะเริ่มให้ Codex แต่ละตัวมีเซิร์ฟเวอร์ของตัวเอง",
       "oldTerminalDialogTitle": "ทำไม Codex นี้ใช้เซิร์ฟเวอร์ร่วมกัน",
       "oldTerminalDialogRisk": "เซสชัน Codex ที่ใช้เซิร์ฟเวอร์ร่วมกันอาจสิ้นสุดพร้อมกัน และสถานะ agent อาจไม่ถูกต้อง",
+      "oldTerminalDialogCause": "terminal ที่เปิดก่อนหน้ายังใช้เซิร์ฟเวอร์ Codex ร่วมกัน เปิด terminal ใหม่เพื่อรัน Codex บนเซิร์ฟเวอร์แยก",
       "fix": "แก้ไข"
     },
+    "paneMove": {
+      "failed": "ย้ายบานหน้าต่างไปแท็บใหม่ไม่ได้"
+    },
+    "claudeOldTerminalBanner": {
+      "title": "terminal นี้เปิดก่อนการอัปเดตบัญชี Claude ของ Orca ดังนั้น claude ที่นี่จึงใช้การลงชื่อเข้าใช้ของค่าเริ่มต้นของระบบ",
+      "dialogTitle": "ทำไม claude ที่นี่ไม่ใช้บัญชีที่เลือก",
+      "dialogDescription": "ตอนนี้ Orca เก็บบัญชี Claude แต่ละบัญชีไว้ในโฟลเดอร์ของตัวเอง และ claude ใน terminal ใหม่จะใช้บัญชีที่เลือก",
+      "dialogCause": "terminal ที่เปิดก่อนการอัปเดตนี้ไม่เป็นเช่นนั้น claude ที่นี่จึงลงชื่อเข้าใช้ด้วยการลงชื่อเข้าใช้ของค่าเริ่มต้นของระบบ เปิด terminal ใหม่เพื่อใช้บัญชีที่เลือก"
+    },
     "claudeDiffPanelNotice": {
+      "title": "Claude Code เปิดแผง diff ของตัวเองข้างแชตได้ใน terminal ที่กว้าง แผงนั้นเป็นของ Claude ไม่ใช่ของ Orca",
+      "body": "หากต้องการซ่อน ให้พิมพ์ /diff ใน Claude Code แล้ว Claude จะจำตัวเลือกนี้ไว้ในเซสชันต่อไป",
       "gotIt": "เข้าใจแล้ว"
     },
     "paneTopBanner": {
@@ -24843,29 +24855,96 @@
       "dontShowAgain": "ไม่ต้องแสดงอีก",
       "dismiss": "ปิด"
     },
-    "newerDaemonBanner": {
-      "tryAgain": "ลองอีกครั้ง"
+    "fileDrop": {
+      "copyUploadedPaths": "คัดลอกพาธ",
+      "copyUploadedPathsFailed": "คัดลอกพาธที่อัปโหลดไม่ได้",
+      "uploadedWithoutPaste": "อัปโหลดเสร็จแล้ว แต่วางพาธลงใน terminal ไม่ได้"
     },
+    "newerDaemonBanner": {
+      "failedTitle": "เปิด terminal นี้อีกครั้งไม่ได้",
+      "title": "terminal นี้เปิดใน Orca เวอร์ชันที่ใหม่กว่า",
+      "resumableBody": "เปิดอีกครั้งที่นี่เพื่อทำงานต่อ เซสชัน agent จะดำเนินการต่อ",
+      "reopening": "กำลังเปิดอีกครั้ง…",
+      "tryAgain": "ลองอีกครั้ง",
+      "reopenTerminal_one": "เปิด terminal 1 ตัวอีกครั้ง",
+      "reopenTerminal_other": "เปิด terminal {{count}} ตัวอีกครั้ง",
+      "reopened_one": "เปิด terminal {{count}} ตัวอีกครั้งแล้ว",
+      "reopened_other": "เปิด terminal {{count}} ตัวอีกครั้งแล้ว",
+      "resumed_one": "ดำเนินการเซสชัน agent {{count}} รายการต่อแล้ว",
+      "resumed_other": "ดำเนินการเซสชัน agent {{count}} รายการต่อแล้ว",
+      "reopenTerminal": "เปิด terminal {{count}} ตัวอีกครั้ง",
+      "reopened": "เปิด terminal {{count}} ตัวอีกครั้งแล้ว",
+      "resumed": "ดำเนินการเซสชัน agent {{count}} รายการต่อแล้ว"
+    },
+    "stalledDaemonBanner": {
+      "body": "งานเบื้องหลังบนคอมพิวเตอร์นี้ค้างอยู่ การพิมพ์และ terminal ใหม่อาจไม่ทำงาน การรีสตาร์ตบริการ terminal จะปิด terminal และคำสั่งที่กำลังทำงานอยู่",
+      "review": "ตรวจทานตัวเลือกการรีสตาร์ต",
+      "title": "บริการ terminal อาจต้องรีสตาร์ต"
+    },
+    "restartedInputNotSent": "terminal รีสตาร์ตขณะกำลังพิมพ์ ข้อมูลที่พิมพ์บางส่วนอาจไปไม่ถึง ตรวจสอบ shell ใหม่ก่อนพิมพ์อีกครั้ง",
+    "typingBeforeStartNotSent": "ปุ่มบางปุ่มที่พิมพ์ระหว่างที่ terminal กำลังเริ่มไม่ได้ถูกส่ง",
     "attentionDeprecated": {
       "badge": "ทดลอง",
+      "title": "การแจ้งความสนใจของ terminal เลิกใช้แล้ว",
+      "body": "การแจ้งเตือนบนแท็บและการแจ้งเตือนยังใช้ได้",
       "gotIt": "เข้าใจแล้ว"
     },
     "windowsFontWeight": {
-      "okay": "ตกลง"
-    }
+      "title": "ข้อความใน terminal บน Windows บางลงแล้ว",
+      "okay": "ตกลง",
+      "lighterText": "ข้อความ terminal ที่บางลง"
+    },
+    "claudeThemeSyncOffer": {
+      "title": "ให้ Claude Code ใช้ธีมเดียวกับ Orca หรือไม่",
+      "description": "Claude Code บนคอมพิวเตอร์นี้จะใช้สีของ terminal และเปลี่ยนตามธีม รวมถึงนอก Orca ด้วย เปลี่ยนได้ในการตั้งค่า",
+      "accept": "ใช้ธีมเดียวกัน",
+      "accepted": "เปิดการซิงก์ธีม Claude Code แล้ว",
+      "acceptedDescription": "เซสชัน Claude Code ใหม่บนคอมพิวเตอร์นี้จะใช้ธีม Orca",
+      "decline": "ไม่ ขอบคุณ",
+      "failed": "เปิดการซิงก์ธีม Claude Code ไม่ได้",
+      "failedDescription": "เปิดได้ในการตั้งค่า"
+    },
+    "inputAriaLabel": "อินพุต terminal"
   },
   "fileExplorer": {
     "root": {
+      "label": "รากของ Explorer",
       "full": "root ของ repository",
+      "back": "กลับไปที่ {{path}}",
       "retry": "ลองอีกครั้ง",
-      "startingDistro": "กำลังเริ่ม {{distro}}…"
+      "startingDistro": "กำลังเริ่ม {{distro}}…",
+      "sparseStatus": "sparse checkout",
+      "scopeDetails": "เกี่ยวกับขอบเขตของ sparse checkout",
+      "scopeExplanation": "ตัวเลือกโฟลเดอร์เปลี่ยนสิ่งที่เห็น ไม่ได้เปลี่ยนไฟล์ที่ checkout ราก repository รวมรากที่ checkout แล้วและไฟล์ในระดับบน",
+      "folderLoadError": "โหลดโฟลเดอร์นี้ไม่ได้:",
+      "emptyFolder": "ไม่มีไฟล์ในโฟลเดอร์นี้",
+      "combinedSearchExplanation": "การค้นหาครอบคลุมไฟล์ที่มีอยู่บนดิสก์"
     },
     "combinedSearch": {
       "files": "ไฟล์",
+      "filesIn": "ไฟล์ใน {{path}}",
       "text": "ข้อความ",
+      "textInWorkspace": "ข้อความใน workspace",
+      "showAll": "แสดงทั้งหมด {{count}}",
       "noResults": "ไม่มีผลลัพธ์",
+      "refine": "ผลลัพธ์ที่ตรงกันมากเกินไป",
       "searching": "กำลังค้นหา…",
-      "noMatches": "ไม่พบรายการที่ตรงกัน"
+      "noFiles": "ไม่มีไฟล์",
+      "noMatches": "ไม่พบรายการที่ตรงกัน",
+      "textMatchCountTruncated": "ข้อความที่ตรงกัน {{count}}+ รายการ",
+      "textMatchCount_one": "ข้อความที่ตรงกัน {{count}} รายการ",
+      "textMatchCount_other": "ข้อความที่ตรงกัน {{count}} รายการ",
+      "searchTextFor": "ค้นหาข้อความ \"{{query}}\"",
+      "searchFailed": "ค้นหาไม่สำเร็จ",
+      "fileOptionCollapsed_one": "{{name}}, ตรงกัน {{count}} รายการ, ยุบอยู่",
+      "fileOptionCollapsed_other": "{{name}}, ตรงกัน {{count}} รายการ, ยุบอยู่",
+      "fileOptionCollapsedWithFolder_one": "{{name}}, {{folder}}, ตรงกัน {{count}} รายการ, ยุบอยู่",
+      "fileOptionCollapsedWithFolder_other": "{{name}}, {{folder}}, ตรงกัน {{count}} รายการ, ยุบอยู่",
+      "fileOptionExpanded_one": "{{name}}, ตรงกัน {{count}} รายการ, ขยายอยู่",
+      "fileOptionExpanded_other": "{{name}}, ตรงกัน {{count}} รายการ, ขยายอยู่",
+      "fileOptionExpandedWithFolder_one": "{{name}}, {{folder}}, ตรงกัน {{count}} รายการ, ขยายอยู่",
+      "fileOptionExpandedWithFolder_other": "{{name}}, {{folder}}, ตรงกัน {{count}} รายการ, ขยายอยู่",
+      "matchOption": "บรรทัด {{line}}: {{preview}}"
     }
   },
   "sparsePreset": {
@@ -25016,6 +25095,7 @@
       "loginNow": "การลงชื่อเข้าใช้ agy ในขณะนี้",
       "signedInUnread": "agy ลงชื่อเข้าใช้แล้ว",
       "unreadDetail": "แสดงบัญชีเพื่อดูว่าเป็นบัญชีใด macOS อาจขอให้อนุญาตการเข้าถึง keychain",
+      "unifiedLoginDetail": "รัน agy login ใน terminal เพื่อเปลี่ยนบัญชี",
       "showAccount": "แสดงบัญชี",
       "agyCli": "agy CLI",
       "agyUpdateAvailable": "v{{installed}} · มี v{{latest}} ให้ใช้",
@@ -25061,6 +25141,7 @@
     "claude": {
       "added": "เพิ่มบัญชีแล้ว เลือกบัญชีนี้เพื่อใช้กับ Claude ตัวถัดไปที่เริ่ม",
       "nextLaunch": "{{value0}} → {{value1}} terminal Claude ตัวถัดไปที่เริ่มจะใช้บัญชีนี้ terminal Claude ที่กำลังทำงานจะยังใช้บัญชีเดิม",
+      "profileSwitching": "การสลับจะมีผลกับ Claude ตัวถัดไปที่เริ่มในแท็บใดก็ได้",
       "systemDefault": "ค่าเริ่มต้นของระบบ",
       "unnamedAccount": "บัญชี Claude",
       "systemDefaultNamed": "ค่าเริ่มต้นของระบบ: {{value0}}",
@@ -25184,8 +25265,11 @@
       "saveFailed": "บันทึกลำดับบัญชีไม่ได้"
     },
     "search": {
+      "placeholder": "ค้นหาบัญชี…",
+      "ariaLabel": "ค้นหาบัญชี",
       "noMatches": "ไม่มีบัญชีที่ตรงกับ “{{value0}}”",
       "resultsStatus": "{{value0}} จาก {{value1}} บัญชี",
+      "matchCount": "{{value0}} จาก {{value1}}",
       "clear": "ล้างการค้นหา",
       "clearButton": "ล้าง"
     },
@@ -25211,10 +25295,39 @@
       "notReadInactive": "อัปเดตเมื่อบัญชีนี้ใช้งานอยู่"
     }
   },
+  "fileSearch": {
+    "failed": "ค้นหาไม่สำเร็จ ลองอีกครั้ง",
+    "filters": {
+      "toggle": "สลับรายละเอียดการค้นหา",
+      "active": "ใช้งานอยู่ {{count}}",
+      "includeSummary": "รวม: {{patterns}}",
+      "excludeSummary": "ยกเว้น: {{patterns}}"
+    },
+    "unavailable": "ใช้ที่นี่ไม่ได้",
+    "includePatternTooLong": "รูปแบบที่รวมยาวเกินไป",
+    "excludePatternTooLong": "รูปแบบที่ยกเว้นยาวเกินไป",
+    "textTooLong": "ข้อความค้นหายาวเกินไป",
+    "textTimedOut": "การค้นหาหมดเวลา"
+  },
   "workspaceDeletion": {
     "branchRefusal": {
+      "batchNoneDeleted_one": "ลบ branch {{count}} รายการไม่ได้",
+      "batchNoneDeleted_other": "ลบ branch {{count}} รายการไม่ได้",
+      "batchRow": "<branch/>: <reason/>",
       "moreCount_one": "+อีก {{count}} รายการ",
       "moreCount_other": "+อีก {{count}} รายการ",
+      "notPending": "ไม่ได้รอการลบแล้ว",
+      "checkedOut": "checkout อยู่ใน worktree อื่น",
+      "moved": "เปลี่ยนแปลงหลังจาก workspace ถูกลบ",
+      "hostAmbiguous": "ตรงกับ host มากกว่าหนึ่งเครื่อง",
+      "projectUnavailable": "ไม่พบโปรเจกต์",
+      "runtimeUnavailable": "host ใช้ไม่ได้",
+      "folderWorkspace": "workspace แบบโฟลเดอร์ไม่มี branch ของ git",
+      "missingCommit": "ไม่มี commit ที่บันทึกไว้ให้เปรียบเทียบ",
+      "invalidName": "ชื่อ branch ไม่ถูกต้อง",
+      "singleTitle": "ลบ \"{{branch}}\" ไม่ได้",
+      "hostMultiplePending": "รออยู่บน host มากกว่าหนึ่งเครื่อง",
+      "unknown": "ข้อผิดพลาดที่ไม่คาดคิด",
       "details": "รายละเอียด",
       "retry": "ลองอีกครั้ง"
     }
@@ -25254,8 +25367,13 @@
     },
     "setupTerminalTitle": "setup"
   },
+  "projectBoard": {
+    "noColumnField": "มุมมองบอร์ดนี้ไม่มีฟิลด์แบบเลือกเดียวหรือ iteration ให้จัดกลุ่ม Orca จึงแสดงเป็นรายการแทน",
+    "noField": "ไม่มี {{field}}"
+  },
   "projectBoardCard": {
-    "restrictedItem": "รายการที่จำกัดสิทธิ์"
+    "restrictedItem": "รายการที่จำกัดสิทธิ์",
+    "itemLabel": "{{number}} — {{title}}"
   },
   "projectViews": {
     "layout": {
@@ -25263,33 +25381,209 @@
       "roadmap": "Roadmap",
       "table": "ตาราง"
     },
+    "unsupported": {
+      "switchLayout": "สลับเป็นมุมมองตาราง บอร์ด หรือ roadmap เพื่อทำงานกับโปรเจกต์นี้ใน Orca",
+      "description": "Orca แสดงมุมมองโปรเจกต์แบบตาราง บอร์ด และ roadmap ได้ มุมมองนี้ใช้เลย์เอาต์ที่ยังแสดงไม่ได้",
+      "layoutNotSupported": "Orca ยังไม่รองรับมุมมองโปรเจกต์แบบ {{layout}}"
+    },
+    "authHelp": {
+      "hostSignedOut": "`gh` ยังไม่ได้ลงชื่อเข้าใช้ {{host}}",
+      "hostSignedOutDetail": "host ของ GitHub Enterprise ต้องลงชื่อเข้าใช้ `gh` แยกจาก github.com รันคำสั่งลงชื่อเข้าใช้ใน terminal ทำขั้นตอนในเบราว์เซอร์บน {{host}} ให้เสร็จ แล้วโหลดใหม่",
+      "ghMissing": "ไม่ได้ติดตั้ง GitHub CLI (`gh`) หรือไม่อยู่ใน PATH",
+      "ghMissingDetail": "Orca ใช้ `gh` เพื่อสื่อสารกับ GitHub Projects ติดตั้งจาก cli.github.com แล้วลงชื่อเข้าใช้",
+      "envTokenKeyringFallback": "keyring มีการลงชื่อเข้าใช้ `gh` อยู่แล้ว ซึ่งจะใช้แทนเมื่อตัวแปรสภาพแวดล้อมถูกนำออก",
+      "envTokenLoginAfterUnset": "หลังยกเลิกการตั้งค่าแล้ว ให้รัน `gh auth login` เพื่อลงชื่อเข้าใช้ตามปกติ แล้วลองอีกครั้ง",
+      "envTokenRemoveWindows": "หาตำแหน่งที่ตั้งค่า `{{varName}}` (ตัวแปรสภาพแวดล้อมของระบบหรือผู้ใช้ หรือโปรไฟล์ PowerShell) นำออก แล้วรีสตาร์ต Orca เพื่อให้ใช้สภาพแวดล้อมใหม่",
+      "envTokenRemovePosix": "หาตำแหน่งที่ export `{{varName}}` (มักอยู่ใน `~/.zshrc`, `~/.zshenv`, `~/.bashrc`, `~/.profile` หรือตัวจัดการ secret ของ shell) นำออก แล้วรีสตาร์ต Orca เพื่อให้ใช้สภาพแวดล้อมใหม่",
+      "envTokenActive": "`{{varName}}` ถูกตั้งค่าไว้ในสภาพแวดล้อม `gh` จึงใช้ token นั้นแทนการลงชื่อเข้าใช้ใน keyring `gh auth refresh` แก้ไข token ที่มาจากสภาพแวดล้อมไม่ได้ จึงรันแล้วไม่ช่วย",
+      "envTokenInherited": "Orca รับ `{{varName}}` มาจาก shell และ `gh` กำลังใช้ token นั้น `gh auth refresh` ใช้กับ token ที่มาจากสภาพแวดล้อมไม่ได้",
+      "envTokenInheritedDetailWindows": "ยกเลิกการตั้งค่า `{{varName}}` ใน shell ที่เปิด Orca (หรือในตัวแปรสภาพแวดล้อมของผู้ใช้) แล้วรีสตาร์ต Orca",
+      "envTokenInheritedDetailPosix": "ยกเลิกการตั้งค่า `{{varName}}` ใน shell ที่เปิด Orca (หรือในไฟล์ rc ของ shell) แล้วรีสตาร์ต Orca",
+      "signedOut": "ยังไม่ได้ลงชื่อเข้าใช้ GitHub ผ่าน `gh`",
+      "missingScopes": "token ของ `gh` ไม่มีขอบเขตที่ GitHub Projects ต้องใช้: {{scopes}}",
+      "missingScopesDetail": "รันคำสั่ง refresh ใน terminal ซึ่งจะเปิดเบราว์เซอร์เพื่ออนุญาตขอบเขตใหม่ จากนั้นกลับมาที่นี่แล้วโหลดใหม่",
+      "accessDeniedDetail": "token มีขอบเขตที่จำเป็นแล้ว แต่ GitHub ยังปฏิเสธการเข้าถึง หากโปรเจกต์อยู่ในองค์กรที่ใช้ SAML SSO ต้องอนุญาต token นี้สำหรับองค์กรที่ Settings → Developer settings → Personal access tokens → Configure SSO"
+    },
+    "picker": {
+      "pasteUnparseable": "ต้องเป็น URL ของโปรเจกต์หรือ owner/number",
+      "ownerLoadFailed": "โหลดโปรเจกต์จาก {{owner}} ไม่ได้",
+      "organizationsLoadFailed": "บางองค์กรโหลดไม่ได้ ({{failureCount}})",
+      "organizations": "องค์กร",
+      "listFailed": "แสดงรายการโปรเจกต์ไม่สำเร็จ",
+      "detailsFailed": "โหลดรายละเอียดไม่สำเร็จ",
+      "viewFailed": "fetch มุมมองโปรเจกต์ไม่สำเร็จ",
+      "chooseProject": "เลือกโปรเจกต์"
+    },
+    "error": {
+      "notFoundState": "ไม่พบโปรเจกต์หรือมุมมองนี้",
+      "schemaDrift": "อ่านมุมมองโปรเจกต์นี้ไม่ได้",
+      "projectOrViewNotFound": "ไม่พบโปรเจกต์หรือมุมมอง",
+      "projectNotFound": "ไม่พบโปรเจกต์",
+      "viewNotFound": "ไม่พบมุมมองที่เลือก",
+      "ownerNotFound": "ไม่พบเจ้าของ",
+      "itemNotFound": "ไม่พบรายการ",
+      "issueNotFound": "ไม่พบ issue",
+      "inputRequired": "ต้องระบุข้อมูล",
+      "inputTooLarge": "การอ้างอิงโปรเจกต์ใหญ่เกินกว่าจะระบุได้",
+      "inputUnparseable": "แยกวิเคราะห์ข้อมูลไม่ได้ ต้องเป็น URL ของโปรเจกต์ GitHub หรือ `owner/number`",
+      "invalidSlug": "{{field}} ไม่ถูกต้อง: \"{{value}}\" ไม่ใช่ slug ของ GitHub ที่ถูกต้อง",
+      "invalidPositiveInteger": "{{field}} ไม่ถูกต้อง: ต้องเป็นจำนวนเต็มบวก",
+      "invalidOwnerType": "ownerType ไม่ถูกต้อง",
+      "invalidItemType": "ประเภทรายการไม่ถูกต้อง",
+      "missingIds": "ไม่มี ID",
+      "updatesRequired": "ต้องระบุการอัปเดต",
+      "commentBodyRequired": "ต้องระบุเนื้อหาความคิดเห็น",
+      "duplicateTargetNotAllowed": "เป้าหมายที่ซ้ำใช้ได้เฉพาะเมื่อปิดเป็นรายการซ้ำ",
+      "duplicateTargetRequired": "ต้องระบุหมายเลข issue เป้าหมายที่ซ้ำ",
+      "requestInvalid": "คำขอไม่ถูกต้อง — {{detail}}",
+      "requestFailedDetail": "คำขอ GitHub ล้มเหลว: {{detail}}",
+      "requestFailed": "คำขอ GitHub ล้มเหลว",
+      "unexpectedRestResponse": "การตอบกลับ REST ที่ไม่คาดคิด: {{detail}}",
+      "authRequired": "ลงชื่อเข้าใช้ GitHub เพื่อโหลดงานของโปรเจกต์ รัน `{{command}}`",
+      "scopeMissing": "การเข้าถึงโปรเจกต์ GitHub ต้องใช้ขอบเขตเพิ่มเติม รัน `{{command}}`",
+      "rateLimitNearlyExhausted": "ขีดจำกัดอัตรา GitHub ใกล้หมด (เหลือ {{remaining}}/{{limit}}) รีเซ็ตในอีกประมาณ {{minutes}} นาที",
+      "rateLimited": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที",
+      "network": "ข้อผิดพลาดเครือข่าย ตรวจสอบการเชื่อมต่อ",
+      "tooLargeUnknownCount": "มุมมองนี้มีรายการมากเกินกว่าจะแสดงใน Orca จำกัดตัวกรองของมุมมองบน GitHub ให้แคบลง",
+      "schemaDriftDetail": "อ่านมุมมองโปรเจกต์นี้ไม่ได้: {{detail}}",
+      "tooLargeCount_one": "มุมมองนี้มี {{count}} รายการ ใหญ่เกินกว่าจะแสดงใน Orca จำกัดตัวกรองของมุมมองบน GitHub ให้แคบลง",
+      "tooLargeCount_other": "มุมมองนี้มี {{count}} รายการ ใหญ่เกินกว่าจะแสดงใน Orca จำกัดตัวกรองของมุมมองบน GitHub ให้แคบลง"
+    },
     "columns": {
       "type": "พิมพ์"
     }
   },
+  "projectField": {
+    "updateFailed": "อัปเดตฟิลด์ของโปรเจกต์ไม่สำเร็จ"
+  },
+  "mediaPreview": {
+    "unavailable": "เล่นไฟล์สื่อนี้ไม่ได้ ไฟล์อาจไม่มีอยู่หรือใช้ codec ที่ไม่รองรับ"
+  },
   "workspace": {
+    "branchChoice": {
+      "title": "branch สำหรับ worktree นี้",
+      "existing": "branch ที่มีอยู่",
+      "existingHint": "commit ใหม่จะอยู่บน branch นี้",
+      "new": "branch ใหม่",
+      "newHint": "สร้าง branch ใหม่ในเครื่อง",
+      "newName": "ชื่อ branch ใหม่",
+      "automaticName": "ตั้งชื่ออัตโนมัติ"
+    },
     "links": {
+      "foreignReview": "review นี้เป็นของ repository อื่น เพิ่ม review จาก repository ของ workspace นี้",
+      "repositoryLoading": "ข้อมูลระบุ repository ยังโหลดอยู่ ลองอีกครั้งเมื่อพร้อม",
+      "duplicate": "ลิงก์นี้แนบไว้แล้ว",
+      "title": "งานที่ลิงก์ไว้",
+      "empty": "เก็บ review และงานทั้งหมดของ workspace นี้ไว้ด้วยกัน",
+      "reviews": "review",
+      "tasks": "issue และงาน",
+      "openItem": "เปิด {{label}}",
+      "unlinkItem": "ยกเลิกการลิงก์ {{label}}",
+      "unlink": "ยกเลิกการลิงก์จาก workspace",
+      "details": "รายละเอียด workspace",
+      "description": "แนบ review และงาน และเก็บโน้ตสำหรับ workspace นี้",
+      "commentHelp": "รองรับ Markdown กด Enter หรือ {{shortcut}} เพื่อบันทึก · Shift+Enter เพื่อขึ้นบรรทัดใหม่",
       "kind": {
-        "github_issue": "issue ใน GitHub"
+        "github_pr": "PR ของ GitHub",
+        "github_issue": "issue ใน GitHub",
+        "linear_task": "งาน Linear",
+        "gitlab_mr": "MR ของ GitLab",
+        "gitlab_issue": "issue ของ GitLab",
+        "jira_task_url": "งาน Jira (URL)",
+        "bitbucket_pr": "PR ของ Bitbucket",
+        "azure_devops_pr": "PR ของ Azure DevOps",
+        "gitea_pr": "PR ของ Gitea"
       },
+      "mrReference": "MR !{{number}}",
       "prReference": "PR #{{number}}",
       "issueReference": "issue #{{number}}",
+      "foreignIssue": "issue นี้เป็นของ repository อื่น เพิ่ม issue จาก repository ของ workspace นี้",
       "linkedResult": "ลิงก์แล้ว",
+      "addReference": "เพิ่มการอ้างอิง",
+      "searchLabel": "ค้นหาการอ้างอิง",
+      "searchReferences": "ค้นหา review และงาน หรือวางลิงก์",
+      "noReferences": "ไม่มีการอ้างอิงที่ตรงกัน ลองใช้ชื่อเรื่อง หมายเลข หรือ URL",
+      "addItem": "เพิ่ม {{label}}",
+      "referenceType": "ประเภทการอ้างอิง",
       "clearSearch": "ล้างการค้นหา",
+      "inlineSearchHint": "เลือกผลลัพธ์เพื่อแนบ",
+      "nameHelp": "แสดงในแถบด้านข้าง ชื่อโฟลเดอร์ยังเหมือนเดิม",
       "notes": "โน้ต",
+      "addNotes": "เพิ่มโน้ต",
+      "notesOptional": "ไม่บังคับ · Markdown",
+      "saveHint": "การเปลี่ยนแปลงจะมีผลเมื่อบันทึก",
       "terminal": "terminal",
+      "seenIn": "เห็นใน {{label}}",
+      "unavailableTab": "แท็บใช้ไม่ได้",
+      "sessions": "เซสชันและ terminal",
+      "jiraModeRequired": "เลือก Smart หรือ Jira เพื่อโหลด issue นี้",
+      "linearModeRequired": "เลือก Smart หรือ Linear เพื่อโหลด issue นี้",
       "loadingLinear": "กำลังโหลด issue ของ Linear…",
+      "linearConnectRequired": "เชื่อมต่อ Linear ในการตั้งค่าเพื่อลิงก์ issue นี้",
+      "linearReadFailed": "โหลด issue ของ Linear นี้ไม่ได้ ตรวจสอบ URL และ workspace ที่เชื่อมต่อ",
       "retrySource": "ลองอีกครั้ง",
+      "lastKnownStatus": "สถานะที่ทราบล่าสุด",
+      "reviewTarget": "เป้าหมาย: {{branch}}",
+      "reviewUrlRequired": "วาง URL ของ review เพื่อยืนยัน repository และผู้ให้บริการ",
+      "stackSummary": "ลิงก์ไว้ {{count}} รายการ: {{references}}",
+      "sessionsForItem": "เซสชันและ terminal สำหรับ {{label}} · {{count}}",
       "checksPassing": "ผ่าน",
       "checksUnknown": "ไม่ทราบ",
-      "checksNeutral": "กลาง"
+      "checksNeutral": "กลาง",
+      "allReviewChecks": "review: {{count}} · check: {{status}}",
+      "showLinked_one": "แสดง review และงานที่ลิงก์ไว้ {{count}} รายการ",
+      "showLinked_other": "แสดง review และงานที่ลิงก์ไว้ {{count}} รายการ",
+      "linkedCount_one": "ลิงก์ไว้ {{count}}",
+      "linkedCount_other": "ลิงก์ไว้ {{count}}",
+      "addEmoji": "เพิ่มอีโมจิ",
+      "addEmojiTooltip": "เพิ่มอีโมจิ (หรือพิมพ์ :)",
+      "noEmojiFound": "ไม่พบอีโมจิ",
+      "labels": "label: {{labels}}"
+    },
+    "attachments": {
+      "updateRuntime": "อัปเดต runtime ระยะไกลเพื่อเปลี่ยนลิงก์ของ workspace",
+      "updateRuntimeSafely": "อัปเดต runtime ระยะไกลเพื่อเปลี่ยนลิงก์ของ workspace อย่างปลอดภัย"
     },
     "activity": {
       "working": "กำลังทำงาน",
       "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
       "permission": "ต้องการสิทธิ์",
       "interrupted": "ถูกขัดจังหวะ",
-      "unconfirmed": "ยืนยันไม่ได้"
+      "unconfirmed": "ยืนยันไม่ได้",
+      "unreadLabel": "{{status}} · ยังไม่อ่าน"
+    },
+    "reviewStatus": {
+      "merged": "{{review}}: merge แล้ว",
+      "closed": "{{review}}: ปิดแล้ว",
+      "draft": "{{review}}: ฉบับร่าง",
+      "checksFailed": "{{review}} check: ล้มเหลว",
+      "checksPending": "{{review}} check: รอดำเนินการ",
+      "checksPassing": "{{review}} check: ผ่าน",
+      "open": "{{review}}: เปิดอยู่"
+    },
+    "vm": {
+      "menu": {
+        "waking": "กำลังปลุก VM…",
+        "retryResume": "ลองให้ VM ทำงานต่ออีกครั้ง",
+        "resume": "ให้ VM ทำงานต่อ",
+        "suspend": "พัก VM",
+        "suspendDescription": "ปิดแผงของ workspace นี้และพัก VM การเปิด workspace จะปลุก VM"
+      },
+      "state": {
+        "provisioning": "กำลังจัดเตรียม VM",
+        "suspended": "พัก VM แล้ว",
+        "waking": "กำลังปลุก VM",
+        "resumeFailed": "ให้ VM ทำงานต่อไม่สำเร็จ",
+        "provisionFailed": "ตั้งค่า VM ไม่สำเร็จ"
+      },
+      "hint": {
+        "provisioning": "กำลังสร้าง VM",
+        "suspended": "พักไว้เพื่อประหยัดค่าใช้จ่าย การเปิด workspace จะปลุก VM",
+        "waking": "กำลังให้ VM ทำงานต่อและเชื่อมต่อใหม่",
+        "resumeFailed": "ให้ VM ทำงานต่อไม่ได้ คลิกขวาแล้วเลือก ให้ VM ทำงานต่อ เพื่อลองอีกครั้ง",
+        "provisionFailed": "VM ไม่ได้ถูกสร้าง หรือการสร้างถูกขัดจังหวะ เปิดการตั้งค่าเพื่อทำลายหรือนำออก"
+      },
+      "suspendFailed": "พัก workspace ของ VM ไม่สำเร็จ"
     }
   },
   "tabHoverCard": {
@@ -25313,6 +25607,26 @@
         "grokFailed": "Grok ตั้งชื่อแชตนี้ไม่ได้ ลองสร้างชื่อใหม่อีกครั้ง",
         "antigravityFailed": "Antigravity ตั้งชื่อแชตนี้ไม่ได้ ลองสร้างชื่อใหม่อีกครั้ง"
       }
+    }
+  },
+  "updates": {
+    "installBlock": {
+      "instancesLabel": "อินสแตนซ์ที่ใช้ Orca",
+      "browserLabel": "เบราว์เซอร์เบื้องหลัง",
+      "serverLabel": "เซิร์ฟเวอร์เบื้องหลัง",
+      "windowLabel": "หน้าต่าง Orca อื่น",
+      "instanceLabel": "อินสแตนซ์ Orca อื่น",
+      "processId": "PID {{pid}}",
+      "preparingTitle": "กำลังเตรียมการอัปเดต",
+      "preparingSummary": "กำลังตรวจสอบอินสแตนซ์ Orca ที่ทำงานอยู่ก่อนรีสตาร์ต",
+      "preparingLabel": "กำลังเตรียมการอัปเดต"
+    },
+    "wslMoveInstallHeld": "มีโปรเจกต์กำลังย้ายไปยัง WSL host ติดตั้งการอัปเดตเมื่อย้ายเสร็จ",
+    "wslMoveUndoInstallHeld": "มีโปรเจกต์กำลังย้ายกลับจาก WSL host ติดตั้งการอัปเดตเมื่อเสร็จ",
+    "failure": {
+      "automaticInstallTerminalBusy": "terminal บางตัวจะสิ้นสุดเมื่อรีสตาร์ต Orca จะลองอีกครั้งในการตรวจหาอัปเดตครั้งถัดไป",
+      "macStagingTimeout": "macOS ยังเตรียมการอัปเดตอยู่ หากยังเป็นอยู่ ให้ออกแล้วเปิด Orca อีกครั้ง",
+      "automaticInstallCheckpointFailed": "Orca บันทึกหน้าต่างปัจจุบันก่อนรีสตาร์ตไม่ได้ ลองติดตั้งการอัปเดตอีกครั้ง"
     }
   },
   "jira": {
@@ -25674,7 +25988,12 @@
   },
   "codeHost": {
     "errors": {
-      "titleRequired": "ต้องระบุชื่อเรื่อง"
+      "titleRequired": "ต้องระบุชื่อเรื่อง",
+      "networkError": "ข้อผิดพลาดเครือข่าย ตรวจสอบการเชื่อมต่อ",
+      "invalidRequest": "คำขอไม่ถูกต้อง — {{detail}}",
+      "github": {
+        "rateLimited": "ถึงขีดจำกัดอัตรา GitHub แล้ว ลองอีกครั้งในอีกไม่กี่นาที"
+      }
     }
   },
   "featureWall": {
