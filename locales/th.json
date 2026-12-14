@@ -412,6 +412,9 @@
     "richMarkdown": {
       "openAnyway": "เปิดต่อไป"
     },
+    "markdownPreview": {
+      "searching": "กำลังค้นหา…"
+    },
     "gitBlame": {
       "uncommitted": "การเปลี่ยนแปลงที่ยังไม่ commit",
       "openCommitFailed": "โหลด diff ของ commit ไม่สำเร็จ"
@@ -3281,6 +3284,7 @@
         "9c57663908": "มุมมอง",
         "f397d513e3": "กลับ",
         "8675cd6188": "Linear",
+        "b4e10f096e": "เจ้าของ",
         "0aa8525950": "โมเดล",
         "dfc0c79bd8": "issue",
         "851017590d": "เพิ่มการเข้าถึง Linear",
@@ -3780,7 +3784,8 @@
           },
           "candidateRow": {
             "unpushedCommits": "commit ที่ยังไม่ push",
-            "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit"
+            "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
+            "dismissedBlocker": "ละเว้น"
           },
           "workspace": {
             "cleanup": {
@@ -3921,6 +3926,7 @@
             "6e0bc8f3a8": "เปิดในเบราว์เซอร์"
           },
           "EditorFileTabContextMenu": {
+            "5b85754786": "คัดลอกพาธ",
             "68cc610e7f": "เปลี่ยนชื่อ"
           },
           "QuickLaunchButton": {
@@ -3934,6 +3940,7 @@
             "be905e9b0a": "เขียว",
             "69682e2ce4": "เหลือง",
             "620aec6729": "แดง",
+            "03cf6dab1a": "ชมพู",
             "cb3eadefd2": "น้ำเงิน",
             "20baa43c05": "ไม่มี",
             "splitTerminalRight": "แยก terminal ไปทางขวา",
@@ -11863,6 +11870,7 @@
             "fc747429bf": "เปลี่ยนชื่อ",
             "c2112579f6": "ดาวน์โหลด",
             "a06551beee": "Enter",
+            "b5d436aa30": "คัดลอกพาธ",
             "98a79948b3": "คัดลอก"
           },
           "FileExplorerToolbar": {
@@ -11903,6 +11911,9 @@
           },
           "SearchQueryRow": {
             "clearLabel": "ล้างการค้นหา"
+          },
+          "SearchResultItems": {
+            "3596b9668d": "คัดลอกพาธ"
           },
           "SourceControlEntryContextMenu": {
             "a1f2c8d901": "มุมมอง"
@@ -12312,7 +12323,8 @@
             "addProject": "เพิ่มโปรเจกต์",
             "label": "โปรเจกต์",
             "listLabel": "โปรเจกต์",
-            "projectDetail": "โปรเจกต์"
+            "projectDetail": "โปรเจกต์",
+            "manageProjects": "จัดการโปรเจกต์"
           },
           "projectCombobox": {
             "recentHeading": "ล่าสุด",
@@ -12324,6 +12336,7 @@
         "MobileHero": {
           "a8fb43cf1c": "ดำเนินการต่อ",
           "b622eba64d": "กลับ",
+          "65b3f2e8bc": "กำลังสร้าง…",
           "010dddcf27": "คัดลอกรหัสจับคู่",
           "85067b9e06": "รีเฟรชอินเทอร์เฟซเครือข่าย",
           "dfd2aa9d5d": "เครือข่าย",
@@ -12633,6 +12646,7 @@
           "2a512bb46a": "ลองอีกครั้ง"
         },
         "EditorPanelHeader": {
+          "7c08a1f990": "คัดลอกพาธ",
           "84cdc0794b": "เปลี่ยนชื่อ"
         },
         "EditorPanelActionsMenu": {
@@ -12782,6 +12796,7 @@
           "c8f1a2d4e7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม"
         },
         "CheckRunJobs": {
+          "5a8e1d4f23": "·",
           "stepsSkipped_one": "ข้าม {{count}} รายการ",
           "stepsSkipped_other": "ข้าม {{count}} รายการ"
         },
@@ -13107,7 +13122,9 @@
           "9ce96621f4": "กำลังค้นหา branch..."
         },
         "ExternalAutomationManagers": {
-          "92405f1431": "ใช้งานไม่ได้"
+          "92405f1431": "ใช้งานไม่ได้",
+          "automationCount_one": "{{count}} ระบบอัตโนมัติ",
+          "automationCount_other": "{{count}} ระบบอัตโนมัติ"
         },
         "AutomationProjectCombobox": {
           "addProject": "เพิ่มโปรเจกต์"
@@ -13245,6 +13262,7 @@
           "hideCliCreated": "ซ่อนรายการที่สร้างจาก CLI"
         },
         "ActivityThreadContextMenu": {
+          "copyPath": "คัดลอกพาธ",
           "markRead": "ทำเครื่องหมายว่าอ่านแล้ว",
           "markUnread": "ทำเครื่องหมายว่ายังไม่อ่าน",
           "agentSection": "agent"
@@ -13475,6 +13493,10 @@
       },
       "issueComments": {
         "you": "ผู้ใช้"
+      },
+      "issueCopy": {
+        "urlCopied": "คัดลอก URL แล้ว",
+        "keyCopied": "คัดลอก key แล้ว"
       },
       "prCheckCounts": {
         "noChecksFound": "ไม่พบการตรวจสอบ",
@@ -16523,6 +16545,7 @@
       "demoCookie": "cookie"
     },
     "botsTeammate": {
+      "title": "เพื่อนร่วมทีม AI",
       "inProgress": "กำลังดำเนินการ",
       "needsYou": "รอการตอบกลับ",
       "activity": "กิจกรรม",
@@ -16960,6 +16983,7 @@
     "combinedSearch": {
       "files": "ไฟล์",
       "noResults": "ไม่มีผลลัพธ์",
+      "searching": "กำลังค้นหา…",
       "noMatches": "ไม่พบรายการที่ตรงกัน"
     }
   },
@@ -17230,6 +17254,7 @@
       "retry": "ลองอีกครั้ง",
       "agentRunning": "agent ทำงานอยู่",
       "project": "โปรเจกต์",
+      "selected": "เลือกแล้ว",
       "selectedCount": "เลือก {{count}} รายการ",
       "clearSelection": "ล้าง"
     },
@@ -17467,6 +17492,7 @@
       "agent": "agent"
     },
     "botEvents": {
+      "editInChat": "แก้ไขในแชต",
       "unnamed": {
         "githubRepo_one": "1 repository",
         "githubRepo_other": "{{count}} repository",
@@ -17527,150 +17553,668 @@
     }
   },
   "bots": {
+    "sharedAgents": {
+      "ownerOffline": "คอมพิวเตอร์ของ {{ownerName}} ออฟไลน์",
+      "unshared": "agent นี้ไม่ได้แชร์แล้ว"
+    },
     "row": {
+      "deleteTitle": "ลบ {{name}} ไหม",
+      "deleteDescription": "โฟลเดอร์ยังอยู่ที่ {{path}} พร้อม soul และความจำ",
+      "deleteConfirm": "ลบ bot",
       "rename": "เปลี่ยนชื่อ",
+      "resume": "ทำงาน bot ต่อ",
+      "pause": "หยุด bot ชั่วคราว",
+      "copyPath": "คัดลอกพาธ",
       "markRead": "ทำเครื่องหมายว่าอ่านแล้ว",
       "markUnread": "ทำเครื่องหมายว่ายังไม่อ่าน",
-      "connecting": "กำลังเชื่อมต่อ…"
+      "delete": "ลบ bot",
+      "reading": "กำลังอ่านข้อความ",
+      "replying": "กำลังตอบกลับ",
+      "replyingIn": "กำลังตอบกลับใน {{place}}",
+      "replyingOn": "กำลังตอบกลับบน {{place}}",
+      "waitingFor": "กำลังรอ {{label}}",
+      "waitingForUntil": "กำลังรอ {{label}} · จนถึง {{time}}",
+      "waitingCount": "กำลังรอ {{count}} เหตุการณ์",
+      "settings": "การตั้งค่า bot…",
+      "share": "แชร์…",
+      "connecting": "กำลังเชื่อมต่อ…",
+      "runsOn": "ทำงานบน {{host}}",
+      "permissionNeeded": "ต้องการสิทธิ์"
     },
     "new": {
       "agentClaude": "Claude Code",
       "hostUnreachable": "เข้าถึง {{host}} ไม่ได้",
+      "hostUpdate": "อัปเดต Orca บน {{host}}",
+      "hostNoBots": "Orca บน {{host}} ยังรัน bot ไม่ได้",
+      "defaultHostAsleep": "host เริ่มต้น {{host}} หลับอยู่ เลือกเพื่อปลุกและสร้าง bot ที่นั่น",
+      "defaultHostNoBots": "Orca บน host เริ่มต้น {{host}} ยังรัน bot ไม่ได้",
+      "defaultHostNotConnected": "host เริ่มต้น {{host}} ไม่ได้เชื่อมต่อ เชื่อมต่อเพื่อสร้าง bot ที่นั่น",
+      "hostNeedsServer": "ต้องใช้เซิร์ฟเวอร์ Orca",
+      "hostNeedsServerHint": "ตั้งค่าเซิร์ฟเวอร์ Orca บน {{host}} ที่ การตั้งค่า → Remote Orca Servers เพื่อรัน bot",
+      "hostAs": "ในชื่อ {{account}}",
       "hostReconnect": "เชื่อมต่อใหม่",
       "hostReconnecting": "กำลังเชื่อมต่อใหม่…",
+      "namePlaceholder": "ตั้งชื่อ bot",
+      "linkProject": "ลิงก์กับโปรเจกต์",
       "removeProject": "นำโปรเจกต์ออก",
+      "searchProjects": "ค้นหาโปรเจกต์…",
       "noProjectsMatch": "ไม่พบโปรเจกต์ที่ตรงกัน",
+      "projectStandalone": "ไม่มี (แยกเดี่ยว)",
+      "addProject": "เพิ่มโปรเจกต์…",
+      "manageProjects": "จัดการโปรเจกต์",
+      "picture": "รูปภาพ",
+      "previousPicture": "รูปภาพก่อนหน้า",
+      "nextPicture": "รูปภาพถัดไป",
+      "pictureMascot": "มาสคอต {{n}} จาก {{total}}",
+      "pictureUpload": "รูปภาพที่อัปโหลด",
+      "pictureColor": "สีพื้นหลัง",
+      "pictureColorCustom": "สีที่กำหนดเอง",
+      "pictureOutfit": "ชุด",
+      "outfitNone": "ไม่มีชุด",
+      "outfitTie": "เนกไท",
+      "outfitDetective": "นักสืบ",
+      "outfitHardHat": "หมวกนิรภัย",
       "outfitReviewer": "ผู้ review",
+      "outfitNightShift": "กะดึก",
+      "outfitArtist": "ศิลปิน",
+      "outfitScientist": "นักวิทยาศาสตร์",
+      "outfitParty": "ปาร์ตี้",
+      "outfitSecurity": "รักษาความปลอดภัย",
       "colorSky": "ฟ้า",
       "colorWhite": "ขาว",
+      "colorLavender": "ลาเวนเดอร์",
+      "colorPink": "ชมพู",
+      "colorPeach": "พีช",
+      "colorButter": "เนย",
+      "colorSage": "เสจ",
+      "colorMint": "มินต์",
+      "colorSlate": "เทาอมฟ้า",
+      "colorGraphite": "แกรไฟต์",
+      "colorInk": "หมึก",
       "computer": "host",
+      "computerAccountHint": "ตำแหน่งที่ bot ทำงาน ลงชื่อเข้าใช้ Orca เป็น {{account}}",
       "agent": "agent",
+      "openFailed": "สร้าง {{name}} แล้ว แต่ยังเปิดไม่ได้",
       "watches": "เฝ้าดู",
       "does": "ทำ",
       "reports": "รายงาน",
       "takesOver": "รับช่วง",
+      "agentsKeepRunning": "agent ของ bot ยังทำงานต่อ",
       "purposeLabel": "ตัวตน",
+      "purposePlaceholder": "เป็นใครและทำอะไร",
+      "upload": "อัปโหลด",
+      "pasteHint": "วางรูปภาพด้วย {{shortcut}}",
+      "changePicture": "เปลี่ยนรูปภาพ",
       "validation": {
-        "identityTooLong": "ยาวเกินไป"
+        "botsUnavailable": "ใช้ bot ไม่ได้",
+        "findingAgents": "กำลังหา agent…",
+        "identityTooLong": "ยาวเกินไป",
+        "noAgents": "ไม่มี agent",
+        "noAgentsAvailable": "ไม่มี agent ที่ใช้ได้",
+        "pictureLoading": "กำลังโหลดรูปภาพ…",
+        "updateOrca": "อัปเดต Orca"
       },
       "parts": {
+        "olderHost": "{{host}} ต้องอัปเดต Orca เพื่อเพิ่ม skill และกำหนดเวลา",
+        "skillsKept_one": "{{kept}}/{{count}} skill",
+        "skillsKept_other": "{{kept}}/{{count}} skill",
         "skills_one": "{{count}} skill",
-        "skills_other": "{{count}} skill"
+        "skills_other": "{{count}} skill",
+        "automations_one": "{{count}} ระบบอัตโนมัติ",
+        "automations_other": "{{count}} ระบบอัตโนมัติ",
+        "schedules_one": "{{count}} กำหนดเวลา",
+        "schedules_other": "{{count}} กำหนดเวลา",
+        "needsApp": "ต้องใช้ {{app}}",
+        "needsApps_one": "ต้องใช้ {{count}} แอป",
+        "needsApps_other": "ต้องใช้ {{count}} แอป",
+        "setUpInFirstChat": "ตั้งค่าในแชตแรก"
       },
+      "identityWatches": "เฝ้าดู {{what}}",
+      "identityReports": "รายงาน {{what}}",
+      "wslSetupFailedShort": "การตั้งค่าไม่เสร็จ",
       "wslSettingUp": "กำลังตั้งค่า…",
       "wslSetup": {
+        "waiting": "กำลังรอ {{distro}}…",
+        "starting": "กำลังเริ่ม {{distro}}",
+        "installing": "กำลังติดตั้งเซิร์ฟเวอร์ของ Orca ใน ~/.orca-remote",
         "connecting": "กำลังเชื่อมต่อ",
+        "findingAgents": "กำลังหา agent ใน {{distro}}",
+        "installingHint": "ครั้งแรกจะดาวน์โหลด Linux Node runtime ด้วย",
+        "failedTitle": "ตั้งค่า {{distro}} ไม่ได้",
         "details": "รายละเอียด",
-        "retry": "ลองอีกครั้ง"
+        "retry": "ลองอีกครั้ง",
+        "chooseAnother": "เลือกคอมพิวเตอร์อื่น",
+        "title": "กำลังตั้งค่า {{distro}} เป็น host",
+        "subtitle": "ครั้งแรกใช้เวลาประมาณหนึ่งนาที ไฟล์ Windows และ distro อื่นจะไม่ถูกแตะต้อง",
+        "failedGeneric": "เซิร์ฟเวอร์ของ Orca ไม่เริ่มใน distro ดูรายละเอียดว่าอะไรหยุดไว้"
       },
       "wslNoAgent": {
+        "field": "ไม่มี agent ใน {{distro}}",
+        "title": "ติดตั้ง agent ภายใน {{distro}}",
+        "body": "agent ที่ติดตั้งบน Windows รันภายใน WSL ไม่ได้ ติดตั้งใน distro แล้วลงชื่อเข้าใช้ จะแสดงที่นี่",
         "copied": "คัดลอกแล้ว",
         "copy": "คัดลอก",
-        "checkAgain": "ตรวจสอบอีกครั้ง"
+        "checkAgain": "ตรวจสอบอีกครั้ง",
+        "checking": "กำลังตรวจอีกครั้ง…"
       },
-      "hostWaking": "กำลังปลุก…"
+      "hostSleeping": "หลับอยู่ · จะตื่นเมื่อใช้งาน",
+      "wslWaking": "กำลังปลุก {{distro}}…",
+      "hostWaking": "กำลังปลุก…",
+      "agentAsked": "{{bot}} ขอใช้ {{agent}}",
+      "agentAskedUnavailable": "{{bot}} ขอใช้ {{agent}} ซึ่งคอมพิวเตอร์นี้รันไม่ได้",
+      "offerUnavailable": "รับข้อเสนอบน {{host}} ไม่ได้ ตรวจชื่อ agent และบัญชีที่นั่น",
+      "staysBehind": "อยู่บน host ที่เสนอ"
     },
     "section": {
+      "scrollLeft": "เลื่อนซ้าย · ซ่อน {{amount}}",
+      "scrollRight": "เลื่อนขวา · ซ่อน {{amount}}",
       "title": "บอต",
-      "newBot": "bot ใหม่"
+      "newBot": "bot ใหม่",
+      "startFromScratch": "เริ่มจากศูนย์",
+      "emptyCardTitle": "เพื่อนร่วมทีม AI",
+      "expand": "ขยาย bot",
+      "collapse": "ยุบ bot",
+      "summary": "{{action}}, bot {{total}} ตัว, ต้องการการตอบกลับ {{attention}}, ยังไม่อ่าน {{unread}}, กำลังทำงาน {{working}}",
+      "new": "bot หรือกลุ่มใหม่",
+      "expandAll": "ขยาย bot ทั้งหมด",
+      "collapseAll": "ยุบ bot ทั้งหมด"
+    },
+    "errors": {
+      "nameTaken": "มี bot อื่นใช้ชื่อนั้นแล้ว",
+      "purposeTooLongForHost": "Orca บน {{host}} รับคำอธิบายจุดประสงค์ได้ไม่เกิน 200 อักขระ ย่อให้สั้นลง หรืออัปเดต Orca บน {{host}}",
+      "avatarHomeUnreadable": "อ่านรูปภาพที่บันทึกไว้ไม่ได้ เลือกอีกครั้ง",
+      "folderNotOwned": "ยืนยันโฟลเดอร์ของ bot นี้ไม่ได้",
+      "avatarInvalid": "ใช้รูปภาพนั้นไม่ได้ เลือกรูปภาพ PNG หรือ JPG",
+      "avatarTooBusy": "รูปภาพนั้นมีรายละเอียดมากเกินกว่าจะส่ง ลองรูปที่เรียบกว่า",
+      "unsavedDrafts": "โฟลเดอร์มีการเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก บันทึกหรือปิดก่อน แล้วลบอีกครั้ง"
     },
     "slack": {
       "connection": {
+        "appSettings": "การตั้งค่าแอป Slack",
+        "removeNote": "การนำออกจะหยุดงานใหม่จาก Slack แต่ไม่ลบแอปใน Slack",
+        "none": "ยังไม่อยู่ใน Slack",
+        "add": "เพิ่มไปยัง Slack",
+        "waiting": "กำลังรอการติดตั้งใน Slack",
+        "unfinished": "การตั้งค่า Slack ไม่เสร็จ",
+        "finish": "ตั้งค่าให้เสร็จ",
         "removeConfirm": "นำออก",
-        "signIn": "ลงชื่อเข้าใช้"
+        "removeFromTitle": "นำ {{name}} ออกจาก {{place}} ไหม",
+        "signIn": "ลงชื่อเข้าใช้",
+        "updatePermissions": "อัปเดตสิทธิ์ของ Slack…"
+      },
+      "errors": {
+        "tripExpired": "Slack ทำไม่เสร็จ อาจมีการลงชื่อเข้าใช้ที่ใหม่กว่ามาแทนที่ เริ่มใหม่อีกครั้ง",
+        "wrongAccount": "การลงชื่อเข้าใช้นี้เริ่มจากบัญชี Orca อื่น ลงชื่อเข้าใช้ Slack อีกครั้งจากบัญชีนี้"
+      },
+      "mentionLine": "กล่าวถึง <code>@{{name}}</code> ใน channel หรือ DM",
+      "connect": {
+        "linked": "ลิงก์ Slack แล้ว"
       }
     },
     "whoCanAsk": {
+      "searching": "กำลังค้นหา…",
+      "incomplete": "ไม่ได้แสดงทุกคน ค้นหาตามชื่อเพื่อหาคนที่ต้องการ",
       "add": "เพิ่ม",
+      "owner": "เจ้าของ",
+      "needsSlack": "เพิ่ม {{name}} ไปยัง Slack ก่อน เพื่อเลือกคนจาก workspace",
+      "outsiders": "คนอื่นใน {{workspace}} จะได้รับข้อความส่วนตัวให้ขอสิทธิ์จากเจ้าของ",
       "removePerson": "นำ {{name}} ออก",
+      "onlyMe": "เฉพาะเจ้าของ",
+      "removeAll": "นำออกทั้งหมด",
+      "removeAllPrompt_one": "นำออกทั้งหมด {{count}} คนไหม",
+      "removeAllPrompt_other": "นำออกทั้งหมด {{count}} คนไหม",
       "showMore": "แสดงเพิ่มอีก {{count}}",
       "showLess": "แสดงน้อยลง",
+      "selectedHeading": "เลือกแล้ว",
+      "canAsk": "ถามได้",
       "selected": "เลือก {{count}} รายการ",
+      "addOne": "เพิ่ม 1 คน",
+      "addMany": "เพิ่ม {{count}} คน",
+      "searchIn": "ค้นหาคนใน {{workspace}}",
+      "peopleIn": "คนใน {{workspace}}",
+      "noOneNamed": "ไม่มีคนชื่อ “{{query}}” ใน {{workspace}}",
+      "noMatchDetail": "เพิ่มสมาชิก แขก และคนจากองค์กรอื่นใน Slack ของ {{workspace}} ได้ คนอื่นจะได้รับข้อความส่วนตัวให้ขอสิทธิ์จากเจ้าของ",
+      "cap": "เพิ่มได้สูงสุด {{count}} คน",
       "saving": "กำลังบันทึก…",
-      "retry": "ลองอีกครั้ง"
+      "retry": "ลองอีกครั้ง",
+      "addedCount": "เพิ่มแล้ว {{count}} จาก {{max}}",
+      "addFailed": "เพิ่ม {{names}} ไม่ได้",
+      "removeFailed": "นำคนที่เพิ่มออกไม่ได้",
+      "keptOnlyMe": "นำ {{names}} ออกแล้ว",
+      "fullBot": "ไม่ได้เพิ่มใคร: {{names}} จะทำให้เกิน {{count}} คนที่ bot มีได้",
+      "fullWorkspace": "ไม่ได้เพิ่มใคร: {{names}} จะทำให้เกิน {{count}} คนที่ workspace นี้มีได้",
+      "hostAccount": "บัญชีของ {{host}}",
+      "caption": "ผู้ที่ถามได้",
+      "addPeople": "เพิ่มคน",
+      "removeAllPrompt": "นำออกทั้งหมด {{count}} คนไหม"
+    },
+    "deepLink": {
+      "missing": "บทสนทนานั้นไม่ได้เปิดอยู่บนคอมพิวเตอร์นี้",
+      "unreachable": "ติดต่อ {{hosts}} ไม่ได้ bot อาจอยู่ที่นั่น เปิดลิงก์อีกครั้งเมื่อกลับมาออนไลน์",
+      "pick": "มีคอมพิวเตอร์มากกว่าหนึ่งเครื่องที่มี bot สำหรับลิงก์นี้: {{hosts}} เปิดจากแถบด้านข้าง",
+      "updateNeeded": "อัปเดต Orca บน {{hosts}} เพื่อเปิด bot นี้ที่นี่",
+      "itemMissing": "รายการนั้นไม่อยู่บนคอมพิวเตอร์นี้",
+      "itemNotOwner": "งานนี้ติดตามอยู่ใน Orca ของเจ้าของ มีเพียงเจ้าของ agent ที่เปิดได้"
+    },
+    "chatOpen": {
+      "homeDidNotLoad": "โหลดหน้าหลักของ bot ไม่ได้"
     },
     "activity": {
       "title": "กิจกรรม",
       "worker": "worker",
+      "thread": "เธรด {{source}}",
       "workers": "worker",
+      "running": "{{value0}} กำลังทำงาน",
       "stopWorker": "หยุด {{value0}}",
       "agent": "agent",
       "progress": "ความคืบหน้า",
       "result": "ผลลัพธ์",
       "workspace": "workspace",
       "branch": "branch",
+      "startedIn": "เริ่มใน {{name}}",
       "needsYou": "รอการตอบกลับ",
+      "askedCoordinator": "ถาม {{name}}",
+      "waitsOnBackground": "กำลังรองานเบื้องหลัง",
       "chat": "แชต"
     },
     "workspaces": {
       "showMore": "แสดงเพิ่มอีก {{count}}",
       "showFewer": "แสดงน้อยลง",
-      "botHeader": "บอต"
+      "moreAgents_one": "agent อีก {{count}} ตัว",
+      "moreAgents_other": "agent อีก {{count}} ตัว",
+      "hideBotWorkspaces": "ซ่อน workspace ของ bot",
+      "hideBotWorkspacesAria": "แสดง workspace ที่ bot สร้างหรือรับช่วงไว้ใต้ bot เท่านั้น ไม่แสดงในโปรเจกต์",
+      "madeBy": "สร้างโดย {{name}}",
+      "botHeader": "บอต",
+      "moveToProject": "ย้ายไปยังโปรเจกต์",
+      "moreAgents": "agent อีก {{count}} ตัว",
+      "heading": "workspace · {{total}}"
     },
     "connectors": {
+      "addNamed": "เพิ่ม {{name}}",
+      "signInChanged": "การลงชื่อเข้าใช้ Orca ของคอมพิวเตอร์นี้เปลี่ยนไป ลงชื่อเข้าใช้อีกครั้งเพื่อเชื่อมต่อใหม่",
+      "addAnotherWorkspace": "เพิ่ม workspace อื่น",
+      "addGitHubAccess": "เพิ่ม repository หรือองค์กร",
+      "addAnotherOrg": "เพิ่ม org อื่น",
+      "setUpInChat": "ตั้งค่าในแชต",
       "manage": "จัดการ",
+      "manageNamed": "จัดการ {{name}}",
       "clearSearch": "ล้างการค้นหา",
+      "slack": "แชตกับ bot จาก channel และข้อความส่วนตัวของ Slack",
+      "discord": "แชตกับ bot จาก channel เธรด และข้อความส่วนตัวของ Discord",
+      "linear": "มอบ issue ให้ bot ด้วยการ @กล่าวถึงหรือมอบหมาย และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน Linear",
+      "github": "มอบงานให้ bot ด้วยการ @กล่าวถึง และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน GitHub",
+      "webhooks": "ให้เครื่องมือหรือสคริปต์ใดก็ได้เริ่ม bot ด้วยคำขอเว็บ ตั้งค่าในแชต",
+      "addBack": "เพิ่มกลับ",
+      "addBackNamed": "เพิ่ม {{name}} กลับ",
+      "google": "ให้ bot ทำงานใน Gmail, Calendar และ Drive และเริ่มระบบอัตโนมัติเมื่อมีอีเมลใหม่",
       "addOrg": "เพิ่ม org",
       "addWorkspace": "เพิ่ม workspace",
+      "finishInBrowser": "ทำให้เสร็จในเบราว์เซอร์",
       "tab": "ตัวเชื่อมต่อ",
+      "emptyNote": "ให้คนติดต่อ {{name}} ได้ใน Slack, GitHub และ Linear และให้ทำงานใน Google และแอปอื่น",
       "add": "เพิ่ม",
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
-      "needYou_other": "{{count}} รายการรอการตอบกลับ"
+      "needYou_other": "{{count}} รายการรอการตอบกลับ",
+      "addAnotherServer": "เพิ่มเซิร์ฟเวอร์อื่น",
+      "telegram": "แชตกับ bot จากกลุ่ม หัวข้อฟอรัม และข้อความส่วนตัวของ Telegram",
+      "lark": "แชตกับ bot จากกลุ่มและข้อความส่วนตัวของ Feishu หรือ Lark"
     },
     "files": {
       "tab": "ไฟล์"
     },
+    "paused": {
+      "banner": "หยุดชั่วคราวอยู่ จะไม่มีอะไรทำงานจนกว่าจะเปิดอีกครั้ง"
+    },
+    "chat": {
+      "emptySubtitle": "ถาม {{name}} ได้ทุกเรื่อง bot จะจำสิ่งสำคัญข้ามแชต",
+      "nothingToReport": "ไม่มีอะไรให้รายงาน",
+      "mentionPlaceholder": "ถามอะไรก็ได้, @ หรือ /",
+      "mentionLabel": "bot ที่กล่าวถึง: {{name}}",
+      "mentionMissing": "bot นี้ไม่มีอยู่แล้ว ข้อความนี้จะไม่ถึง",
+      "mentionStateTitle": "{{name}}: {{why}}",
+      "mentionLabelMissing": "bot ที่กล่าวถึง: {{name}} ไม่มีอยู่แล้ว",
+      "mentionLabelPaused": "bot ที่กล่าวถึง: {{name}} หยุดชั่วคราว",
+      "mentionChatClosed": "แชต \"{{chat}}\" ของ {{name}} ปิดแล้ว จึงรับข้อความไม่ได้",
+      "mentionChatElsewhere": "แชต \"{{chat}}\" ของ {{name}} ทำงานบนคอมพิวเตอร์อื่นแล้ว จึงรับข้อความจากแชตนี้ไม่ได้",
+      "mentionChatNotItsChat": "แชตนั้นไม่ใช่ของ {{name}}",
+      "mentionChatOlderHost": "Orca บน {{host}} ยังส่งถึงแชตที่ระบุไม่ได้",
+      "mentionChatOlderHostHere": "Orca นี้ยังส่งถึงแชตที่ระบุไม่ได้",
+      "mentionChatSelf": "แชต \"{{chat}}\" ของ {{name}} คือแชตนี้ จึงรับข้อความจากแชตนี้ไม่ได้",
+      "mentionChatsLoadFailed": "โหลดแชตไม่ได้",
+      "mentionChatsLoadFailedOn": "โหลดแชตไม่ได้: {{host}} ไม่ได้เชื่อมต่อ",
+      "mentionChatsUnreachable": "ตรวจแชตของ {{name}} ไม่ได้: {{host}} ไม่ได้เชื่อมต่อ",
+      "mentionChatsUnreadable": "ตรวจแชตของ {{name}} ไม่ได้",
+      "mentionChatUnavailable": "ใช้แชตไม่ได้",
+      "mentionChatUnverifiable": "Orca ยืนยันไม่ได้ว่าแชตนี้รับข้อความได้",
+      "mentionLabelChatUnavailable": "bot ที่กล่าวถึง: {{name}} ใช้แชตไม่ได้",
+      "mentionOwnChats": "แชตอื่น",
+      "mentionLabelChat": "bot ที่กล่าวถึง: {{name}} แชต"
+    },
+    "newChatWithAgent": "แชตใหม่กับ {{name}} · {{agent}}",
+    "agentSwitch": {
+      "title": "สลับ {{name}} ไปใช้ {{agent}} ไหม",
+      "description": "แชตหลักของ {{name}} จะเริ่มใหม่บน {{agent}} บทสนทนาปัจจุบันจะอยู่ในประวัติ",
+      "kept": "คงไว้: soul, ความจำ, ระบบอัตโนมัติ, ตัวเชื่อมต่อ",
+      "notKept": "ไม่คงไว้: บทสนทนาปัจจุบัน",
+      "threads": "เธรด Slack ที่มีแชต Orca อยู่แล้วจะใช้ agent เดิมของแชตนั้น",
+      "action": "สลับไปใช้ {{agent}}"
+    },
     "avatar": {
       "intake": {
-        "undo": "เลิกทำ"
+        "tooBig": "รูปภาพนั้นใหญ่เกิน 10 MB",
+        "type": "Orca อ่านรูปภาพนั้นไม่ได้ ลอง PNG หรือ JPEG",
+        "tooSmall": "เล็กเกินไป ใช้รูปภาพขนาดอย่างน้อย 128 px",
+        "dropLine": "วางเพื่อใช้รูปภาพนี้",
+        "saved": "อัปเดตรูปภาพแล้ว",
+        "undo": "เลิกทำ",
+        "drop": "วางเพื่อใช้"
       },
       "generate": {
-        "signIn": "ลงชื่อเข้าใช้"
+        "placeholder": "อธิบายลักษณะ…",
+        "describe": "คำอธิบายรูปภาพ",
+        "button": "สร้าง",
+        "generating": "กำลังสร้าง…",
+        "closeAnytime": "ปิดได้ทุกเมื่อ",
+        "failedFor": "สร้างรูปภาพให้ {{name}} ไม่ได้",
+        "cancelRunning": "ยกเลิกการสร้าง",
+        "signedOut": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้ ลงชื่อเข้าใช้แล้วลองอีกครั้ง",
+        "signIn": "ลงชื่อเข้าใช้",
+        "signInAgent": "ลงชื่อเข้าใช้ {{agent}}",
+        "signInToGenerate": "ลงชื่อเข้าใช้เพื่อสร้าง…",
+        "usageLimit": "{{agent}} ใช้ถึงขีดจำกัดการใช้งานแล้ว ลองอีกครั้งภายหลัง",
+        "noImage": "{{agent}} ไม่ได้สร้างรูปภาพ ลองเปลี่ยนคำอธิบาย",
+        "timedOut": "{{agent}} ใช้เวลานานเกินไป ลองอีกครั้ง",
+        "unavailable": "ไม่มี agent ที่ติดตั้งไว้ซึ่งสร้างรูปภาพได้",
+        "failed": "{{agent}} สร้างรูปภาพไม่ได้ ลองอีกครั้ง",
+        "face": "สร้างรูปภาพ",
+        "agent": "สร้างด้วย {{agent}}",
+        "needsAgent": "ต้องลงชื่อเข้าใช้ Codex หรือ Grok"
       }
     },
     "linear": {
+      "connection": {
+        "unlinked": "ตั้งค่าให้เสร็จเพื่อลิงก์บัญชี Linear ใน {{workspace}}",
+        "removeNote": "คนใน {{workspace}} จะมอบ issue ให้ไม่ได้อีก และรายชื่อคนใน Linear จะถูกล้าง Orca ยังติดตั้งอยู่ที่นั่น",
+        "finishSetup": "ตั้งค่าให้เสร็จ"
+      },
+      "whoCanAsk": {
+        "outsiders": "คนอื่นใน {{workspace}} จะได้รับคำตอบสาธารณะให้ขอสิทธิ์จากเจ้าของ",
+        "needsSetup": "ตั้งค่าให้เสร็จเพื่อลิงก์บัญชี Linear ใน {{workspace}} แล้วเลือกคนที่นี่",
+        "noMatchDetail": "เพิ่มสมาชิกและแขกใน Linear ของ {{workspace}} ได้ คนอื่นจะได้รับคำตอบสาธารณะให้ขอสิทธิ์จากเจ้าของ"
+      },
       "account": {
+        "defaultBot": "bot เริ่มต้นสำหรับคำขอของฉัน",
+        "askEachTime": "ถามว่าจะใช้ bot ใด",
+        "otherComputer": "bot บนคอมพิวเตอร์อื่น",
         "title": "Linear",
+        "description": "บัญชี Linear ในแต่ละ workspace เพื่อให้ Linear รู้ว่าคำขอใดเป็นของเจ้าของบัญชี",
+        "linkedAs": "ลิงก์เป็น {{name}} แล้ว",
         "unlink": "เลิกลิงก์",
-        "reconnect": "เชื่อมต่อใหม่"
+        "linkHelp": "หากต้องการลิงก์บัญชี Linear หรือย้ายมาที่นี่จากบัญชี Orca อื่น ให้เชื่อมต่อ Linear จากตัวเชื่อมต่อของ bot",
+        "descriptionOnHost": "ผู้ใช้ Linear ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ {{host}} ยังคงการลงชื่อเข้าใช้ไว้",
+        "reconnect": "เชื่อมต่อใหม่",
+        "linkFromApp": "ลิงก์ Linear จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}"
+      },
+      "connect": {
+        "connected": "เชื่อมต่อ Linear แล้ว"
       }
     },
     "github": {
       "connection": {
+        "description": "{{repos}} · ลงชื่อเข้าใช้เป็น @{{login}}",
+        "unlinked": "ลงชื่อเข้าใช้ด้วย GitHub เพื่อลิงก์บัญชี GitHub",
+        "notInstalled": "ลงชื่อเข้าใช้เป็น @{{login}} แล้ว ติดตั้งแอป Orca บน repository ที่ให้ทำงานได้",
+        "removeNote": "คนจะถามบน GitHub ไม่ได้อีก และรายชื่อคนใน GitHub จะถูกล้าง แอป Orca ยังติดตั้งอยู่",
         "removeConfirm": "นำออก",
+        "finishSetup": "ตั้งค่าให้เสร็จ",
+        "orgDescription": "{{repos}} · ลงชื่อเข้าใช้เป็น @{{login}}",
+        "addAccount": "เพิ่มบัญชี GitHub อื่น",
         "refresh": "รีเฟรช"
       },
       "account": {
+        "defaultBot": "bot เริ่มต้นสำหรับคำขอของฉัน",
+        "askEachTime": "ถามว่าจะใช้ bot ใด",
+        "otherComputer": "bot บนคอมพิวเตอร์อื่น",
         "title": "GitHub",
+        "description": "บัญชี GitHub เพื่อให้ bot รู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
+        "linked": "ลิงก์กับบัญชี Orca นี้แล้ว",
         "unlink": "เลิกลิงก์",
-        "reconnect": "เชื่อมต่อใหม่"
+        "unlinked": "เพิ่ม GitHub จากตัวเชื่อมต่อของ bot เพื่อลิงก์บัญชี",
+        "descriptionOnHost": "ผู้ใช้ GitHub ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ",
+        "descriptionPlural": "บัญชี GitHub เพื่อให้ bot รู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
+        "descriptionOnHostPlural": "ผู้ใช้ GitHub ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ",
+        "linkedAs": "ลิงก์เป็น {{login}} แล้ว",
+        "reconnect": "เชื่อมต่อใหม่",
+        "linkFromApp": "ลิงก์ GitHub จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}",
+        "linkedOnHost": "ลิงก์กับบัญชี Orca ของ {{host}} แล้ว"
+      },
+      "connect": {
+        "connected": "เชื่อมต่อ GitHub แล้ว"
+      },
+      "allRepositoriesShort": "repository ทั้งหมด",
+      "pill": {
+        "saved": "GitHub บันทึกการเปลี่ยนแปลงแล้ว",
+        "addedRepositories_one": "เพิ่ม {{count}} repository แล้ว",
+        "addedRepositories_other": "เพิ่ม {{count}} repository แล้ว",
+        "added": "เพิ่ม {{names}} แล้ว",
+        "adding": "กำลังเพิ่ม <name/> ไปยัง GitHub",
+        "stop": "หยุดเพิ่ม {{name}} ไปยัง GitHub"
       },
       "ghSignedOut": {
-        "thisComputer": "คอมพิวเตอร์นี้"
+        "thisComputer": "คอมพิวเตอร์นี้",
+        "status": "gh ออกจากระบบบน {{host}}",
+        "line": "gh ออกจากระบบบน {{host}} อยู่ เรียกใช้ <code>gh auth login</code> ที่นั่น",
+        "copy": "คัดลอก {{text}}"
       }
     },
     "automations": {
+      "pause": "หยุด {{name}} ชั่วคราว",
+      "resume": "ทำงาน {{name}} ต่อ",
+      "newDraft": "ตั้งค่าระบบอัตโนมัติที่",
+      "new": "ระบบอัตโนมัติใหม่",
+      "on": {
+        "slackMentioned": "เมื่อถูกกล่าวถึงใน Slack",
+        "slackMessage": "เมื่อมีข้อความใน Slack",
+        "slackReaction": "เมื่อมีรีแอ็กชันใน Slack",
+        "githubIssueOpened": "เมื่อมีการเปิด issue",
+        "githubPrOpened": "เมื่อมีการเปิด pull request",
+        "githubPrPushed": "เมื่อมีการ push ไปยัง pull request",
+        "githubPrMerged": "เมื่อ pull request ถูก merge",
+        "githubComment": "เมื่อมีความคิดเห็นใน GitHub",
+        "githubReviewComment": "เมื่อมีความคิดเห็น review",
+        "githubReview": "เมื่อมีการ review pull request",
+        "githubMentioned": "เมื่อถูกกล่าวถึงใน GitHub",
+        "githubReviewRequested": "เมื่อมีการขอ review",
+        "githubAssigned": "เมื่อได้รับมอบหมายใน GitHub",
+        "githubCiFailed": "เมื่อ CI ล้มเหลว",
+        "githubCiFinished": "เมื่อ CI เสร็จ",
+        "githubCiPassed": "เมื่อ CI ผ่าน",
+        "githubPrConflicted": "เมื่อ pull request มี conflict",
+        "githubPrClosed": "เมื่อ pull request ถูกปิด",
+        "githubPrReady": "เมื่อ pull request พร้อมให้ review",
+        "githubLabeled": "เมื่อมีการเพิ่ม label",
+        "githubIssueClosed": "เมื่อ issue ถูกปิด",
+        "githubDeployFinished": "เมื่อ deploy เสร็จ",
+        "githubSecurityAlert": "เมื่อมีการแจ้งเตือนความปลอดภัย",
+        "githubWorkflowFinished": "เมื่อ workflow ทำงานเสร็จ",
+        "linearAssigned": "เมื่อได้รับมอบหมายใน Linear",
+        "linearMentioned": "เมื่อถูกกล่าวถึงใน Linear",
+        "linearIssueCreated": "เมื่อมีการสร้าง issue ใน Linear",
+        "linearIssueMoved": "เมื่อ issue ใน Linear ถูกย้าย",
+        "webhookCall": "เมื่อมีการเรียก webhook",
+        "gmailNewEmail": "เมื่อมีอีเมลใหม่",
+        "calendarStartingSoon": "ก่อนการประชุมเริ่ม"
+      },
+      "google": {
+        "minutesBefore": "{{count}} นาทีก่อน",
+        "calendar": "บน {{calendar}}",
+        "from": "จาก {{who}}",
+        "to": "ถึง {{who}}",
+        "subject": "หัวเรื่องมีคำว่า “{{text}}”",
+        "label": "มี label {{label}}"
+      },
       "title": "ระบบอัตโนมัติ",
+      "ranAt": "ทำงานเมื่อ {{time}}",
+      "ranYesterday": "ทำงานเมื่อวาน",
+      "all": "ระบบอัตโนมัติทั้งหมด {{count}} รายการ",
+      "pausedCount": "หยุดชั่วคราว {{count}} รายการ",
       "next": "ถัดไป",
       "runNow": "รันตอนนี้",
-      "deleting": "กำลังลบ…"
+      "openOnPage": "เปิดในหน้าระบบอัตโนมัติ",
+      "nextAt": "ครั้งถัดไป {{time}}",
+      "deleting": "กำลังลบ…",
+      "deleteFailed": "ลบ {{name}} ไม่ได้"
+    },
+    "accessRequest": {
+      "toast": "{{person}} ขอสิทธิ์เข้าถึง {{name}}",
+      "toastMany": "มี {{count}} คนขอสิทธิ์เข้าถึง bot",
+      "heading": "กำลังขอสิทธิ์เข้าถึง",
+      "decline": "ปฏิเสธ",
+      "full": "นำใครบางคนออกก่อนเพิ่ม {{person}}",
+      "notOwner": "คำขอนี้สำหรับบัญชี Orca อื่น ลงชื่อเข้าใช้เป็นเจ้าของ bot เพื่อตรวจทาน",
+      "expired": "คำขอนี้ถูกเปิดแล้วหรือหมดอายุแล้ว เปิดการตั้งค่าของ bot เพื่อดูสิ่งที่รออยู่",
+      "failed": "เปิดคำขอนี้ไม่ได้ ตรวจการเชื่อมต่อแล้วลองอีกครั้ง",
+      "notHere": "คำขอนี้สำหรับ bot บนคอมพิวเตอร์อื่น เปิดลิงก์บนคอมพิวเตอร์ที่รัน bot นั้น",
+      "decideFailed": "บันทึกคำตอบไม่ได้ ลองอีกครั้ง"
     },
     "connector": {
+      "titleSeparator": "·",
+      "removeFrom": "นำออกจาก {{place}}…",
       "actions": "การดำเนินการของ {{name}}",
       "reconnecting": "กำลังเชื่อมต่อใหม่…",
+      "credentialsUnreadable": "อ่านข้อมูลรับรองไม่ได้",
       "failedToStart": "เริ่มไม่สำเร็จ"
     },
     "webhooks": {
+      "hookCount": "{{count}} hook",
+      "hookCount_one": "{{count}} hook",
+      "hookCount_other": "{{count}} hook",
+      "lastCallLower": "เรียกล่าสุด {{ago}}",
+      "noCallsLower": "ยังไม่มีการเรียก",
       "status": {
+        "receiving": "กำลังรับ",
+        "noCalls": "ยังไม่มีการเรียก",
         "on": "เปิด",
-        "orphaned": "ยังไม่ได้เชื่อมต่อ"
+        "orphaned": "ยังไม่ได้เชื่อมต่อ",
+        "pending": "กำลังตั้งค่า",
+        "lastCall": "เรียกล่าสุด {{ago}}",
+        "signatureValid": "ลายเซ็นของ {{sender}} ถูกต้อง"
       },
+      "setUpDraft": "ตั้งค่า webhook ที่",
+      "name": "webhook",
+      "howToCall": "วิธีเรียก",
+      "howToCallText": "เครื่องมือหรือสคริปต์ใดก็ได้ POST ไปยัง URL ของ hook ได้ hook แต่ละตัวเริ่มระบบอัตโนมัติหนึ่งรายการ และผลลัพธ์จะไปตามที่ระบบอัตโนมัตินั้นกำหนด หากต้องการเพิ่ม ให้บอก {{bot}} ว่า <code>Set up a webhook that…</code>",
+      "hooks": "hook",
+      "addInChat": "เพิ่มในแชต",
+      "editDraft": "เปลี่ยนเวลาที่ “{{automation}}” ทำงาน:",
+      "orphanedNote": "Orca ของ {{bot}} ไม่แสดงระบบอัตโนมัตินี้แล้ว การเรียกจึงไม่ทำงาน",
       "checksLabel": "การตรวจสอบ",
+      "checks": {
+        "change": "เปลี่ยน…",
+        "add": "เพิ่มลายเซ็น…",
+        "key": "key ใน URL หรือ header",
+        "generated": "ลายเซ็นของ {{sender}} พร้อม signing secret",
+        "pasted": "ลายเซ็นของ {{sender}} พร้อม secret ของ {{sender}}"
+      },
+      "starts": "เริ่ม",
+      "onlyWhen": "เฉพาะเมื่อ",
+      "editInChat": "แก้ไขในแชต",
+      "everyCall": "ทุกการเรียก",
+      "quotes": "ข้อความอ้างอิง",
+      "sample": {
+        "send": "ส่งการเรียกตัวอย่าง",
+        "sent": "ส่งการเรียกตัวอย่างแล้ว",
+        "note": "การเรียกตัวอย่างจะเริ่มการรันจริง"
+      },
+      "rotate": {
+        "open": "หมุนเวียน key…",
+        "done": "หมุนเวียน key แล้ว คัดลอก URL ใหม่",
+        "title": "หมุนเวียน key ของ “{{automation}}” ไหม",
+        "note": "URL จะได้ key ใหม่ อัปเดตผู้ส่งทุกรายด้วย key นี้",
+        "overlap": "ให้ key เดิมใช้งานได้อีก 24 ชั่วโมง",
+        "overlapNote": "ผู้ส่งจะยังทำงานได้ระหว่างที่อัปเดต",
+        "stop": "หยุด key เดิมทันที",
+        "stopCancels": "สำหรับ key ที่รั่วไหล การเรียกที่รออยู่ {{count}} รายการที่ key นั้นอนุญาตจะถูกยกเลิก",
+        "stopCancels_one": "สำหรับ key ที่รั่วไหล การเรียกที่รออยู่ {{count}} รายการที่ key นั้นอนุญาตจะถูกยกเลิก",
+        "stopCancels_other": "สำหรับ key ที่รั่วไหล การเรียกที่รออยู่ {{count}} รายการที่ key นั้นอนุญาตจะถูกยกเลิก",
+        "stopNote": "สำหรับ key ที่รั่วไหล",
+        "confirm": "หมุนเวียน key"
+      },
+      "delete": {
+        "open": "ลบ hook…",
+        "title": "ลบ webhook ของ “{{automation}}” ไหม",
+        "note": "URL จะใช้ไม่ได้ และการเรียกที่ยังรออยู่จะถูกยกเลิก webhook ใหม่จะได้ URL ใหม่",
+        "confirm": "ลบ webhook",
+        "done": "ลบ webhook แล้ว",
+        "withAutomation": {
+          "title": "ลบ “{{automation}}” และ webhook ไหม",
+          "note": "ไม่มีอะไรอื่นเริ่มระบบอัตโนมัตินี้ จึงจะถูกลบพร้อมประวัติการรัน URL ของ webhook จะใช้ไม่ได้ และการเรียกที่ยังรออยู่จะถูกยกเลิก",
+          "confirm": "ลบทั้งสองอย่าง"
+        }
+      },
+      "recentCalls": "การเรียกล่าสุด",
       "showFewer": "แสดงน้อยลง",
       "showAll": "แสดงทั้งหมด",
+      "noCalls": "ยังไม่มีการเรียก",
+      "secret": {
+        "saved": "บันทึก signing secret แล้ว",
+        "generatedTitle": "signing secret พร้อมแล้ว",
+        "generatedNote": "คัดลอกไปไว้ในการตั้งค่า webhook ของ {{sender}} นับจากนี้การเรียกต้องมีลายเซ็นนี้",
+        "copied": "คัดลอก secret แล้ว",
+        "copy": "คัดลอก secret",
+        "changeTitle": "เปลี่ยน signing secret",
+        "addTitle": "เพิ่ม signing secret",
+        "note": "จากนั้น Orca จะรับเฉพาะการเรียกที่ลงลายเซ็นด้วย secret นี้ URL ที่รั่วไหลอย่างเดียวจึงเริ่ม “{{automation}}” ไม่ได้",
+        "sender": "ผู้ส่ง",
+        "generateNote": "Orca สร้าง secret นี้ ขั้นต่อไปให้คัดลอกไปไว้ใน {{sender}}",
+        "mode": "ที่มาของ secret",
+        "modeGenerate": "Orca สร้างให้",
+        "modePaste": "วาง secret ของผู้ส่ง",
+        "pasteNote": "ใช้เมื่อผู้ส่งให้ secret ของตัวเองมา",
+        "paste": "secret ของ {{sender}}",
+        "generate": "สร้าง secret",
+        "change": "signing secret: {{sender}} · เปลี่ยน…",
+        "add": "เพิ่ม signing secret…"
+      },
+      "paused": "หยุด webhook ชั่วคราวแล้ว",
+      "resumed": "ทำงาน webhook ต่อแล้ว",
+      "copiedUrl": "คัดลอก URL แล้ว",
+      "copiedKey": "คัดลอก key แล้ว",
+      "copyFailed": "คัดลอกไม่ได้ ลองอีกครั้ง",
+      "resultsToChat": "ผลลัพธ์ไปที่แชต",
+      "resultsToThread": "ผลลัพธ์ไปที่เธรดของเหตุการณ์",
+      "resultsNowhere": "ไม่ได้ส่งผลลัพธ์",
+      "resultsToPlace": "ผลลัพธ์ไปที่ {{place}}",
+      "startsAutomation": "“{{automation}}” · {{results}}",
+      "hostOffline": "คอมพิวเตอร์ของ {{bot}} ออฟไลน์",
+      "hostNeedsUpdate": "Orca ต้องอัปเดตก่อนที่ {{bot}} จะทำสิ่งนี้ได้",
+      "errors": {
+        "notFound": "webhook นี้ถูกลบแล้ว",
+        "unavailable": "ตอนนี้ใช้ webhook ไม่ได้",
+        "signedOut": "หยุดชั่วคราวขณะออกจากระบบ Orca"
+      },
       "calls": {
+        "refused": "ปฏิเสธ ×{{count}}",
+        "refusedDetail": "key หรือลายเซ็นไม่ถูกต้อง · ไม่ได้เก็บอะไรไว้",
+        "overBudget": "เกินงบ ×{{count}}",
+        "overBudgetDetail": "เรียกมากเกินไป · ไม่ได้เก็บอะไรไว้",
+        "duplicate": "ซ้ำ ×{{count}}",
+        "duplicateDetail": "ได้รับแล้ว",
+        "sample": "ตัวอย่าง",
+        "queuedDetail": "กำลังรอคอมพิวเตอร์ของ {{bot}}",
         "delivered": "ส่งถึงแล้ว",
+        "deliveredDetail": "บนคอมพิวเตอร์ของ {{bot}}",
+        "ignored": "ละเว้น",
+        "ignoredDetail": "ไม่ตรงกับ เฉพาะเมื่อ",
+        "pausedDetail": "ไม่มีอะไรเริ่ม",
+        "cancelledDetail": "ถูกหยุดชั่วคราว หมุนเวียน หรือลบก่อน",
+        "waitingDetail": "เพราะขีดจำกัดการรันรายชั่วโมง",
         "started": "เริ่มเมื่อ",
+        "folded": "รวมไว้",
+        "foldedDetail": "นับแล้ว แต่ไม่แสดงในการรัน",
+        "refusedOne": "ปฏิเสธ",
+        "missedDetail": "เกินช่วงผ่อนผันสำหรับการรันที่พลาดของระบบอัตโนมัติ",
         "unavailable": "ใช้งานไม่ได้",
         "chat": "แชต"
       },
@@ -17684,6 +18228,7 @@
     "upNext": {
       "start": "เริ่ม",
       "dismiss": "ปิด",
+      "hostOffline": "คอมพิวเตอร์ของ {{bot}} ออฟไลน์",
       "title": "คำแนะนำ"
     },
     "firstScreen": {
@@ -17699,6 +18244,7 @@
       "name": "ชื่อ",
       "saving": "กำลังบันทึก…",
       "stopValue": "หยุด {{value0}}",
+      "deleteTitle": "ลบ {{name}} ไหม",
       "deleteConfirm": "ลบกลุ่ม",
       "deleteGroup": "ลบกลุ่ม",
       "create": "สร้าง",
@@ -17789,6 +18335,20 @@
       "allCategories": "ทั้งหมด",
       "workspace-cleanup": {
         "name": "การล้าง workspace"
+      },
+      "security-check": {
+        "events": {
+          "pr-merged": {
+            "trigger": "เมื่อ pull request ถูก merge"
+          }
+        }
+      },
+      "issue-triage": {
+        "events": {
+          "issue-opened": {
+            "trigger": "เมื่อมีการเปิด issue"
+          }
+        }
       }
     },
     "options": {
@@ -17812,7 +18372,8 @@
       "receive": {
         "link": "ลิงก์",
         "continue": "ดำเนินการต่อ"
-      }
+      },
+      "decline": "ปฏิเสธ"
     },
     "apps": {
       "custom": {
@@ -17847,11 +18408,13 @@
       "settings": {
         "title": "การตั้งค่า"
       },
+      "runsOn": "ทำงานบน {{host}}",
       "projectSection": "โปรเจกต์"
     },
     "needs": {
       "fixConnector": "เปิด {{name}}",
       "openRun": "เปิดการรัน",
+      "permission": "ต้องการสิทธิ์",
       "waiting": "รอการตอบกลับ",
       "pairedAskThisServer": "เซิร์ฟเวอร์นี้",
       "pairedServerAccess": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม"
@@ -17871,7 +18434,8 @@
       "signInMissing": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้",
       "signedIn": "ลงชื่อเข้าใช้แล้ว",
       "unconfirmed": "ยังไม่ยืนยัน",
-      "wontStart": "จะไม่เริ่ม"
+      "wontStart": "จะไม่เริ่ม",
+      "updateHostShort": "อัปเดต Orca บน {{host}}"
     },
     "handToBot": {
       "pick": "บอต",
@@ -17899,6 +18463,7 @@
       }
     },
     "chats": {
+      "replyingState": "กำลังตอบกลับ",
       "kindSlack": "เธรด Slack",
       "kindLinear": "issue ของ Linear",
       "kindAutomation": "การรันระบบอัตโนมัติ",
@@ -17926,6 +18491,7 @@
       "orcaAccount": "บัญชี Orca",
       "folder": "โฟลเดอร์",
       "schedule": "กำหนดการ",
+      "whoCanAsk": "ผู้ที่ถามได้",
       "agent": "agent และโมเดล",
       "accountChecking": "กำลังตรวจสอบ…",
       "itemsStale": {
@@ -17939,7 +18505,8 @@
       },
       "shareAction": "แชร์",
       "sharingOn": "เปิด",
-      "project": "โปรเจกต์"
+      "project": "โปรเจกต์",
+      "standaloneBot": "ไม่มี (แยกเดี่ยว)"
     },
     "items": {
       "activity": {
@@ -17963,6 +18530,9 @@
         "chat": "แชต",
         "title": "title ชื่อ",
         "assignee": "ผู้รับผิดชอบ"
+      },
+      "filter": {
+        "owner": "เจ้าของ"
       },
       "group": {
         "showMore": "แสดงเพิ่มอีก {{count}}"
@@ -18038,7 +18608,8 @@
     },
     "discord": {
       "connection": {
-        "removeConfirm": "นำออก"
+        "removeConfirm": "นำออก",
+        "finishSetup": "ตั้งค่าให้เสร็จ"
       },
       "account": {
         "title": "Discord"
@@ -18050,11 +18621,13 @@
         "removeConfirm": "นำออก",
         "check": "ตรวจหา",
         "retry": "ลองอีกครั้ง",
-        "reconnect": "เชื่อมต่อใหม่"
+        "reconnect": "เชื่อมต่อใหม่",
+        "finishSetup": "ตั้งค่าให้เสร็จ"
       }
     },
     "lark": {
       "connection": {
+        "removeTitle": "นำ {{name}} ออกจาก {{place}} ไหม",
         "removeConfirm": "นำออก"
       }
     }
