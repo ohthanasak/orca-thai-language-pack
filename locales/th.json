@@ -23752,29 +23752,103 @@
       "installedByOrca": "ติดตั้งโดย Orca · {{version}}",
       "notInstalled": "ยังไม่ได้ติดตั้ง",
       "progress": "ดาวน์โหลด {{agent}}",
+      "readFailed": "ตรวจสอบ {{agent}} บน host นี้ไม่ได้ กำลังลองอีกครั้ง",
+      "reinstall": "ติดตั้ง {{agent}} ใหม่",
       "reinstallShort": "ติดตั้งใหม่",
+      "remove": "นำ runtime ที่ดาวน์โหลดออก",
+      "moreActions": "การดำเนินการเพิ่มเติมสำหรับ {{agent}}",
       "removing": "กำลังนำออก…",
+      "retry": "ลองติดตั้งอีกครั้ง",
+      "unavailable": "{{agent}} ไม่มีบน host นี้",
+      "updateTo": "อัปเดตเป็น {{version}}",
       "verifying": "กำลังตรวจสอบ…",
+      "verifyingAgent": "กำลังตรวจสอบ {{agent}}…",
+      "installTitle": "ติดตั้ง {{agent}} เพื่อเริ่มแชต",
+      "continueTitle": "ติดตั้ง {{agent}} เพื่อดำเนินการต่อ",
+      "heroBody": "ดาวน์โหลดครั้งเดียว {{size}} MB ใช้ร่วมกันโดยแชต {{agent}} บนคอมพิวเตอร์ที่รันแชตนี้",
+      "heroBodyNoSize": "ดาวน์โหลดครั้งเดียว ใช้ร่วมกันโดยแชต {{agent}} บนคอมพิวเตอร์ที่รันแชตนี้",
+      "stripSize": "ดาวน์โหลด {{size}} MB บนคอมพิวเตอร์ที่รันแชตนี้",
+      "settingsHint": "มีในการตั้งค่า › agent ด้วย",
       "tryAgain": "ลองอีกครั้ง",
+      "failedTitle": "ติดตั้ง {{agent}} ไม่ได้",
+      "cancelledTitle": "ยกเลิกการติดตั้งแล้ว",
+      "cancelledBody": "ไม่มีสิ่งใดถูกติดตั้ง",
+      "downloadingTitle": "กำลังดาวน์โหลด {{agent}}",
+      "unpackingTitle": "กำลังแตกไฟล์ {{agent}}",
+      "checkingTitle": "กำลังตรวจสอบไฟล์ที่ดาวน์โหลด",
+      "progressOf": "{{done}} จาก {{total}} MB",
+      "unpackingDetail": "กำลังแตกไฟล์ runtime",
+      "checkingDetail": "กำลังตรวจสอบ {{agent}}…",
       "stepDownload": "ดาวน์โหลด",
+      "stepUnpack": "แตกไฟล์",
       "stepCheck": "ตรวจหา"
+    },
+    "orchestrationCrew": {
+      "openFailed": "{{name}}: {{detail}}",
+      "terminalExited": "terminal นี้ออกแล้ว",
+      "openOnHost": "เปิด agent นี้บน {{host}}",
+      "cannotLocate": "host นี้หา agent นี้ไม่พบ ลองอีกครั้ง"
     },
     "orchestration": {
       "workerAutoClose": {
         "badgeTooltip": "worker ของ orchestration",
-        "badge": "worker"
+        "keepOpen": "เปิดไว้",
+        "badge": "worker",
+        "bannerRunning": "ปิดหลังเสร็จ {{minutes}} นาที",
+        "bannerFinished": "เสร็จแล้ว · ปิดใน {{countdown}}",
+        "bannerFinishedShort": "ปิดใน {{countdown}}",
+        "bannerFinishedStatus": "worker เสร็จแล้ว · จะปิดเร็ว ๆ นี้",
+        "boundRunning": "ปิดพร้อมกับ {{worker}}",
+        "boundFinished": "{{worker}} เสร็จแล้ว · ปิดใน {{countdown}}",
+        "boundFinishedShort": "{{worker}} · ปิดใน {{countdown}}",
+        "boundFallbackName": "worker ของมัน"
       }
     },
     "bots": {
       "toolSignIn": {
+        "pasteHint": "ลงชื่อเข้าใช้บนคอมพิวเตอร์อื่นหรือไม่ วางที่อยู่ที่เบราว์เซอร์ของเครื่องนั้นแสดงอยู่ตอนจบ",
         "address": "ที่อยู่",
-        "finish": "เสร็จสิ้น"
+        "finish": "เสร็จสิ้น",
+        "pasteLanded": "หลังลงชื่อเข้าใช้ ให้วางที่อยู่ของหน้าที่ไปถึง"
+      }
+    },
+    "wslHostMark": {
+      "runsOn": "รันบน WSL: {{distro}} (Linux)"
+    },
+    "editor": {
+      "formatOnSave": {
+        "failed": "จัดรูปแบบ {{file}} ไม่ได้ บันทึกโดยไม่จัดรูปแบบ: {{reason}}"
       }
     },
     "contextualTours": {
+      "agentSessions": {
+        "newTab": {
+          "title": "agent ใหม่เริ่มที่นี่",
+          "body": "คลิก + เพื่อเริ่ม agent, terminal หรือแท็บเบราว์เซอร์"
+        },
+        "splitChat": {
+          "body": "กด {terminal.splitRight} หรือคลิกปุ่มแยกที่ด้านบนของแชต แต่ละฝั่งมีแท็บของตัวเอง",
+          "bodyWithoutShortcut": "คลิกปุ่มแยกที่ด้านบนของแชต แต่ละฝั่งมีแท็บของตัวเอง"
+        },
+        "split": {
+          "bodyWithoutShortcut": "คลิกขวาที่บานหน้าต่างเพื่อดูตัวเลือกการแยก"
+        },
+        "splitChatPane": {
+          "title": "เปิดบานหน้าต่างข้างแชต",
+          "action": "แยกบานหน้าต่าง"
+        }
+      },
       "projectsCollapseAll": {
         "intro": {
+          "title": "ยุบโปรเจกต์ทั้งหมดในครั้งเดียว",
+          "body": "กด {sidebar.projects.toggleCollapse} คลิกปุ่มนี้ หรือ {{modifier}}-คลิกที่ส่วนหัวโปรเจกต์ใดก็ได้",
+          "bodyWithoutShortcut": "คลิกปุ่มนี้ หรือ {{modifier}}-คลิกที่ส่วนหัวโปรเจกต์ใดก็ได้",
           "action": "เข้าใจแล้ว"
+        }
+      },
+      "clientHostedBrowser": {
+        "intro": {
+          "teammateBody": "แท็บเบราว์เซอร์ระยะไกลแสดงผลบนอุปกรณ์นี้แล้ว หน้า localhost ผ่าน host ที่แชร์ ส่วนเว็บอื่นโหลดจากเครือข่ายของอุปกรณ์นี้"
         }
       }
     },
@@ -23783,26 +23857,76 @@
         "agents": "agent",
         "browser": "เบราว์เซอร์",
         "chooseAgent": "เลือก agent",
+        "closePane": "ปิดบานหน้าต่าง",
         "files": "ไฟล์",
         "markdown": "Markdown",
         "mobileEmulator": "emulator มือถือ",
+        "newAgent": "agent ใหม่",
+        "newNamedAgent": "agent {{agent}} ใหม่",
         "noMatches": "ไม่พบรายการที่ตรงกัน",
+        "searchAgentsAndFiles": "ค้นหา agent และไฟล์",
         "searchShort": "ค้นหา",
         "terminal": "terminal"
       }
     },
     "toastFallbacks": {
-      "dropPathsTooLarge": "รายการพาธที่วางใหญ่เกินไป"
+      "filesDropFailed": "วางไฟล์ไม่สำเร็จ",
+      "filesUploadFailed": "อัปโหลดไฟล์ไม่สำเร็จ",
+      "filesResolveDroppedFailed": "ระบุไฟล์ที่วางไม่สำเร็จ",
+      "markdownOpenFailed": "เปิดไฟล์ markdown ไม่สำเร็จ",
+      "fileDuplicateFailed": "ทำสำเนา '{{name}}' ไม่สำเร็จ",
+      "fileCreateFailed": "สร้าง '{{name}}' ไม่สำเร็จ",
+      "undoCreateKeptContent": "'{{name}}' มีเนื้อหาเพิ่มหลังจากสร้าง จึงเก็บไว้เมื่อเลิกทำ",
+      "redoDeleteKeptChanges": "'{{name}}' เปลี่ยนแปลงหลังจากเลิกทำกู้คืน จึงเก็บไว้เมื่อทำซ้ำ",
+      "fileMoveFailed": "ย้าย '{{name}}' ไม่สำเร็จ",
+      "fileRenameFailed": "เปลี่ยนชื่อ '{{name}}' ไม่สำเร็จ",
+      "worktreeCreateFailed": "สร้าง worktree ไม่สำเร็จ",
+      "missingBaseBranchHelp": "สร้าง commit แรก (เช่น บน main) หรือเลือก branch ที่มีอยู่ใน สร้างจาก แล้วลองอีกครั้ง",
+      "baseBranchLookupFailedTitle": "ค้นหา base branch ไม่ได้",
+      "baseBranchLookupFailedMessage": "git ล้มเหลวหรือหมดเวลาขณะค้นหา base branch เริ่มต้นของ repo นี้",
+      "baseBranchLookupFailedHelp": "ลองอีกครั้ง หรือเลือก base branch ใน สร้างจาก",
+      "dropTooManyPaths": "สิ่งที่วางมีพาธมากเกินไป",
+      "dropPathsTooLarge": "รายการพาธที่วางใหญ่เกินไป",
+      "fileOwnerResolveFailed": "ระบุเจ้าของไฟล์ไม่สำเร็จ"
     },
     "agentNotes": {
-      "targetSelected": "เลือกแล้ว"
+      "targetSelected": "เลือกแล้ว",
+      "empty": "ไม่มีโน้ตให้ส่ง",
+      "selectedTerminalUnavailable": "terminal ที่เลือกไม่มีแล้ว",
+      "activeTerminalUnavailable": "เปิด terminal ของ agent ใน worktree นี้ แล้วส่งโน้ตอีกครั้ง",
+      "notAgentSession": "terminal {{target}} ไม่ใช่เซสชัน agent ที่รู้จัก",
+      "selectedAgentNeedsPermission": "agent ที่เลือกต้องการสิทธิ์",
+      "activeAgentNeedsPermission": "agent ที่ใช้งานอยู่ต้องการสิทธิ์",
+      "statusUnverified": "ยืนยันสถานะของ agent {{target}} ไม่ได้",
+      "approvalUnseen": "agent {{target}} อาจกำลังรอการอนุมัติ ส่งโน้ตเมื่อรอบของ agent จบ",
+      "hostUpdateRequired": "อัปเดต Orca บน host ของ agent {{target}} เพื่อส่งโน้ต",
+      "notReady": "agent {{target}} ยังไม่พร้อมรับข้อมูล",
+      "notWritable": "agent {{target}} ไม่รับโน้ต",
+      "selectedSubmitFailed": "โน้ตอาจถูกวางใน terminal ที่เลือกแล้ว แต่ Orca ส่งไม่ได้",
+      "activeSubmitFailed": "โน้ตอาจถูกวางใน terminal ที่ใช้งานอยู่แล้ว แต่ Orca ส่งไม่ได้",
+      "notWritableSelection": "agent {{target}} ไม่รับส่วนที่เลือก"
     },
     "dictation": {
+      "stoppedAfterSilenceSeconds": "หยุดหลังจากเงียบ {{seconds}} วินาที",
       "cleanupNotice": {
+        "timedOut": "การเกลาข้อความใช้เวลานานเกินไป แทรกตามที่ได้ยิน",
+        "failed": "เกลาข้อความไม่สำเร็จ แทรกตามที่ได้ยิน",
         "dismiss": "ปิด"
       },
       "DictationIndicator": {
-        "cleaningUp": "กำลังเกลา…"
+        "cleaningUp": "กำลังเกลา…",
+        "skipCleanup": "ข้ามการเกลาข้อความ"
+      }
+    },
+    "link": {
+      "routing": {
+        "preference": {
+          "dialog": {
+            "keepInOrcaTitle": "เปิดลิงก์ใน terminal ใน Orca ต่อไปหรือไม่",
+            "openInOrcaTitle": "เปิดลิงก์ใน terminal ใน Orca หรือไม่",
+            "shortcutSummary": "{{shortcut}}-คลิกจะเปิดเบราว์เซอร์ของระบบหนึ่งครั้ง เปลี่ยนได้ในการตั้งค่า"
+          }
+        }
       }
     },
     "ui": {
@@ -23810,56 +23934,134 @@
         "tryAgain": "ลองอีกครั้ง"
       }
     },
+    "crash": {
+      "report": {
+        "CrashReportDialogSurface": {
+          "closedSummary": "ส่งรายงานที่ปลอดภัยต่อความเป็นส่วนตัวเพื่อให้เราแก้ไขได้",
+          "closedNotesQuestion": "กำลังทำอะไรอยู่ (ไม่บังคับ)"
+        }
+      }
+    },
+    "sidebar": {
+      "agentRowMenu": {
+        "copyId": "คัดลอก ID"
+      }
+    },
     "notes": {
       "sendButton": {
+        "sendCommentsToAgent_one": "ส่งความคิดเห็น {{count}} รายการให้ agent",
+        "sendShort": "ส่ง {{count}}",
         "sending": "กำลังส่ง…",
+        "sendCommentsToAgent_other": "ส่งความคิดเห็น {{count}} รายการให้ agent",
+        "sendNotes_other": "ส่งโน้ต {{count}} รายการ",
+        "sendNotesToAgent_one": "ส่งโน้ต {{count}} รายการให้ agent",
+        "sendNotes_one": "ส่งโน้ต {{count}} รายการ",
+        "sendComments_other": "ส่งความคิดเห็น {{count}} รายการ",
+        "sendComments_one": "ส่งความคิดเห็น {{count}} รายการ",
+        "sendNotesToAgent_other": "ส่งโน้ต {{count}} รายการให้ agent",
+        "sentNotesStillListed": "ส่งโน้ตแล้ว แต่ยังอยู่ในรายการ",
         "removeSentNotes": "นำออก"
       }
     },
     "integrations": {
+      "linear": {
+        "disconnectFailed": "ยกเลิกการเชื่อมต่อ Linear ไม่ได้",
+        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Linear จากที่นี่",
+        "hostUnreachable": "อ่านการเข้าถึง Linear จาก {{host}} ไม่ได้ จะไม่แสดงข้อมูลจากคอมพิวเตอร์นี้แทน"
+      },
+      "jira": {
+        "disconnectFailed": "ยกเลิกการเชื่อมต่อ Jira ไม่ได้",
+        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Jira จากที่นี่",
+        "hostUnreachable": "อ่านการเข้าถึง Jira จาก {{host}} ไม่ได้ จะไม่แสดงข้อมูลจากคอมพิวเตอร์นี้แทน"
+      },
       "statusUnavailable": "ใช้งานไม่ได้"
+    },
+    "paneResize": {
+      "resizeSplit": "ปรับขนาดการแยก",
+      "resizeSidebar": "ปรับขนาดแถบด้านข้าง"
+    },
+    "mobile": {
+      "web": {
+        "pairFromTerminal": "หากต้องการจับคู่โทรศัพท์กับเซิร์ฟเวอร์นี้ ให้เปิด terminal แล้วรัน `orca pair --mobile`"
+      }
     }
   },
   "dashboardPopout": {
+    "recoverableError": {
+      "title": "แดชบอร์ด Orca พบข้อผิดพลาด",
+      "description": "แสดงผลแดชบอร์ดไม่เสร็จ ลองใหม่เพื่อโหลดอีกครั้ง หรือเปิดใหม่"
+    },
     "bucket": {
+      "attention": "ต้องการความสนใจ",
       "working": "กำลังทำงาน",
       "empty": "ไม่มี"
     },
     "title": "agent",
+    "total": "ทั้งหมด {{count}}",
+    "close": "ปิดแดชบอร์ด",
+    "settings": {
+      "showIdle": "แสดง agent ที่ไม่ได้ทำงาน",
+      "showIdleCopy": "รวม agent ที่เงียบไป 30 นาทีโดยไม่รายงานว่าเสร็จ ซ่อนไว้โดยค่าเริ่มต้น"
+    },
     "settingsTooltip": "การตั้งค่าบอร์ด",
     "card": {
       "you": "ผู้ใช้",
       "time": {
-        "justNow": "เมื่อสักครู่"
+        "justNow": "เมื่อสักครู่",
+        "minutes": "{{count}} นาที",
+        "hours": "{{count}} ชม",
+        "days": "{{count}} วัน"
       },
       "review": {
-        "draft": "review ฉบับร่าง"
+        "open": "review ที่เปิดอยู่",
+        "draft": "review ฉบับร่าง",
+        "merged": "review ที่ merge แล้ว",
+        "closed": "review ที่ปิดแล้ว"
       },
       "subagents_one": "{{count}} subagent",
       "subagents_other": "{{count}} subagent"
     },
+    "terminal": {
+      "previewUnavailable": "ไม่มีตัวอย่าง เปิด workspace เพื่อดู agent นี้",
+      "remotePreviewUnavailable": "ไม่มีตัวอย่างสำหรับเซสชันระยะไกลนี้ เปิด workspace เพื่อดู terminal",
+      "focusWorktree": "เปิด worktree"
+    },
     "filters": {
+      "remove": "นำตัวกรอง {{label}} ออก",
       "active": "ตัวกรอง",
       "clear": "ล้าง",
       "review": {
         "open": "เปิดอยู่",
         "draft": "ฉบับร่าง",
-        "merged": "merge แล้ว"
+        "merged": "merge แล้ว",
+        "none": "ไม่มี review"
       },
+      "reviewChip": "review: {{state}}",
       "label": "ตัวกรอง",
       "project": "โปรเจกต์",
+      "workspaceStatus": "สถานะ workspace",
+      "reviewStatus": "สถานะ PR / MR",
       "clearAll": "ล้างตัวกรองทั้งหมด"
     },
     "search": {
-      "clear": "ล้างการค้นหา"
+      "placeholder": "ค้นหา worktree, โปรเจกต์ หรือ agent…",
+      "label": "ค้นหา agent",
+      "clear": "ล้างการค้นหา",
+      "results": "แสดง {{shown}} จาก {{total}}"
     },
+    "settingsLabel": "การตั้งค่าแดชบอร์ด agent",
     "host": {
-      "ssh": "host SSH"
+      "sshNamed": "SSH host · {{host}}",
+      "ssh": "host SSH",
+      "remoteNamed": "Orca host ระยะไกล · {{host}}",
+      "remote": "Orca host ระยะไกล"
     }
   },
   "dashboard": {
     "sidebar": {
       "dashboardLabel": "แดชบอร์ด agent",
+      "openActivity": "ดูกิจกรรม",
+      "closeActivity": "ปิดมุมมองกิจกรรม",
       "projects": "โปรเจกต์",
       "workspaces": "workspace"
     }
@@ -24058,6 +24260,24 @@
     "workspaceSymbolsPrompt": "พิมพ์อย่างน้อย 2 ตัวอักษรหลัง # เพื่อค้นหาสัญลักษณ์ทั้ง workspace",
     "workspaceSymbolsLoading": "กำลังค้นหาสัญลักษณ์…",
     "workspaceSymbolsEmpty": "ไม่พบสัญลักษณ์ที่ตรงกัน"
+  },
+  "checksPanel": {
+    "commentsUnavailable": "โหลดความคิดเห็นไม่ได้",
+    "linkedReviewUnavailable": "โหลด pull request ที่ลิงก์ไว้ไม่ได้",
+    "loadingReviewDetails": "กำลังโหลดรายละเอียด review…",
+    "unlinked": {
+      "title": "ยกเลิกการลิงก์ pull request แล้ว",
+      "description": "PR #{{number}} ถูกซ่อนสำหรับ workspace นี้ ลิงก์อีกครั้งเพื่อกู้คืน check และรายละเอียด review",
+      "relink": "ลิงก์ PR #{{number}}"
+    }
+  },
+  "newWorkspace": {
+    "memberBaseBranches": {
+      "title": "base branch ของสมาชิก ({{count}})",
+      "overrideCount": "แทนที่ {{count}} รายการ",
+      "usingDefaults": "ค่าเริ่มต้นของโปรเจกต์",
+      "memberInputAria": "base branch สำหรับ {{name}}"
+    }
   },
   "sourceControl": {
     "sectionAgentStarted": "เริ่มใน {{value0}}",
@@ -24389,24 +24609,87 @@
   },
   "agentsSidebarIntro": {
     "migrated": {
+      "title": "หา agent ได้ง่ายขึ้น",
+      "description": "มุมมอง agent เป็นแท็บแถบด้านข้างเฉพาะแล้ว กิจกรรมและตัวกรองยังคงอยู่",
       "dismiss": "เข้าใจแล้ว"
     }
   },
   "notifications": {
     "agentStatus": {
-      "working": "กำลังทำงาน"
+      "needsInput": "ต้องการข้อมูล",
+      "working": "กำลังทำงาน",
+      "finished": "เสร็จแล้ว"
+    },
+    "bell": {
+      "attentionRequested": "ขอความสนใจ",
+      "title": "เสียงแจ้งเตือนใน {{worktree}}"
+    },
+    "test": {
+      "title": "เปิดการแจ้งเตือนของ Orca แล้ว",
+      "body": "นี่คือการแจ้งเตือนทดสอบจาก Orca"
     },
     "workspaceFallback": "workspace",
+    "agentTool": {
+      "usingWithInput": "กำลังใช้ {{tool}}: {{input}}",
+      "using": "กำลังใช้ {{tool}}",
+      "input": "อินพุตของเครื่องมือ: {{input}}"
+    },
+    "taskComplete": {
+      "title": "งานเสร็จใน {{worktree}}",
+      "body": "coding agent ทำงานเสร็จแล้ว"
+    },
+    "permissionProbe": {
+      "body": "Orca จะแจ้งเตือนเมื่อ agent ทำงานเสร็จหรือ terminal ต้องการความสนใจ"
+    },
+    "startupRegistration": {
+      "title": "Orca พร้อมแจ้งเตือนแล้ว",
+      "body": "อนุญาตการแจ้งเตือนเพื่อให้ Orca แจ้งได้เมื่อ agent ทำงานเสร็จหรือ terminal ต้องการความสนใจ"
+    },
+    "agentTaskComplete": {
+      "fallbackBody": "{{agentLabel}} {{statusText}}"
+    },
     "agentFallback": "agent"
   },
   "sessionSearch": {
     "panel": {
+      "loadMore": "โหลดผลลัพธ์เพิ่ม",
+      "indexedHistory": "ประวัติที่จัดทำดัชนีแล้ว",
+      "hostsSkipped": "ไม่ได้ค้นหา: {{value0}}",
+      "sortRelevance": "เกี่ยวข้องที่สุด",
+      "sortNewest": "ใหม่สุด",
+      "sortResultsAriaLabel": "เรียงผลลัพธ์: {{value0}}",
+      "remoteDisabled": "การค้นหาปิดอยู่บนคอมพิวเตอร์นี้ เปิดการจัดทำดัชนีบันทึกบนคอมพิวเตอร์นั้นเพื่อค้นหาเซสชัน",
+      "titleOnly": "การค้นหาข้อความเต็มปิดอยู่บนคอมพิวเตอร์นี้ จึงค้นหาได้เฉพาะชื่อเซสชัน",
+      "notReady": "ดัชนีการค้นหายังไม่พร้อม ลองอีกครั้งในอีกสักครู่",
+      "noService": "การค้นหาใช้ไม่ได้บนคอมพิวเตอร์นี้ อาจต้องอัปเดต Orca หรือใช้ runtime ที่รองรับการค้นหา",
+      "unsupportedAgent": "คอมพิวเตอร์นี้ไม่รองรับการค้นหาประวัติสำหรับ agent ที่เลือก อัปเดต Orca บนคอมพิวเตอร์นั้นหรือเลือก agent อื่น",
+      "failed": "ค้นหาบนคอมพิวเตอร์นี้ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+      "changed": "ดัชนีเปลี่ยนระหว่างค้นหา ค้นหาอีกครั้งเพื่อดูผลลัพธ์ล่าสุด",
+      "truncated": "ผลลัพธ์หรือข้อความที่ตรงกันบางส่วนถูกจำกัด ระบุการค้นหาให้แคบลงเพื่อผลลัพธ์ที่แม่นยำขึ้น",
+      "enableFailed": "เปิดการค้นหาไม่ได้ ลองอีกครั้ง",
       "retry": "ลองอีกครั้ง",
+      "scopeUnknown": "คอมพิวเตอร์นี้ไม่มี workspace หรือโปรเจกต์นี้ เปลี่ยนขอบเขตเป็นทั้งหมดเพื่อค้นหาทุกอย่างบนเครื่องนั้น",
+      "sortSessionsAriaLabel": "เรียงเซสชัน: {{value0}}",
+      "showMoreSessions": "แสดงเซสชันเพิ่ม",
+      "loadingMoreSessions": "กำลังโหลดเซสชันเพิ่ม…",
       "resultCount_one": "{{count}} ผลลัพธ์",
       "resultCount_other": "{{count}} ผลลัพธ์",
+      "sessionCount_one": "{{count}} เซสชัน",
+      "sessionCount_other": "{{count}} เซสชัน",
+      "sessionsShownOfLoaded_one": "{{shown}} จาก {{count}} เซสชัน",
+      "sessionsShownOfLoaded_other": "{{shown}} จาก {{count}} เซสชัน",
       "hostSkipReason": {
-        "unavailable": "ใช้ไม่ได้"
-      }
+        "indexChanged": "ดัชนีเปลี่ยนแล้ว",
+        "searchOff": "การค้นหาปิดอยู่",
+        "notReady": "ยังไม่พร้อม",
+        "unavailable": "ใช้ไม่ได้",
+        "unreachable": "เชื่อมต่อไม่ได้",
+        "scopeNotFound": "ไม่พบขอบเขตนี้บนเครื่องนั้น",
+        "agentNotSupported": "ไม่รองรับ agent"
+      },
+      "consentTranscriptIndex": "การค้นหาจะจับคู่รายละเอียดเซสชันและตัวอย่างข้อความ หากต้องการค้นหาบทสนทนาเต็ม ให้เปิดการค้นหาข้อความเต็ม (จัดทำดัชนีบันทึกในเครื่องโดยไม่ปกปิดข้อมูล) อุปกรณ์ที่จับคู่ไว้ค้นหาได้ด้วย",
+      "noMatchesToShow": "ไม่มีเซสชันที่ตรงกันให้แสดง",
+      "titleMatchesOnly": "ไม่พบข้อความเต็มที่ตรงกัน แสดงเซสชันที่ชื่อหรือรายละเอียดตรงกัน"
     }
   },
   "sessionHistory": {
@@ -24460,10 +24743,50 @@
   "aiVault": {
     "sessionAccount": "บัญชี",
     "sessionAccountUnknown": "ไม่ทราบ",
+    "antigravityReferenceDescription": "ทำต่อในบทสนทนา Antigravity CLI ใหม่ โดยใช้บันทึกนี้เป็นข้อมูลอ้างอิง",
+    "searchHitSourceHost": "พบบน {{value0}}",
+    "antigravityIdeToCli": "IDE → CLI",
+    "antigravity2ToCli": "2.0 → CLI",
+    "antigravityChatToCli": "แชต → CLI",
+    "continueInCli": "ทำต่อใน CLI",
+    "continueInCliNewTab": "ทำต่อในแท็บ CLI",
+    "subagents": {
+      "loading": "กำลังโหลด subagent…",
+      "loadError": "โหลด subagent ทั้งหมดไม่ได้",
+      "empty": "ไม่พบ subagent"
+    },
     "scanIssues": {
+      "issuesOmitted": "ละเว้นปัญหาการสแกนเพิ่มเติม",
+      "sessionMetadataUnreadable": "อ่านข้อมูลเมตาของเซสชันไม่ได้ในการสแกนครั้งนี้",
       "transcriptTooLarge": "บทสนทนา {{label}} ใหญ่เกินกว่าจะโหลดในประวัติเซสชัน ลองทำต่อใน {{label}} โดยตรง",
+      "openCodeScannerUnavailable": "ข้ามประวัติ OpenCode เพราะตัวสแกนเบื้องหลังเริ่มไม่ได้ แอปยังตอบสนองตามปกติ",
+      "openCodeScanIncomplete": "การสแกนประวัติ OpenCode ไม่เสร็จ: {{detail}}",
+      "orcaJournalScannerUnavailable": "ข้ามประวัติแชต Orca เพราะตัวสแกนเริ่มไม่ได้",
+      "orcaJournalScanIncomplete": "การสแกนประวัติแชต Orca ไม่เสร็จ: {{detail}}",
+      "openCodeWslReaderPreparing": "กำลังเตรียมตัวอ่าน SQLite ของ WSL รีเฟรช Vault หลังการตั้งค่าเสร็จ",
+      "openCodeWslReaderNotPrepared": "ยังไม่ได้เตรียมตัวอ่าน SQLite ของ WSL รีเฟรช Vault เพื่อลองอีกครั้ง",
+      "openCodeDatabaseBusy": "{{label}} กำลังเขียน {{name}} อยู่ จึงข้ามประวัติของมัน จะอ่านอีกครั้งในการรีเฟรชครั้งถัดไป",
+      "openCodeDatabaseUnreadable": "อ่านประวัติ {{label}} ใน {{name}} ไม่ได้: {{detail}}",
+      "openCodeWslDatabaseUnsupported": "ยังค้นหาเซสชัน {{label}} ใน WSL จาก Windows ไม่ได้",
+      "openCodeWriteAheadLogUnreadable": "อ่านประวัติ {{label}} ใน {{name}} ไม่ได้ เปิด write-ahead log แบบอ่านอย่างเดียวบนระบบไฟล์นี้ไม่ได้ ออกจาก {{label}} ตามปกติเพื่อเขียน log ให้เสร็จ",
+      "wslTranscriptFsSlow": "ไฟล์บันทึกใน WSL ใช้ไม่ได้ชั่วคราวเพราะการเข้าถึงระบบไฟล์ใช้เวลานานเกินไป ลองอีกครั้งในอีกสักครู่ หรือรีสตาร์ต Orca หากยังเป็นอยู่",
+      "wslTranscriptFsCapacity": "การค้นหาไฟล์บันทึกใน WSL ใช้ไม่ได้ชั่วคราวเพราะมีคำขอระบบไฟล์รออยู่มากเกินไป ลองอีกครั้งในอีกสักครู่ หรือรีสตาร์ต Orca หากยังเป็นอยู่",
+      "wslTranscriptFsProcessFailed": "ไฟล์บันทึกใน WSL ใช้ไม่ได้ชั่วคราวเพราะ process ตัวช่วยระบบไฟล์ล้มเหลว ({{detail}}) ลองอีกครั้งในอีกสักครู่ หรือรีสตาร์ต Orca หากยังเป็นอยู่",
+      "wslDistroNotRunning": "ไฟล์บันทึกใน WSL ใช้ไม่ได้เพราะ WSL distro '{{distro}}' ไม่ได้ทำงาน เปิด terminal ใน distro นั้นเพื่อเริ่ม",
+      "wslDistroUnverifiable": "ไฟล์บันทึกใน WSL ใช้ไม่ได้เพราะ WSL ไม่ตอบว่า '{{distro}}' ทำงานอยู่หรือไม่ ลองอีกครั้งในอีกสักครู่",
+      "wslSessionsFromLastScan": "ตรวจสอบ WSL ไม่ได้ เซสชันมาจากการสแกนครั้งล่าสุด",
+      "scopePathsTruncated": "สแกนเฉพาะพาธโปรเจกต์ {{limit}} รายการแรก",
       "invalidResultsSkipped_one": "ข้ามรายการผลลัพธ์ประวัติเซสชันของ agent ที่ไม่ถูกต้อง {{count}} รายการ",
-      "invalidResultsSkipped_other": "ข้ามรายการผลลัพธ์ประวัติเซสชันของ agent ที่ไม่ถูกต้อง {{count}} รายการ"
+      "invalidResultsSkipped_other": "ข้ามรายการผลลัพธ์ประวัติเซสชันของ agent ที่ไม่ถูกต้อง {{count}} รายการ",
+      "scanTimedOutOnSshHost": "การสแกนเซสชันหมดเวลาหลัง {{seconds}} วินาทีบน SSH host นี้ รีเฟรชเพื่อลองอีกครั้ง",
+      "scanTimedOut": "การสแกนเซสชันหมดเวลาหลัง {{seconds}} วินาที เครื่องอาจไม่ว่าง รีเฟรชเพื่อลองอีกครั้ง",
+      "scannerPaused": "หยุดการสแกนเซสชันชั่วคราวหลังล้มเหลวซ้ำ รีเฟรชเพื่อลองอีกครั้ง",
+      "scannerBusy": "มีการสแกนเซสชันที่กำลังทำงานมากเกินไป รอสักครู่แล้วรีเฟรช",
+      "scannerMissing": "ไม่มีตัวสแกนเซสชันในการติดตั้ง Orca นี้ ติดตั้ง Orca ใหม่เพื่อกู้คืน",
+      "scannerStopped": "ตัวสแกนเซสชันหยุดโดยไม่คาดคิด รีเฟรชเพื่อลองอีกครั้ง"
+    },
+    "errors": {
+      "runtimeHostsUnavailable": "runtime host ใช้ไม่ได้"
     }
   },
   "common": {
@@ -24477,18 +24800,38 @@
     "undo": "เลิกทำ"
   },
   "terminal": {
+    "codexRestart": {
+      "sharedWindowsHistory": "Orca รีสตาร์ต Codex ที่ใช้ประวัติร่วมกันบน Windows อย่างปลอดภัยไม่ได้ ลองรีสตาร์ตอีกครั้ง หรือเปิดบานหน้าต่าง Codex ใหม่ด้วยบัญชีที่เลือก"
+    },
     "recentImages": {
       "pasted": "รูปภาพที่วาง",
+      "open": "เปิดตัวอย่าง",
       "copyPath": "คัดลอกพาธ",
+      "setting": "ตัวอย่างรูปภาพที่วางและลากมา",
+      "settingDescription": "แสดงรูปภาพในเครื่องล่าสุดในส่วนหัวของบานหน้าต่างหลังวางหรือลากมา",
       "copied": "คัดลอกแล้ว"
     },
+    "sessionSaveFailure": {
+      "title": "บันทึกเซสชัน terminal ไม่ได้",
+      "capacity": "อุปกรณ์ที่บันทึก terminal นี้รายงานว่าพื้นที่เต็มหรือเกินโควตาพื้นที่ เพิ่มพื้นที่ว่างบนอุปกรณ์นั้นแล้วลองอีกครั้ง",
+      "unknown": "Orca บันทึกสถานะ terminal ไม่ได้ ลองอีกครั้ง หากยังเป็นอยู่ ให้แชร์ log ของ Orca กับฝ่ายสนับสนุนเพื่อหาสาเหตุ"
+    },
     "codexTerminalServerIsolationNotice": {
+      "title": "ตอนนี้ Orca รัน Codex โดยไม่ใช้เซิร์ฟเวอร์ที่ใช้ร่วมกันแล้ว",
+      "description": "ช่วยให้สถานะ agent เชื่อถือได้มากขึ้น เปิดกลับได้ในการตั้งค่า",
       "openSettings": "เปิดการตั้งค่า"
     },
     "codexSharedSettingsNotice": {
+      "title": "Codex ใน Orca ใช้ ~/.codex แล้ว",
+      "description": "Codex อาจถามอีกครั้งให้เชื่อถือโฟลเดอร์หรืออนุมัติคำสั่ง เพิ่ม MCP server ที่เคยเพิ่มเฉพาะใน Orca อีกครั้ง",
       "dismiss": "ปิด"
     },
     "codexSharedServerBanner": {
+      "title": "Codex นี้ใช้เซิร์ฟเวอร์ร่วมกับแท็บ Codex อื่น",
+      "body": "เซสชันอาจสิ้นสุดโดยไม่คาดคิด และสถานะ agent อาจไม่ถูกต้อง",
+      "openedBeforeUpdateBody": "terminal นี้เปิดก่อนที่ Orca จะเริ่มให้ Codex แต่ละตัวมีเซิร์ฟเวอร์ของตัวเอง",
+      "oldTerminalDialogTitle": "ทำไม Codex นี้ใช้เซิร์ฟเวอร์ร่วมกัน",
+      "oldTerminalDialogRisk": "เซสชัน Codex ที่ใช้เซิร์ฟเวอร์ร่วมกันอาจสิ้นสุดพร้อมกัน และสถานะ agent อาจไม่ถูกต้อง",
       "fix": "แก้ไข"
     },
     "claudeDiffPanelNotice": {
@@ -25286,6 +25629,12 @@
         "createFailed": "สร้าง issue ไม่สำเร็จ",
         "commentFailed": "เพิ่มความคิดเห็นไม่สำเร็จ"
       }
+    }
+  },
+  "stats": {
+    "usageBreakdown": {
+      "sessions_one": "{{count}} เซสชัน",
+      "sessions_other": "{{count}} เซสชัน"
     }
   },
   "agentPicker": {
