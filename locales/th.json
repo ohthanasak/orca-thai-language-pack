@@ -2540,6 +2540,7 @@
           "667c104cff": "เคอร์เซอร์",
           "9e2a9bb87b": "ดำเนินการต่อ",
           "09973b4d84": "OMP",
+          "706b0fe68b": "GitHub Copilot",
           "760bc6883d": "Codex",
           "0708ed89f1": "Claude"
         }
@@ -2661,6 +2662,7 @@
     },
     "components": {
       "hostPicker": {
+        "searchHosts": "ค้นหา host…",
         "noHostsMatch": "ไม่มี host ที่ตรงกัน"
       },
       "CodexRestartChip": {
@@ -2764,6 +2766,7 @@
         "unsavedChanges": "การเปลี่ยนแปลงที่ยังไม่บันทึก"
       },
       "NewWorkspaceComposerModal": {
+        "createWorktree": "สร้าง worktree",
         "createWorkspace": "สร้าง workspace"
       },
       "PullRequestPage": {
@@ -2771,6 +2774,7 @@
         "828f045847": "คำแนะนำ",
         "77d9388fb0": "ไม่ทราบ",
         "5df7c41d2a": "ลองอีกครั้ง",
+        "moreActions": "การดำเนินการอื่น",
         "diffSplit": "แยก"
       },
       "QuickOpen": {
@@ -2830,6 +2834,7 @@
         "5301ca0f20": "สร้างโปรเจกต์",
         "60f68a2ef4": "issue ของ Linear",
         "e224d76876": "MR",
+        "66ae7330f6": "การดำเนินการอื่น",
         "0bfbf62f75": "ลองอีกครั้ง",
         "40eaf2c27c": "รายละเอียด",
         "repository": "repository",
@@ -2956,7 +2961,8 @@
           }
         },
         "GitHubMarkdownComposer": {
-          "e3bd59143c": "แทรก"
+          "e3bd59143c": "แทรก",
+          "d82b1e3f05": "ตัวอย่าง"
         },
         "PRFilterDropdowns": {
           "9d0f2eda6d": "label",
@@ -3015,6 +3021,9 @@
             "dabd226118": "ปิด",
             "34dd5ee38b": "ลองอีกครั้ง",
             "a3346fc6ed": "ยกเลิกการสร้าง worktree"
+          },
+          "WorktreeSetupSteps": {
+            "create": "สร้าง worktree"
           },
           "VmBuildSheet": {
             "create": "สร้าง workspace"
@@ -3089,6 +3098,9 @@
             "1e5c8b7d43": "คืนขนาด",
             "3a9c5f7e12": "ย่อหน้าต่าง"
           },
+          "TerminalAgentSessionForkDialog": {
+            "17fc841e59": "คัดลอกบริบท"
+          },
           "TerminalContextMenu": {
             "3ce594a4a0": "ส่วนกลาง",
             "ec85df5914": "คำสั่งด่วน",
@@ -3109,6 +3121,7 @@
             "openFolder": "เปิดโฟลเดอร์",
             "openWithDefaultApp": "เปิดด้วยแอปเริ่มต้น",
             "copyLink": "คัดลอกลิงก์",
+            "copyFilePath": "คัดลอก path ไฟล์",
             "copied": "คัดลอกแล้ว",
             "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ"
           },
@@ -3157,7 +3170,9 @@
             "69682e2ce4": "เหลือง",
             "620aec6729": "แดง",
             "cb3eadefd2": "น้ำเงิน",
-            "20baa43c05": "ไม่มี"
+            "20baa43c05": "ไม่มี",
+            "splitTerminalRight": "แยก terminal ไปทางขวา",
+            "splitTerminalDown": "แยก terminal ลงด้านล่าง"
           },
           "TabBar": {
             "4833fb2cbe": "แท็บเบราว์เซอร์ใหม่",
@@ -3904,7 +3919,8 @@
           "362231082f": "ไม่ทราบ"
         },
         "ShareUsageButton": {
-          "bd82c76a70": "คัดลอกแล้ว"
+          "bd82c76a70": "คัดลอกแล้ว",
+          "cecefa7c32": "แชร์"
         },
         "ShareUsageCard": {
           "da62578d9d": "การใช้งาน"
@@ -3981,6 +3997,7 @@
           "6a62a0168c": "ไม่พบรายการที่ตรงกัน",
           "35b9a724a0": "พร้อมใช้งาน",
           "allSources": "ทั้งหมด",
+          "moreActions": "การดำเนินการอื่น",
           "sharedLinks": "ลิงก์ที่แชร์",
           "retry": "ลองอีกครั้ง"
         },
@@ -4058,6 +4075,9 @@
           "agents": "agent",
           "copy": "คัดลอก"
         },
+        "SkillSharedLinkRow": {
+          "moreActions": "การดำเนินการอื่นสำหรับ {{name}}"
+        },
         "managedInstall": {
           "remove": "นำออก",
           "skillMissing": "ไม่พบ"
@@ -4066,9 +4086,11 @@
           "dismissResults": "ปิด"
         },
         "skillPlanOpCopy": {
+          "installFor": "ติดตั้งสำหรับ {{value0}}",
           "link": "ลิงก์",
           "needsAttention": "ต้องดำเนินการ",
           "replace": "แทนที่",
+          "replacedWithBackup": "แทนที่แล้ว · สำเนาของคุณถูกบันทึกเป็นข้อมูลสำรอง",
           "updateAvailable": "มีอัปเดต"
         }
       },
@@ -10403,101 +10425,444 @@
             "live": "ไม่เสร็จ: terminal หรือแชตที่เก็บไว้บนเซิร์ฟเวอร์นี้ยังทำงานอยู่ ให้ปิดแล้วลองอีกครั้ง",
             "unverifiable": "ไม่เสร็จ: Orca ยืนยันไม่ได้ว่ามีอะไรทำงานอยู่บนเซิร์ฟเวอร์นี้ ลองอีกครั้งเมื่อเชื่อมต่อ host ได้",
             "migration": "ไม่เสร็จ: การย้ายมายังเซิร์ฟเวอร์นี้ยังไม่เสร็จ ให้ดำเนินการต่อก่อน",
-            "deferred": "ยังไม่เสร็จ: เซิร์ฟเวอร์ยังไม่พร้อมสำหรับการนี้ ลองอีกครั้งภายหลัง"
-          }
+            "deferred": "ยังไม่เสร็จ: เซิร์ฟเวอร์ยังไม่พร้อมสำหรับการนี้ ลองอีกครั้งภายหลัง",
+            "stopIncomplete": "ไม่เสร็จ: Orca ยืนยันไม่ได้ว่าเซิร์ฟเวอร์ปัจจุบันออกแล้ว จึงไม่ได้เริ่มอัปเดต ตรวจ orcad.log ในโฟลเดอร์ติดตั้งของเซิร์ฟเวอร์ใต้ ~/.orca-remote บน host ก่อนลองอีกครั้ง",
+            "rollbackStopIncomplete": "ไม่เสร็จ: Orca ยืนยันไม่ได้ว่าเซิร์ฟเวอร์ปัจจุบันออกแล้ว จึงไม่ได้ย้อนกลับ ตรวจ orcad.log ในโฟลเดอร์ติดตั้งของเซิร์ฟเวอร์ใต้ ~/.orca-remote บน host ก่อนลองอีกครั้ง",
+            "failed": "Orca ทำสิ่งนี้บนเซิร์ฟเวอร์ไม่สำเร็จ ลองอีกครั้ง",
+            "wslMoveRunning": "ไม่เสร็จ: มีโปรเจกต์กำลังย้ายมายังเซิร์ฟเวอร์นี้ Orca จะอัปเดตเมื่อย้ายเสร็จ",
+            "recoveryRequired": "ไม่เสร็จ: การอัปเดตหรือการหยุดที่ถูกขัดจังหวะยังค้าง host นี้ไว้ ใช้ กู้คืน หรือ ยกเลิกการหยุด หาก Orca มีให้ แล้วลองอีกครั้ง",
+            "snapshotSpace": "ไม่เสร็จ: host นี้มีพื้นที่ไม่พอสำหรับสำเนาที่ Orca ทำก่อนอัปเดต เพิ่มพื้นที่ว่างบน host แล้วลองอีกครั้ง",
+            "policyRefused": "ไม่เสร็จ: Orca จะไม่เปิดใช้ build นี้บน host นี้ ตรวจ host แล้วอัปเดตอีกครั้ง หรืออัปเดต Orca ก่อนหาก Orca เวอร์ชันใหม่กว่าเป็นตัวที่รันล่าสุด",
+            "hostNewer": "ไม่เสร็จ: Orca เวอร์ชันใหม่กว่าเป็นตัวที่รันเซิร์ฟเวอร์ของ host นี้ล่าสุด อัปเดต Orca แล้วลองอีกครั้ง",
+            "preflightFailed": "ไม่เสร็จ: เซิร์ฟเวอร์ Orca ตัวใหม่ไม่ผ่านการตรวจตอนเริ่มบน host นี้ Orca จึงคง host ไว้ตามเดิม",
+            "defaultServerRowMenu": "ไม่เสร็จ: เซิร์ฟเวอร์นี้เป็น host เริ่มต้นสำหรับโปรเจกต์ใหม่ เปลี่ยนค่าเริ่มต้นจากเมนู ⋯ ของเซิร์ฟเวอร์ก่อนหยุด"
+          },
+          "reassurance": "ทำงานบนแต่ละ host ผ่านการเชื่อมต่อ SSH ของคุณเอง โค้ดและไฟล์อยู่ที่เดิม มีเพียงรายการโปรเจกต์ แท็บ และ terminal ของ Orca ที่ย้ายไปยัง host"
         },
         "sshHostServer": {
-          "failureDetails": "รายละเอียด"
+          "sourceChanged": "คอมพิวเตอร์นี้มีโปรเจกต์หรือโฟลเดอร์สำหรับ host นี้ที่เซิร์ฟเวอร์ Orca ยังไม่มี ซึ่งมักเพิ่มโดย Orca เวอร์ชันเก่า ย้ายไปยังเซิร์ฟเวอร์ Orca ของ host นี้ หรือคงเวอร์ชันของเซิร์ฟเวอร์ไว้ เพื่อเชื่อมต่ออีกครั้ง",
+          "deploying": "กำลังตั้งค่า Orca บน {{host}}…",
+          "converting": "กำลังย้ายไปยัง Orca บน {{host}}…",
+          "connecting": "กำลังเชื่อมต่อ Orca บน {{host}}…",
+          "updating": "กำลังอัปเดต Orca บน {{host}}…",
+          "starting": "กำลังเริ่ม Orca บน {{host}}…",
+          "notServing": "Orca ยืนยันไม่ได้ว่าเซิร์ฟเวอร์บน {{host}} ตอบสนองอยู่",
+          "hostNewer": "รันเซิร์ฟเวอร์ Orca เวอร์ชันใหม่กว่าแอปนี้ และจะคงเวอร์ชันนั้นไว้",
+          "failureDetails": "รายละเอียด",
+          "cause": {
+            "unsupportedHost": "Orca ไม่มี build เซิร์ฟเวอร์สำหรับระบบนี้",
+            "artifactsUnavailable": "build ของ Orca นี้ไม่มีเซิร์ฟเวอร์",
+            "libcUnidentified": "Orca ระบุไลบรารีระบบของ host ไม่ได้",
+            "runtimeSelfTest": "runtime ของเซิร์ฟเวอร์ไม่ผ่านการทดสอบตัวเอง",
+            "securitySoftware": "ซอฟต์แวร์ความปลอดภัยแก้ไข runtime ของเซิร์ฟเวอร์",
+            "nativePreflight": "host ไม่มีไลบรารีระบบที่เซิร์ฟเวอร์ต้องใช้"
+          },
+          "updateDeferredLater": "รันเซิร์ฟเวอร์ Orca และจะอัปเดตเมื่อเชื่อมต่อครั้งถัดไป",
+          "updateFailedPrevious": "รันเซิร์ฟเวอร์ Orca เวอร์ชันก่อนหน้า เพราะอัปเดตไม่สำเร็จ",
+          "refusedBlocked": "ยังไม่ได้ตั้งค่า Orca บน host นี้: มีบางอย่างบน host ที่ขัดขวางการย้าย",
+          "unsupported": "Orca เวอร์ชันนี้ไม่รองรับ host นี้ ({{reason}}) หากต้องการใช้ต่อ ให้ติดตั้ง Orca เวอร์ชันเก่ากว่า",
+          "unsupportedUnknown": "Orca เวอร์ชันนี้ไม่รองรับ host นี้ หากต้องการใช้ต่อ ให้ติดตั้ง Orca เวอร์ชันเก่ากว่า",
+          "tunnelUnsupported": "Orca เวอร์ชันนี้ไม่รองรับ host นี้: เซิร์ฟเวอร์ SSH ไม่อนุญาต port forwarding และ Orca เข้าถึงเซิร์ฟเวอร์ผ่านเซสชัน SSH ไม่ได้ หากต้องการใช้ต่อ ให้ติดตั้ง Orca เวอร์ชันเก่ากว่า",
+          "setupRetry": "Orca เริ่มเซิร์ฟเวอร์บน host นี้ไม่ได้ ลองเชื่อมต่ออีกครั้ง",
+          "setupFreeHostSpace": "host นี้มีพื้นที่ดิสก์ว่างไม่พอให้ Orca สำรองข้อมูลเซิร์ฟเวอร์ขณะเริ่มทำงาน เพิ่มพื้นที่ว่างบน host แล้วเชื่อมต่ออีกครั้ง",
+          "setupStopUnmanagedRuntime": "เซิร์ฟเวอร์ Orca ที่แอปนี้ไม่ได้เริ่มยังดูเหมือนใช้ข้อมูล Orca ของ host นี้อยู่ หยุดบน host แล้วเชื่อมต่ออีกครั้ง รายละเอียดของ host นี้ใน การตั้งค่า > SSH Hosts จะระบุโปรเซสนั้น",
+          "setupSeeDetails": "Orca เริ่มเซิร์ฟเวอร์บน host นี้ไม่ได้ ดูสาเหตุได้ในรายละเอียดของ host นี้ใน การตั้งค่า > SSH Hosts",
+          "moveHeld": "Orca หยุดการย้ายโปรเจกต์ของ host นี้ไปยังเซิร์ฟเวอร์ Orca ไว้ชั่วคราว เพราะยืนยันสำเนาของเซิร์ฟเวอร์ไม่ได้ ไม่มีอะไรสูญหาย: host ยังเก็บโปรเจกต์ไว้และถูกล็อกจนกว่าการย้ายจะเสร็จ เชื่อมต่ออีกครั้งเพื่อดำเนินการต่อ หากเซิร์ฟเวอร์กลับมาไม่ได้ ให้หยุดหรือลืมใน การตั้งค่า > Orca on your SSH hosts",
+          "olderTerminalsBridged": "ยังไม่ได้ตั้งค่า Orca บน host นี้: terminal ที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่ในโปรเจกต์ของ host นี้ terminal เหล่านั้นยังใช้ได้ที่นี่ ปิดหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่",
+          "olderTerminalsUncounted": "terminal ที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่บน host นี้และไม่หยุดเอง ปิดใน Orca เวอร์ชันนั้นหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่",
+          "olderTerminalsUnverifiable": "Orca ยืนยันไม่ได้ว่า terminal ที่ Orca เวอร์ชันเก่าเริ่มไว้ออกแล้ว เชื่อมต่อใหม่เพื่อลองอีกครั้ง",
+          "olderTerminals_one": "terminal {{count}} รายการที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่บน host นี้และไม่หยุดเอง ปิดใน Orca เวอร์ชันนั้นหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่",
+          "olderTerminals_other": "terminal {{count}} รายการที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่บน host นี้และไม่หยุดเอง ปิดใน Orca เวอร์ชันนั้นหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่",
+          "linkedProjects_one": "เซิร์ฟเวอร์ Orca ของ host นี้มี {{paths}} อยู่แล้ว เดสก์ท็อปนี้จึงใช้สำเนาของเซิร์ฟเวอร์ แท็บของเดสก์ท็อปนี้และระบบอัตโนมัติ {{count}} รายการที่นั่นไม่ได้ย้าย และ worktree ที่สร้างไว้ที่นั่นจะแสดงเป็น worktree ภายนอก",
+          "linkedProjects_other": "เซิร์ฟเวอร์ Orca ของ host นี้มี {{paths}} อยู่แล้ว เดสก์ท็อปนี้จึงใช้สำเนาของเซิร์ฟเวอร์ แท็บของเดสก์ท็อปนี้และระบบอัตโนมัติ {{count}} รายการที่นั่นไม่ได้ย้าย และ worktree ที่สร้างไว้ที่นั่นจะแสดงเป็น worktree ภายนอก",
+          "linkedProjectsNoAutomations": "เซิร์ฟเวอร์ Orca ของ host นี้มี {{paths}} อยู่แล้ว เดสก์ท็อปนี้จึงใช้สำเนาของเซิร์ฟเวอร์ แท็บของเดสก์ท็อปนี้ที่นั่นไม่ได้ย้าย และ worktree ที่สร้างไว้ที่นั่นจะแสดงเป็น worktree ภายนอก",
+          "automationsLeftDisabled_one": "เซิร์ฟเวอร์ Orca ของ host นี้รับระบบอัตโนมัติ {{count}} รายการไปแล้ว แต่เปิดกลับไม่ได้ ให้เปิดในระบบอัตโนมัติ",
+          "automationsLeftDisabled_other": "เซิร์ฟเวอร์ Orca ของ host นี้รับระบบอัตโนมัติ {{count}} รายการไปแล้ว แต่เปิดกลับไม่ได้ ให้เปิดในระบบอัตโนมัติ",
+          "launchSessionEnded": "terminal บน Mac นี้อาจเสียการเข้าถึงเครือข่ายภายใน เพราะเซสชัน SSH ที่เริ่มเซิร์ฟเวอร์ Orca ของ host นี้สิ้นสุดแล้ว รีสตาร์ตเซิร์ฟเวอร์ Orca เพื่อกู้คืน",
+          "behindRolledBack": "รันเซิร์ฟเวอร์ Orca เวอร์ชันเก่ากว่าแอปนี้ เพราะการอัปเดตล่าสุดถูกย้อนกลับ ใช้ อัปเดตเซิร์ฟเวอร์ เพื่อลองอีกครั้ง",
+          "behindNoTemplate": "รันเซิร์ฟเวอร์ Orca เวอร์ชันที่แอปนี้อัปเดตไม่ได้ เพราะ build นี้ไม่มีเซิร์ฟเวอร์สำหรับ host นี้",
+          "behindMigrating": "รันเซิร์ฟเวอร์ Orca ซึ่งจะอัปเดตหลังการย้ายโปรเจกต์เสร็จ",
+          "behindCheckFailed": "รันเซิร์ฟเวอร์ Orca แต่ Orca ตรวจไม่ได้ว่าตามหลังแอปนี้หรือไม่",
+          "runtimeNoexec": "host นี้ไม่อนุญาตให้รันโปรแกรมจาก ~/.orca-remote Orca จึงเริ่มเซิร์ฟเวอร์ที่นั่นไม่ได้ มักเป็นเพราะโฟลเดอร์ home ถูก mount แบบ noexec ขอให้ผู้ดูแล host อนุญาตให้รันโปรแกรมที่นั่น แล้วเชื่อมต่ออีกครั้ง",
+          "setupContactLost": "Orca ขาดการติดต่อกับ host นี้ขณะตั้งค่าเซิร์ฟเวอร์ ไม่มีอะไรบน host ถูกหยุด เชื่อมต่ออีกครั้งเพื่อดำเนินการต่อ",
+          "reassurance": "ทำงานบน {{host}} ผ่านการเชื่อมต่อ SSH ของคุณเอง โค้ดและไฟล์อยู่ที่เดิม มีเพียงรายการโปรเจกต์ แท็บ และ terminal ของ Orca ที่ย้ายไปยัง {{host}}",
+          "refusedBlockedReason": "ยังไม่ได้ตั้งค่า Orca บน host นี้ {{reason}}",
+          "refusedLeaveBehind": "รายการที่บันทึกไว้บางรายการของ host นี้ย้ายไปยังเซิร์ฟเวอร์ Orca ไม่ได้: {{items}} ย้ายต่อไป จะเชื่อมต่อ host และเก็บรายการเหล่านั้นไว้บนคอมพิวเตอร์นี้",
+          "refusedLeaveBehindUnnamed": "รายการที่บันทึกไว้บางรายการของ host นี้ย้ายไปยังเซิร์ฟเวอร์ Orca ไม่ได้ ย้ายต่อไป จะเชื่อมต่อ host และเก็บรายการเหล่านั้นไว้บนคอมพิวเตอร์นี้",
+          "windowsBuildUnsupported": "host นี้รัน Windows เวอร์ชันที่เก่ากว่า Windows 10 และ Windows Server 2016 จึงรันเซิร์ฟเวอร์ Orca ไม่ได้ ให้ใช้ host ที่มี Windows ใหม่กว่า หรือ host ที่เป็น Linux หรือ macOS",
+          "windowsNoExtractor": "host Windows นี้ไม่มีทั้ง tar.exe และ Expand-Archive ของ PowerShell Orca จึงแตกไฟล์เซิร์ฟเวอร์ที่นั่นไม่ได้ ติดตั้ง Windows PowerShell 5.1 บน host แล้วเชื่อมต่ออีกครั้ง",
+          "linkedProjects": "เซิร์ฟเวอร์ Orca ของ host นี้มี {{paths}} อยู่แล้ว เดสก์ท็อปนี้จึงใช้สำเนาของเซิร์ฟเวอร์ แท็บของเดสก์ท็อปนี้และระบบอัตโนมัติ {{count}} รายการที่นั่นไม่ได้ย้าย และ worktree ที่สร้างไว้ที่นั่นจะแสดงเป็น worktree ภายนอก",
+          "olderTerminals": "terminal {{count}} รายการที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่บน host นี้และไม่หยุดเอง ปิดใน Orca เวอร์ชันนั้นหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่"
+        },
+        "ZcodeCliSetupSection": {
+          "title": "ใช้ GLM กับ ZCode",
+          "description": "ลงชื่อเข้าใช้เพื่อใช้ GLM เป็น agent เขียนโค้ด API key โควตาด้านบนใช้ติดตามการใช้งานเท่านั้น ZCode จัดการการลงชื่อเข้าใช้และการเลือกโมเดลเอง",
+          "help": "เลือกการลงชื่อเข้าใช้ผ่านเบราว์เซอร์สำหรับไซต์แพ็กเกจของคุณ หรือใช้การตั้งค่า API key แบบซ่อนของ ZCode หลังลงชื่อเข้าใช้ ให้เริ่ม ZCode แล้วใช้ /model เพื่อเลือกโมเดล GLM",
+          "zai": "ลงชื่อเข้าใช้ Z.AI ผ่านเบราว์เซอร์",
+          "bigmodel": "ลงชื่อเข้าใช้ BigModel ผ่านเบราว์เซอร์",
+          "apiKey": "ตั้งค่า API key ของ ZCode",
+          "close": "ปิด terminal ตั้งค่า",
+          "loading": "กำลังโหลด terminal ลงชื่อเข้าใช้…",
+          "terminalTitle": "ลงชื่อเข้าใช้ ZCode",
+          "terminalLabel": "terminal ลงชื่อเข้าใช้ ZCode",
+          "apiKeyInstructions": "กด Enter เพื่อเริ่ม ZCode แล้วป้อน /login และเลือกตัวเลือก API key สำหรับไซต์แพ็กเกจของคุณ ป้อน key ใน prompt แบบซ่อนของ ZCode",
+          "oauthInstructions": "กด Enter เพื่อเรียกใช้คำสั่งลงชื่อเข้าใช้ แล้วเปิด URL การอนุญาตที่ ZCode พิมพ์ออกมา การลงชื่อเข้าใช้จะบันทึกไว้บน host ที่รัน terminal นี้"
         },
         "ZcodePlanAccountsSection": {
-          "window": {
-            "weekly": "รายสัปดาห์"
+          "site": {
+            "bigmodel": "Zhipu · BigModel (open.bigmodel.cn)",
+            "zai": "Z.AI (z.ai)"
           },
+          "window": {
+            "session": "5 ชั่วโมง",
+            "weekly": "รายสัปดาห์",
+            "mcp": "MCP รายเดือน"
+          },
+          "resetIn": "— รีเซ็ตใน {{value0}}",
+          "keySaved": "บันทึก API key ของ GLM Coding Plan แล้ว",
+          "keySaveFailed": "อัปเดตข้อมูลรับรอง GLM Coding Plan ไม่สำเร็จ",
+          "title": "GLM Coding Plan",
+          "subtitle": "ติดตามการใช้งาน GLM Coding Plan ของ Z.AI หรือ Zhipu (BigModel) ในแถบสถานะ บันทึก API key ของแพ็กเกจที่นี่ — ไม่ต้องตั้งค่า ZCode CLI",
+          "consoleLink": "รับ API key",
+          "keyStored": "บันทึก API key แล้ว · {{value0}}",
+          "keyStoredHelp": "จัดเก็บในเครื่องและส่งไปยังไซต์ที่เลือกเพื่อรีเฟรชการใช้งานเท่านั้น มีผลเหนือกว่าการลงชื่อเข้าใช้ ZCode CLI",
+          "usingCli": "ใช้การลงชื่อเข้าใช้ ZCode CLI",
+          "usingCliHelp": "Orca อ่าน Coding Plan ที่เลือกจากที่จัดเก็บข้อมูลรับรองของ ZCode CLI บนคอมพิวเตอร์นี้ บันทึก API key ด้านล่างเพื่อลิงก์แพ็กเกจที่นี่แทน",
+          "notConfigured": "ไม่ได้ลิงก์ GLM Coding Plan",
+          "notConfiguredHelp": "บันทึก API key ของแพ็กเกจด้านล่าง หรือลงชื่อเข้าใช้ด้วย ZCode CLI บนคอมพิวเตอร์นี้",
           "refreshUsage": "รีเฟรชการใช้งาน",
+          "siteTitle": "ไซต์แพ็กเกจ",
+          "siteDescription": "เลือกคอนโซลที่ Coding Plan สังกัด: Z.AI สำหรับไซต์นานาชาติ Zhipu BigModel สำหรับไซต์จีนแผ่นดินใหญ่",
           "keyTitle": "API key",
+          "keyDescription": "วาง API key จากหน้า API Keys ของคอนโซลที่เลือก จัดเก็บในเครื่อง เข้ารหัสเมื่อ OS รองรับ และส่งไปยังไซต์นั้นเพื่อรีเฟรชการใช้งานเท่านั้น",
           "notSaved": "ยังไม่บันทึก",
+          "keyPlaceholder": "วาง API key ของ GLM Coding Plan",
           "replace": "แทนที่",
           "forgetKey": "ลืม key",
-          "usageTitle": "การใช้งานแพ็กเกจ"
+          "keyHelp": "key เดียวกับที่เครื่องมือเขียนโค้ดใช้กับแพ็กเกจ (เช่น Claude Code ที่ตั้ง ANTHROPIC_BASE_URL ไปยังไซต์) การเปลี่ยนไซต์ด้านบนจะเปลี่ยน host ที่ได้รับ key",
+          "usageTitle": "การใช้งานแพ็กเกจ",
+          "usageDescription": "ช่วงโควตาสดของ Coding Plan ที่ลิงก์ไว้ รีเฟรชตามรอบการใช้งานของแถบสถานะ",
+          "planLevel": "แพ็กเกจ: {{value0}}",
+          "hostOnly": "เปลี่ยนไซต์แพ็กเกจและ API key ในแอปเดสก์ท็อปบนคอมพิวเตอร์ที่รัน Orca",
+          "detailsUnavailable": "อ่านรายละเอียดข้อมูลรับรองของแพ็กเกจได้เฉพาะบนคอมพิวเตอร์ที่รัน Orca",
+          "siteUnavailable": "ไม่ทราบไซต์แพ็กเกจของ host",
+          "keyStoredOnHostHelp": "จัดเก็บบน {{host}} และส่งจากที่นั่นไปยังไซต์ที่เลือกเพื่อรีเฟรชการใช้งานเท่านั้น มีผลเหนือกว่าการลงชื่อเข้าใช้ ZCode CLI",
+          "usingCliOnHostHelp": "Orca อ่าน Coding Plan ที่เลือกจากที่จัดเก็บข้อมูลรับรองของ ZCode CLI บน {{host}} บันทึก API key ด้านล่างเพื่อลิงก์แพ็กเกจที่นั่นแทน",
+          "notConfiguredOnHostHelp": "บันทึก API key ของแพ็กเกจด้านล่าง หรือลงชื่อเข้าใช้ด้วย ZCode CLI บน {{host}}",
+          "keyOnHostDescription": "วาง API key จากหน้า API Keys ของคอนโซลที่เลือก จัดเก็บบน {{host}} และส่งจากที่นั่นไปยังไซต์นั้นเพื่อรีเฟรชการใช้งานเท่านั้น"
+        },
+        "deltaMove": {
+          "action": "ย้ายโปรเจกต์ใหม่…",
+          "title": "ย้ายโปรเจกต์ใหม่",
+          "description": "Orca เวอร์ชันเก่าเปลี่ยน host นี้หลังจากย้ายโปรเจกต์ไปยัง Orca บน host แล้ว การดำเนินการนี้จะเพิ่มสิ่งที่สร้างขึ้นไปยังเซิร์ฟเวอร์ และจะไม่ merge ทับสิ่งที่เซิร์ฟเวอร์มีอยู่แล้ว",
+          "added": "เพิ่มไปยังเซิร์ฟเวอร์แล้ว",
+          "nothingNew": "ไม่มีอะไรใหม่ให้เพิ่ม",
+          "notReflected": "เปลี่ยนหรือนำออกในเวอร์ชันเก่า เซิร์ฟเวอร์จะเก็บสำเนาของตัวเองไว้",
+          "confirm": "ย้ายโปรเจกต์ใหม่",
+          "kind": {
+            "repository": "repository {{name}}",
+            "folder": "โฟลเดอร์ {{name}}",
+            "group": "กลุ่มโปรเจกต์ {{name}}"
+          }
+        },
+        "keepServer": {
+          "action": "คงเวอร์ชันของเซิร์ฟเวอร์…",
+          "title": "คงเวอร์ชันของเซิร์ฟเวอร์",
+          "description": "host นี้จะใช้เซิร์ฟเวอร์ Orca ตามที่เป็นอยู่ สิ่งที่ Orca เวอร์ชันเก่าเพิ่มหรือเปลี่ยนที่นี่จะไม่ถูกย้าย และจะอยู่ในการตั้งค่าที่บันทึกไว้ของคอมพิวเตอร์นี้จนกว่าจะล้าง",
+          "confirm": "คงเวอร์ชันเซิร์ฟเวอร์"
+        },
+        "moveAnyway": {
+          "action": "ย้ายต่อไป…",
+          "title": "ย้าย host นี้ต่อไป",
+          "description": "Orca จะตั้งค่าตัวเองบน {{host}} โดยไม่มีรายการที่บันทึกไว้ด้านล่าง รายการเหล่านั้นจะอยู่บนคอมพิวเตอร์นี้และไม่แสดงบน {{host}} การแก้ไขที่ยังไม่บันทึกจะถูกเก็บไว้ ไม่ถูกลบ",
+          "confirm": "ย้ายต่อไป"
         },
         "NotificationHostToggles": {
-          "machines": "เครื่อง"
+          "offCount": "ปิด {{count}}",
+          "machines": "เครื่อง",
+          "machinesDescription": "เลือกว่าเครื่องใดแสดงการแจ้งเตือนบนคอมพิวเตอร์นี้ได้ สวิตช์ของเซิร์ฟเวอร์ที่จับคู่จะครอบคลุมงานที่เข้าถึงผ่านเซิร์ฟเวอร์นั้นด้วย"
         },
         "SettingsHostScopePicker": {
-          "label": "host"
+          "label": "host",
+          "unavailable": "{{value0}} (ใช้ไม่ได้)",
+          "loading": "กำลังโหลด host…",
+          "unavailableNotice": "เซิร์ฟเวอร์นี้ไม่ได้บันทึกไว้แล้ว จึงแสดงข้อมูลไม่ได้ เลือก host อื่นที่ด้านบนของการตั้งค่า"
         },
         "wslHostsExperimental": {
+          "toggleLabel": "สลับ WSL distro เป็น host",
+          "title": "WSL distro เป็น host",
           "keywordWsl": "wsl",
           "keywordLinux": "linux",
           "keywordDistro": "distro"
         },
         "wslHosts": {
           "title": "host WSL",
+          "description": "Orca รันเซิร์ฟเวอร์ภายในแต่ละ distro หากต้องการเริ่ม distro ที่หยุดอยู่ ให้คลิก Start เปิด terminal หรือเชื่อมต่อที่นี่",
           "add": "เพิ่ม distro WSL",
-          "chip": "WSL"
+          "forceUpdate": "บังคับอัปเดต",
+          "updateKeepingTerminals": "อัปเดตตอนนี้ (terminal ยังทำงานต่อ)",
+          "stoppedServer": "เซิร์ฟเวอร์ Orca บน host นี้หยุดและรีสตาร์ตไม่ได้ อัปเดตเพื่อซ่อม terminal ที่เปิดอยู่จะยังทำงานต่อ",
+          "stoppedServerTerminalsRunning": "เซิร์ฟเวอร์ Orca บน host นี้หยุดและอัปเดตไม่ได้ขณะที่ terminal ทำงานอยู่ ปิด terminal แล้วอัปเดต",
+          "stoppedServerRetry": "เซิร์ฟเวอร์ Orca บน host นี้หยุดและรีสตาร์ตไม่ได้ ลองอัปเดตอีกครั้ง",
+          "stoppedServerConfirm": "เซิร์ฟเวอร์ Orca บน host นี้ไม่ได้ทำงาน จึงไม่มีอะไรรันอยู่ภายใน การอัปเดตจะเริ่มเซิร์ฟเวอร์ใหม่ และ terminal ใน daemon ของ terminal ที่เก็บไว้จะทำงานต่อ",
+          "chip": "WSL",
+          "notStartedAsWslHost": "host SSH เป็นตัวเริ่มเซิร์ฟเวอร์นี้ จึงย้ายโปรเจกต์มาที่นี่ไม่ได้ รีสตาร์ตเป็น host WSL เพื่อแก้ไข",
+          "connectOnLaunch": "เชื่อมต่อเมื่อเปิดแอป",
+          "connectOnLaunchHelp": "เมื่อเปิด Orca จะเชื่อมต่อ host นี้ตอนเปิดแอปหาก distro ทำงานอยู่แล้ว Orca จะไม่เริ่ม distro ที่หยุดอยู่เพื่อการนี้",
+          "connectOnLaunchSaveFailed": "บันทึก เชื่อมต่อเมื่อเปิดแอป ไม่ได้",
+          "restartAsWslHost": {
+            "button": "รีสตาร์ตเป็น host WSL"
+          },
+          "settingDescription": "Orca รันเซิร์ฟเวอร์ภายใน WSL 2 distro แต่ละตัวที่เพิ่ม git ไฟล์ และ terminal ที่นั่นจึงทำงานแบบเนทีฟใน Linux ปิดเพื่อหยุดเพิ่ม host และย้ายโปรเจกต์ host ที่บันทึกไว้จะยังให้บริการโปรเจกต์ต่อ"
         },
         "restartServer": {
-          "confirm": "รีสตาร์ต"
+          "action": "รีสตาร์ตเซิร์ฟเวอร์ Orca…",
+          "title": "รีสตาร์ตเซิร์ฟเวอร์ Orca",
+          "description": "Orca จะรีสตาร์ตเซิร์ฟเวอร์บน host นี้จากการเชื่อมต่อปัจจุบัน และรีสตาร์ตเฉพาะเมื่อไม่มี terminal ทำงานบน host เพราะ terminal ที่ยังเปิดอยู่จะถูกตัดการเชื่อมต่อ ให้ปิดก่อน",
+          "confirm": "รีสตาร์ต",
+          "terminalsUnknown": "Orca ยืนยันไม่ได้ว่ามี terminal ทำงานบน host นี้หรือไม่ จึงไม่ได้รีสตาร์ตเซิร์ฟเวอร์ Orca",
+          "terminalsRunning_one": "terminal {{count}} รายการยังทำงานอยู่บน host นี้ ปิดแล้วรีสตาร์ตเซิร์ฟเวอร์ Orca",
+          "terminalsRunning_other": "terminal {{count}} รายการยังทำงานอยู่บน host นี้ ปิดแล้วรีสตาร์ตเซิร์ฟเวอร์ Orca",
+          "keptChatsRunning": "host นี้ยังมีแชตที่เก็บไว้ ปิดแชตและ terminal ที่ทำงานอยู่ แล้วรีสตาร์ตเซิร์ฟเวอร์ Orca"
+        },
+        "RuntimeRepairDialog": {
+          "title": "จับคู่ {{name}} ใหม่",
+          "submit": "จับคู่ใหม่",
+          "success": "จับคู่กับ {{name}} ใหม่แล้ว",
+          "failed": "จับคู่ใหม่ไม่สำเร็จ",
+          "descriptionShareComputer": "{{name}} ไม่ยอมรับคอมพิวเตอร์นี้แล้ว บน {{name}} ให้เปิด การตั้งค่า → Remote Orca Servers → Share this computer สร้างลิงก์สำหรับ Orca อีกเครื่อง แล้ววางที่นี่"
+        },
+        "usageCredentialHost": {
+          "outdated": "อัปเดต Orca บน {{host}} เพื่อบันทึก key นี้ที่นั่น",
+          "unreachable": "เชื่อมต่อ {{host}} ไม่ได้ จึงไม่ทราบว่ามี key บันทึกไว้ที่นั่นหรือไม่",
+          "storedOnHost": "จัดเก็บบน {{host}}",
+          "miniMaxStorage": "จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน",
+          "cookieNeedsDesktop": "{{host}} ไม่มีแอปเดสก์ท็อป Orca ที่จะส่ง cookie ของเซสชันได้ ให้บันทึก API key แทน",
+          "checking": "กำลังตรวจ {{host}}…",
+          "sealedElsewhereForgettable": "บันทึกโดยแอป Orca อื่นบน {{host}} ซึ่งแอปนี้อ่านไม่ได้ เปลี่ยนในแอปนั้น หรือลืมที่นี่",
+          "unreadableKey": "Orca บน {{host}} อ่าน key ที่บันทึกไว้ไม่ได้ ให้แทนที่หรือลืม",
+          "checkingNoName": "กำลังตรวจเซิร์ฟเวอร์ระยะไกล…",
+          "outdatedNoName": "อัปเดต Orca บนเซิร์ฟเวอร์ระยะไกลเพื่อบันทึก key นี้ที่นั่น",
+          "unreachableNoName": "เชื่อมต่อเซิร์ฟเวอร์ระยะไกลไม่ได้ จึงไม่ทราบว่ามี key บันทึกไว้ที่นั่นหรือไม่",
+          "sealedElsewhereForgettableNoName": "บันทึกโดยแอป Orca อื่นบนเซิร์ฟเวอร์ระยะไกล ซึ่งแอปนี้อ่านไม่ได้ เปลี่ยนในแอปนั้น หรือลืมที่นี่",
+          "unreadableKeyNoName": "Orca บนเซิร์ฟเวอร์ระยะไกลอ่าน key ที่บันทึกไว้ไม่ได้ ให้แทนที่หรือลืม",
+          "miniMaxApiKeyDescription": "วาง API key จากคอนโซล MiniMax → API keys จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน API key มีผลเหนือกว่า cookie"
         },
         "useUsageHostSettings": {
           "updateFailed": "อัปเดตการตั้งค่าบน {{host}} ไม่ได้"
         },
+        "nodeDistMirrorDialog": {
+          "saveFailed": "Orca บันทึก mirror ไม่ได้"
+        },
         "SshPaneToolbar": {
+          "filter": "กรอง host",
+          "sync": "ซิงก์ ~/.ssh/config",
+          "more": "การดำเนินการอื่นของ host SSH",
+          "restoreRemoved": "กู้คืน host ที่นำออก…",
           "selected": "เลือก {{count}} รายการ",
+          "selectAll": "เลือกทั้งหมด {{count}} รายการ",
           "clear": "ล้าง",
           "removeSelected": "นำออก {{count}} รายการ",
+          "restoreRemovedCount": "กู้คืน host ที่นำออก ({{count}})…",
           "hostCount_one": "{{count}} host",
           "hostCount_other": "{{count}} host",
-          "testSelected": "ทดสอบ"
+          "selectMatching": "เลือกที่ตรงกันทั้งหมด {{count}} รายการ",
+          "testSelected": "ทดสอบ",
+          "clearFilter": "ล้างตัวกรอง",
+          "restoreRemovedLoading": "กู้คืน host ที่นำออก",
+          "restoreRemovedNone": "ไม่มี host ที่นำออกให้กู้คืน",
+          "hiddenDeselectedSingular": "ยกเลิกการเลือก host ที่ซ่อน {{count}} รายการ",
+          "hiddenDeselectedPlural": "ยกเลิกการเลือก host ที่ซ่อน {{count}} รายการ"
         },
         "SshRestoreRemovedHosts": {
+          "title": "กู้คืน host ที่นำออกไหม",
+          "description": "host จาก ~/.ssh/config ที่นำออกใน Orca จะกลับมาในการตั้งค่าและในตัวเลือก host ทุกแห่ง",
+          "none": "ไม่มี host จาก ~/.ssh/config ที่นำออก",
           "confirm": "คืนขนาด"
+        },
+        "SshTargetList": {
+          "addedInOrca": "เพิ่มใน Orca",
+          "fromConfig": "จาก ~/.ssh/config",
+          "filteredCount": "{{count}} จาก {{total}}",
+          "selectManualGroup": "เลือก host ทั้งหมดที่เพิ่มใน Orca",
+          "selectConfigGroup": "เลือก host ทั้งหมดจาก ~/.ssh/config"
         },
         "serverList": {
           "addTitle": "เพิ่มเซิร์ฟเวอร์",
+          "installNoHosts": "ไม่มี host SSH ที่ไม่มีเซิร์ฟเวอร์ Orca",
+          "installHostHelp": "เฉพาะ host ที่ไม่มีเซิร์ฟเวอร์ Orca",
+          "addSshHost": "เพิ่ม host SSH",
+          "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
+          "moreActionsTooltip": "การดำเนินการอื่น",
           "hideDetails": "ซ่อนรายละเอียด",
           "details": "รายละเอียด",
           "address": "ที่อยู่",
+          "route": "เส้นทาง",
+          "protocol": "โปรโตคอล",
+          "capabilities": "ความสามารถ",
+          "copied": "คัดลอกข้อผิดพลาดแล้ว",
+          "copyFailed": "คัดลอกข้อผิดพลาดไม่ได้",
           "copyError": "คัดลอกข้อผิดพลาด",
+          "makeDefault": "เปิดโปรเจกต์ใหม่ที่นี่",
+          "sshAccessLinked": "เส้นทาง SSH…",
+          "sshAccess": "เชื่อมต่อผ่าน SSH…",
           "remove": "นำออก…",
           "connecting": "กำลังเชื่อมต่อ…",
+          "disconnecting": "กำลังยกเลิกการเชื่อมต่อ…",
+          "needsUpdate": "ต้องอัปเดต",
+          "unreachable": "เชื่อมต่อไม่ได้",
+          "version": "v{{version}}",
+          "updateAvailable": "มี v{{version}}",
+          "throughSsh": "ผ่าน {{host}} → พอร์ต {{port}}",
+          "manualUpdate": "อัปเดต Orca บน host ของเซิร์ฟเวอร์",
+          "sshTunnelChip": "SSH tunnel",
+          "sshDialogTitle": "เชื่อมต่อ {{name}} ผ่าน SSH",
+          "sshDialogDescription": "ใช้เมื่อเชื่อมต่อเซิร์ฟเวอร์โดยตรงไม่ได้ Orca จะเปิด tunnel ผ่าน host SSH",
           "thisComputer": "คอมพิวเตอร์เครื่องนี้",
           "updateAll": "อัปเดตทั้งหมด",
           "addServer": "เพิ่มเซิร์ฟเวอร์",
+          "pasteAccessLink": "วางลิงก์เข้าถึง",
           "checkForUpdates": "ตรวจหาอัปเดต",
+          "movePaused": "หยุดการย้ายชั่วคราว",
+          "shareTitle": "แชร์คอมพิวเตอร์นี้",
           "unreachableLead": "Orca เชื่อมต่อเซิร์ฟเวอร์นี้ไม่ได้",
+          "updateFailedLead": "การอัปเดตล่าสุดไม่เสร็จ",
+          "unreachableHint": "ตรวจว่า Orca ทำงานอยู่บนเซิร์ฟเวอร์ และคอมพิวเตอร์นี้เข้าถึงที่อยู่ของเซิร์ฟเวอร์ได้",
+          "tailscaleTip": "นี่คือที่อยู่ Tailscale คอมพิวเตอร์ทั้งสองเครื่องจึงต้องลงชื่อเข้าใช้ tailnet เดียวกัน",
+          "loopbackTip": "ที่อยู่ 127.0.0.1 ใช้ได้ผ่าน SSH tunnel เท่านั้น",
+          "lastSeen": "เห็นล่าสุด {{when}}",
           "retry": "ลองอีกครั้ง",
           "cloudVm": "Cloud VM",
+          "addDescriptionShort": "วางลิงก์เข้าถึงจาก Share this computer บนเครื่องอีกเครื่อง",
+          "installHostPlaceholder": "เลือก host SSH ที่ไม่มี Orca",
+          "oneActiveLink": "ลิงก์ที่ใช้งานอยู่ 1 รายการ",
+          "activeLinks": "ลิงก์ที่ใช้งานอยู่ {{value0}} รายการ",
+          "shareDialogDescriptionRuns": "ทุกคนที่มีลิงก์จะรันคำสั่งในนามคุณบนคอมพิวเตอร์นี้ได้จนกว่าจะเพิกถอน",
+          "shownAs": "แสดงต่อผู้อื่นเป็น {{name}}",
           "editName": "แก้ไข",
+          "hideError": "ซ่อนข้อผิดพลาด",
+          "showError": "แสดงข้อผิดพลาด",
+          "neverConnected": "ไม่เคยเชื่อมต่อ",
+          "installNamePlaceholder": "เหมือน host SSH",
+          "setUpDone": "ตั้งค่า Orca บน {{name}} แล้ว",
+          "settingUpInBackground": "กำลังตั้งค่า Orca บน {{name}} ในเบื้องหลัง จะแสดงในรายการเมื่อพร้อม",
+          "setUpOnSshHost": "ตั้งค่า Orca บน host SSH",
           "setUp": "ตั้งค่า",
+          "overYourSsh": "ผ่านการเชื่อมต่อ SSH ของคุณ",
+          "newerThanApp": "ใหม่กว่าแอปนี้ (v{{version}})",
+          "installViaSsh": "ติดตั้งผ่าน SSH",
           "manageShare": "จัดการ",
+          "share": "แชร์",
           "serversCaption": "เซิร์ฟเวอร์",
           "updatesCount_one": "อัปเดต {{count}} รายการ",
           "updatesCount_other": "อัปเดต {{count}} รายการ",
+          "defaultHostFallback": "โปรเจกต์ใหม่จะเปิดบน {{name}}",
+          "useThisComputer": "ใช้คอมพิวเตอร์นี้",
+          "notShared": "ไม่ได้แชร์",
+          "sharedLinks_one": "แชร์อยู่ · {{count}} ลิงก์",
+          "sharedLinks_other": "แชร์อยู่ · {{count}} ลิงก์",
           "add": "เพิ่ม",
-          "noServers": "ไม่มีเซิร์ฟเวอร์"
+          "noServers": "ไม่มีเซิร์ฟเวอร์",
+          "makeLocalDefault": "เปิดโปรเจกต์ใหม่บนคอมพิวเตอร์นี้",
+          "updateArrow": "→ {{version}}"
         },
         "sshBulkRemove": {
-          "failedCount": "ล้มเหลว {{count}} รายการ"
+          "removedCount": "นำออก {{count}} รายการ",
+          "skippedCount": "ข้าม {{count}} รายการ",
+          "failedCount": "ล้มเหลว {{count}} รายการ",
+          "skippedManaged": "{{label}} มีเซิร์ฟเวอร์ Orca",
+          "skippedWorkspaces": "{{label}} มี workspace",
+          "skippedHint": "นำ host ที่ข้ามออกทีละรายการเพื่อเลือกว่าจะทำอย่างไรกับ host เหล่านั้น"
         },
         "sshBulkTest": {
-          "failed": "ล้มเหลว {{count}} รายการ"
+          "passed": "เข้าถึงได้ {{count}} รายการ",
+          "failed": "ล้มเหลว {{count}} รายการ",
+          "alreadyConnected": "เชื่อมต่ออยู่แล้ว {{count}} รายการ"
+        },
+        "networkAddress": {
+          "tailscale": "Tailscale · {{address}}",
+          "lan": "เครือข่ายภายใน · {{address}}",
+          "loopback": "คอมพิวเตอร์นี้ · {{address}}"
+        },
+        "BundledSkillInstallStatus": {
+          "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์เพื่อติดตั้ง skill ของเซิร์ฟเวอร์",
+          "connectHost": "เชื่อมต่อ host SSH นี้เพื่อติดตั้ง skill ของ host"
         },
         "OrchestrationSkillPromptDialog": {
-          "f08d45293d": "คัดลอกคำสั่ง"
+          "d3dc559225": "คัดลอกคำสั่งติดตั้งไม่สำเร็จ",
+          "f08d45293d": "คัดลอกคำสั่ง",
+          "b99f375eb2": "เรียกใช้คำสั่งนี้ใน terminal เพื่อติดตั้ง skill orchestration สำหรับ agent",
+          "2914abcfa2": "ติดตั้ง skill orchestration",
+          "1bdce1911e": "คัดลอกคำสั่งติดตั้ง skill orchestration",
+          "239bf9132b": "คัดลอกคำสั่งติดตั้งแล้ว"
+        },
+        "bundledSkillSetupCopy": {
+          "installForAgent": "ติดตั้งสำหรับ {{value0}}",
+          "installForMore": "ติดตั้งสำหรับ agent อีก {{value0}} ตัว",
+          "installedForAgent": "ติดตั้งสำหรับ {{value0}} แล้ว",
+          "installedForMore": "ติดตั้งสำหรับ agent อีก {{value0}} ตัวแล้ว",
+          "installedForAgents": "ติดตั้งสำหรับ agent {{value0}} ตัวแล้ว",
+          "replacedWithBackup": "แทนที่แล้ว · สำเนาของคุณถูกบันทึกเป็นข้อมูลสำรอง",
+          "attentionUnwritable": "ต้องตรวจดู · Orca เขียนไปยัง {{folder}} ไม่ได้",
+          "attentionBusy": "ต้องตรวจดู · การติดตั้ง skill อื่นยังทำไม่เสร็จที่นี่",
+          "attentionUnreadable": "ต้องตรวจดู · Orca อ่านไฟล์บางไฟล์ในสำเนานี้ไม่ได้",
+          "attentionOther": "ต้องตรวจดู · มี skill อื่นใช้ชื่อนี้อยู่แล้ว",
+          "attentionSharedNotCurrent": "ต้องตรวจดู · สำเนาที่ใช้ร่วมกันซึ่งโฟลเดอร์นี้ใช้ไม่ใช่ของ Orca",
+          "resultUpdateSkippedPlaces": "{{result}} · ข้ามการอัปเดตใน {{places}} แห่ง: {{reason}}",
+          "resultUpdateSkippedAgent": "{{result}} · ข้ามการอัปเดตใน {{agent}}: {{reason}}",
+          "attentionDiffersFromOrca": "ต้องตรวจดู · สำเนานี้ต่างจากของ Orca",
+          "replaceMovesCopyToBackup": "การแทนที่จะย้ายสำเนาปัจจุบัน รวมถึงไฟล์เพิ่มเติม ไปเป็นข้อมูลสำรอง",
+          "replaceMovesCopyToFolder": "การแทนที่จะย้ายสำเนาปัจจุบัน รวมถึงไฟล์เพิ่มเติม ไปยัง {{folder}}",
+          "replaceMovesCopyToFolderOnHost": "การแทนที่จะย้ายสำเนาปัจจุบัน รวมถึงไฟล์เพิ่มเติม ไปยัง {{folder}} บน {{host}}"
+        },
+        "recoverServer": {
+          "action": "กู้คืนเซิร์ฟเวอร์…"
         },
         "claudeSubagentNavigation": {
+          "title": "การนำทาง subagent ของ Claude",
+          "description": "เปิด subagent ของ Claude จากแถบด้านข้าง เพิ่มปุ่มลัดใน keybindings.json ของ Claude และโหลด mod ของ Orca ในบานหน้าต่าง Orca ใหม่ ต้องใช้ Claude 2.1.300+ และ hook สถานะ การปิดจะนำปุ่มลัดของ Orca ออก ส่วนปุ่มลัดที่ลบเองจะยังถูกลบอยู่",
           "search": {
+            "subagent": "subagent",
             "navigation": "navigation การนำทาง",
+            "plugin": "plugin",
+            "mod": "mod",
             "shortcut": "shortcut ปุ่มลัด"
           }
         },
+        "AppearanceThemeControl": {
+          "useTerminalTheme": "ใช้สีของธีม",
+          "dynamic": "dynamic ไดนามิก",
+          "browseThemes": "เรียกดูธีม",
+          "moreThemes": "ธีมเพิ่มเติม",
+          "moreThemesLoading": "กำลังโหลดธีม…",
+          "installingTheme": "กำลังติดตั้ง {{value0}}…",
+          "searchThemes": "ค้นหาธีม…",
+          "noThemes": "ไม่มีธีมที่ตรงกับการค้นหา",
+          "7ad388ec82": "ตาม terminal"
+        },
         "AppearanceInterfaceSection": {
           "pluginIconTheme": {
-            "builtIn": "มีในตัว"
+            "title": "ธีมไอคอน",
+            "description": "ไอคอนไฟล์และโฟลเดอร์จาก plugin ที่เปิดใช้",
+            "builtIn": "มีในตัว",
+            "search": "ค้นหาธีมไอคอน…"
           },
           "lightTheme": "ธีมสว่าง",
-          "darkTheme": "ธีมมืด"
+          "darkTheme": "ธีมมืด",
+          "languageUnavailable": "{{value0}} (ใช้ไม่ได้)",
+          "themeSlot": {
+            "description": "สีของแอปสำหรับโหมดนี้"
+          }
+        },
+        "notification": {
+          "settings": {
+            "copy": {
+              "macFailureTitle": "macOS ไม่ได้แสดงการแจ้งเตือน",
+              "macFailureDescription": "เปิด Allow notifications สำหรับ Orca ใน System Settings",
+              "windowsFailureTitle": "Windows ไม่ได้แสดงการแจ้งเตือน",
+              "windowsFailureDescription": "เปิดการแจ้งเตือนสำหรับ Orca ใน Windows Settings"
+            }
+          }
         },
         "editorTypography": {
           "fontSizeUnit": "px",
@@ -10507,37 +10872,183 @@
           "ligaturesOff": "ปิด",
           "ligaturesAuto": "อัตโนมัติ",
           "ligaturesOn": "เปิด",
+          "fontSmoothingGrayscale": "ระดับสีเทา",
           "fontSmoothingNative": "แบบเนทีฟ",
           "typographyKw": "typography",
+          "fontSizeDesc": "ขนาดพื้นฐานสำหรับตัวแก้ไขไฟล์และมุมมอง diff เว้นว่างเพื่อใช้ขนาดฟอนต์ของ terminal",
+          "sizeKw": "size ขนาด",
+          "fontWeightDesc": "น้ำหนักสำหรับตัวแก้ไขไฟล์และมุมมอง diff เว้นว่างเพื่อใช้น้ำหนักปกติ (400)",
           "weightKw": "weight น้ำหนัก",
+          "boldKw": "bold ตัวหนา",
+          "lineHeightDesc": "ระยะห่างบรรทัดเป็นตัวคูณของขนาดฟอนต์ตัวแก้ไข ค่าตั้งแต่ 8 ขึ้นไปจะถือเป็นพิกเซล เว้นว่างหรือ 0 เพื่อใช้ระยะห่างอัตโนมัติ",
           "lineHeightKw": "line height ความสูงบรรทัด",
           "spacingKw": "spacing ระยะห่าง",
+          "ligaturesDesc": "แสดง ligature เช่น => และ !== ในตัวแก้ไขไฟล์และมุมมอง diff",
           "ligaturesKw": "ligatures ligature",
           "ligatureKw": "ligature",
-          "fontFeaturesKw": "font features ฟีเจอร์ฟอนต์"
+          "fontFeaturesKw": "font features ฟีเจอร์ฟอนต์",
+          "fontSmoothingDesc": "วิธีที่ terminal และตัวแก้ไขโค้ดทำให้ข้อความเรียบ แบบเนทีฟจะวาดตัวอักษรหนากว่า ใกล้เคียงกับ terminal อื่นบน macOS",
+          "smoothingKw": "smoothing การทำให้เรียบ",
+          "antialiasingKw": "antialiasing",
+          "thinKw": "thin text ข้อความบาง",
+          "d4b7264499": "การทำให้ฟอนต์เรียบ",
+          "8e8a87f9ed": "ความสูงบรรทัดของตัวแก้ไข",
+          "83db4f82b0": "ligature ของฟอนต์ตัวแก้ไข",
+          "09d72edc6f": "น้ำหนักฟอนต์ตัวแก้ไข",
+          "253fc29ebb": "ขนาดฟอนต์ตัวแก้ไข"
+        },
+        "FontAutocomplete": {
+          "installedFontsUnavailable": "แสดงรายการฟอนต์ที่ติดตั้งไม่ได้ พิมพ์ชื่อฟอนต์ที่ติดตั้งไว้เพื่อใช้งาน"
         },
         "TerminalConfigImportModal": {
-          "kitty_title": "นำเข้าจาก Kitty"
+          "kitty_title": "นำเข้าจาก Kitty",
+          "kitty_description": "ตรวจทานการตั้งค่าที่จะนำเข้าจาก kitty.conf และไฟล์ที่ไฟล์นั้น include",
+          "kitty_not_found": "ไม่พบ kitty.conf บนคอมพิวเตอร์นี้ เลือกไฟล์ config เพื่อนำเข้าจากตำแหน่งอื่น"
+        },
+        "SettingsSearchableSelect": {
+          "noMatches": "ไม่มีรายการที่ตรงกัน",
+          "searchHosts": "ค้นหา host…",
+          "searchLanguages": "ค้นหาภาษา…"
+        },
+        "accountsPaneActionErrors": {
+          "codexSignInTimedOut": "การลงชื่อเข้าใช้ Codex ใช้เวลานานเกินไป โปรดลองอีกครั้ง",
+          "codexSignInUnavailable": "การลงชื่อเข้าใช้ Codex ใช้ไม่ได้ชั่วคราว โปรดลองอีกครั้งในอีกหนึ่งนาที",
+          "claudeSignInFailed": "ลงชื่อเข้าใช้ Claude ไม่สำเร็จ โปรดลองอีกครั้ง",
+          "claudeCliNotFound": "ไม่พบ Claude Code CLI ติดตั้ง Claude Code และตรวจให้แน่ใจว่า `{{command}}` อยู่ใน {{pathVariable}} (รีสตาร์ต Orca หากเพิ่งติดตั้ง) แล้วลองอีกครั้ง"
         },
         "StatusBarUsageFormatSetting": {
-          "reset": "รีเซ็ต"
+          "reset": "รีเซ็ต",
+          "previewLabel": "ตัวอย่าง",
+          "previewBuiltin": "เว้นว่างเพื่อใช้รูปแบบในตัวของ Orca",
+          "placeholder": {
+            "provider": "ชื่อผู้ให้บริการ",
+            "plan": "แพ็กเกจ (Codex)",
+            "windows": "เปอร์เซ็นต์ของช่วงเวลา",
+            "reset": "เวลาจนถึงการรีเซ็ต เช่น 3h 15m",
+            "resetAt": "เวลารีเซ็ตตามนาฬิกา เช่น 20:50",
+            "optional": "ละไว้เมื่อ placeholder ภายในว่าง",
+            "namedUsagePools": "โควตาการใช้งานที่มีชื่อ เช่น โควตาแพ็กเกจของ Antigravity และ Cursor"
+          }
         },
         "DeepSeekAccountsSection": {
           "title": "DeepSeek API",
           "subtitle": "ติดตามยอดเงินเติมล่วงหน้าของ DeepSeek API ในแถบสถานะและบนมือถือ",
+          "consoleLink": "รับ API key",
+          "detailsUnavailable": "อ่านรายละเอียด API key ของ DeepSeek ได้เฉพาะบนคอมพิวเตอร์ที่รัน Orca",
+          "keyStored": "บันทึก API key แล้ว",
+          "keyStoredHelp": "จัดเก็บในเครื่องและส่งไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น มีผลเหนือกว่า DEEPSEEK_API_KEY",
+          "keyStoredOnHostHelp": "จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น มีผลเหนือกว่า DEEPSEEK_API_KEY",
+          "keyStoredOnHostHelpNoName": "จัดเก็บบนเซิร์ฟเวอร์ระยะไกลและส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น มีผลเหนือกว่า DEEPSEEK_API_KEY",
+          "usingEnv": "ใช้ DEEPSEEK_API_KEY จากสภาพแวดล้อม",
+          "usingEnvHelp": "Orca อ่าน DEEPSEEK_API_KEY จากสภาพแวดล้อมของคอมพิวเตอร์นี้ บันทึก key ด้านล่างเพื่อแทนที่",
+          "usingEnvOnHostHelp": "Orca อ่าน DEEPSEEK_API_KEY จากสภาพแวดล้อมของ {{host}} บันทึก key ด้านล่างเพื่อแทนที่",
+          "usingEnvOnHostHelpNoName": "Orca อ่าน DEEPSEEK_API_KEY จากสภาพแวดล้อมของเซิร์ฟเวอร์ระยะไกล บันทึก key ด้านล่างเพื่อแทนที่",
+          "notConfigured": "ไม่ได้ลิงก์ API key ของ DeepSeek",
+          "notConfiguredHelp": "บันทึก API key ของ DeepSeek ด้านล่าง หรือตั้งค่า DEEPSEEK_API_KEY ในสภาพแวดล้อม",
+          "notConfiguredOnHostHelp": "บันทึก API key ของ DeepSeek ด้านล่าง หรือตั้งค่า DEEPSEEK_API_KEY บน {{host}}",
+          "notConfiguredOnHostHelpNoName": "บันทึก API key ของ DeepSeek ด้านล่าง หรือตั้งค่า DEEPSEEK_API_KEY บนเซิร์ฟเวอร์ระยะไกล",
+          "refreshBalance": "รีเฟรชยอดคงเหลือ",
+          "hostOnly": "เปลี่ยน API key ของ DeepSeek ในแอปเดสก์ท็อปบนคอมพิวเตอร์ที่รัน Orca",
           "keyTitle": "API key",
           "notSaved": "ยังไม่บันทึก",
+          "keyPlaceholder": "วาง API key ของ DeepSeek (sk-...)",
           "replace": "แทนที่",
-          "forgetKey": "ลืม key"
+          "forgetKey": "ลืม key",
+          "keyHelp": "ใช้แบบอ่านอย่างเดียวกับ GET api.deepseek.com/user/balance เพื่อแสดงยอดคงเหลือ USD หรือ CNY",
+          "balanceTitle": "ยอดคงเหลือของบัญชี",
+          "balanceDescription": "ยอดเงินเติมล่วงหน้าแบบสดของบัญชี DeepSeek API ที่ลิงก์ไว้",
+          "keyDescription": "วาง API key จาก platform.deepseek.com จัดเก็บในเครื่อง เข้ารหัสเมื่อ OS รองรับ และส่งไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
+          "keyOnHostDescription": "วาง API key จาก platform.deepseek.com จัดเก็บบน {{host}} และส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
+          "keyOnHostDescriptionNoName": "วาง API key จาก platform.deepseek.com จัดเก็บบนเซิร์ฟเวอร์ระยะไกลและส่งจากที่นั่นไปยัง api.deepseek.com เพื่อตรวจยอดคงเหลือเท่านั้น",
+          "keySaved": "บันทึก API key ของ DeepSeek แล้ว",
+          "keySaveFailed": "อัปเดต API key ของ DeepSeek ไม่สำเร็จ"
         },
         "CopilotAccountsSection": {
+          "source": {
+            "ghCli": "GitHub CLI",
+            "cliCache": "แคชของ Copilot CLI"
+          },
+          "title": "GitHub Copilot",
+          "subtitle": "แสดงการใช้เครดิต AI ของการลงชื่อเข้าใช้ Copilot CLI บนคอมพิวเตอร์นี้ Orca ไม่ใช้หรือจัดเก็บ token ของ GitHub",
+          "settingsLink": "การตั้งค่า Copilot",
           "loading": "กำลังโหลด…",
           "signedIn": "ลงชื่อเข้าใช้แล้ว",
+          "signedInFrom": "ลงชื่อเข้าใช้แล้ว Orca อ่านเครดิต AI จาก {{source}}",
+          "signedInGeneric": "ลงชื่อเข้าใช้ผ่าน Copilot CLI บนคอมพิวเตอร์นี้แล้ว",
+          "ghMismatch": "GitHub CLI ลงชื่อเข้าใช้เป็น @{{ghLogin}} กำลังใช้แคชของ Copilot CLI สำหรับ @{{copilotLogin}}",
+          "signedOut": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI บนคอมพิวเตอร์นี้",
+          "signedOutHelp": "เรียกใช้ copilot login ใน terminal แล้วคลิก รีเฟรชการใช้งาน ที่นี่",
+          "statusLoadFailed": "อ่านการลงชื่อเข้าใช้ Copilot CLI ไม่ได้",
           "refreshUsage": "รีเฟรชการใช้งาน",
+          "usageTitle": "เครดิต AI",
+          "usageDescription": "แถบสถานะแสดงเครดิต AI ที่เหลือ Chat และ Completions จะแสดงในรายละเอียดการใช้งาน",
+          "aicRemaining": "เครดิต AI ที่เหลือ",
           "resets": "รีเซ็ต {{when}}",
           "staleUsage": "การใช้งานล่าสุดที่ทราบ — การรีเฟรชล่าสุดล้มเหลว: {{reason}}",
           "usageLabel": "การใช้งาน",
-          "bucketChat": "แชต"
+          "noAllowance": "Copilot ไม่ได้รายงานโควตาเครดิต AI ของบัญชีนี้",
+          "bucketChat": "แชต",
+          "bucketCompletions": "Completions"
+        },
+        "RemoteCliUsageAccountsSection": {
+          "signedInOnHost": "ลงชื่อเข้าใช้บน {{server}} แล้ว",
+          "grokSubtitle": "แสดงการใช้งาน Grok CLI ที่ {{server}} รายงาน",
+          "cursorSubtitle": "แสดงการใช้งานแพ็กเกจ Cursor ที่ {{server}} รายงาน",
+          "copilotSubtitle": "แสดงการใช้เครดิต AI ของ GitHub Copilot ที่ {{server}} รายงาน",
+          "grokSignedOut": "ยังไม่ได้ลงชื่อเข้าใช้ Grok CLI บน {{server}}",
+          "grokSignedOutHelp": "เรียกใช้ grok login บน {{server}} แล้วคลิก รีเฟรชการใช้งาน ที่นี่",
+          "cursorSignedOut": "ไม่พบการลงชื่อเข้าใช้ Cursor บน {{server}}",
+          "cursorSignedOutHelp": "ลงชื่อเข้าใช้ด้วย Cursor IDE หรือเรียกใช้ cursor-agent login บน {{server}} แล้วคลิก รีเฟรชการใช้งาน ที่นี่",
+          "copilotSignedOut": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI บน {{server}}",
+          "copilotSignedOutHelp": "เรียกใช้ copilot login บน {{server}} แล้วคลิก รีเฟรชการใช้งาน ที่นี่"
+        },
+        "TerminalConfigImport": {
+          "applyFailed": "ใช้การตั้งค่าไม่สำเร็จ"
+        },
+        "settingLabels": {
+          "claudeCodeThemeSync": "ให้ Claude Code ตรงกับธีม terminal",
+          "editorFontFamily": "ตระกูลฟอนต์ตัวแก้ไข",
+          "primarySelectionMiddleClickPaste": "คลิกกลางเพื่อวางจากส่วนที่เลือก",
+          "terminalBackgroundOpacity": "ความทึบของพื้นหลัง",
+          "terminalBoldBrightColors": "ตัวหนาเป็นสีสว่าง",
+          "terminalColorOverrides": "การแทนที่สี",
+          "terminalColorOverridesLight": "การแทนที่สีโหมดสว่าง",
+          "terminalCursorBlink": "เคอร์เซอร์กะพริบ",
+          "terminalCursorOpacity": "ความทึบของเคอร์เซอร์",
+          "terminalCursorStyle": "รูปแบบเคอร์เซอร์",
+          "terminalCustomThemes": "ธีมที่นำเข้า",
+          "terminalDividerColorDark": "สีเส้นแบ่ง (มืด)",
+          "terminalDividerColorLight": "สีเส้นแบ่ง (สว่าง)",
+          "terminalFastScrollSensitivity": "ความเร็วการเลื่อนแบบเร็ว",
+          "terminalFocusFollowsMouse": "โฟกัสตามเมาส์",
+          "terminalFontFamily": "ตระกูลฟอนต์",
+          "terminalFontSize": "ขนาดฟอนต์",
+          "terminalFontWeight": "น้ำหนักฟอนต์",
+          "terminalInactivePaneOpacity": "ความทึบของบานหน้าต่างที่ไม่ได้ใช้งาน",
+          "terminalInlineImages": "รูปภาพในบรรทัด",
+          "terminalLineHeight": "ความสูงบรรทัด",
+          "terminalMinimumContrastRatio": "คอนทราสต์สี",
+          "terminalMouseHideWhileTyping": "ซ่อนเมาส์ขณะพิมพ์",
+          "terminalPaddingX": "ระยะขอบใน X",
+          "terminalPaddingY": "ระยะขอบใน Y",
+          "terminalScrollOnUserInput": "เลื่อนไปล่างสุดเมื่อป้อนข้อมูล",
+          "terminalScrollSensitivity": "ความเร็วการเลื่อนปกติ",
+          "terminalThemeDark": "ธีม terminal",
+          "terminalThemeLight": "ธีม terminal โหมดสว่าง",
+          "terminalTuiScrollSensitivity": "ความเร็วการเลื่อนของ TUI",
+          "terminalUseSeparateLightTheme": "ธีมโหมดสว่างแยก",
+          "terminalWordSeparator": "ตัวคั่นคำ",
+          "windowMaterial": "วัสดุหน้าต่าง"
+        },
+        "RepositorySourceControlAiLabels": {
+          "customizedForRepo": "ปรับแต่งสำหรับ repository นี้",
+          "usingGlobalSettings": "ใช้การตั้งค่าส่วนกลาง",
+          "repoCustomPrompt": "prompt กำหนดเองของ repository",
+          "orcaDefaultPrompt": "prompt เริ่มต้นของ Orca",
+          "globalCustomPrompt": "prompt กำหนดเองส่วนกลาง",
+          "noArgs": "ไม่มีอาร์กิวเมนต์",
+          "repoCustomArgs": "อาร์กิวเมนต์กำหนดเองของ repository",
+          "globalCustomArgs": "อาร์กิวเมนต์กำหนดเองส่วนกลาง"
         }
       },
       "right": {
@@ -10561,6 +11072,7 @@
             "98a79948b3": "คัดลอก"
           },
           "HostedReviewActions": {
+            "9845a71e17": "การดำเนินการอื่น",
             "2bfaf4379c": "การดำเนินการเพิ่มเติมของ {{value0}}",
             "d2ca293f3d": "กำลังทำงาน...",
             "draftMoreActions": "การดำเนินการเพิ่มเติมของ {{value0}}"
@@ -10574,6 +11086,7 @@
             "a103dae837": "เพิ่ม",
             "6bc058dbe1": "พอร์ต",
             "c7b4702b7b": "workspace",
+            "b1ff94fa27": "โปรโตคอล",
             "1c1c18cefc": "ที่อยู่",
             "f9528da632": "หยุดโปรเซส",
             "d41a8241ec": "พอร์ต",
@@ -10598,6 +11111,7 @@
           "SourceControl": {
             "conflictsSection": "ขัดแย้ง",
             "286dbda4d6": "ลองอีกครั้ง",
+            "4d6e1fd7f3": "การดำเนินการอื่น",
             "b94112eb9e": "ข้อความ commit",
             "e64a632456": "main",
             "cc474e0b8c": "โน้ต",
@@ -10610,7 +11124,8 @@
             "rebaseStepUnreadableShort": "ตรวจหาไม่สำเร็จ",
             "rebaseRetryInspect": "ลองอีกครั้ง",
             "scopeNone": "ไม่มี",
-            "scopeRetryCommits": "ลองอีกครั้ง"
+            "scopeRetryCommits": "ลองอีกครั้ง",
+            "operationMoreActions": "การดำเนินการอื่น"
           },
           "SourceControlAgentActionDialogForm": {
             "7ec6abbf2a": "รีเซ็ต",
@@ -10731,6 +11246,7 @@
           },
           "AiVaultSessionRow": {
             "recoverableBadge": "ยังไม่บันทึก",
+            "copySessionId": "คัดลอก Session ID",
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
@@ -11139,9 +11655,13 @@
         "EditorPanelHeader": {
           "84cdc0794b": "เปลี่ยนชื่อ"
         },
+        "EditorPanelMarkdownActionsMenu": {
+          "561251019a": "การดำเนินการอื่น"
+        },
         "EditorViewToggle": {
           "e408aa9cd5": "ตาราง",
           "ac3bb87913": "แก้ไข",
+          "0d193dc03c": "ตัวอย่าง",
           "4d6ccb7ba6": "แหล่งที่มา"
         },
         "ImageDiffViewer": {
@@ -11168,6 +11688,9 @@
         "PdfViewer": {
           "2b6eb1ccd6": "ซูมเข้า",
           "fa5d096b00": "ซูมออก"
+        },
+        "RichMarkdownAnnotationOverlay": {
+          "6f2f3a6001": "เพิ่มบันทึกการรีวิว"
         },
         "RichMarkdownCodeBlock": {
           "232d9ed853": "คัดลอกแล้ว",
@@ -11232,6 +11755,10 @@
           "b7f5e2c91a": "รีเฟรช",
           "ee07b33924": "ไม่ทราบ"
         },
+        "CheckRunJobs": {
+          "stepsSkipped_one": "ข้าม {{count}} รายการ",
+          "stepsSkipped_other": "ข้าม {{count}} รายการ"
+        },
         "ExternalFileChangeBanner": {
           "d1e830fa22": "เลิกทำ"
         },
@@ -11253,6 +11780,7 @@
           "empty": "ไม่มีอะไรให้คัดลอก"
         },
         "HtmlDocPreview": {
+          "copyDocumentPathControl": "คัดลอก path ไฟล์",
           "documentPathCopied": "คัดลอกแล้ว",
           "openExternallyControl": "เปิดด้วยแอปเริ่มต้น",
           "dismissAccessRequest": "ปิด"
@@ -11413,6 +11941,8 @@
             "ac39b9366b": "ส่ง",
             "781d6459ad": "ลองอีกครั้ง",
             "2fdca7df09": "ปิด",
+            "fc9be38f6f": "ใส่หมายเหตุองค์ประกอบของหน้า",
+            "fdfc7fe0ef": "จับองค์ประกอบของหน้า",
             "0e080d820e": "โหลดใหม่",
             "40edfa75cb": "กลับ",
             "90d021f2ad": "เพิ่ม",
@@ -11537,6 +12067,7 @@
         "hostStatus": {
           "authority": {
             "fresh": "เป็นเวอร์ชันล่าสุดแล้ว",
+            "unavailable": "เชื่อมต่อไม่ได้",
             "incompatible": "อัปเดตเซิร์ฟเวอร์"
           },
           "execution": {
@@ -11655,6 +12186,9 @@
         "FolderWorkspaceSourceControl": {
           "changeCount_one": "{{count}} การเปลี่ยนแปลง",
           "changeCount_other": "{{count}} การเปลี่ยนแปลง"
+        },
+        "FolderWorkspaceEmptyState": {
+          "createWorktree": "สร้าง worktree"
         },
         "checksPanel": {
           "commentTime": {
@@ -11795,7 +12329,8 @@
         }
       },
       "ComposerParentWorktreePicker": {
-        "none": "ไม่มี"
+        "none": "ไม่มี",
+        "noMatches": "ไม่มีรายการที่ตรงกัน"
       },
       "browserPane": {
         "workspaceDoc": {
@@ -11949,6 +12484,7 @@
       "theme": {
         "looks": {
           "activeNow": "ตอนนี้",
+          "moreThemes": "ธีมเพิ่มเติม",
           "themes": "ธีม"
         }
       },
@@ -12035,11 +12571,15 @@
         "countAgents_one": "agent {{count}} รายการ",
         "countAgents_other": "agent {{count}} รายการ"
       },
+      "find": {
+        "label": "ค้นหาในแชต"
+      },
       "copyMessage": {
         "copied": "คัดลอกแล้ว"
       },
       "loadingEarlier": "กำลังโหลด…",
       "loadEarlierRetry": "ลองอีกครั้ง",
+      "railMatchCount": "{{count}} จาก {{total}}",
       "question": {
         "sending": "กำลังส่ง…",
         "back": "กลับ"
@@ -12116,9 +12656,12 @@
       "usageLimitActions": {
         "hideDetails": "ซ่อนรายละเอียด",
         "showDetails": "แสดงรายละเอียด",
-        "copyError": "คัดลอกข้อผิดพลาด"
+        "copyError": "คัดลอกข้อผิดพลาด",
+        "more": "การดำเนินการอื่น"
       },
       "textAttachmentPreview": {
+        "saveFile": "บันทึกไฟล์",
+        "moreActions": "การดำเนินการอื่น",
         "openInOrcaBrowser": "เปิดในเบราว์เซอร์ของ Orca"
       },
       "composerWorkspace": {
@@ -12168,7 +12711,9 @@
       "memoryUpdated": {
         "added": "เพิ่มแล้ว",
         "summaryChanges_one": "{{count}} การเปลี่ยนแปลง",
-        "summaryChanges_other": "{{count}} การเปลี่ยนแปลง"
+        "summaryChanges_other": "{{count}} การเปลี่ยนแปลง",
+        "summaryRemoved_one": "นำออก {{count}} รายการ",
+        "summaryRemoved_other": "นำออก {{count}} รายการ"
       },
       "automationRun": {
         "github": "GitHub",
@@ -12237,6 +12782,9 @@
         "clear": "ล้าง",
         "discard": "ละทิ้ง",
         "remove": "นำออก",
+        "removed": "นำออก {{count}} รายการ",
+        "removed_one": "นำออก {{count}} รายการ",
+        "removed_other": "นำออก {{count}} รายการ",
         "title": "โน้ต",
         "undo": "เลิกทำ",
         "zoomIn": "ซูมเข้า",
@@ -12252,6 +12800,9 @@
         },
         "review": {
           "refresh": "รีเฟรช"
+        },
+        "selectAll": {
+          "all": "เลือกทั้งหมด {{count}} รายการ"
         },
         "runCard": {
           "minimize": "ย่อหน้าต่าง",
@@ -12269,6 +12820,11 @@
       "agent": "agent",
       "copyPrompt": "คัดลอก prompt"
     },
+    "terminalPane": {
+      "TerminalContextMenu": {
+        "copySessionId": "คัดลอก Session ID"
+      }
+    },
     "settings": {
       "terminal": {
         "clipboard": {
@@ -12284,6 +12840,7 @@
           "typing": "typing การพิมพ์",
           "input": "input การป้อนข้อมูล",
           "scrollback": "scrollback",
+          "bold": "bold ตัวหนา",
           "ansi": "ansi",
           "remote": "remote ระยะไกล",
           "ssh": "ssh",
@@ -12375,6 +12932,7 @@
           "workspaceCount_other": "{{count}} workspace"
         },
         "activity": {
+          "removedCount": "นำออก {{count}} รายการ",
           "failedCount": "ล้มเหลว {{count}} รายการ",
           "showMore": "แสดงเพิ่มอีก {{count}}",
           "showFewer": "แสดงน้อยลง"
@@ -12690,6 +13248,7 @@
       "locationGlobal": "global ส่วนกลาง",
       "apiKeyReplace": "แทนที่ key",
       "apiKeyRemove": "นำออก",
+      "apiKeyGet": "รับ API key",
       "location": "ตำแหน่ง",
       "environment": "สภาพแวดล้อม",
       "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
@@ -12733,6 +13292,7 @@
       "clearButton": "ล้าง"
     },
     "rowMenu": {
+      "moreActions": "การดำเนินการอื่น",
       "moreActionsFor": "การดำเนินการเพิ่มเติมสำหรับ {{label}}",
       "remove": "นำออก…"
     }
@@ -12791,6 +13351,9 @@
     }
   },
   "jira": {
+    "prompt": {
+      "preview": "ตัวอย่าง"
+    },
     "transitions": {
       "retry": "ลองอีกครั้ง",
       "comment": "ความคิดเห็น",
@@ -12854,6 +13417,7 @@
       "agents": "agent"
     },
     "homeFolder": "โฟลเดอร์หลักของผู้ใช้",
+    "moreActions": "การดำเนินการอื่น",
     "teammateTerminal": "terminal",
     "cleanup": {
       "workspacesTitle": "workspace"
@@ -12861,14 +13425,94 @@
   },
   "keybindings": {
     "title": {
+      "worktreePalette": "ค้นหาทุกอย่าง",
+      "worktreeNavigateUp": "worktree ก่อนหน้า",
+      "worktreeNavigateDown": "worktree ถัดไป",
+      "workspaceCreate": "สร้าง worktree",
+      "workspaceRename": "เปลี่ยนชื่อ worktree",
       "voiceDictation": "การพิมพ์ด้วยเสียง",
+      "sidebarExplorerToggle": "แสดง Explorer",
+      "sidebarFocusWorktreeList": "โฟกัสรายการ worktree",
+      "tabNewTerminal": "แท็บ terminal ใหม่",
       "tabNewAgent": "แท็บ agent ใหม่ (agent เริ่มต้น)",
+      "tabNewBrowser": "แท็บเบราว์เซอร์ใหม่",
+      "tabNewSimulator": "แท็บอีมูเลเตอร์มือถือใหม่",
+      "tabNewMarkdown": "แท็บ markdown ใหม่",
+      "tabOpenMarkdown": "เปิดแท็บ markdown",
+      "tabClose": "ปิดแท็บที่ใช้งาน",
+      "tabCloseAll": "ปิดแท็บตัวแก้ไขทั้งหมด",
+      "tabRename": "เปลี่ยนชื่อแท็บที่ใช้งาน",
+      "tabReopenClosed": "เปิดแท็บที่ปิดอีกครั้ง",
+      "tabMoveLeft": "ย้ายแท็บที่ใช้งานไปทางซ้าย",
+      "tabMoveRight": "ย้ายแท็บที่ใช้งานไปทางขวา",
+      "tabNextSameType": "แท็บถัดไป (ประเภทเดียวกัน)",
+      "tabPreviousSameType": "แท็บก่อนหน้า (ประเภทเดียวกัน)",
+      "tabNextAllTypes": "แท็บถัดไป (ทุกประเภท)",
+      "tabPreviousAllTypes": "แท็บก่อนหน้า (ทุกประเภท)",
+      "tabPreviousRecent": "แท็บล่าสุดก่อนหน้า",
+      "tabNextTerminal": "แท็บ terminal ถัดไป",
+      "tabPreviousTerminal": "แท็บ terminal ก่อนหน้า",
+      "tabOpenQuickCommandsMenu": "สลับเมนู Quick Commands",
+      "editorFind": "ค้นหาในตัวแก้ไข",
+      "editorReplace": "แทนที่ในตัวแก้ไข",
+      "editorToggleChangesView": "สลับมุมมองการเปลี่ยนแปลง",
+      "fileExplorerUndo": "เลิกทำการดำเนินการกับไฟล์",
+      "fileExplorerRedo": "ทำซ้ำการดำเนินการกับไฟล์",
+      "fileExplorerCopyPath": "คัดลอก path ไฟล์",
+      "fileExplorerCopyRelativePath": "คัดลอก path ไฟล์แบบสัมพัทธ์",
+      "fileExplorerDelete": "ลบไฟล์",
+      "fileExplorerToggleDotfiles": "สลับ dotfile",
+      "terminalCopySelection": "คัดลอกส่วนที่เลือกใน terminal",
+      "terminalSelectAll": "เลือกข้อความทั้งหมดใน terminal",
+      "terminalPaste": "วางลงใน terminal",
+      "terminalSearch": "ค้นหาในบานหน้าต่างที่ใช้งาน",
+      "terminalClear": "ล้างบานหน้าต่างที่ใช้งาน",
+      "terminalFocusNextPane": "โฟกัสบานหน้าต่างถัดไป",
+      "terminalFocusPreviousPane": "โฟกัสบานหน้าต่างก่อนหน้า",
+      "terminalEqualizePaneSizes": "ปรับขนาดบานหน้าต่างให้เท่ากัน",
+      "terminalExpandPane": "ขยาย / ยุบบานหน้าต่าง",
+      "chatFind": "ค้นหาในแชต",
+      "terminalToggleNativeChat": "สลับระหว่าง Chat UI กับ terminal",
+      "terminalClosePane": "ปิดบานหน้าต่างที่ใช้งาน",
+      "terminalCopySessionId": "คัดลอก Session ID",
+      "terminalSplitRight": "แยก terminal ไปทางขวา",
+      "terminalSplitDown": "แยก terminal ลงด้านล่าง",
+      "terminalSwitchInputSource": "สลับแหล่งป้อนข้อมูล / ภาษา (เนทีฟ)",
       "newAgentTab": "แท็บ {{agent}} ใหม่",
+      "tabNewBrowserSplitRight": "แท็บเบราว์เซอร์ใหม่ในส่วนแยกด้านขวา",
+      "eca3c9fdd7": "เลือกแท็บ 1–9",
+      "53ae577e44": "ไปข้างหน้าในเบราว์เซอร์",
+      "324e886c0f": "ไปยังการเปลี่ยนแปลงก่อนหน้า",
       "196b416429": "เปิด/ปิดแถบด้านข้าง",
+      "82c1bf448c": "สลับแดชบอร์ด agent",
+      "9cb1023d40": "เพิ่มบันทึกการรีวิว",
+      "57c4fb0edd": "ประวัติ worktree ไปข้างหน้า",
+      "5468defe61": "ยุบ / ขยายโปรเจกต์ทั้งหมด",
+      "02dd0f77a0": "ประวัติ worktree ย้อนกลับ",
+      "bb3beaeef6": "รีเซ็ตขนาด",
+      "258e7f75ec": "คัดลอกบริบท",
       "e0d7e6b665": "เปิด/ปิดแถบด้านข้างขวา",
       "1d2c86248c": "ลบ workspace",
+      "69b2b72c98": "ใส่หมายเหตุองค์ประกอบของหน้า",
+      "6a99c55b2d": "บันทึกไฟล์",
+      "e25a3e5f9a": "แสดงตัวอย่าง Markdown",
+      "92fad2c21f": "แสดงประวัติเบราว์เซอร์",
+      "7055c70bdb": "ไปยังการเปลี่ยนแปลงถัดไป",
+      "e37b19864c": "แสดงการตรวจสอบ",
+      "6bd12f3071": "โหลดหน้าเบราว์เซอร์ใหม่แบบเต็ม",
+      "8788e3be3a": "สลับ workspace ลูก",
+      "44e8b7dcb5": "แสดง source control",
+      "2f2961bebf": "โฟกัสแถบที่อยู่ของเบราว์เซอร์",
+      "cb816639bd": "แสดงพอร์ต",
+      "0fe8d02935": "ย้อนกลับในเบราว์เซอร์",
+      "2f207aa199": "สลับการตัดบรรทัด",
       "e316152321": "เปิดการตั้งค่า",
+      "8a1982d598": "บังคับโหลดใหม่",
+      "81bcb6ec24": "เปิดงาน",
+      "67ce6cf5a0": "โหลดหน้าเบราว์เซอร์ใหม่",
+      "23350d5072": "จับองค์ประกอบของหน้า",
       "1d1d2ec47b": "ไปยังไฟล์",
+      "fbf2216baa": "ค้นหาในเบราว์เซอร์",
       "3acf4e9eb1": "ค้นหาการตั้งค่า",
       "f233164080": "ซูมเข้า",
       "2b20f1f14a": "ซูมออก"
@@ -12885,6 +13529,9 @@
       "aab2837fa5": "Quick Commands",
       "3492a954c8": "บานหน้าต่าง terminal",
       "bots": "บอต"
+    },
+    "searchKeyword": {
+      "quickCommandsMenuFormerTitle": "สลับเมนู Quick Commands"
     }
   },
   "wslDriveProject": {
@@ -13223,8 +13870,10 @@
       "reload": "โหลดใหม่",
       "updating": "กำลังอัปเดต…",
       "all": "ทั้งหมด",
+      "notShared": "ไม่ได้แชร์",
       "add": "เพิ่ม",
       "copyLink": "คัดลอกลิงก์",
+      "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
       "receive": {
         "link": "ลิงก์",
         "continue": "ดำเนินการต่อ"
@@ -13332,6 +13981,7 @@
         "day": "ทุกวัน",
         "sevenDays": "ทุก 7 วัน"
       },
+      "shareAction": "แชร์",
       "sharingOn": "เปิด",
       "project": "โปรเจกต์"
     },
@@ -13399,6 +14049,7 @@
       "add": "เพิ่ม"
     },
     "people": {
+      "shareButton": "แชร์",
       "back": "กลับ"
     },
     "windowMenu": {
