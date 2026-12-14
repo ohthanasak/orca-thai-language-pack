@@ -29,7 +29,7 @@
     { "id": "file", "en": "\\bfiles?\\b", "required": [ "ไฟล์" ], "level": "warn", "forbidden": [ "แฟ้ม" ] },
     { "id": "folder", "en": "\\bfolders?\\b", "required": [ "โฟลเดอร์" ], "level": "warn", "forbidden": [ "โฟล์เดอร์" ] },
     { "id": "delete", "en": "\\bdelet(e|es|ed|ing|ion)\\b", "required": [ "ลบ" ], "level": "warn", "forbidden": [] },
-    { "id": "remove", "en": "\\bremov(e|es|ed|ing|al)\\b", "unlessEn": "\\bdelet", "required": [ "นำออก" ], "level": "warn", "avoid": [ "ลบ" ], "forbidden": [] },
+    { "id": "remove", "en": "\\bremov(e|es|ed|ing|al)\\b", "unlessEn": "\\bdelet", "required": [ "นำออก", "/นำ.+ออก/" ], "level": "warn", "avoid": [ "ลบ" ], "forbidden": [] },
     { "id": "remote", "en": "\\bremote\\b", "required": [ "remote", "ระยะไกล" ], "level": "warn", "forbidden": [ "รีโมท", "รีโมต" ] },
     { "id": "label", "en": "\\blabels?\\b", "required": [ "label" ], "level": "warn", "forbidden": [ "ป้ายกำกับ", "เลเบล" ] },
     { "id": "comment", "en": "\\bcomments?\\b", "required": [ "ความคิดเห็น" ], "level": "warn", "forbidden": [ "คอมเมนต์", "คอมเม้นต์", "คอมเม้นท์" ] },

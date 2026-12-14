@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { runCheck } from '../scripts/check.mjs'
+import { runCheck, glossaryFindings } from '../scripts/check.mjs'
 import { computeDelta } from '../scripts/delta.mjs'
 import { parseTranslatableChrome } from '../scripts/sync-en.mjs'
 import { placeholders } from '../scripts/lib/catalog.mjs'
@@ -164,4 +164,10 @@ test('delta: stale, removed, new and missing keys', () => {
 test('sync-en parses the translatable plugin chrome list', () => {
   const source = "const TRANSLATABLE_PLUGIN_CHROME = new Set([\n  // c\n  'a.b.c',\n  'd.e'\n])"
   assert.deepEqual(parseTranslatableChrome(source), ['a.b.c', 'd.e'])
+})
+
+test('required glossary forms accept /regex/ entries (split Thai verb นำ X ออก)', () => {
+  const g = { terms: [{ id: 'remove', enRe: /\bremove\b/iu, unlessEnRe: null, required: ['นำออก', '/นำ.+ออก/'], forbidden: [], avoid: ['ลบ'], level: 'warn' }], style: [] }
+  assert.deepEqual(glossaryFindings('Remove filter', 'นำตัวกรองออก', g), [])
+  assert.equal(glossaryFindings('Remove filter', 'ลบตัวกรอง', g).length, 2)
 })

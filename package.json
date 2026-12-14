@@ -14,6 +14,7 @@
     "delta": "node scripts/delta.mjs",
     "shared-keys": "node scripts/shared-keys.mjs",
     "validate": "orca plugin validate .",
-    "test": "node --test"
+    "test": "node --test",
+    "tm": "node scripts/tm.mjs"
   }
 }

@@ -47,6 +47,12 @@ function includesFold(haystack, needle) {
   return haystack.toLowerCase().includes(needle.toLowerCase())
 }
 
+/** A required form is a plain substring, or a regex written as `/source/` (e.g. `/นำ.*ออก/`). */
+function hasForm(haystack, form) {
+  if (form.length > 2 && form.startsWith('/') && form.endsWith('/')) return new RegExp(form.slice(1, -1), 'iu').test(haystack)
+  return includesFold(haystack, form)
+}
+
 /** Glossary and style findings for one translated string. */
 export function glossaryFindings(english, translation, glossary) {
   const findings = []
@@ -59,7 +65,7 @@ export function glossaryFindings(english, translation, glossary) {
       }
     }
     if (!term.enRe.test(en) || term.unlessEnRe?.test(en)) continue
-    if (term.required.length > 0 && !term.required.some((form) => includesFold(th, form))) {
+    if (term.required.length > 0 && !term.required.some((form) => hasForm(th, form))) {
       findings.push({ level: term.level, rule: `glossary:${term.id}`, message: `English has "${term.id}"; translation should contain ${term.required.map((f) => `"${f}"`).join(' or ')}` })
     }
     for (const bad of term.avoid) {
