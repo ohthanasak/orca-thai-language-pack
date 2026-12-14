@@ -404,6 +404,9 @@
     }
   },
   "editor": {
+    "richMarkdown": {
+      "openAnyway": "เปิดต่อไป"
+    },
     "reloadFromDisk": {
       "retry": "ลองอีกครั้ง"
     }
@@ -3700,13 +3703,34 @@
           "WorktreeCreationPanel": {
             "dabd226118": "ปิด",
             "34dd5ee38b": "ลองอีกครั้ง",
-            "a3346fc6ed": "ยกเลิกการสร้าง worktree"
+            "ed2a664f8b": "สร้าง worktree ไม่ได้",
+            "a3346fc6ed": "ยกเลิกการสร้าง worktree",
+            "767951265d": "เกิดข้อผิดพลาดขณะสร้าง worktree",
+            "vmProvisioningLogEmpty": "กำลังรอผลลัพธ์ของสูตร…"
+          },
+          "PendingNativeChatCreation": {
+            "sendBlockedFailed": "ลองสร้าง worktree อีกครั้งเพื่อส่ง",
+            "openingChat": "กำลังเปิดแชต…"
           },
           "WorktreeSetupSteps": {
-            "create": "สร้าง worktree"
+            "prepare": "เตรียม workspace",
+            "fetch": "fetch branch ฐาน",
+            "create": "สร้าง worktree",
+            "setup": "ตั้งค่า workspace",
+            "startAgent": "เริ่ม {{agent}}"
           },
           "VmBuildSheet": {
-            "create": "สร้าง workspace"
+            "checks": "ตรวจสภาพแวดล้อม",
+            "checksFailed": "VM ทำงานแล้ว แต่การตรวจสภาพแวดล้อมล้มเหลว",
+            "create": "สร้าง workspace",
+            "editRecipe": "แก้ไขสูตร",
+            "fixWithAgent": "แก้ด้วย agent",
+            "openAnyway": "เปิดต่อไป",
+            "openAnywayHint": "เปิดต่อไป จะคง VM นี้ไว้และสร้าง workspace บน VM ตามสภาพปัจจุบัน ปิด จะทำลาย VM",
+            "provision": "จัดเตรียม VM",
+            "retryChecks": "ตรวจอีกครั้ง",
+            "title": "กำลังสร้าง VM",
+            "checkStatusWarn": "เตือน"
           }
         }
       },
@@ -12237,10 +12261,14 @@
             "a26a68d30c": "หัวข้อ 2",
             "722170663a": "หัวข้อ 1"
           },
+          "FeatureWallBody": {
+            "25ec5356d6": "setup"
+          },
           "FeatureWallRail": {
             "7593d15f94": "เวิร์กโฟลว์"
           },
           "FeatureWallSetupChecklist": {
+            "1a6a7d6c80": "setup",
             "713cc529a5": "เป้าหมายสำคัญ"
           },
           "FeatureWallSetupWorkflowActions": {
@@ -14529,6 +14557,41 @@
       "retry": "ลองอีกครั้ง"
     }
   },
+  "worktree": {
+    "setupTrust": {
+      "createdBranchSkipped": "setup ไม่ได้ทำงาน: branch ของ workspace นี้มีคำสั่ง setup ใน orca.yaml ต่างจากที่อนุมัติไว้",
+      "runFailed": "เริ่ม setup ไม่ได้",
+      "changedAgain": "setup ไม่ได้ทำงาน: orca.yaml ของ workspace นี้เปลี่ยนอีกครั้งตั้งแต่ review ครั้งก่อน",
+      "hostUnsupported": "อนุมัติแล้ว อัปเดต Orca บน host ของ workspace เพื่อรัน setup สำหรับ workspace ที่มีอยู่",
+      "reviewAction": "review setup"
+    },
+    "archiveTrust": {
+      "inspectionFailed": "โหลด orca.yaml เพื่ออนุมัติไม่ได้",
+      "inspectionFailedDescription": "ตรวจว่าเข้าถึง host ของ repository ได้และ orca.yaml ถูกต้อง แล้วลองอีกครั้ง"
+    },
+    "archiveWarning": {
+      "failedExited": "สคริปต์ archive ล้มเหลว (exit {{exitCode}}) ก่อนการลบ",
+      "failedHowToRun": "การลบดำเนินต่อไปแล้ว เรียกใช้สคริปต์ archive เองจาก repository หรือตรวจ Project Settings › Hooks",
+      "failedToStart": "สคริปต์ archive ไม่ได้ทำงาน: เริ่มหรือทำงานไม่เสร็จก่อนการลบ",
+      "manualHowToRun": "เรียกใช้สคริปต์ archive เองจาก repository หรือตรวจ Project Settings › Hooks",
+      "checkoutMissing": "สคริปต์ archive ไม่ได้ทำงาน: checkout ของ worktree หายไปแล้ว",
+      "checkoutMissingHowToRun": "เรียกใช้สคริปต์ archive เองจาก repository หากยังต้องล้างข้อมูล",
+      "hostUnsupported": "สคริปต์ archive ไม่ได้ทำงาน: host ของ workspace ต้องอัปเดตเพื่อรันสคริปต์ archive",
+      "hostUnsupportedHowToRun": "อัปเดต Orca บน host ของ workspace หรือเรียกใช้สคริปต์ archive เองจาก repository",
+      "unapproved": "สคริปต์ archive ไม่ได้ทำงาน: orca.yaml ยังไม่ได้รับการอนุมัติ",
+      "reviewHowToRun": "review ใน Project Settings › Hooks หรือเรียกใช้สคริปต์ archive เองจาก repository",
+      "orManualHowToRun": "หรือเรียกใช้สคริปต์ archive เองจาก repository",
+      "trustCheckFailed": "สคริปต์ archive ไม่ได้ทำงาน: Orca ตรวจความน่าเชื่อถือของ orca.yaml ก่อนการลบไม่ได้",
+      "undecided": "สคริปต์ archive ไม่ได้ทำงาน: การอนุมัติ hook ไม่เสร็จก่อนการลบ",
+      "notAttempted": "สคริปต์ archive ไม่ได้ทำงาน: ไม่ได้พยายามรันระหว่างการลบ",
+      "openSettings": "การตั้งค่าโปรเจกต์",
+      "reviewAndApprove": "review และอนุมัติ"
+    },
+    "nestedRemoval": {
+      "preservedBranches": "เก็บ branch ของ worktree ที่ซ้อนอยู่บางรายการไว้"
+    },
+    "setupTerminalTitle": "setup"
+  },
   "projectBoardCard": {
     "restrictedItem": "รายการที่จำกัดสิทธิ์"
   },
@@ -14787,7 +14850,25 @@
     }
   },
   "wslDriveProject": {
-    "label": "git"
+    "label": "git",
+    "converted": "Orca รัน Git บน Windows สำหรับโปรเจกต์นี้ terminal และ agent ยังทำงานใน {{distro}}",
+    "checkFailed": "Orca ตรวจโปรเจกต์นี้ไม่ได้",
+    "convertFailed": "Orca สลับ Git ไม่ได้",
+    "description": "โปรเจกต์นี้อยู่บนไดรฟ์ Windows ซึ่ง Git ใน WSL ทำงานช้าและมองไม่เห็นการเปลี่ยนแปลงที่ทำใน Windows ให้ใช้ Git for Windows แทน terminal และ agent ยังอยู่ใน {{distro}}",
+    "useWindowsGit": "ใช้ Git for Windows",
+    "legacyDescription": "Orca รัน Git ของโปรเจกต์นี้บน Windows ยกเว้นคำสั่งของ workspace ซึ่งรันใน {{distro}} เลือก Git ตัวเดียวสำหรับทั้งหมด terminal และ agent ยังอยู่ใน {{distro}}",
+    "useWslGit": "ใช้ WSL Git",
+    "review": "ไม่มีอะไรใน Orca เปลี่ยนสำหรับโปรเจกต์นี้: แท็บ terminal แชต และ workspace ยังเหมือนเดิม terminal ที่ทำงานอยู่จะทำงานต่อ",
+    "lineEndings": "ตั้งค่า core.autocrlf ใน repo นี้ด้วย เพื่อให้ git ใน terminal ของ WSL เลิกแสดงทุกไฟล์ว่าเปลี่ยน",
+    "confirm": "ใช้ Git for Windows",
+    "blocker": {
+      "notWsl": "โปรเจกต์นี้รัน Git บน Windows อยู่แล้ว",
+      "repair": "แก้ runtime WSL ของโปรเจกต์นี้ก่อน: distro หายไปหรือ WSL ใช้ไม่ได้",
+      "notWindowsDrive": "มีโฟลเดอร์ของโปรเจกต์นี้ที่ไม่ได้อยู่บนไดรฟ์ Windows",
+      "gitMissing": "ยังไม่ได้ติดตั้ง Git for Windows ติดตั้งจาก git-scm.com แล้วลองอีกครั้ง",
+      "wslWorktrees": "WSL Git สร้าง workspace เหล่านี้ และ Git for Windows อ่านไม่ได้: {{paths}} เลือก ซ่อม เพื่อชี้ไปยัง path ของ Windows (git ใน terminal ของ WSL จะใช้ไม่ได้ เช่นเดียวกับ workspace ที่ Git for Windows สร้าง) นำออก หรือคงโปรเจกต์นี้ไว้กับ WSL Git",
+      "worktreeFolder": "workspace ใหม่ของโปรเจกต์นี้ตั้งให้อยู่ใน WSL ให้เลือกโฟลเดอร์บนไดรฟ์ Windows ในการตั้งค่าของโปรเจกต์นี้ก่อน"
+    }
   },
   "wslDriveRuntimeAsk": {
     "notNow": "ไว้ทีหลัง"
@@ -14838,6 +14919,9 @@
     "surfaceTerminal": "terminal"
   },
   "automations": {
+    "setupTrust": {
+      "reviewAction": "review setup"
+    },
     "botTarget": {
       "channelLabel": "ช่องทาง",
       "linearIssueLabel": "issue ของ Linear",
