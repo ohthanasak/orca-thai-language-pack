@@ -30290,18 +30290,39 @@
   },
   "nestedImport": {
     "error": {
-      "notInScan": "ไม่พบ repository ในผลการสแกน repository ที่ซ้อนกัน"
+      "notInScan": "ไม่พบ repository ในผลการสแกน repository ที่ซ้อนกัน",
+      "notGitRepository": "ไม่ใช่ git repository ที่ถูกต้อง",
+      "importFailed": "นำเข้า repository ไม่ได้"
     }
   },
   "usage": {
     "failure": {
+      "unavailable": "การใช้งานไม่พร้อมใช้ ลองรีเฟรชเพื่อเชื่อมต่อใหม่",
+      "setting": "ยืนยันการเปลี่ยนการติดตามไม่ได้ ลองเปลี่ยนอีกครั้ง",
+      "refresh": "การรีเฟรชครั้งก่อนไม่เสร็จ ลองรีเฟรชอีกครั้ง",
+      "read": "โหลดการใช้งานไม่ได้ ลองรีเฟรชอีกครั้ง",
       "retry": "รีเฟรช"
     }
   },
   "crashReport": {
+    "freeze": {
+      "attachmentsOmitted": "ไม่ได้แนบรายงานการค้างที่บันทึกไว้และ log การวินิจฉัย: {{value0}}",
+      "description": "ส่งรายงานการค้างที่บันทึกไว้เพื่อช่วยให้เราเข้าใจสิ่งที่เกิดขึ้น",
+      "notSent": "ไม่ได้ส่งรายงานการค้าง",
+      "notes": "ไม่บังคับ: กำลังทำอะไรอยู่ก่อนที่ Orca จะค้าง",
+      "sent": "ส่งรายงานการค้างแล้ว",
+      "sentWithoutAttachments": "ส่งรายละเอียดแล้วโดยไม่มีรายงานการค้างที่บันทึกไว้หรือ log การวินิจฉัย",
+      "summary": "Orca หยุดตอบสนอง",
+      "title": "รายงานการค้าง",
+      "uncheckAttachments": "ยกเลิกการเลือก \"รวมรายงานการค้างที่บันทึกไว้และ log ล่าสุด (ปกปิดข้อมูลแล้ว)\" แล้วลองอีกครั้ง หรือคัดลอกรายละเอียด",
+      "includeRedacted": "รวมรายงานการค้างที่บันทึกไว้และ log ล่าสุด (ปกปิดข้อมูลแล้ว)"
+    },
+    "includeRecentLogsRedacted": "รวม log ล่าสุด (ปกปิดข้อมูลแล้ว)",
     "details": "รายละเอียด",
     "copyDetails": "คัดลอกรายละเอียด",
-    "sending": "กำลังส่ง…"
+    "dontSend": "ไม่ส่ง",
+    "sending": "กำลังส่ง…",
+    "sendReport": "ส่งรายงาน"
   },
   "tabBar": {
     "createRow": {
@@ -30320,19 +30341,65 @@
   },
   "emulatorPane": {
     "tabIntro": {
-      "undoHide": "เลิกทำ"
+      "hiddenFromMenu": "นำอีมูเลเตอร์มือถือออกจากเมนู + แล้ว",
+      "hiddenFromMenuHint": "นำกลับมาได้จากไอคอนเฟืองที่ท้ายแถวไอคอน",
+      "undoHide": "เลิกทำ",
+      "saveFailed": "อัปเดตเมนู + ไม่ได้"
     }
   },
   "languages": {
+    "search": "ค้นหาภาษา",
+    "searchPlaceholder": "ค้นหาภาษา",
+    "pluginsDisabled": "คำแปลจากชุมชนต้องเปิดใช้ plugin",
+    "community": "คำแปลจากชุมชน",
+    "loadingPacks": "กำลังค้นหาคำแปลจากชุมชน…",
+    "catalogFailed": "โหลดคำแปลจากชุมชนไม่ได้",
+    "noPacks": "ยังไม่มีคำแปลจากชุมชน",
+    "refresh": "ตรวจหาคำแปลใหม่",
+    "noMatches": "ไม่มีภาษาที่ตรงกับ “{{query}}”",
+    "managePacks": "เรียกดูใน plugin",
     "builtIn": "มีในตัว",
+    "coverage": "แปลแล้ว {{percent}}%",
     "installing": "กำลังติดตั้ง…",
+    "changing": "กำลังเปลี่ยน…",
     "current": "ปัจจุบัน",
+    "incomplete": "ไม่สมบูรณ์",
+    "description": "ภาษาในตัวและคำแปลจากชุมชน ข้อความที่ยังไม่แปลจะแสดงเป็นภาษาอังกฤษ",
     "continue": "ดำเนินการต่อ",
+    "requestRecorded": "บันทึกคำขอภาษาแล้ว",
+    "nowUsing": "ตอนนี้ใช้ {{language}}",
+    "switchBack": "เปลี่ยนกลับ",
+    "changeFailed": "เปลี่ยนภาษาไม่ได้ ลองอีกครั้ง",
+    "installedUnavailable": "ติดตั้งแล้ว แต่คำแปลนี้ยังโหลดไม่ได้",
+    "installedSwitchFailed": "ติดตั้งแล้ว แต่เปลี่ยนภาษาไม่ได้ ลองอีกครั้งจาก การตั้งค่า → ภาษา",
+    "moreLanguages": "ภาษาเพิ่มเติม…",
     "retry": "ลองอีกครั้ง",
+    "request": "ขอภาษา",
+    "byPublisher": "โดย {{publisher}}",
+    "deviceTag": "อุปกรณ์นี้",
+    "get": "รับ",
+    "didNotLoad": "โหลดไม่ได้",
+    "requestQuery": "ขอ “{{query}}”",
+    "requestPlaceholder": "เช่น Polski, Tiếng Việt",
+    "requestDescription": "บอกเราว่าควรเพิ่มภาษาใด ทุกคนเผยแพร่คำแปลจากชุมชนได้ด้วย",
+    "turnOnPlugins": "เปิดใน plugin",
+    "languageDidNotLoad": "โหลด {{language}} ไม่ได้",
+    "yourLanguage": "ภาษาของระบบ",
+    "offerSentence": "Orca มีให้ใช้ในภาษา {{language}} เป็นคำแปลจากชุมชน",
+    "offerInstall": "ติดตั้ง <lang>{{language}}</lang>…",
+    "offerUse": "ใช้ <lang>{{language}}</lang>",
+    "offerInstalling": "กำลังติดตั้ง <lang>{{language}}</lang>…",
+    "offerSwitching": "กำลังเปลี่ยนเป็น <lang>{{language}}</lang>…",
+    "pluginsDisabledCount_one": "คำแปลจากชุมชน {{count}} รายการต้องเปิดใช้ plugin",
+    "pluginsDisabledCount_other": "คำแปลจากชุมชน {{count}} รายการต้องเปิดใช้ plugin",
     "preparing": "กำลังเตรียม…",
+    "offerConfirming": "กำลังรอการยืนยัน…",
     "offerRetry": "ลองอีกครั้ง",
+    "suggestionTitle": "Orca ในภาษา <lang>{{language}}</lang>",
+    "systemResolved": "{{system}} ({{language}})",
     "suggestionUse": "ใช้",
-    "browseOnline": "เรียกดู"
+    "browseOnline": "เรียกดู",
+    "browseOnlineLabel": "เรียกดูคำแปลจากชุมชนบน orca.dev (เปิดในเบราว์เซอร์)"
   },
   "agentCliUpdate": {
     "offHelp": "Orca จะไม่ตรวจหาอัปเดตของ CLI",
@@ -30409,6 +30476,8 @@
     "managed": "จัดการโดยทีม"
   },
   "backgroundWorkerPaused": {
+    "title": "งานเบื้องหลังบางส่วนหยุดชั่วคราวหลังจากขัดข้องซ้ำหลายครั้ง",
+    "description": "การกู้คืนแชต Claude ปิดอยู่จนกว่าจะลองอีกครั้ง การคัดลอก การย้อนกลับ และการสแกน Space จะกลับมาทำงานเมื่อเริ่มอีกครั้ง",
     "retry": "ลองอีกครั้ง"
   },
   "ui": {
@@ -30434,7 +30503,15 @@
   },
   "chats": {
     "delete": {
-      "action": "ลบ"
+      "updateHost": "อัปเดต {{host}} เพื่อลบแชต",
+      "failed": "ลบแชตไม่ได้",
+      "undone": "การดำเนินการนี้ย้อนกลับไม่ได้",
+      "title": "ลบแชตนี้หรือไม่",
+      "descriptionHost": "นำแชตนี้ออกจาก {{host}} การดำเนินการนี้ย้อนกลับไม่ได้",
+      "action": "ลบ",
+      "groupRoom": "ลบแชตของห้องกลุ่มไม่ได้",
+      "workerOwed": "ยังมีการ orchestrate ที่รอแชตนี้อยู่",
+      "home": "ลบแชตหน้าหลักของ agent ที่จัดการไม่ได้"
     }
   },
   "activityBar": {
@@ -30449,19 +30526,56 @@
     "moveRight": "ย้ายไปทางขวา",
     "reset": "รีเซ็ตลำดับแท็บ"
   },
+  "mcpServers": {
+    "paste": {
+      "badCommand": "ใส่ค่าจริงในคำสั่ง mcp add: Orca เติม $VARIABLES หรือนิพจน์ shell อื่นให้ไม่ได้",
+      "unsupported": "Orca เพิ่มเซิร์ฟเวอร์นี้ตามที่เขียนไว้ไม่ได้: ใช้ SSE, ไคลเอนต์ OAuth ของตัวเอง หรือค่าที่อ่านจากสภาพแวดล้อม",
+      "badAddCommand": "ตรวจสอบคำสั่ง mcp add: ต้องมีชื่อและ URL หรือคำสั่ง",
+      "badJson": "ตรวจสอบ JSON ที่วาง: แยกวิเคราะห์ไม่ได้",
+      "none": "Orca ไม่พบเซิร์ฟเวอร์ที่เพิ่มได้ ไม่รองรับเซิร์ฟเวอร์ SSE, เซิร์ฟเวอร์ที่มีไคลเอนต์ OAuth หรือตัวกรองเครื่องมือของตัวเอง และค่าที่อ่านจากสภาพแวดล้อม (${VAR})"
+    }
+  },
   "activityInbox": {
+    "accessRequest": "{{name}} ขอสิทธิ์เข้าถึง",
+    "accessContext": "คำขอสิทธิ์เข้าถึง · {{source}}",
+    "caughtUp": "ไม่มีรายการค้างแล้ว",
+    "caughtUpDetail": "agent ที่รออยู่ บอตที่มีงานให้ และงานที่เสร็จแล้วจะแสดงที่นี่ agent ที่กำลังทำงานจะอยู่บนการ์ด workspace",
     "itemNeedsYou": "รอการตอบกลับ",
+    "itemNoLongerNeedsYou": "ไม่ต้องการความสนใจแล้ว",
+    "accessContextExpires": "คำขอสิทธิ์เข้าถึง · {{source}} · หมดอายุใน {{left}}",
+    "toDo": "สิ่งที่ต้องทำ",
+    "openInBotMacHint": "เปิดในบอต (⌘-คลิก)",
+    "openInBotOtherHint": "เปิดในบอต (Ctrl-คลิก)",
+    "openInBot": "เปิดในบอต",
+    "showRead": "แสดงกิจกรรมที่อ่านแล้ว",
     "select": "เลือก",
     "markRead": "ทำเครื่องหมายว่าอ่านแล้ว",
     "markUnread": "ทำเครื่องหมายว่ายังไม่อ่าน",
     "clear": "ล้าง",
+    "selectRows": "เลือกแถว",
+    "selectMenu": "เลือกตาม",
     "pickAll": "ทั้งหมด",
     "pickNone": "ไม่มี",
     "pickedCount": "เลือก {{count}} รายการ",
+    "unreads": "ยังไม่อ่าน",
+    "noMatchingActivity": "ไม่มีกิจกรรมที่ตรงกัน",
     "clearFilters": "ล้างตัวกรอง",
     "statusAll": "ทั้งหมด",
     "statusAttention": "รอการตอบกลับ",
-    "clearSearch": "ล้างการค้นหา"
+    "filterByStatus": "กรองตามสถานะ",
+    "statusAllFull": "ทุกสถานะ",
+    "search": "ค้นหากิจกรรม",
+    "searchPlaceholder": "กรองกิจกรรม…",
+    "clearSearch": "ล้างการค้นหา",
+    "filterByStatusActive": "ตัวกรอง: {{status}}",
+    "rowCount_one": "{{count}} รายการ",
+    "rowCount_other": "{{count}} รายการ"
+  },
+  "orchestration": {
+    "progressNote": {
+      "earlierSuffix": "(โน้ตก่อนหน้า)",
+      "fromSuffix": "(โน้ตจาก {{clock}})"
+    }
   },
   "statusBar": {
     "attention": {
@@ -30503,29 +30617,133 @@
       "cursorModelsPool": "โมเดล Cursor"
     }
   },
+  "files": {
+    "changedFile": {
+      "openInOrcaBrowserToSide": "เปิดใน Orca Browser ด้านข้าง",
+      "openMarkdownPreviewToSide": "เปิดตัวอย่าง Markdown ด้านข้าง"
+    },
+    "fileMutationOwnership": {
+      "sshOwnerChanged": "ยืนยันการเชื่อมต่อ SSH ไม่ได้ เชื่อมต่อ host ใหม่แล้วลองอีกครั้ง"
+    }
+  },
   "workspaceCleanup": {
+    "setup": {
+      "changeRules": "เปลี่ยนกฎ",
+      "deleted_one": "ลบ workspace {{count}} รายการแล้ว",
+      "deleted_other": "ลบ workspace {{count}} รายการแล้ว",
+      "deletedWithSize_one": "ลบ workspace {{count}} รายการและเพิ่มพื้นที่ว่าง {{size}} แล้ว",
+      "deletedWithSize_other": "ลบ workspace {{count}} รายการและเพิ่มพื้นที่ว่าง {{size}} แล้ว",
+      "deleting_one": "กำลังลบ workspace {{count}} รายการ…",
+      "deleting_other": "กำลังลบ workspace {{count}} รายการ…",
+      "enabledDescription": "ตอนนี้ไม่มี workspace ที่ตรงกับกฎ {{continues}}",
+      "enabledTitle": "เปิดการล้างข้อมูลอัตโนมัติแล้ว",
+      "continues": "Orca จะลบ workspace ที่ตรงกับกฎการล้างข้อมูลต่อไป",
+      "failedTitle": "ล้างข้อมูลไม่เสร็จ",
+      "failedDescription": "กฎยังเปิดอยู่ และการรันครั้งถัดไปจะลองอีกครั้ง",
+      "kept_one": "{{count}} รายการไม่ถูกลบเพราะมีการเปลี่ยนแปลงหรือใช้งานอยู่ {{continues}}",
+      "kept_other": "{{count}} รายการไม่ถูกลบเพราะมีการเปลี่ยนแปลงหรือใช้งานอยู่ {{continues}}",
+      "matchesChanged": "workspace ที่ตรงกันเปลี่ยนไป ตรวจทานรายการที่อัปเดตแล้วใช้อีกครั้ง",
+      "noDeletions": "ไม่มี workspace ใดถูกลบ",
+      "nothingDeleted": "จะไม่มีสิ่งใดถูกลบในตอนนี้",
+      "notSavedDescription": "ไม่มีสิ่งใดถูกลบและกฎไม่ได้ถูกเปลี่ยน",
+      "notSavedTitle": "เปิดการล้างข้อมูลอัตโนมัติไม่ได้",
+      "partialError": "{{summary}} กฎยังเปิดอยู่ และการรันครั้งถัดไปจะลองส่วนที่เหลือ",
+      "settingsHint": "เปลี่ยนได้ตลอดเวลาใน <settingsLink>การตั้งค่า > การล้าง workspace</settingsLink>",
+      "unknownDescription": "ดูสิ่งที่ถูกลบได้ที่การล้าง workspace ในการตั้งค่า",
+      "unknownTitle": "การล้างข้อมูลอาจยังทำงานอยู่",
+      "title": "การล้าง workspace อัตโนมัติ"
+    },
     "removal": {
+      "gitUnconfirmed": "ตรวจสอบกับ git ไม่ได้ การล้างข้อมูลจึงไม่เสร็จ",
       "toast": {
+        "failedSingle": "นำ \"{{name}}\" ออกไม่ได้",
+        "failedCount_one": "นำ workspace {{count}} รายการออกไม่ได้",
+        "failedCount_other": "นำ workspace {{count}} รายการออกไม่ได้",
+        "keptFolders_one": "เก็บโฟลเดอร์ {{count}} รายการไว้สำหรับการ checkout ใหม่",
+        "keptFolders_other": "เก็บโฟลเดอร์ {{count}} รายการไว้สำหรับการ checkout ใหม่",
         "moreCount_one": "+อีก {{count}} รายการ",
         "moreCount_other": "+อีก {{count}} รายการ",
         "details": "รายละเอียด",
         "reason": {
           "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
-          "workspaceMissing": "workspace ไม่มีอยู่แล้ว"
+          "lockedByGit": "ถูก git ล็อกไว้",
+          "agentRunning": "agent กำลังทำงาน",
+          "gitStatusUnavailable": "ตรวจสอบสถานะ git ไม่ได้",
+          "changedSinceConfirmation": "เปลี่ยนแปลงหลังการยืนยัน",
+          "nestedWorkspaceFailed": "นำ workspace ที่ซ้อนอยู่ออกไม่ได้",
+          "workspaceMissing": "workspace ไม่มีอยู่แล้ว",
+          "forceNeedsApproval": "ต้องยืนยันก่อนบังคับลบ",
+          "hostOwnerUnclear": "ไม่ชัดเจนว่า host ใดเป็นเจ้าของ",
+          "removalFailed": "นำออกไม่สำเร็จ"
         }
       }
     }
   },
   "hosts": {
     "relayedWsl": {
-      "asleepShort": "พักอยู่"
+      "label": "{{distro}} บน {{machine}}",
+      "needsUpdate": "อัปเดต Orca บน {{distro}} เพื่อเปิดโปรเจกต์ที่นี่",
+      "asleep": "พักอยู่บน {{machine}}",
+      "asleepShort": "พักอยู่",
+      "wake": "ปลุก",
+      "wakeFailed": "ปลุก {{distro}} บน {{machine}} ไม่ได้ ตรวจสอบใน Orca บน {{machine}}",
+      "stopped": "หยุดอยู่ เริ่มใน Orca บน {{machine}}"
     }
   },
   "orcaProfiles": {
+    "auth": {
+      "errors": {
+        "differentAccount": "การลงชื่อเข้าใช้ที่บันทึกไว้เป็นของบัญชี Orca อื่น ลงชื่อเข้าใช้อีกครั้ง"
+      }
+    },
     "session": {
       "errors": {
-        "osEncryptionUnavailable": "ใช้การเข้ารหัสที่ระบบปฏิบัติการรองรับไม่ได้"
+        "unsupportedFormat": "รูปแบบเซสชันไม่รองรับ",
+        "savedByHeadlessServer": "การลงชื่อเข้าใช้บัญชี Orca นี้บันทึกโดยเซิร์ฟเวอร์ headless ของ Orca ลงชื่อเข้าใช้อีกครั้งที่นี่",
+        "savedByDesktopApp": "การลงชื่อเข้าใช้บัญชี Orca นี้บันทึกโดยแอป Orca ลงชื่อเข้าใช้อีกครั้งบนเซิร์ฟเวอร์นี้",
+        "osEncryptionUnavailable": "ใช้การเข้ารหัสที่ระบบปฏิบัติการรองรับไม่ได้",
+        "invalidSavedSession": "เซสชันที่บันทึกไว้ไม่ถูกต้อง",
+        "unsafeFormat": "รูปแบบเซสชันไม่ปลอดภัย",
+        "readFailed": "อ่านเซสชันบัญชี Orca ที่บันทึกไว้ไม่ได้: การอ่านล้มเหลว",
+        "decryptFailed": "ถอดรหัสเซสชันบัญชี Orca ที่บันทึกไว้ไม่ได้"
       }
+    }
+  },
+  "auth": {
+    "callback": {
+      "couldNotSignIn": "ลงชื่อเข้าใช้ไม่ได้",
+      "returnAndTryAgain": "กลับไปที่ Orca แล้วลองอีกครั้ง",
+      "closeTabReturnOrca": "ปิดแท็บนี้แล้วกลับไปที่ Orca ได้",
+      "nothingToFinish": "ไม่มีสิ่งใดต้องทำที่นี่ กลับไปที่ Orca",
+      "notForThisOrca": "การลงชื่อเข้าใช้นี้ไม่ใช่ของ Orca นี้ กลับไปที่ Orca แล้วลองอีกครั้ง",
+      "stoppedWaiting": "Orca หยุดรอการลงชื่อเข้าใช้นี้แล้ว กลับไปที่ Orca เพื่อลงชื่อเข้าใช้อีกครั้ง",
+      "alreadyReturned": "การลงชื่อเข้าใช้นี้กลับมาแล้ว กลับไปที่ Orca",
+      "htmlLang": "th",
+      "closeTabReturnApp": "ปิดแท็บนี้แล้วกลับไปที่แอปได้",
+      "orcaCancelled": "ยกเลิกการลงชื่อเข้าใช้ Orca แล้ว",
+      "orcaFailed": "Orca ลงชื่อเข้าใช้ไม่เสร็จ",
+      "tryAgainWithError": "กลับไปที่ Orca แล้วลองอีกครั้ง ({{error}})",
+      "invalidOrcaResponse": "การตอบกลับการลงชื่อเข้าใช้ Orca ไม่ถูกต้อง",
+      "orcaCancelledMessage": "ยกเลิกการลงชื่อเข้าใช้ Orca แล้ว",
+      "orcaFailedTryAgain": "ลงชื่อเข้าใช้ Orca ไม่สำเร็จ กลับไปที่ Orca แล้วลองอีกครั้ง",
+      "checkInOrca": "กลับไปที่ Orca เพื่อตรวจสอบว่าลงชื่อเข้าใช้เสร็จหรือไม่",
+      "finishingInOrca": "กำลังทำให้เสร็จใน Orca"
+    }
+  },
+  "connectors": {
+    "callback": {
+      "signedInToSource": "ลงชื่อเข้าใช้ {{source}} แล้ว"
+    }
+  },
+  "crashReporting": {
+    "errors": {
+      "diagnosticsTooLargeToCopy": "ข้อมูลวินิจฉัยการขัดข้องใหญ่เกินกว่าจะคัดลอกอย่างปลอดภัย",
+      "submissionInProgress": "กำลังส่งรายงานการขัดข้องอยู่แล้ว"
+    }
+  },
+  "web": {
+    "runtime": {
+      "pairServerFirst": "จับคู่ web client นี้กับเซิร์ฟเวอร์ Orca ก่อน"
     }
   },
   "pullRequestTab": {
@@ -30534,12 +30752,39 @@
   },
   "sidebarPill": {
     "avail": "อัปเดต Orca",
+    "cliDone": "อัปเดต {{product}} แล้ว",
+    "cliMan": "อัปเดต {{product}}",
     "details": "รายละเอียด",
     "dl": "กำลังดาวน์โหลด {{p}}%",
     "orcaFail": "Orca ล้มเหลว",
     "prep": "กำลังเตรียม…",
+    "prog": "กำลังอัปเดต {{c}}/{{n}}…",
     "ready": "Orca พร้อมแล้ว",
     "readyTitle": "Orca v{{v}} พร้อมแล้ว",
     "restart": "รีสตาร์ต"
+  },
+  "agentOptions": {
+    "modelDescription": {
+      "claudeFable": "ความสามารถสูงสุดสำหรับงานที่ยากและใช้เวลานานที่สุด",
+      "claudeOpus": "ดีที่สุดสำหรับงานซับซ้อนในชีวิตประจำวัน",
+      "claudeSonnet": "ประหยัดสำหรับงานทั่วไป",
+      "claudeHaiku": "เร็วที่สุดสำหรับคำตอบสั้น ๆ",
+      "grok47": "โมเดลระดับแนวหน้าล่าสุดของ xAI",
+      "grok46": "โมเดลระดับแนวหน้าก่อนหน้าของ xAI",
+      "grok45": "โมเดลระดับแนวหน้ารุ่นก่อนของ xAI"
+    }
+  },
+  "executionHost": {
+    "detail": {
+      "wslHost": "WSL host"
+    }
+  },
+  "hostCopy": {
+    "transcriptUnavailable": "ไม่มีบันทึกการสนทนา",
+    "mcpServerRemoved": "Orca นำเซิร์ฟเวอร์นี้ออกแล้ว ข้อความถัดไปจะรีสตาร์ตแชตโดยไม่มีเซิร์ฟเวอร์นี้",
+    "skillSourceRepo": "repo {{name}}",
+    "skillSourceClaudePlugin": "plugin ของ Claude {{plugin}}",
+    "skillSourceAntigravityPlugin": "plugin ของ Antigravity {{plugin}}",
+    "skillSourceClaudePlugins": "plugin ของ Claude"
   }
 }
