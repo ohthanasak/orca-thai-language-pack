@@ -2566,6 +2566,13 @@
             "unresolvedHost": "ไม่ทราบโฮสต์ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง"
           }
         },
+        "store": {
+          "test": {
+            "helpers": {
+              "b9a8117c33": "Terminal 1"
+            }
+          }
+        },
         "worktrees": {
           "localBaseRefSyncing": "กำลังซิงค์…",
           "localBaseRefUndo": "เลิกทำ",
@@ -2729,6 +2736,7 @@
         "ded9e9032f": "รายการตรวจสอบเริ่มต้นใช้งาน",
         "6a50cdcd7c": "เสียง",
         "0059bd17f3": "ให้ agent ควบคุมแอปใดก็ได้บนคอมพิวเตอร์",
+        "b35e92364b": "Computer Use",
         "cd50cec5d7": "ประสานงาน agent เขียนโค้ดหลายตัวผ่าน Orca",
         "58a868e8e4": "Orchestration",
         "4121f7a0a2": "จัดการ agent AI ตั้งค่าเริ่มต้น และปรับแต่งคำสั่ง",
@@ -3148,6 +3156,9 @@
         "createWorktree": "สร้าง worktree",
         "createWorkspace": "สร้าง workspace"
       },
+      "PullRequestConfirmation": {
+        "squashLabel": "Squash and merge"
+      },
       "PullRequestPage": {
         "2560588245": "ขอผู้ review ไม่สำเร็จ",
         "6ad2c1ab9c": "ไม่มีไฟล์ที่เปลี่ยน",
@@ -3326,7 +3337,8 @@
         "expandNode": "ขยาย {{value0}}"
       },
       "StarNagCard": {
-        "b5e685e4d9": "ปิด"
+        "b5e685e4d9": "ปิด",
+        "d32015fec7": "กำลังเปิด..."
       },
       "TaskPage": {
         "issueFilterState": "สถานะ",
@@ -14612,6 +14624,9 @@
           "gitBash": "Git Bash",
           "wsl": "WSL",
           "rightClickPasteDescription": "คลิกขวาเพื่อวางจากคลิปบอร์ด Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท"
+        },
+        "FeatureSetupInlineTerminal": {
+          "c767ab7061": "ตั้งค่า skill"
         }
       },
       "new": {
@@ -14758,16 +14773,56 @@
       },
       "feature": {
         "wall": {
+          "AgentCapabilitiesSetupAction": {
+            "1b51644c2d": "ให้ agent ควบคุมเดสก์ท็อปได้ ทั้งเลื่อนเคอร์เซอร์ คลิก และพิมพ์ในแอปใดก็ได้",
+            "362a07517d": "Computer Use",
+            "5e8fe5a72d": "ให้ agent เข้าถึงเบราว์เซอร์ของ Orca โดยตรง เพื่อทดสอบหน้าเว็บ จับภาพหน้าจอ และดำเนินการตามสิ่งที่เห็น",
+            "e638da007a": "Browser Use สำหรับ agent",
+            "c61c91e642": "ให้ agent ประสานงานกันผ่าน Orca เพื่อให้งานใหญ่ที่มีหลายขั้นตอนเดินหน้าจนเสร็จ",
+            "ac07f8887f": "Orchestration สำหรับ agent",
+            "e9eb197e12": "เปิดสิทธิ์ Computer Use แล้ว",
+            "c605f51f2b": "ตั้งค่าความสามารถพร้อมแล้ว",
+            "1aa657d8f4": "การตั้งค่าความสามารถบางอย่างต้องได้รับการแก้ไข",
+            "installSkills": "ติดตั้ง skill",
+            "settingUp": "กำลังตั้งค่าความสามารถ...",
+            "disableRow": "ปิด {{title}}",
+            "enableRow": "เปิด {{title}}"
+          },
           "AiCommitPrSettingsCard": {
+            "8d4152701a": "เช่น ollama run llama3.1 {{value0}}",
             "9ee54037a4": "คำสั่งกำหนดเอง",
             "560d4feb00": "กำหนดเอง",
             "29d119fe95": "agent",
-            "bd14e9c42a": "ยังไม่ได้กำหนดค่า"
+            "f9382b48a1": "เปิดใช้ผู้เขียน AI",
+            "1c0cb4fabb": "ผู้เขียน AI",
+            "bd14e9c42a": "ยังไม่ได้กำหนดค่า",
+            "1f9468c5c9": "ไม่รองรับ {{value0}}",
+            "unsupportedAgent": "ไม่รองรับ {{agent}} เลือก Claude, Codex หรือกำหนดเอง"
           },
           "BrowserAnimatedVisual": {
+            "46df009982": "เริ่มทดลองใช้ฟรี",
+            "25f15c2219": "Pro",
+            "59ae327405": "Starter",
+            "9e0f530390": "ราคา",
             "0ce7c24b4d": "กำลังทำงาน…",
+            "f2034c4930": ">",
             "6e4616d039": "Claude",
-            "0a2bd01c02": "แท็บเบราว์เซอร์ใหม่"
+            "0f8481e1a7": "ส่งให้ Claude",
+            "3d2352f94b": "อธิบายการเปลี่ยนแปลง…",
+            "d8856b604a": "div.pricing-grid > div.card.starter:nth-of-type(1) > a.cta",
+            "7da6eed7bf": "localhost:3000",
+            "0a2bd01c02": "แท็บเบราว์เซอร์ใหม่",
+            "04096318ab": "Terminal 1",
+            "eb88125c6f": "✓ ตรวจสอบแล้ว — Try free ยังใช้งานได้",
+            "051c97d15a": ".pp-card[data-card=\"starter\"] .pp-cta",
+            "4fa59ca545": "✓ อัปเดตแล้ว",
+            "1bec24acc1": "@keyframes browserFlash { 0% { opacity: 0; } 20% { opacity: 0.85; } 100% { opacity: 0; } } @keyframes browserTabIn { from { opacity: 0; transform: translateY(-2px); } to { opacity: 1; transform: none; } } @keyframes browserViewIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }",
+            "73bbb46073": "/pricing",
+            "f39be6ca14": "/signup",
+            "capturingPage": "(กำลังจับภาพหน้า)",
+            "getPro": "Get Pro",
+            "tryFree": "Try free",
+            "verifyPrompt": "จะคลิก Try free เพื่อยืนยันว่ายังใช้งานได้"
           },
           "BrowserUseSkillSetupCard": {
             "cbc45022d4": "ให้ agent ไปยังหน้าเว็บและตรวจสอบหน้าในเบราว์เซอร์ของ Orca ได้",
@@ -14775,16 +14830,33 @@
           },
           "EditorAnimatedVisual": {
             "7a763daf2f": "italic ตัวเอียง",
+            "8521536429": "ตัวหนา ·",
+            "8341391520": "สำหรับบล็อก ·",
+            "3fe42a1da0": "พิมพ์",
             "8268b2376b": "บล็อกโค้ด",
             "37fa4948ce": "รายการสัญลักษณ์แสดงหัวข้อย่อย",
             "f25687c588": "อ้างอิง",
             "abbdeea15d": "บล็อกพื้นฐาน",
             "a26a68d30c": "หัวข้อ 2",
             "722170663a": "หัวข้อ 1",
-            "1fb29ad710": "หัวข้อ"
+            "1fb29ad710": "หัวข้อ",
+            "4426aab46f": "อัปเดตดัชนีเอกสารเมื่อไทล์ใหม่เข้ามาแล้ว",
+            "95f0c3a46f": "ทดสอบขั้นตอนการติดตั้งบนเครื่องใหม่แบบคร่าว ๆ",
+            "22ae7b4d9d": "บันทึกสั้น ๆ สำหรับทีม — รวบรวมสิ่งที่เหลือก่อนเปิดตัว",
+            "5a55c00a81": "แผนการเปิดตัว",
+            "218503f9f3": "บันทึกอัตโนมัติแล้ว",
+            "cda56c5915": "notes / launch-plan.md",
+            "e16479c1c5": "[data-slash-menu] [data-slash-row].slash-active { background: rgba(24,24,27,0.07); box-shadow: inset 0 0 0 1px rgba(24,24,27,0.06); } [data-md-active-line][data-role=\"active\"] { color: rgb(113 113 122); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; } [data-md-active-line][data-role=\"h1\"] { color: inherit; font-family: inherit; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; margin-top: 6px; } [data-md-caret] { display: inline-block; width: 1.5px; height: 1em; background: currentColor; vertical-align: -2px; margin-left: 1px; animation: md-caret-blink 1.05s steps(1) infinite; } @keyframes md-caret-blink { 0%, 50% { opacity: 1 } 51%, 100% { opacity: 0 } } @keyframes md-block-in { from { opacity: 0; transform: translateY(-2px); } to { opacity: 1; transform: none; } } @keyframes md-cursor-ripple { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(1.4); opacity: 0; } } [data-clicking=\"1\"] [data-cursor-ripple] { animation: md-cursor-ripple 460ms ease-out forwards; }"
           },
           "FeatureWallBody": {
             "25ec5356d6": "setup"
+          },
+          "FeatureWallModal": {
+            "33dca8bbbe": "ทัวร์สั้น ๆ ของ Orca ทีละเวิร์กโฟลว์",
+            "3567e147c8": "ทำความรู้จัก Orca"
+          },
+          "FeatureWallPreview": {
+            "a666384798": "ในเวิร์กโฟลว์นี้ยังมี"
           },
           "FeatureWallRail": {
             "7593d15f94": "เวิร์กโฟลว์"
@@ -14794,52 +14866,146 @@
             "713cc529a5": "เป้าหมายสำคัญ"
           },
           "FeatureWallSetupWorkflowActions": {
+            "486c2f4d8d": "เพิ่มโปรเจกต์ git ก่อน แล้วจึงกำหนดค่าสคริปต์ตั้งค่าสำหรับ repository นั้น",
+            "00078a6134": "ดูในการตั้งค่า",
             "88469e926b": "สคริปต์ setup",
+            "5c5b65044e": "pnpm install",
             "a7463915b6": "บันทึกสคริปต์ setup ไม่สำเร็จ",
-            "522cce9e33": "เพิ่มโปรเจกต์"
+            "6299297dac": "บันทึกสคริปต์ตั้งค่าแล้ว",
+            "f0bbf7da77": "ลองใช้งาน",
+            "522cce9e33": "เพิ่มโปรเจกต์",
+            "addProjectFirst": "เพิ่มโปรเจกต์ที่ต้องการทำงานก่อน"
+          },
+          "FeatureWallTourPanel": {
+            "af7d622f6f": "ไม่บังคับ"
+          },
+          "KeepAwakeCard": {
+            "209713d3c7": "ไม่บังคับ"
           },
           "ReviewNotesAnimatedVisual": {
             "5dbd27c4c2": "Codex",
             "09094f25e2": "Claude Code",
             "294aaff104": "ส่งบันทึกไปที่",
             "ea4e45b71b": "เพิ่มบันทึก",
-            "a7a89d8f94": "บรรทัด"
+            "a7a89d8f94": "บรรทัด",
+            "5cb213f967": "บันทึก AI",
+            "1eee3a397e": "src/server/migrate.ts (diff)"
           },
           "ReviewPRViewAnimatedVisual": {
+            "7c2808ecff": "ที่ถูกตัดทอนก่อน merge",
+            "c2062da7ec": "stderr",
+            "6f4c2d7cb7": "เพิ่มกรณีทดสอบ coverage สำหรับ",
+            "71828fba75": "ใส่คำสั่งที่ล้มเหลวลงในข้อมูลวินิจฉัยด้วยได้ไหม",
             "7a8b896e11": "ความคิดเห็น",
             "ca36f7b27c": "ผ่าน",
+            "25f6838e43": "lint",
+            "2ef0b97954": "typecheck",
+            "d340c052fb": "verify",
+            "9a097cae12": "รอ 1 รายการ",
+            "2f37142229": "Squash and merge",
+            "0aab7ab84a": "เพิ่มการติดตามข้อผิดพลาดของข้อมูลวินิจฉัยในเครื่อง",
             "6e3f5223c5": "explorer",
             "ab2901bce6": "การตรวจสอบ",
             "d7f80060ca": "source control",
             "8e715588e4": "ค้นหา",
-            "a6c8b9e32f": "การตรวจสอบผ่าน"
+            "a6c8b9e32f": "การตรวจสอบผ่าน",
+            "f4d5e1a7b2": "3 check"
           },
           "ReviewShipAnimatedVisual": {
             "4d99496b8c": "สร้าง PR",
+            "bcd5cae3c4": "คำอธิบาย pull request",
             "3774b80eae": "คำอธิบาย",
+            "07da9245cc": "ชื่อ pull request",
             "54a093c52d": "ชื่อเรื่อง",
             "3b9b96d6a6": "main",
             "ce7d5d3a18": "branch ฐาน",
+            "e4473d438f": "สร้างด้วย AI",
+            "c30cd930ff": "สร้าง Pull Request",
             "ea0100dd15": "ดูทั้งหมด",
             "e725000cd7": "การเปลี่ยนแปลง",
             "a079083a6c": "commit",
             "7347fa5839": "ข้อความ",
-            "d1a7f15876": "สร้างข้อความ commit ด้วย AI"
+            "d1a7f15876": "สร้างข้อความ commit ด้วย AI",
+            "cd8a3a39d7": "นำหน้า 3 commit"
           },
           "TasksAnimatedVisual": {
-            "b68c92fbdc": "เริ่ม workspace"
+            "b68c92fbdc": "เริ่ม workspace",
+            "b13375617e": "ตัวเลือก worktree ตัดชื่อให้สั้นลง",
+            "fe47c9c9e8": "workspace พร้อมแล้ว",
+            "61ffda7601": "กำลังสร้าง workspace",
+            "readingIssue": "กำลังอ่าน issue #{{number}}…"
           },
           "WorkbenchAnimatedVisual": {
+            "633a91e358": "กำลังคิด…",
+            "932c4b3a97": ">",
             "ca2cfbf188": "แยก terminal ลงด้านล่าง",
             "e370fa8c2b": "แยก terminal ไปทางขวา",
+            "b85eab49dd": "src/auth/session.ts",
             "99f5224f1e": "แก้ไข",
-            "000106adfe": "claude"
+            "0d93c298a7": "throw src/auth",
+            "17cfdc3344": "Grep",
+            "c0eb94125e": "review กรณีขอบของ auth",
+            "431ca9842a": "เริ่มเซสชัน Claude Code แล้ว",
+            "000106adfe": "claude",
+            "7d9f1d5f7d": "(0.8s)",
+            "944199e54a": "› cart total updates",
+            "623881d72e": "checkout.spec.ts",
+            "5c5cbd783f": "(1.2s)",
+            "3261c6853b": "› can sign in",
+            "defe550fe2": "login.spec.ts",
+            "0b20782e0f": "Running 12 tests using 4 workers",
+            "4371cc9931": "pnpm playwright test",
+            "16877e038d": "แบ่งลงล่าง",
+            "a2b114dad0": "แบ่งไปทางขวา ·",
+            "0bc9ad0cd1": "บานหน้าต่างเดิม:",
+            "fc84f17fe7": "เริ่มเซสชัน Codex แล้ว"
           },
           "agent": {
             "capability": {
               "setup": {
                 "status": {
-                  "notInstalled": "ยังไม่ได้ติดตั้ง"
+                  "5c9293e51a": "กำลังตรวจสอบการเข้าถึงแอป",
+                  "aa8e143a2f": "ตรวจสอบการติดตั้งไม่ได้",
+                  "9b33e7fb13": "กำลังตรวจสอบการติดตั้ง",
+                  "6d2b0a84e1": "ใช้ไม่ได้ในบิลด์นี้",
+                  "notInstalled": "ยังไม่ได้ติดตั้ง",
+                  "needsMacAccess": "ต้องได้รับสิทธิ์เข้าถึงจาก macOS",
+                  "requiresOrcaDesktop": "ต้องใช้ Orca Desktop"
+                }
+              }
+            }
+          },
+          "feature": {
+            "wall": {
+              "setup": {
+                "checklist": {
+                  "localized": {
+                    "copy": {
+                      "workOnTwoTasks": "ทำสองงานพร้อมกัน",
+                      "62bac8f43c": "ทำงานใน 2 worktree ที่ต่างกันได้พร้อมกัน แต่ละอันแยกจากกัน (แม้จะอยู่ในโปรเจกต์เดียวกัน) เหมาะกับการทำ 2 ฟีเจอร์พร้อมกัน",
+                      "908898c3ee": "ใช้เบราว์เซอร์ของ Orca",
+                      "43781563c3": "ท่องเว็บแอปได้โดยไม่ต้องออกจาก Orca เลือกองค์ประกอบใดก็ได้แล้วส่งซอร์สและสไตล์ที่ตรงกันให้ agent ในคลิกเดียว",
+                      "29aa2c2077": "เปิดการแจ้งเตือน",
+                      "71bd9a8c95": "รู้ทันทีเมื่อ agent ทำงานเสร็จ ต้องการความสนใจ หรือติดขัด",
+                      "46db810da8": "เลือก agent เริ่มต้น",
+                      "b8e5bae17f": "เริ่มงานใหม่ได้เร็วขึ้นโดยเลือก agent ที่ต้องการไว้ล่วงหน้า",
+                      "ad342dd4c6": "เชื่อมต่อการผสานรวม",
+                      "06fe30fdb0": "เริ่ม agent จากงานได้ในคลิกเดียว และเห็นสถานะ PR ตลอด",
+                      "eddc532e58": "ตั้งค่า workspace อัตโนมัติ",
+                      "56049b74c2": "รันคำสั่งติดตั้งและตั้งค่าโดยอัตโนมัติ เพื่อให้ worktree ใหม่ทุกอันพร้อมสำหรับ agent",
+                      "2cf795433b": "เริ่มงานในหลาย repo",
+                      "42525ba8a4": "นำ repo สำคัญเข้ามาใน Orca เพื่อเริ่มงานของ agent ได้โดยไม่ต้องตามหาโฟลเดอร์",
+                      "agentSkillsName": "ให้ skill ของ Orca แก่ agent",
+                      "agentSkillsDescription": "ติดตั้ง skill ที่ agent ใช้ควบคุมเบราว์เซอร์ของ Orca ควบคุมคอมพิวเตอร์ และประสานงานที่มีหลายขั้นตอน"
+                    }
+                  }
+                }
+              },
+              "usage": {
+                "tracking": {
+                  "b94ec70eda": "ยังไม่ได้ตั้งค่าการติดตาม",
+                  "cc39a87288": "เชื่อมต่อแล้ว · ค่าเริ่มต้นของระบบ",
+                  "00087eecb2": "เชื่อมต่อแล้ว · {{value0}}"
                 }
               }
             }
@@ -14852,29 +15018,93 @@
                   "9deecb021c": "Claude"
                 }
               }
+            },
+            "notes": {
+              "diff": {
+                "rows": {
+                  "f621c734f8": "หมายเหตุ · บรรทัด"
+                }
+              }
             }
           },
           "agents": {
             "orchestration": {
+              "OrchestrationPage": {
+                "30b509a467": "2 รายการย่อย",
+                "862605d066": "2 workspace ย่อย",
+                "coordinatorName": "ออกแบบขั้นตอน auth ใหม่",
+                "childPr1Name": "PR 1/2: migrate users.sql",
+                "childPr2Name": "PR 2/2: withSession middleware"
+              },
+              "StatusesPage": {
+                "2f549fc0ba": "src/auth/session.test.ts",
+                "7b26349cb2": "pnpm migrate latest",
+                "78f0318ac1": "ต้องการรัน",
+                "79971d1539": "ออกแบบขั้นตอน auth ใหม่",
+                "msgAddingTests": "กำลังเพิ่มเทสต์สำหรับเส้นทาง redirect",
+                "msgSessionMiddleware": "กำลังดู middleware ของเซสชันอยู่…",
+                "msgTypecheckPasses": "Typecheck ผ่านแล้ว ต่อไปจะดู login route"
+              },
               "UsageAccountsCard": {
+                "6986b36708": "แสดงขีดจำกัดอัตราและสลับบัญชีได้ในที่เดียว",
+                "d90d2e1f6d": "ติดตามการใช้งานรายเซสชันและรายสัปดาห์",
+                "8919321417": "ลงชื่อเข้าใช้ Codex ไม่สำเร็จ",
+                "c7b90c140b": "เพิ่มบัญชี Codex แล้ว",
+                "9ddeb558f9": "เพิ่มบัญชี Claude แล้ว",
                 "29d0653961": "ลงชื่อเข้าใช้",
-                "945865332e": "กำลังลงชื่อเข้าใช้"
+                "945865332e": "กำลังลงชื่อเข้าใช้",
+                "accountStatusUnknown": "ไม่ทราบสถานะบัญชี",
+                "4e71d72912": "ลงชื่อเข้าใช้ Claude ไม่สำเร็จ"
               },
               "UsagePage": {
+                "64265cb295": "ใช้ไป 29% (5 ชั่วโมง)",
+                "be5a165875": "สลับไปที่",
+                "277a9c65a9": "บัญชี Codex",
+                "4dce5ca3aa": "รีเซ็ตใน 4 วัน 3 ชั่วโมง",
+                "05ce4ecdd3": "ใช้ไป 38%",
                 "0470aaed99": "รายสัปดาห์",
                 "f421abf962": "เซสชัน",
+                "5e45fb1238": "อัปเดตเมื่อ 1 นาทีที่แล้ว",
                 "6a4b1d3c38": "Codex",
-                "teamTag": "ทีม"
-              }
+                "resets47m": "รีเซ็ตใน 47 นาที",
+                "resets5h": "รีเซ็ตใน 5 ชั่วโมง",
+                "teamTag": "ทีม",
+                "used0": "ใช้ไป 0%",
+                "used0Short": "ใช้ไป 0% (5 ชั่วโมง) · ใช้ไป 4% (สัปดาห์)",
+                "used96": "ใช้ไป 96%",
+                "used96Short": "ใช้ไป 96% · 47 นาที"
+              },
+              "beat1": "กำลังเพิ่มคอลัมน์ email_verified…",
+              "beat2": "กำลังเชื่อม withSession middleware…",
+              "beat3": "PR 1/2 พร้อมแล้ว",
+              "beat4": "PR 2/2 พร้อมแล้ว",
+              "claudeInitial": "กำลังร่าง withSession middleware…",
+              "codexInitial": "กำลังเขียน migration ของตาราง users…",
+              "coordInitial": "กำลังแบ่งการเขียน auth ใหม่เป็น 2 PR…"
             }
           },
           "FeatureWallBrowserAction": {
+            "5022c43a88": "เปิดเบราว์เซอร์ไม่ได้",
+            "c9eb68b474": "ยังไม่มีกลุ่ม workspace สำหรับ worktree นี้",
+            "c9728107c5": "ลองใช้งาน",
+            "25dd101f15": "การตั้งค่าเบราว์เซอร์ต้องได้รับการแก้ไข",
+            "e02b11e6b0": "ตั้งค่าเบราว์เซอร์พร้อมแล้ว",
+            "78e65f19d9": "ตั้งค่าเบราว์เซอร์ไม่สำเร็จ",
+            "b7345c18db": "เกิดข้อผิดพลาดที่ไม่คาดคิด",
             "5f97caf76b": "กำลังติดตั้ง…"
           },
           "ConnectIntegrationsList": {
+            "33b650af52": "เชื่อมต่อกับที่ที่ทีมใช้ติดตามงาน Orca จะเริ่ม workspace พร้อมแนบชื่อ issue ลิงก์ และบริบทไว้ให้",
             "list_end": "และ",
             "list_pair": "และ",
-            "list_mid": ","
+            "list_mid": ",",
+            "code_host_tasks_caption": "issue ของโฮสต์โค้ดก็ใช้เป็นงานได้เช่นกัน",
+            "review_step_title": "ดูสถานะ PR ขณะที่ agent ทำงาน",
+            "review_step_description": "เชื่อมต่อผู้ให้บริการ review เพื่อให้ Orca แสดงสถานะ PR หรือ MR, check และ review ได้",
+            "task_step_title": "เริ่ม agent กับงานได้โดยไม่ต้องออกจาก Orca",
+            "reviewConnectedSummary": "เชื่อมต่อ <provider>{{provider}}</provider> สำหรับสถานะ review แล้ว",
+            "tasksConnectedSummary": "เชื่อมต่อ <sources/> สำหรับงานแล้ว",
+            "codeHostTasksSummary": "issue ของ <provider>{{provider}}</provider> ใช้เป็นงานได้ · เพิ่ม Linear หรือ Jira หากทีมวางแผนงานที่นั่น"
           },
           "connect": {
             "integration": {
@@ -14889,30 +15119,86 @@
             "6db9a69f4e": "แนะนำ",
             "fa809e8ada": "เปิด Privacy & Security ของ macOS แล้ว",
             "bfa3402305": "ขอสิทธิ์ไม่ได้",
-            "c566bca278": "Full Disk Access"
+            "c566bca278": "Full Disk Access",
+            "0d6efe9cf4": "แนะนำบน macOS เมื่อโปรเจกต์หรือ worktree อยู่ในโฟลเดอร์ที่ได้รับการป้องกัน",
+            "dac08ec03e": "กำลังเปิด...",
+            "6e3d62b816": "เปิด Full Disk Access"
           },
           "FeatureWallTourSurface": {
+            "reopenHint": "เปิดอีกครั้งได้ทุกเมื่อจาก ความช่วยเหลือ > สำรวจ Orca",
             "continue": "ดำเนินการต่อ"
+          },
+          "reviewStoryboard": {
+            "checksTooltipWithShortcut": "Check ({{shortcut}})",
+            "commitMsg": "รันขั้นตอน schema + backfill ตามลำดับระหว่าง migration",
+            "fixingBothIssues": "กำลังแก้ทั้งสองปัญหา...",
+            "lineNumber": "บรรทัด {{lineNo}}",
+            "loadedNotes": "โหลดบันทึก review {{count}} รายการจาก Orca แล้ว",
+            "note0Body": "backfill ต้องรันก่อน commit หาก schema คาดว่ามีคอลัมน์ใหม่",
+            "note0Summary": "เรียงลำดับ schema → backfill ก่อน commit",
+            "note1Body": "การข้ามแถวแบบเงียบ ๆ — ให้บันทึกจำนวนหรือแสดงในผลลัพธ์",
+            "note1Summary": "บันทึกแถวที่ข้ามไว้ในผลลัพธ์",
+            "prBody": "รอ schema ก่อน backfill เพื่อให้ commit เรียงตามลำดับ ข้ามแถวที่ไม่มี tier เมื่อรันซ้ำ",
+            "prTitle": "รัน schema + backfill ตามลำดับระหว่าง migration"
           }
         },
         "tips": {
+          "CliFeatureTipVisual": {
+            "badb4fc342": ">",
+            "22e62f3bab": "เริ่มเซสชัน Claude Code แล้ว"
+          },
+          "CmdJPaletteTipDialog": {
+            "rebindInSettings": "เปลี่ยนปุ่มลัดได้ทุกเมื่อใน <link>การตั้งค่า → ปุ่มลัด</link>"
+          },
           "FeatureTipActions": {
+            "eb04abece8": "ไว้ทีหลัง",
             "installing": "กำลังติดตั้ง…",
+            "turningOn": "กำลังเปิด...",
             "working": "กำลังทำงาน..."
           },
           "FeatureTipsModal": {
-            "298301b7a0": "worktree"
+            "3c6c478462": "X ทำงานเสร็จ ให้ส่งงานตรวจทานไปให้”",
+            "298301b7a0": "worktree",
+            "864e2db28f": "“เมื่อ agent ใน",
+            "4795ac2d4a": "ลองถามว่า:",
+            "53905bd076": "ตัวอย่างสำหรับนักพัฒนา: กำลังเปิด terminal ตั้งค่า skill",
+            "1da82af45b": "Orca CLI ต้องได้รับการแก้ไข",
+            "ce13a742d0": "ลงทะเบียน `orca` ใน PATH แล้ว",
+            "d1a86c7eb5": "เปิดการตั้งค่าเพื่อตั้งค่า CLI ให้เสร็จ",
+            "cliInstallFailed": "ติดตั้ง Orca CLI ไม่สำเร็จ",
+            "splitPrPrompt": "“แบ่ง PR นี้เป็นสอง <term>worktree</term> แล้วสร้าง PR ให้แต่ละอัน”"
           },
           "CmdJPaletteFeatureTipVisual": {
             "ab94e16d44": "สร้าง worktree “{{value0}}”"
           },
+          "CliSkillSetupPanel": {
+            "title": "ตั้งค่า skill",
+            "description": "ติดตั้ง Orca CLI และ skill orchestration ให้ agent"
+          },
           "CliSkillSetupTerminal": {
-            "5c3aee22c0": "คัดลอกคำสั่ง"
+            "6ff813fc1d": "คัดลอกคำสั่ง skill ไม่สำเร็จ",
+            "1953e90447": "กด Enter เพื่อติดตั้ง skill orchestration ของ Orca CLI ให้ agent",
+            "84e9576dac": "ตั้งค่า skill",
+            "43b60ec5c3": "terminal สำหรับติดตั้ง Orca CLI และ skill orchestration",
+            "5c3aee22c0": "คัดลอกคำสั่ง",
+            "5eca672aac": "คัดลอกคำสั่งติดตั้ง skill",
+            "b8ad063571": "คัดลอกคำสั่งติดตั้ง skill แล้ว"
           },
           "feature": {
             "tip": {
               "copy": {
-                "eb5e9e90ec": "เข้าใจแล้ว"
+                "f98e9d1bad": "ค้นหาทุกเซสชันของ agent",
+                "990cc29865": "ค้นหาบทสนทนาที่ผ่านมาจากสิ่งที่พูดไว้ แล้วทำต่อจากจุดที่ agent ค้างไว้",
+                "91e2719807": "เปิดการค้นหาเซสชัน",
+                "3eacedec93": "ให้ agent ควบคุม Orca ด้วย Orca CLI",
+                "8d54d0ff53": "ให้ agent ประสานงาน worktree ย่อยและสื่อสารระหว่าง worktree ได้",
+                "0080bc86eb": "ติดตั้ง CLI และ skill",
+                "9b58bc5d7a": "ข้ามไปยัง worktree ด้วย <shortcut>",
+                "655fc3cb5a": "ค้นหา worktree สลับแท็บ ปรับการตั้งค่า หรือสร้าง worktree ใหม่ ทั้งหมดโดยไม่ต้องละมือจากคีย์บอร์ด",
+                "eb5e9e90ec": "เข้าใจแล้ว",
+                "5221facada": "พิมพ์ด้วยเสียงในบานหน้าต่างใดก็ได้",
+                "5d69275490": "เริ่มพิมพ์ด้วยเสียงในบานหน้าต่างที่โฟกัสอยู่ แล้วกดปุ่มลัดอีกครั้งเพื่อหยุด",
+                "24aaad376f": "ตั้งค่าการพิมพ์ด้วยเสียง"
               }
             }
           }
@@ -16838,6 +17124,7 @@
         },
         "ArtifactListTableHeader": {
           "name": "ชื่อ",
+          "type": "พิมพ์",
           "size": "ขนาด",
           "actions": "การดำเนินการ",
           "selectAll": "เลือกทั้งหมด"
@@ -19967,9 +20254,26 @@
     }
   },
   "featureTips": {
+    "voice": {
+      "title": "พิมพ์ด้วยเสียงในบานหน้าต่างใดก็ได้",
+      "description": "เริ่มพิมพ์ด้วยเสียงในบานหน้าต่างที่โฟกัสอยู่ แล้วกดปุ่มลัดอีกครั้งเพื่อหยุด",
+      "cta": "ตั้งค่าการพิมพ์ด้วยเสียง"
+    },
     "sessionSearch": {
       "demoRoleUser": "ผู้ใช้",
-      "ageHours": "2 ชั่วโมง"
+      "ageHours": "2 ชั่วโมง",
+      "title": "ค้นหาทุกเซสชันของ agent",
+      "description": "ค้นหาบทสนทนาที่ผ่านมาจากสิ่งที่พูดไว้ แล้วทำต่อจากจุดที่ agent ค้างไว้",
+      "cta": "เปิดการค้นหาเซสชัน"
+    },
+    "orcaCli": {
+      "title": "ให้ agent ควบคุม Orca ด้วย Orca CLI",
+      "description": "ให้ agent ประสานงาน worktree ย่อยและสื่อสารระหว่าง worktree ได้",
+      "cta": "ติดตั้ง CLI และ skill"
+    },
+    "cmdJPalette": {
+      "title": "ข้ามไปยัง worktree ด้วย <shortcut>",
+      "description": "ค้นหา worktree สลับแท็บ ปรับการตั้งค่า หรือสร้าง worktree ใหม่ ทั้งหมดโดยไม่ต้องละมือจากคีย์บอร์ด"
     },
     "gotIt": "เข้าใจแล้ว",
     "chatUiHere": {
@@ -20596,6 +20900,9 @@
       "board": "บอร์ด",
       "roadmap": "Roadmap",
       "table": "ตาราง"
+    },
+    "columns": {
+      "type": "พิมพ์"
     }
   },
   "workspace": {
