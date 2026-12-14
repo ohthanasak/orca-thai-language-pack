@@ -6385,7 +6385,7 @@
           "ffe13e36fb": "ไม่พบ",
           "checking": "กำลังตรวจสอบ agent ที่ติดตั้งและ path ของ skill…",
           "noAgents": "ไม่พบ CLI ของ agent ใน PATH ติดตั้ง agent ใน การตั้งค่า → Agents แล้วตรวจอีกครั้ง",
-          "fullCoverage_one": "agent ที่ตรวจพบทั้ง {{value0}} ตัวมี skill แล้ว",
+          "fullCoverage_one": "agent ที่ตรวจพบทั้ง 1 ตัวมี skill แล้ว",
           "fullCoverage_other": "agent ที่ตรวจพบทั้ง {{value0}} ตัวมี skill แล้ว",
           "noCoverage": "ติดตั้ง skill ด้านบน แล้วตรวจอีกครั้ง",
           "partialCoverage": "agent ที่ตรวจพบ {{value0}} จาก {{value1}} ตัวมี skill แล้ว"

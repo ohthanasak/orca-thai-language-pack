@@ -15,7 +15,7 @@
 //
 // Plural keys: Thai has only `other`, so `x_one` always gets the text of `x_other`.
 // Action/state words (Open, Draft, Merged…) are never spread by English text; give them per key.
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import {
   PATHS,
@@ -127,6 +127,11 @@ function cmdExport(args) {
     }
     byText.get(text).keys.push(k)
   }
+  // Why: ids restart at 1 on every export, so an old batch.th.txt would land on the wrong strings.
+  for (const name of ['batch.th.txt', 'keys.th.txt']) {
+    const old = join(WORK, name)
+    if (existsSync(old)) renameSync(old, join(WORK, name.replace('.txt', '.prev.txt')))
+  }
   writeFileSync(join(WORK, 'batch.json'), JSON.stringify(batch, null, 1))
   for (const item of batch) console.log(`${item.id}\t${escape(item.en)}`)
   console.error(`${batch.length} unique strings, ${batch.reduce((n, i) => n + i.keys.length, 0)} keys`)
@@ -171,8 +176,12 @@ function cmdApply(files, { force = false } = {}) {
   }
   let applied = 0
   const set = (key, value) => {
-    // A `_one` English text like "1 agent" has no {{count}}: write the number instead.
-    const th = !placeholders(enFlat.get(key)).includes('{{count}}') && /_one$/.test(key) ? value.replaceAll('{{count}}', '1') : value
+    // A `_one` English text like "1 agent" has no {{count}} (or {{value0}}): write the number instead.
+    let th = value
+    if (/_one$/.test(key)) {
+      const enPh = placeholders(enFlat.get(key))
+      for (const ph of placeholders(value)) if (!enPh.includes(ph)) th = th.replaceAll(ph, '1')
+    }
     if (!packFlat.get(key)) applied += 1
     packFlat.set(key, th)
   }
