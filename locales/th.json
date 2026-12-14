@@ -319,6 +319,7 @@
     },
     "navigation": {
       "back": "กลับ",
+      "forward": "ส่งต่อ",
       "reload": "โหลดใหม่"
     },
     "sshRoute": {
@@ -371,7 +372,10 @@
       "positionRight": "ขวา",
       "copy": "คัดลอก",
       "copied": "คัดลอกแล้ว",
-      "undo": "เลิกทำ"
+      "noteCount": "บันทึก {{count}} รายการ",
+      "undo": "เลิกทำ",
+      "collapseNotes": "ยุบบันทึก",
+      "expandNotes": "ขยายบันทึก"
     },
     "profileCookieClear": {
       "clear": "ล้าง"
@@ -2548,6 +2552,7 @@
           "checkRunDetailsLoadFailed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ"
         },
         "worktrees": {
+          "localBaseRefSyncing": "กำลังซิงค์…",
           "localBaseRefUndo": "เลิกทำ",
           "localBaseRefChecking": "กำลังตรวจสอบ…",
           "localBaseRefCheckAgain": "ตรวจสอบอีกครั้ง"
@@ -2714,7 +2719,8 @@
         "dismiss": "ไม่ต้องแสดงอีก"
       },
       "useMacTccAttributionSeveredNotice": {
-        "dismiss": "ปิด"
+        "dismiss": "ปิด",
+        "folderAccessFix": "แก้ไข"
       }
     },
     "components": {
@@ -3286,6 +3292,7 @@
         "42a9160321": "ยังไม่ได้มอบหมาย",
         "d2a876ca53": "ผู้รับผิดชอบ",
         "154b0fa623": "สถานะ",
+        "1b59a07674": "กำลังสร้าง...",
         "7d08e8be0f": "เริ่ม",
         "af9e877f30": "ไม่มี label",
         "d6cda23ef1": "สมาชิก",
@@ -3347,6 +3354,7 @@
         "e224d76876": "MR",
         "66ae7330f6": "การดำเนินการอื่น",
         "2193a99ec1": "เปิด workspace ที่แนบกับ issue",
+        "7deb9e59a5": "การดำเนินการ PR เพิ่มเติม",
         "e4b29c5bcf": "เริ่ม workspace จาก PR",
         "67d881244c": "ทำงานต่อใน workspace ที่แนบกับ PR",
         "0bfbf62f75": "ลองอีกครั้ง",
@@ -3843,6 +3851,7 @@
             },
             "TerminalQuickCommandDialog": {
               "925b8e0f6e": "ขั้นสูง",
+              "346d409ab2": "เลือก agent",
               "0adba8fa0c": "agent",
               "ec8f081919": "การดำเนินการ",
               "dc921c17ee": "prompt",
@@ -3864,7 +3873,8 @@
             "3a9c5f7e12": "ย่อหน้าต่าง"
           },
           "TerminalAgentSessionForkDialog": {
-            "17fc841e59": "คัดลอกบริบท"
+            "17fc841e59": "คัดลอกบริบท",
+            "2b10412cfc": "กำลังสร้าง..."
           },
           "TerminalContextMenu": {
             "3ce594a4a0": "ส่วนกลาง",
@@ -3889,6 +3899,7 @@
             "copyFilePath": "คัดลอก path ไฟล์",
             "copied": "คัดลอกแล้ว",
             "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ",
+            "downloadOpenFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
             "openInNewTab": "เปิดในแท็บใหม่"
           },
           "TerminalSessionStateSaveFailureDialog": {
@@ -3940,13 +3951,17 @@
       "tab": {
         "bar": {
           "BrowserTab": {
-            "6e0bc8f3a8": "เปิดในเบราว์เซอร์"
+            "6e0bc8f3a8": "เปิดในเบราว์เซอร์",
+            "5d6e89891f": "ทำสำเนา"
           },
           "EditorFileTabContextMenu": {
+            "52ce4f4605": "คัดลอกพาธแบบสัมพัทธ์",
             "5b85754786": "คัดลอกพาธ",
+            "bfd5797ef4": "เปิดตัวอย่าง Markdown",
             "68cc610e7f": "เปลี่ยนชื่อ"
           },
           "QuickLaunchButton": {
+            "8dea9b5cdf": "ไม่มี agent ที่เปิดใช้งาน",
             "chatNotInstalled": "ยังไม่ได้ติดตั้ง",
             "startChat": "เริ่มแชตกับ {{value0}}"
           },
@@ -11884,70 +11899,232 @@
           "BulkActionBar": {
             "selectedCount_one": "เลือก {{count}} รายการ",
             "selectedCount_other": "เลือก {{count}} รายการ",
+            "stageCount": "stage ({{count}})",
+            "unstageCount": "ยกเลิก stage ({{count}})",
             "clearSelection": "ล้างการเลือก"
           },
           "ChecksPanel": {
             "2ef90c9819": "เริ่ม agent AI สำหรับการตรวจสอบที่เสียแล้ว",
+            "a0181a8d76": "เริ่ม AI agent สำหรับการขัดแย้งแล้ว",
+            "dda5924a40": "check ต้องมี branch ของ Git และบริบท review บนโฮสต์",
+            "976cefd02f": "ใช้ check ไม่ได้",
+            "b5dd73a105": "เลือก workspace เพื่อดู check",
+            "a4ef4e0832": "ไม่ได้เลือก workspace",
             "5594400d73": "ไม่มีการตรวจสอบที่เสียให้แก้",
+            "abf59262fb": "ตรวจทานและแก้ไขคำสั่งทั้งหมดก่อนเริ่ม agent",
+            "4ede779461": "แก้การขัดแย้งใน review ด้วย AI",
+            "3b203c62f8": "การดำเนินการนี้จะนำความคิดเห็นออกจาก PR อย่างถาวร",
+            "5788d1059d": "อัปเดตเธรด review ไม่ได้ ตรวจสอบโควตา API ของ GitHub",
+            "07871c0589": "ลิงก์ PR อื่น",
             "7f4489f370": "รีเฟรช",
             "5c88c6db07": "เปิดบน {{value0}}",
+            "7fad8509fe": "แก้ไขด้วย AI",
             "71026ca2cb": "กำลังรีเฟรช…",
+            "889cdfba04": "สร้าง {{value0}}",
+            "98f4c37b33": "push และสร้าง {{value0}}",
             "b6ce28da5b": "{{value0}} #{{value1}} เปิดอยู่แล้ว",
+            "cf9e69f3be": "{{value0}} เปิดอยู่แล้ว",
             "192e686e57": "เปิดบน {{value0}}",
+            "6633c7a1fb": "เผยแพร่ branch",
             "fdb27637f2": "กำลังเผยแพร่…",
             "786e3c143f": "ลบ",
+            "653c105ecc": "การดำเนินการ PR เพิ่มเติม",
+            "f316a8ca2b": "ไม่ได้เลือกความคิดเห็นที่ยังไม่ได้แก้",
+            "d00ebdc402": "แก้ความคิดเห็น {{value0}} รายการด้วย AI",
             "review": {
+              "auto_retry": "Orca จะลองใหม่เวลา {{time}}",
+              "open_review": "เปิด review",
               "retry": "ลองอีกครั้ง"
-            }
+            },
+            "sync": {
+              "pending": "กำลังซิงค์…",
+              "branch": "ซิงค์ branch"
+            },
+            "430f1a62d4": "แก้เธรดที่เลือกบนโฮสต์ไม่ได้",
+            "updateReactionFailed": "อัปเดต reaction ไม่สำเร็จ",
+            "gitlabMoreActions": "การดำเนินการ MR เพิ่มเติม",
+            "gitlabLinkAnother": "ลิงก์ MR อื่น",
+            "reviewUpdatedAt": "{{review}} อัปเดตเมื่อ {{time}}",
+            "5c1e8f0a7d": "ตรวจทาน prompt ก่อนเริ่ม agent หลังส่ง prompt แล้ว Orca จะแก้เธรดที่เลือกบนโฮสต์",
+            "3b7d0e95c2": "เริ่ม agent แล้ว เธรดที่แก้แล้ว: {{value0}} ไม่สำเร็จ: {{value1}}{{value2}}",
+            "9e41c7a6d8": "เริ่ม agent แล้ว เธรดที่แก้แล้ว: {{value0}}",
+            "6f2a8d13b4": "เริ่ม agent แล้ว",
+            "d84c2f0e61": "เริ่ม agent แล้ว แต่แก้เธรดที่เลือกไม่ได้",
+            "postCommentFailed": "โพสต์ความคิดเห็นไม่สำเร็จ"
+          },
+          "CreateHostedReviewComposer": {
+            "741ff8a0d2": "push และสร้าง {{value0}}"
+          },
+          "FileExplorer": {
+            "79b1537dd3": "เลือก workspace เพื่อเรียกดูไฟล์"
+          },
+          "FileExplorerBackgroundMenu": {
+            "3b5e2dcb8d": "โฟลเดอร์ใหม่",
+            "21fe46ed36": "ไฟล์ใหม่"
           },
           "FileExplorerRow": {
             "addc01145f": "ลบ",
             "fc747429bf": "เปลี่ยนชื่อ",
+            "0df0e5abac": "ค้นหาในโฟลเดอร์",
+            "d6a25618aa": "ยุบโฟลเดอร์",
+            "d87a4c42e1": "เปิดตัวอย่าง Markdown",
             "c2112579f6": "ดาวน์โหลด",
+            "7ac885bd2f": "ดาวน์โหลดโฟลเดอร์",
+            "dd112c81d2": "เปิดในเบราว์เซอร์ของ Orca",
+            "1bb9be455c": "เพิ่มเป็นโปรเจกต์...",
+            "0fec99bfd7": "ทำสำเนา",
+            "f61af83316": "โฟลเดอร์ใหม่",
+            "37c875d827": "ไฟล์ใหม่",
+            "b3e288bf41": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
+            "bce4d4e44f": "ดาวน์โหลด '{{value0}}' แล้ว",
+            "e26010014a": "ถูกละเว้นโดย .gitignore",
             "a06551beee": "Enter",
+            "66a29dde82": "คัดลอกพาธแบบสัมพัทธ์",
+            "42e10cbf57": "คัดลอกพาธแบบสัมพัทธ์",
             "b5d436aa30": "คัดลอกพาธ",
-            "98a79948b3": "คัดลอก"
+            "98a79948b3": "คัดลอก",
+            "b234ab25b4": "คัดลอกไฟล์ไปยังคลิปบอร์ดไม่ได้",
+            "f9d7ca753d": "คัดลอกพาธ",
+            "e887fa4b2e": "เปิดใน terminal",
+            "1d8e182c32": "ดูไฟล์",
+            "clipboardStagingUnavailable": "คัดลอกไฟล์ไม่ได้เพราะพื้นที่จัดเก็บชั่วคราวของ Orca ไม่พร้อมใช้งาน",
+            "revealInFinder": "แสดงใน Finder",
+            "openContainingFolder": "เปิดโฟลเดอร์ที่มีไฟล์นี้",
+            "revealInFileExplorer": "แสดงใน File Explorer"
           },
           "FileExplorerToolbar": {
-            "6026b16950": "ยุบทั้งหมด"
+            "d238264654": "แสดงไฟล์ที่ Git ละเว้น",
+            "78f133232c": "แสดงไฟล์ dotfile",
+            "31b4c3195d": "การดำเนินการ explorer เพิ่มเติม",
+            "d95e30fe28": "รีเฟรช explorer",
+            "6026b16950": "ยุบทั้งหมด",
+            "openInApp": "เปิดใน {{app}}"
+          },
+          "FileExplorerTreeStatus": {
+            "ce03835e1f": "ไม่มีไฟล์ใน workspace นี้",
+            "c76693e456": "โหลดไฟล์ของ workspace นี้ไม่ได้:"
+          },
+          "GitHistoryPanel": {
+            "6d1e0a7c3b": "โหลดไฟล์ของ commit ไม่สำเร็จ"
           },
           "HostedReviewActions": {
             "9845a71e17": "การดำเนินการอื่น",
             "2bfaf4379c": "การดำเนินการเพิ่มเติมของ {{value0}}",
+            "377269db6f": "เปิด {{value0}} อีกครั้งแล้ว",
+            "closedToast": "ปิด {{value0}} แล้ว",
+            "78f5ff294c": "การดำเนินการนี้จะเปิด {{value0}} อีกครั้ง",
+            "a3d572a4de": "การดำเนินการนี้จะปิด {{value0}}",
+            "e4aca40024": "ลบ workspace",
+            "eefd50457e": "กำลังลบ...",
+            "3ce211ece6": "เปิด {{value0}} อีกครั้ง",
+            "6645ac7dd1": "กำลังเปิดอีกครั้ง...",
             "d2ca293f3d": "กำลังทำงาน...",
+            "9a41a687b7": "เข้าคิวถึง #{{pr}} · {{count}} PR",
+            "38a1bccb14": "เข้าคิวถึง #{{pr}} · {{count}} PR",
+            "3de88351c5": "GitHub จะเพิ่ม pull request นี้และ pull request ทุกรายการที่อยู่ด้านล่างเข้าสู่ merge queue",
+            "a32fe6dba6": "GitHub จะ merge pull request นี้และ pull request ทุกรายการที่อยู่ด้านล่างใน stack",
+            "73e0e1819d": "กำลังเข้าคิว stack...",
+            "e555a41d32": "กำลัง merge stack...",
+            "markingReady": "กำลังทำเครื่องหมายว่าพร้อม...",
+            "markReady": "ทำเครื่องหมายว่าพร้อมให้ review",
             "draftMoreActions": "การดำเนินการเพิ่มเติมของ {{value0}}",
-            "reopenConfirm": "เปิดอีกครั้ง"
+            "readyToast": "ทำเครื่องหมาย {{value0}} ว่าพร้อมให้ review แล้ว",
+            "closeReview": "ปิด {{review}}",
+            "closeReviewConfirmTitle": "ปิด {{review}} ไหม",
+            "reopenReviewConfirmTitle": "เปิด {{review}} อีกครั้งไหม",
+            "reopenConfirm": "เปิดอีกครั้ง",
+            "closeReviewFailed": "ปิด {{review}} ไม่สำเร็จ",
+            "reopenReviewFailed": "เปิด {{review}} อีกครั้งไม่สำเร็จ",
+            "markReadyFailed": "ทำเครื่องหมาย {{review}} ว่าพร้อมให้ review ไม่สำเร็จ"
           },
           "PortsPanel": {
+            "4eb801ce93": "dev-server",
+            "8dfed0a15c": "label (ไม่บังคับ)",
             "17bea6e391": "localhost",
+            "a3721a50b0": "โฮสต์ระยะไกล",
+            "d57545ff92": "เหมือนฝั่งระยะไกล",
+            "b950b1948b": "พอร์ตในเครื่อง",
+            "9e5a4118b0": "พอร์ตระยะไกล",
+            "c9d106547a": "ส่งต่อ",
+            "c7e920aa7c": "ประกาศเป็น {{value0}}",
             "e740075063": "นำออก",
             "b3548e59f4": "แก้ไข",
             "fe2730d050": "คัดลอก {{value0}}",
             "b22b128b2a": "เปิดในเบราว์เซอร์",
+            "75aeea592f": "เปิด {{value0}} ในเบราว์เซอร์",
+            "de349d4560": "เปิด {{value0}}",
+            "907eb53ed2": "ส่งต่อพอร์ต",
+            "04efd3dad4": "ส่งต่อพอร์ตเพื่อเข้าถึงบริการระยะไกลจากเครื่องนี้",
+            "1f0d2a24f9": "ไม่มีพอร์ตที่ส่งต่อ",
             "36b1b2984a": "ตรวจพบ",
+            "ddbe58d74e": "ส่งต่อแล้ว",
             "a103dae837": "เพิ่ม",
             "6bc058dbe1": "พอร์ต",
+            "d4c3cd679c": "กำลังเชื่อมต่อใหม่...",
+            "a2f1a47f42": "การเชื่อมต่อ SSH หลุด",
+            "409afcc145": "ไม่ได้เลือก workspace สำหรับเบราว์เซอร์",
+            "153145e675": "หลักฐาน",
             "c7b4702b7b": "workspace",
+            "57d930fa45": "PID",
+            "5dd86dcf2f": "โปรเซส",
             "b1ff94fa27": "โปรโตคอล",
+            "729be0b4e5": "ประเภท",
+            "0f1d8cd324": "bind",
             "1c1c18cefc": "ที่อยู่",
             "f9528da632": "หยุดโปรเซส",
+            "a223459512": "แสดงรายละเอียด",
+            "bdac206faf": "คัดลอกรายละเอียด",
+            "792baeb7ed": "คัดลอกที่อยู่",
             "d41a8241ec": "พอร์ต",
+            "a2a9fc6899": "ไม่พบพอร์ตในเครื่อง",
             "f59c783b7a": "สแกนพอร์ตบน {{value0}} ไม่ได้: {{value1}}",
+            "7822e3edc6": "รีเฟรชพอร์ต",
+            "c1b115c375": "ไม่ได้เลือก workspace",
             "98e9a414f8": "เปิดเบราว์เซอร์ไม่สำเร็จ",
             "a00f3a2840": "รีเฟรชพอร์ตไม่สำเร็จ",
+            "97b562d21d": "หยุดโปรเซสบน :{{value0}} แล้ว",
+            "9f475dc994": "กำลังส่งต่อ...",
             "d7c83cfd24": "กำลังบันทึก…",
+            "31e80cff2d": "ส่งต่อพอร์ตระยะไกลมายังเครื่องนี้",
+            "10360598a4": "อัปเดตการกำหนดค่าการส่งต่อพอร์ต",
+            "80206251c8": "แก้ไขการส่งต่อพอร์ต",
             "3e13cb63ee": "ไม่ทราบ",
+            "472054d94c": "พอร์ต :{{value0}}",
+            "d32820d3e2": "ภายนอก",
+            "4db4b5e435": "workspace อื่น",
+            "38b16cfbef": "ไม่พบพอร์ต",
+            "0d63d94db3": "กำลังสแกน...",
+            "935dda7718": "workspace ที่ใช้งานอยู่",
+            "740aca88ab": "สแกนพอร์ตของ workspace ไม่สำเร็จ",
+            "5be4f7f727": "เมนูพอร์ต {{value0}}",
             "1004af16ab": "คัดลอก {{value0}}",
+            "153d3a8026": "ไม่ทราบโฮสต์ของ workspace",
             "unknownProcess": "โปรเซสที่ไม่รู้จัก",
-            "unassigned": "ยังไม่ได้มอบหมาย"
+            "containerOrForwardedService": "คอนเทนเนอร์หรือบริการที่ส่งต่อ",
+            "unassigned": "ยังไม่ได้มอบหมาย",
+            "remotePortOutOfRange": "พอร์ตระยะไกลต้องอยู่ระหว่าง 1–65535",
+            "localPortOutOfRange": "พอร์ตในเครื่องต้องอยู่ระหว่าง 1–65535",
+            "localPortInUse": "พอร์ต {{port}} ถูกใช้อยู่แล้ว เลือกพอร์ตในเครื่องอื่น",
+            "localPortRequiresPrivileges": "พอร์ต {{port}} ต้องใช้สิทธิ์ระดับสูง ใช้พอร์ตในเครื่อง ≥ 1024"
+          },
+          "SearchFilters": {
+            "01e4671ccf": "เช่น *.min.js, dist/**",
+            "0a6412a895": "ไฟล์ที่ไม่รวม",
+            "8a77efcbd1": "เช่น *.ts, src/**",
+            "a69ee1bd0e": "ไฟล์ที่รวม"
           },
           "SearchHeader": {
-            "693cbeadd0": "ค้นหา"
+            "693cbeadd0": "ค้นหา",
+            "6234a5ef85": "ใช้ Regular Expression",
+            "4567e6e0b6": "ตรงทั้งคำ",
+            "464ae3974f": "ตรงตัวพิมพ์"
           },
           "SearchQueryRow": {
+            "queryLabel": "ค้นหาไฟล์",
             "clearLabel": "ล้างการค้นหา"
           },
           "SearchResultItems": {
+            "cc06595a3b": "คัดลอกพาธพร้อมบรรทัด",
             "3596b9668d": "คัดลอกพาธ"
           },
           "SourceControlEntryContextMenu": {
@@ -12038,69 +12215,475 @@
             "834cb3f23d": "แก้ด้วย AI",
             "60bd988f0b": "AI แก้ไข",
             "461575b9bc": "สร้างข้อความ commit ด้วย AI",
+            "b16b8f0e4b": "ข้อความ commit จาก AI",
+            "ddc1fbd690": "หยุดสร้างข้อความ commit",
+            "5acbcedc1a": "สร้าง {{value0}}",
+            "aaf1451654": "สร้าง {{value0}} ฉบับร่าง",
+            "26511c22b4": "กำลังสร้าง...",
+            "d7ae61269b": "commit แล้ว",
+            "48a003c1b1": "stage แล้ว",
+            "d4ef4bafc5": "การเปลี่ยนแปลง",
+            "9339382454": "ยกเลิก stage ทั้งหมด",
+            "24d2598eff": "stage ทั้งหมด",
+            "ce41708855": "ละทิ้งทั้งหมด",
+            "3baf6c77b4": "คัดลอกบันทึกทั้งหมดไปยังคลิปบอร์ด",
+            "72f2bea3f4": "ขยายบันทึก",
+            "d13edef890": "ยุบบันทึก",
+            "d6fb1df5fe": "{{value0}} เปิดอยู่แล้ว",
+            "0b5b8c234c": "เปิด {{value0}} ({{value1}})",
+            "d97ef8f221": "บรรทัด {{value0}}-{{value1}}",
+            "6f8bfa0eb9": "บรรทัด {{value0}}",
+            "c569d29a02": "แก้ไขทั้งสองฝั่ง",
+            "ea7287d84f": "เพิ่มทั้งสองฝั่ง",
+            "bd0151ef7b": "ฝั่งเราลบ",
+            "44594e8c61": "ฝั่งเขาลบ",
+            "24773ee581": "ฝั่งเราเพิ่ม",
+            "c03d7c952f": "ฝั่งเขาเพิ่ม",
+            "5b176fa431": "ลบทั้งสองฝั่ง",
+            "31f6d46278": "ยังไม่ได้แก้",
+            "2c417432b7": "แก้ในเครื่องแล้ว",
+            "f3a8b2c1d0e5": "กรอกชื่อ {{value0}}",
+            "e2b7a1c0d9f4": "สร้าง {{value0}} ไม่สำเร็จ",
+            "hugeRepoIgnorePrompt": "repository นี้มีการเปลี่ยนแปลงที่ใช้งานอยู่มากเกินไป เพิ่ม \"{{value0}}\" ใน .gitignore ไหม",
+            "hugeRepoIgnoreAction": "เพิ่มใน .gitignore",
+            "tooManyChanges": "พบการเปลี่ยนแปลงมากเกินไป แสดงเฉพาะ {{value0}} รายการแรก",
+            "submoduleTruncated": "ไม่ได้แสดงการเปลี่ยนแปลงอื่นของ submodule",
             "bf5082de46": "คัดลอก {{value0}} แล้ว",
+            "c06193ef57": "คัดลอก {{value0}} ไม่สำเร็จ",
+            "d172a4f068": "hash ของ commit",
             "e283b50179": "ข้อความ commit",
+            "f394c6128a": "ไม่มี agent ที่อธิบาย commit นี้ได้",
+            "04a5d7239b": "repository นี้ไม่มี remote บนเว็บที่รองรับ",
+            "15b6e834ac": "เปิด commit ในเบราว์เซอร์ไม่สำเร็จ",
+            "d37e68f61d": "กำลังเตรียม branch สำหรับ review…",
+            "8d8f5c6c94": "กำลังสร้างข้อความ commit…",
+            "fda060d6ce": "ตรวจทานข้อความ commit แล้วลอง สร้าง PR อีกครั้ง",
+            "b75cb1fd0c": "กำลัง commit การเปลี่ยนแปลง…",
+            "995c5e67ec": "การตั้งค่า review ต้องได้รับการแก้ไข",
+            "d7492cafce": "รีเฟรช source control ไม่ได้ ลอง สร้าง PR อีกครั้ง",
+            "473f18758e": "การตั้งค่า AI ของ source control",
+            "createPrIntentConfigureAi": "เพิ่มข้อความ commit หรือกำหนดค่าการตั้งค่า AI ของ source control",
+            "createPrIntentGenerateFailed": "สร้างข้อความ commit ไม่ได้ เพิ่มเองแล้วลองอีกครั้ง",
+            "createPrIntentCommitFailed": "commit การเปลี่ยนแปลงไม่ได้ แก้ปัญหาแล้วลอง สร้าง PR อีกครั้ง",
+            "createPrIntentNeedsSync": "ซิงค์ branch นี้ก่อนสร้าง review",
+            "createPrIntentBranchNotReady": "branch ยังไม่พร้อมสำหรับสร้าง review",
+            "createPrIntentPublishing": "กำลังเผยแพร่ branch…",
+            "createPrIntentForcePushing": "กำลัง force push แบบ lease…",
+            "createPrIntentPushing": "กำลัง push commit…",
+            "createPrIntentFastForwarding": "กำลังอัปเดต branch…",
+            "createPrIntentRemoteFailed": "อัปเดต branch ระยะไกลไม่ได้ ลอง สร้าง PR อีกครั้ง",
+            "createPrIntentGeneratingDetails": "กำลังสร้างรายละเอียด review…",
+            "createPrIntentBranchChangedDuringDetails": "branch เปลี่ยนระหว่างสร้างรายละเอียด review ลอง สร้าง PR อีกครั้ง",
+            "createPrIntentCreatingReview": "กำลังสร้าง review…",
+            "a91f8e2b01": "ดูแบบรายการ",
+            "b82e9f3c12": "ดูแบบโครงสร้างต้นไม้",
+            "f71c4a8d90": "การดำเนินการ source control เพิ่มเติม",
+            "c8e4a1f902": "ตัวกรอง: {{value0}}",
+            "b3c8f1a902": "กรองไฟล์ตามชื่อ",
+            "d4f8c2a901": "ล้างและปิดตัวกรอง",
+            "createPrIntentCommitBlockedSummary": "commit ถูกบล็อก: {{value0}} แก้ปัญหาแล้วลอง สร้าง PR อีกครั้ง",
             "pushRecovery": {
+              "4b37ae99b0": "เริ่ม AI agent เริ่มต้นเพื่อแก้การ push ที่ล้มเหลวนี้",
+              "30b8d4f181": "แก้การ push ที่ล้มเหลวด้วย AI",
+              "dd43c47089": "เลือก agent สำหรับการ push ที่ล้มเหลวนี้",
+              "ec7bfced55": "เลือก agent เพื่อแก้การ push ที่ล้มเหลว",
+              "9e5ccd00aa": "ไม่มีบริบทของการ push ที่ล้มเหลว",
+              "054ead86b1": "แก้การ push ที่ล้มเหลวด้วย AI",
               "15b7f210d7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม",
+              "011f9713fc": "push ถูกบล็อก",
               "60bd988f0b": "AI แก้ไข",
               "03d238218c": "รายละเอียด",
+              "a9bf7c171a": "push ล้มเหลว",
               "834cb3f23d": "แก้ด้วย AI"
             },
+            "97e7124eac": "รีเฟรช source control ไม่ได้ ลองอีกครั้ง",
+            "b8c2e1a904": "{{value0}} → {{value1}}",
+            "a4e93c21d7": "branch ปัจจุบัน: {{value0}}",
+            "createPrIntentGenerateDetailsFailed": "สร้างรายละเอียด review ไม่ได้ ลอง สร้าง PR อีกครั้ง",
+            "entryStageFailed": "stage “{{value0}}” ไม่สำเร็จ",
+            "entryUnstageFailed": "ยกเลิก stage “{{value0}}” ไม่สำเร็จ",
+            "entryDiscardFailed": "ละทิ้ง “{{value0}}” ไม่สำเร็จ",
+            "entryDeleteFailed": "ลบ “{{value0}}” ไม่สำเร็จ",
+            "entryFailedInWorkspace": "{{value0}} ใน {{value1}}",
+            "conflictCount_one": "ขัดแย้ง {{count}} รายการ",
+            "conflictCount_other": "ขัดแย้ง {{count}} รายการ",
+            "statusReadFailed": "Git อ่าน workspace นี้ไม่ได้ การเปลี่ยนแปลงที่แสดงอาจไม่เป็นปัจจุบัน",
+            "discardFailedSampleMore_one": "{{paths}}, +อีก {{count}} รายการ",
+            "discardFailedSampleMore_other": "{{paths}}, +อีก {{count}} รายการ",
+            "discardFailed_one": "ละทิ้ง {{count}} ไฟล์ไม่สำเร็จ",
+            "discardFailed_other": "ละทิ้ง {{count}} ไฟล์ไม่สำเร็จ",
+            "discardFailedWithSample": "{{error}} (เช่น {{paths}})",
+            "discardStagedKeptWorktree_one": "ยกเลิก stage {{count}} ไฟล์โดยไม่เปลี่ยนสำเนาที่ทำงานอยู่",
+            "discardStagedKeptWorktree_other": "ยกเลิก stage {{count}} ไฟล์โดยไม่เปลี่ยนสำเนาที่ทำงานอยู่",
+            "compareBaseCommitsAhead_one": "นำหน้า {{ref}} {{count}} commit",
+            "compareBaseCommitsAhead_other": "นำหน้า {{ref}} {{count}} commit",
+            "compareBaseCommitsBehind_one": "ตามหลัง {{ref}} {{count}} commit",
+            "compareBaseCommitsBehind_other": "ตามหลัง {{ref}} {{count}} commit",
+            "branchFilesChangedVsBase_one": "ไฟล์เปลี่ยน {{count}} ไฟล์เทียบกับ {{ref}}",
+            "branchFilesChangedVsBase_other": "ไฟล์เปลี่ยน {{count}} ไฟล์เทียบกับ {{ref}}",
+            "noteCount_one": "บันทึก {{count}} รายการ",
+            "noteCount_other": "บันทึก {{count}} รายการ",
+            "comparingAgainstRef": "กำลังเทียบกับ {{ref}}",
+            "commitsAheadShort_one": "นำหน้า {{count}}",
+            "commitsAheadShort_other": "นำหน้า {{count}}",
+            "unresolvedConflictOfKind": "การขัดแย้งที่ยังไม่ได้แก้ ({{kind}})",
+            "unresolvedConflict": "การขัดแย้งที่ยังไม่ได้แก้",
+            "locallyResolvedConflictOfKind": "แก้การขัดแย้งในเครื่องแล้ว ({{kind}})",
+            "locallyResolvedConflict": "แก้การขัดแย้งในเครื่องแล้ว",
+            "pushesToForkTarget": "push ไปยัง fork {{target}}",
+            "abortRebaseConfirmTitle": "ยกเลิก rebase ไหม",
+            "abortMergeConfirmTitle": "ยกเลิก merge ไหม",
+            "abortRebaseConfirmDescription": "การดำเนินการนี้จะยกเลิก rebase ที่กำลังทำอยู่ และอาจทิ้งการแก้การขัดแย้งที่ทำระหว่าง rebase นี้",
+            "abortMergeConfirmDescription": "การดำเนินการนี้จะยกเลิก merge ที่กำลังทำอยู่ และอาจทิ้งการแก้การขัดแย้งที่ทำระหว่าง merge นี้",
+            "abortRebaseFailedFallback": "ยกเลิก rebase ไม่สำเร็จ",
+            "abortMergeFailedFallback": "ยกเลิก merge ไม่สำเร็จ",
+            "abortRebaseFailed": "ยกเลิก rebase ล้มเหลว",
+            "abortMergeFailed": "ยกเลิก merge ล้มเหลว",
+            "markResolved": "ทำเครื่องหมายว่าแก้แล้ว",
+            "keepFile": "เก็บไฟล์",
+            "keepDeletion": "เก็บการลบ",
+            "refreshAll": "รีเฟรชทั้งหมด",
+            "rebaseResolveConflictsFirst": "แก้การขัดแย้งก่อน",
             "rebaseContinue": "ดำเนินการต่อ",
+            "continueRebasePausedAgain": "rebase หยุดที่การขัดแย้งถัดไป",
+            "continueRebaseFailed": "ทำ rebase ต่อไม่สำเร็จ",
+            "rebaseAutostashConflict": "rebase แล้ว การเปลี่ยนแปลงที่ยังไม่ commit นำกลับมาใช้ได้ไม่สมบูรณ์ จึงบันทึกไว้ใน stash",
+            "rebaseStoppedByGit": "Git หยุด rebase ชั่วคราว",
+            "continueRebaseUnconfirmed": "ยืนยันผลลัพธ์ไม่ได้ source control รีเฟรชเพื่อแสดงสถานะปัจจุบันแล้ว",
+            "noRebaseInProgress": "ไม่มี rebase ที่กำลังทำอยู่",
+            "rebaseStopMovedOn": "rebase ไปขั้นถัดไปแล้ว ตรวจสอบแผงแล้วลองอีกครั้ง",
+            "rebaseEmptyStep": "ไม่มีอะไรให้ commit ในขั้นนี้ ยกเลิก rebase หรือทำให้เสร็จใน terminal",
             "rebaseStepUnreadableShort": "ตรวจหาไม่สำเร็จ",
             "rebaseRetryInspect": "ลองอีกครั้ง",
+            "rebaseRetryInspectLabel": "ลองตรวจสอบขั้นของ rebase อีกครั้ง",
+            "rebaseStoppedFinishInTerminal": "Git หยุดขั้นนี้ไว้ ทำให้เสร็จใน terminal หรือยกเลิก",
+            "rebaseCheckingStep": "กำลังตรวจสอบขั้นของ rebase",
+            "rebaseEmptyStepShort": "ขั้นว่าง",
             "rebaseAbortLabel": "ยกเลิก rebase",
             "scopeFileCount_one": "{{count}} ไฟล์",
             "scopeFileCount_other": "{{count}} ไฟล์",
+            "scopeCommitCount_one": "{{count}} commit",
+            "scopeCommitCount_other": "{{count}} commit",
+            "scopeUncommitted": "ยังไม่ commit",
+            "scopeAllChanges": "การเปลี่ยนแปลงทั้งหมด",
             "scopeNone": "ไม่มี",
+            "scopeShowAll": "แสดงการเปลี่ยนแปลงทั้งหมด",
+            "scopeBranchCommits": "commit ใน branch นี้",
+            "scopeRecentCommits": "commit ล่าสุด",
+            "scopeCompareTo": "เทียบกับ {{ref}}",
+            "scopeFilterCommits": "กรอง commit",
+            "scopeCommitsFailed": "โหลด commit ไม่ได้",
+            "scopeFilesFailed": "โหลดไฟล์ไม่ได้",
+            "scopeLoadingFiles": "กำลังโหลดไฟล์…",
+            "scopeNoSharedHistory": "ไม่มีประวัติร่วมกับ {{ref}}",
             "scopeRetryCommits": "ลองอีกครั้ง",
+            "scopeLoadingCommits": "กำลังโหลด commit…",
+            "scopeNoMatchingCommits": "ไม่มี commit ที่ตรงกัน",
+            "scopeNoBranchCommitsYet": "ยังไม่มี commit ใน branch นี้",
             "scopeNoCommitsYet": "ยังไม่มี commit",
+            "scopeOlderHistory": "ประวัติที่เก่ากว่าอยู่ใน Git Graph",
+            "scopeNoUncommitted": "ไม่มีการเปลี่ยนแปลงที่ยังไม่ commit",
             "scopeCommitFiles": "ไฟล์",
             "gitGraphButton": "กราฟ",
-            "operationMoreActions": "การดำเนินการอื่น"
+            "compareLoadingAgainst": "กำลังเทียบกับ {{base}}",
+            "operationAbortConfirm": "เลือกอีกครั้งเพื่อยกเลิก",
+            "operationMoreActions": "การดำเนินการอื่น",
+            "operationResolveLabel": "แก้การขัดแย้งด้วย AI",
+            "operationRunChangedTitle": "ไม่ได้ยกเลิกอะไร",
+            "operationRunChangedDescription": "การดำเนินการเปลี่ยนไปหลังเลือกยกเลิก ตรวจสอบสถานะปัจจุบันแล้วลองอีกครั้ง",
+            "operationRunUnknown": "ไม่ทราบว่าการรันใดหยุดอยู่ จึงปิดการยกเลิกที่นี่ รีเฟรช source control หรือยกเลิกใน terminal",
+            "generateCommitFailed": "สร้างข้อความ commit ไม่สำเร็จ",
+            "loadCommitsFailed": "โหลด commit ไม่สำเร็จ"
+          },
+          "SourceControlAgentActionDialog": {
+            "8e856842d1": "เริ่ม agent ที่เลือกไม่ได้",
+            "c075d00de1": "หาการเชื่อมต่อของ workspace ไม่ได้",
+            "38b899cc02": "ทุก repository",
+            "808cfe0a3b": "repository นี้",
+            "994cddd1f7": "ไม่บันทึก",
+            "agentNotEnabledOrDetected": "{{agent}} ไม่ได้เปิดใช้งานหรือตรวจไม่พบบนโฮสต์ของ workspace นี้",
+            "workspaceConnectionUnresolved": "หาการเชื่อมต่อของ workspace ไม่ได้",
+            "noEnabledAgentsDetected": "ไม่พบ agent ที่เปิดใช้งานบนโฮสต์ของ workspace นี้",
+            "startAgent": "เริ่ม agent"
           },
           "SourceControlAgentActionDialogForm": {
+            "013c9ac04a": "บันทึกสำหรับ",
+            "23280cbab1": "เทมเพลตนี้ไม่มี {basePrompt} agent จึงจะไม่ได้รับ prompt เริ่มต้นของ Orca",
+            "5421a96acb": "บันทึกและเริ่ม agent",
+            "6cefcdfba1": "เปลี่ยนภายหลังได้ในการตั้งค่า AI ของ source control",
+            "c29f9cf266": "บันทึก prompt นี้และไม่ต้องแสดงหน้าตรวจทานนี้ครั้งหน้า",
             "7ec6abbf2a": "รีเซ็ต",
+            "f4f3c9ca4a": "เทมเพลต prompt",
             "b99c33cec5": "การตั้งค่า",
-            "15c5d85706": "agent"
+            "15c5d85706": "agent",
+            "1d47db9bf0": "ไม่มี agent ที่เปิดใช้งาน",
+            "c7ff8cef11": "กำลังตรวจหา agent...",
+            "b0da3a4d3e": "บันทึกสูตรการเปิดไว้แล้ว",
+            "bff4795a6d": "เปลี่ยน agent อาร์กิวเมนต์ หรือเทมเพลต prompt เพื่ออัปเดตสูตรที่บันทึกไว้",
+            "5c75b24735": "กำหนดสิ่งที่ agent จะได้รับก่อน Orca เริ่ม agent",
+            "repoAgentOverrideNote": "repository นี้แทนที่ค่าเริ่มต้นส่วนกลาง ({{global}}) และขณะนี้รัน {{effective}} บันทึกไปยัง repository นี้เพื่อเปลี่ยนสิ่งที่รันที่นี่"
+          },
+          "SourceControlTextGenerationDialog": {
+            "c5b7fa7cb6": "บันทึกเป็นค่าเริ่มต้นส่วนกลาง",
+            "7f1ec309a4": "บันทึกเป็นค่าเริ่มต้นสำหรับทุก repository",
+            "5959da1e4d": "บันทึกสำหรับ repository นี้เท่านั้น",
+            "d054d5e0a0": "ยังไม่ได้โหลดการตั้งค่า"
           },
           "SourceControlTextGenerationDialogForm": {
+            "25fcd8e49a": "บันทึกค่าเริ่มต้น",
+            "d91b0a189d": "บันทึกสูตร",
             "1f6fcfb6cf": "เทมเพลตคำสั่ง",
+            "551ffd111b": "--model sonnet",
             "4eab815004": "อาร์กิวเมนต์ CLI",
             "914c8f6ac2": "คำสั่งกำหนดเอง",
+            "cce2cbd01d": "เลือก agent",
             "9c14186dd2": "agent"
+          },
+          "activity": {
+            "bar": {
+              "buttons": {
+                "1fd284e931": "แท็บแถบด้านข้างเพิ่มเติม"
+              }
+            }
           },
           "checks": {
             "panel": {
+              "loadFailedOnMachine": "โหลดจาก {{machine}} ไม่ได้: {{detail}}",
               "content": {
+                "755be805f6": "ไม่มีความคิดเห็น",
+                "751f7c6e5c": "แสดง 100 ความคิดเห็นแรกต่อแหล่ง",
                 "94557d68e2": "ความคิดเห็น",
+                "3fff651d32": "เพิ่มความคิดเห็นใน PR",
+                "ea9fd5ed6a": "เริ่มการสนทนา...",
                 "ba20d1a896": "ตอบกลับ {{value0}}",
                 "c1f6fc006a": "ตอบกลับ",
+                "2ba0a32bdd": "bot",
                 "6cc6eace26": "ลบ",
                 "03ca88f623": "แก้ไข",
+                "d3923d18fe": "ไปที่ความคิดเห็น",
                 "1abb17aac9": "เพิ่มเติม",
+                "74c6885b8a": "การดำเนินการความคิดเห็นเพิ่มเติม",
+                "cbcc4ab3db": "แสดง 100 check แรก",
+                "0dca6bfab5": "เปิดรายละเอียด check",
+                "991f50c7e4": "ไม่ได้กำหนด check",
+                "checksUnresolvedStripHint": "check เหล่านี้จบโดยไม่มีผลผ่านหรือไม่ผ่าน",
                 "e15a8b77ef": "การตรวจสอบนี้ไม่มีรายละเอียดในบรรทัด",
                 "dcb3c546fe": "ลองอีกครั้ง",
+                "679bf2093c": "คัดลอกบางส่วนของ log",
+                "d713f500b2": "บางส่วนของ log",
                 "49731703ea": "งาน",
                 "f2fe8a4e8f": "คำอธิบายประกอบ",
+                "2dd5ddabc4": "workflow #",
                 "aa8494ae3c": "การตรวจสอบ #",
                 "fd46a70f1a": "เริ่มเมื่อ",
                 "a54ae21c6f": "สถานะ:",
+                "e4e3af15ee": "ดูรายละเอียดทั้งหมด",
+                "a2fb3f4408": "แสดง 100 job แรก",
+                "df137989b3": "แสดง 20 annotation แรก",
                 "1f2b980522": "กำลังโหลดรายละเอียดการตรวจสอบ…",
+                "3a71a6ed0b": "แก้การขัดแย้งก่อน check และ merge จึงจะเสร็จได้",
+                "c16762ac8c": "check และความคิดเห็นด้านล่างแสดงบริบทล่าสุดที่ fetch มา",
+                "9d0e7bcefc": "ไม่มีการดำเนินการ PR ที่บล็อกอยู่",
+                "5856874b59": "Orca จะรีเฟรช check ขณะที่แผงนี้เปิดอยู่",
+                "b45db92d0e": "แก้ไข",
+                "5d4ebf9391": "ตรวจดูรายละเอียดหรือเริ่มการแก้ไขด้วย AI",
+                "87cd07c69a": "branch นี้มีการขัดแย้งที่ต้องแก้",
+                "0975eeaaef": "ไฟล์ที่ขัดแย้ง",
+                "2b2be92919": "เพิ่มความคิดเห็น",
+                "7440d09d2c": "เริ่มการสนทนา",
+                "b37ebdc51c": "แสดงความคิดเห็นไม่ได้",
+                "365254cc1b": "ยกเลิกการแก้",
+                "7f793b571d": "ลากเพื่อปรับขนาด check",
                 "ee07b33924": "ไม่ทราบ",
                 "cdbfda4dec": "คำอธิบายประกอบ",
+                "066fedd446": "job ที่ล้มเหลว",
+                "ae8a04ef17": "ไม่มีรายละเอียดไฟล์ที่ขัดแย้ง",
+                "73d0675356": "กำลังรีเฟรชรายละเอียดการขัดแย้ง…",
+                "f5bc5c4cf1": "ผู้ให้บริการโฮสต์รายงานการขัดแย้ง แต่ Git ในเครื่องจำลองไม่ได้ รีเฟรช review หรือ push branch เพื่อคำนวณความพร้อม merge ใหม่",
+                "5bc9bda2af": "รันจาก worktree นี้",
+                "e87fb3d929": "คัดลอกคำสั่งรีเฟรชความพร้อม merge",
                 "1e53e45072": "คัดลอกแล้ว",
+                "084c516efb": "คัดลอกคำสั่ง",
+                "5dc3af25c0": "เลือกความคิดเห็น",
+                "d7a2f9c401": "ส่งความคิดเห็นที่ยังไม่ได้แก้ {{value0}} รายการ",
+                "a6de3e5a20": "ล้างความคิดเห็นในคิว",
+                "f8a2c91d04": "เข้าคิวให้ agent",
+                "e8b4c1a903": "แก้แล้ว · {{value0}}",
+                "c3a8e5d710": "รอ review · {{value0}}",
+                "8a621a2c4f": "จัดกลุ่ม",
+                "b13f85d75c": "ไทม์ไลน์",
+                "f5cf324efa": "ตัวเลือกการแสดงความคิดเห็น",
                 "5e6e5a13fa": "มุมมอง",
                 "actionRequiredHint": "ต้องดำเนินการเองบน GitHub (เช่น อนุมัติการรัน) เพื่อปลดบล็อกการ merge",
+                "b3195cba33": "ยกเลิกการทำเครื่องหมายผู้เขียนว่าเป็น bot",
+                "f588b46a6c": "ทำเครื่องหมายผู้เขียนว่าเป็น bot",
                 "e45324fbed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
+                "commitsBehind_one": "ตามหลัง {{count}} commit",
+                "commitsBehind_other": "ตามหลัง {{count}} commit",
+                "baseCommitLabel": "commit ฐาน:",
+                "failingChecks_one": "check ล้มเหลว {{count}} รายการ",
+                "failingChecks_other": "check ล้มเหลว {{count}} รายการ",
+                "pipelineFailed": "{{name}} ล้มเหลว",
+                "pendingChecks_one": "check รอดำเนินการ {{count}} รายการ",
+                "pendingChecks_other": "check รอดำเนินการ {{count}} รายการ",
+                "unresolvedChecks_one": "check ยังไม่ได้แก้ {{count}} รายการ",
+                "unresolvedChecks_other": "check ยังไม่ได้แก้ {{count}} รายการ",
+                "passingCount_one": "ผ่าน {{count}}",
+                "passingCount_other": "ผ่าน {{count}}",
+                "failingCount_one": "ล้มเหลว {{count}}",
+                "failingCount_other": "ล้มเหลว {{count}}",
+                "pendingCount_one": "รอดำเนินการ {{count}}",
+                "pendingCount_other": "รอดำเนินการ {{count}}",
+                "unresolvedCount_one": "ยังไม่ได้แก้ {{count}}",
+                "unresolvedCount_other": "ยังไม่ได้แก้ {{count}}",
+                "conflictsBlockThisMr": "การขัดแย้งบล็อก MR นี้",
+                "conflictsBlockThisPr": "การขัดแย้งบล็อก PR นี้",
+                "copyComment": "คัดลอกความคิดเห็น",
                 "sendComment": "ส่ง",
+                "commentingRequiresGitHubPrTarget": "การแสดงความคิดเห็นต้องมีเป้าหมาย repository ของ PR บน GitHub",
+                "selectWorkspaceBeforeAiAction": "เลือก workspace ก่อนเริ่มการดำเนินการ AI",
                 "operation": {
+                  "rebase": "rebase",
                   "cherryPick": "cherry-pick"
                 }
               },
+              "empty": {
+                "state": {
+                  "05e4aec17b": "check ของ {{value0}} จะใช้ได้หลังการดำเนินการเสร็จ",
+                  "d77c513c1e": "{{value0}} กำลังดำเนินการ"
+                }
+              },
               "review": {
+                "detail": {
+                  "positive": "Orca ยังมีข้อมูล {{reviewLabel}} ที่บันทึกไว้แต่ยืนยันไม่ได้",
+                  "rate_limited": "Orca ยังตรวจสอบสถานะ {{reviewLabel}} ไม่ได้เพราะ {{provider}} กำลังจำกัดคำขอชั่วคราว",
+                  "network": "Orca ยังตรวจสอบสถานะ {{reviewLabel}} ไม่ได้เพราะสภาพแวดล้อมนี้ติดต่อ {{provider}} ไม่ได้",
+                  "untyped": "Orca ยังยืนยันไม่ได้ว่า branch นี้มี {{reviewLabel}} อยู่แล้วหรือไม่"
+                },
+                "positive": {
+                  "title": "ไม่มีรายละเอียด {{reviewLabelCap}}",
+                  "body": "Orca มีข้อมูล {{reviewLabel}} ที่บันทึกไว้สำหรับ branch นี้ แต่ยืนยันสถานะปัจจุบันไม่ได้"
+                },
+                "no_review": {
+                  "title": "ไม่พบ {{reviewLabel}}",
+                  "body": "สร้าง {{reviewLabel}} เพื่อเริ่ม check และ review"
+                },
+                "active": {
+                  "title": "กำลังตรวจสอบสถานะ {{reviewLabel}}",
+                  "body": "Orca กำลังตรวจหา {{reviewLabel}} ของ branch นี้ใน {{provider}}"
+                },
+                "git_loading": {
+                  "title": "กำลังตรวจสอบสถานะ branch",
+                  "body": "Orca กำลังตรวจสอบ branch นี้ก่อนแสดงการดำเนินการสร้างหรือเผยแพร่"
+                },
+                "git_error": {
+                  "title": "ตรวจสอบสถานะ branch ไม่ได้",
+                  "body": "Orca ยืนยัน upstream ของ branch นี้จากสภาพแวดล้อมนี้ไม่ได้ ลองอีกครั้งก่อนเผยแพร่หรือสร้าง {{reviewLabel}}"
+                },
+                "unknown": {
+                  "title": "ไม่มีสถานะ {{reviewLabelCap}}",
+                  "body": "Orca ยังไม่ได้ยืนยันสถานะ {{reviewLabel}} ของ branch นี้ ลองอีกครั้งเพื่อตรวจสอบใหม่"
+                },
+                "paused": {
+                  "title": "หยุดการรีเฟรช {{provider}} ชั่วคราว",
+                  "body": "{{provider}} กำลังจำกัดคำขอชั่วคราว ซึ่งเกิดได้แม้โควตา API ที่แสดงยังไม่หมด"
+                },
+                "network": {
+                  "title": "ติดต่อ {{provider}} ไม่ได้",
+                  "body": "สภาพแวดล้อมนี้ติดต่อ {{provider}} ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+                },
+                "unknown_error": {
+                  "title": "ตรวจสอบสถานะ {{reviewLabel}} ไม่ได้",
+                  "body": "การค้นหาล้มเหลว Orca จึงยืนยันไม่ได้ว่า branch นี้มี {{reviewLabel}} อยู่แล้วหรือไม่"
+                },
+                "untyped": {
+                  "title": "ไม่มีสถานะ {{reviewLabelCap}}",
+                  "body": "Orca ยืนยันไม่ได้ว่า branch นี้มี {{reviewLabel}} อยู่แล้วหรือไม่ ลองอีกครั้งเพื่อตรวจสอบใหม่"
+                },
+                "auth": {
+                  "title": "การยืนยันตัวตนกับ {{provider}} ล้มเหลว",
+                  "body": "{{provider}} ยืนยันตัวตนด้วยข้อมูลรับรองในสภาพแวดล้อมนี้ไม่ได้ ตรวจสอบการลงชื่อเข้าใช้ {{provider}} หรือ token ในสภาพแวดล้อมแล้วลองอีกครั้ง"
+                },
+                "permission": {
+                  "title": "{{provider}} ปฏิเสธการเข้าถึง",
+                  "body": "ข้อมูลรับรอง {{provider}} ปัจจุบันอ่าน {{reviewLabel}} ของ repository นี้ไม่ได้ ตรวจสอบบัญชี scope ของ token และสิทธิ์เข้าถึง repository แล้วลองอีกครั้ง"
+                },
+                "repo": {
+                  "title": "repository บน {{provider}} ไม่พร้อมใช้งาน",
+                  "body": "{{provider}} หาหรือเข้าถึง repository ของ remote และบัญชีปัจจุบันไม่ได้ ตรวจสอบ remote และสิทธิ์เข้าถึง repository แล้วลองอีกครั้ง"
+                },
+                "cli": {
+                  "title": "ใช้ CLI ของ {{provider}} ไม่ได้",
+                  "body": "Orca รัน CLI ของ {{provider}} ในสภาพแวดล้อมนี้ไม่ได้ ตั้งค่าที่นี่แล้วลองอีกครั้ง"
+                },
+                "skipped": {
+                  "disconnected": {
+                    "title": "โฮสต์หลุดการเชื่อมต่อ",
+                    "body": "โฮสต์ที่รัน repository นี้หลุดการเชื่อมต่อ Orca จึงรีเฟรชสถานะ {{reviewLabel}} ไม่ได้"
+                  },
+                  "bare": {
+                    "title": "bare repository",
+                    "body": "repository นี้เป็นแบบ bare จึงไม่มีสถานะ {{reviewLabel}} ที่นี่"
+                  },
+                  "archived": {
+                    "title": "repository ถูกเก็บถาวร",
+                    "body": "repository นี้ถูกเก็บถาวร Orca จึงไม่รีเฟรชสถานะ {{reviewLabel}}"
+                  },
+                  "host_off": {
+                    "title": "โฮสต์ WSL ปิดอยู่",
+                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ผ่านโฮสต์ WSL ของโปรเจกต์นี้ซึ่งปิดอยู่ เชื่อมต่อใหม่เพื่อรีเฟรช"
+                  },
+                  "not_git": {
+                    "title": "ไม่ใช่ repository ของ Git",
+                    "body": "Orca ใช้โฟลเดอร์นี้เป็น repository ของ Git สำหรับสถานะ {{reviewLabel}} ไม่ได้"
+                  },
+                  "remote": {
+                    "title": "บริบทเฉพาะระยะไกล",
+                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ของบริบทระยะไกลนี้ไม่ได้ ลองอีกครั้งเมื่อโฮสต์พร้อมใช้งาน"
+                  }
+                },
+                "no_upstream": {
+                  "title": "ไม่ได้กำหนด upstream",
+                  "body": "เผยแพร่ branch นี้เพื่อตั้ง upstream ก่อนสร้าง {{reviewLabel}}"
+                },
+                "needs_sync": {
+                  "title": "branch ต้องซิงค์",
+                  "body": "ซิงค์ branch นี้กับ upstream ก่อนสร้าง {{reviewLabel}}"
+                },
                 "auth_required": {
-                  "title": "เชื่อมต่อ {{provider}}"
+                  "title": "เชื่อมต่อ {{provider}}",
+                  "body": "ต้องเชื่อมต่อ {{provider}} ในสภาพแวดล้อมนี้ก่อน Orca จึงจะสร้าง {{reviewLabel}} ได้"
+                },
+                "needs_push": {
+                  "title": "branch มี commit ที่ยังไม่ได้ push",
+                  "body": "push commit ล่าสุดก่อนสร้าง {{reviewLabel}}"
+                },
+                "existing": {
+                  "title": "มี {{reviewLabelCap}} อยู่แล้ว",
+                  "body": "Orca พบ {{reviewLabel}} ที่มีอยู่แล้วสำหรับ branch นี้"
+                },
+                "detached": {
+                  "title": "ไม่มี branch ปัจจุบัน",
+                  "body": "checkout branch ก่อนสร้าง {{reviewLabel}}"
+                },
+                "dirty": {
+                  "title": "commit การเปลี่ยนแปลงก่อน",
+                  "body": "commit หรือ stash การเปลี่ยนแปลงก่อนสร้าง {{reviewLabel}}"
+                },
+                "default_branch": {
+                  "title": "อยู่บน branch เริ่มต้น",
+                  "body": "สลับไปที่ feature branch ก่อนสร้าง {{reviewLabel}}"
+                },
+                "fork": {
+                  "title": "ไม่รองรับ head ของ fork",
+                  "body": "Orca สร้าง {{reviewLabel}} จาก head ของ fork นี้ที่นี่ไม่ได้"
+                },
+                "base_missing": {
+                  "title": "branch ฐานไม่อยู่บน remote",
+                  "body": "branch ฐานของ branch นี้ยังไม่อยู่บน remote จึงสร้าง {{reviewLabel}} ที่มีเป้าหมายเป็น branch นี้ไม่ได้"
+                },
+                "unsupported": {
+                  "title": "ไม่รองรับ {{reviewLabelCap}} ที่นี่"
                 }
               },
               "runTime": {
@@ -12147,9 +12730,20 @@
           },
           "source": {
             "control": {
+              "ai": {
+                "recovery": {
+                  "launch": {
+                    "216f762bd7": "หาการเชื่อมต่อของ workspace ไม่ได้"
+                  }
+                }
+              },
               "dropdown": {
                 "items": {
+                  "9e779995dd": "สร้าง {{value0}}",
                   "2b8e6595fd": "commit",
+                  "blockedCommitFirst": "commit การเปลี่ยนแปลงก่อน",
+                  "blockedPublishBranch": "เผยแพร่ branch",
+                  "blockedForkHeadUnsupported": "ไม่รองรับ head ของ fork",
                   "statusConflicts": "ขัดแย้ง",
                   "statusUpToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
                   "statusSignIn": "ลงชื่อเข้าใช้",
@@ -12159,7 +12753,10 @@
               "primary": {
                 "action": {
                   "ed93b4f14f": "commit",
-                  "95550cff15": "push"
+                  "e7ffa46946": "สร้าง {{value0}}",
+                  "95550cff15": "push",
+                  "7b4d02e6b8": "เผยแพร่ branch",
+                  "d37e68f61d": "กำลังเตรียม branch สำหรับ review…"
                 }
               },
               "branch": {
@@ -12169,6 +12766,12 @@
                       "c8d5b21e07": "แหล่งที่มา"
                     }
                   }
+                }
+              },
+              "compare": {
+                "summary": {
+                  "commitsAhead_one": "นำหน้า {{ref}} {{count}} commit",
+                  "commitsAhead_other": "นำหน้า {{ref}} {{count}} commit"
                 }
               },
               "conflict": {
@@ -12181,6 +12784,11 @@
               "content": {
                 "status": {
                   "1b6caf533d": "ไม่มีไฟล์ที่ตรงกัน"
+                }
+              },
+              "commit": {
+                "area": {
+                  "cc5739bd1d": "กำลังสร้างข้อความ commit…"
                 }
               }
             }
@@ -12221,6 +12829,7 @@
           "AiVaultSessionRow": {
             "recoverableBadge": "ยังไม่บันทึก",
             "copySessionId": "คัดลอก Session ID",
+            "showDetails": "แสดงรายละเอียด",
             "userRole": "ผู้ใช้",
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
@@ -12236,6 +12845,7 @@
           "pull": {
             "policy": {
               "notice": {
+                "rebase": "rebase",
                 "copied": "คัดลอกแล้ว",
                 "copyCommand": "คัดลอกคำสั่ง"
               }
@@ -12526,6 +13136,7 @@
             "3b9b96d6a6": "main",
             "ce7d5d3a18": "branch ฐาน",
             "ea0100dd15": "ดูทั้งหมด",
+            "e725000cd7": "การเปลี่ยนแปลง",
             "a079083a6c": "commit",
             "7347fa5839": "ข้อความ",
             "d1a7f15876": "สร้างข้อความ commit ด้วย AI"
@@ -12648,6 +13259,7 @@
       },
       "editor": {
         "ChangesModeView": {
+          "ef25ae2d09": "ไม่มีการเปลี่ยนแปลงที่ยังไม่ commit",
           "54e0035b15": "กำลังโหลด diff..."
         },
         "CodeBlockCopyButton": {
@@ -12655,7 +13267,8 @@
         },
         "CombinedDiffFileTree": {
           "eafe1aeb53": "รีเซ็ตตัวกรอง",
-          "481e63ca52": "ไฟล์"
+          "481e63ca52": "ไฟล์",
+          "39b6b9e4e4": "commit แล้ว"
         },
         "CombinedDiffViewer": {
           "b6c3b84476": "แสดงแผนผังไฟล์",
@@ -12675,7 +13288,8 @@
           "58ad5ad431": "ปิด"
         },
         "ConflictReviewFileTree": {
-          "99496bab6e": "ไฟล์"
+          "99496bab6e": "ไฟล์",
+          "69d4e210bb": "ยังไม่ได้แก้"
         },
         "CsvViewer": {
           "delimiterTab": "แท็บ"
@@ -12693,6 +13307,8 @@
           "2a512bb46a": "ลองอีกครั้ง"
         },
         "EditorPanelHeader": {
+          "4157f3cbf3": "เปิดตัวอย่าง Markdown",
+          "269ce4842b": "คัดลอกพาธแบบสัมพัทธ์",
           "7c08a1f990": "คัดลอกพาธ",
           "84cdc0794b": "เปลี่ยนชื่อ"
         },
@@ -12705,6 +13321,7 @@
         "EditorViewToggle": {
           "e408aa9cd5": "ตาราง",
           "167f45888c": "การเปลี่ยนแปลงที่ยังไม่ commit",
+          "4837f3f578": "การเปลี่ยนแปลง",
           "ac3bb87913": "แก้ไข",
           "0d193dc03c": "ตัวอย่าง",
           "4d6ccb7ba6": "แหล่งที่มา"
@@ -12834,9 +13451,11 @@
           "a54ae21c6f": "สถานะ:",
           "fd46a70f1a": "เริ่มเมื่อ",
           "aa8494ae3c": "การตรวจสอบ #",
+          "2dd5ddabc4": "workflow #",
           "1f2b980522": "กำลังโหลดรายละเอียดการตรวจสอบ…",
           "f2fe8a4e8f": "คำอธิบายประกอบ",
           "cdbfda4dec": "คำอธิบายประกอบ",
+          "066fedd446": "job ที่ล้มเหลว",
           "49731703ea": "งาน",
           "ee07b33924": "ไม่ทราบ",
           "834cb3f23d": "แก้ด้วย AI",
@@ -12845,7 +13464,22 @@
         "CheckRunJobs": {
           "5a8e1d4f23": "·",
           "stepsSkipped_one": "ข้าม {{count}} รายการ",
-          "stepsSkipped_other": "ข้าม {{count}} รายการ"
+          "stepsSkipped_other": "ข้าม {{count}} รายการ",
+          "stepsPending_one": "รอดำเนินการ {{count}}",
+          "stepsPending_other": "รอดำเนินการ {{count}}"
+        },
+        "check": {
+          "run": {
+            "details": {
+              "fix": {
+                "with": {
+                  "ai": {
+                    "1a8c4e2b90": "เลือก workspace ก่อนเริ่มการดำเนินการ AI"
+                  }
+                }
+              }
+            }
+          }
         },
         "ExternalFileChangeBanner": {
           "d1e830fa22": "เลิกทำ"
@@ -12883,6 +13517,7 @@
           "retry": "ลองอีกครั้ง"
         },
         "BinaryFileDefaultAppButton": {
+          "downloadFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
           "open": "เปิดด้วยแอปเริ่มต้น"
         },
         "MarkdownImageCarousel": {
@@ -12941,6 +13576,11 @@
         "report": {
           "CrashReportDialog": {
             "835037edc9": "Orca"
+          },
+          "submit": {
+            "notice": {
+              "copyDetails": "คัดลอกรายละเอียด"
+            }
           }
         }
       },
@@ -13064,6 +13704,7 @@
             "fc9be38f6f": "ใส่หมายเหตุองค์ประกอบของหน้า",
             "fdfc7fe0ef": "จับองค์ประกอบของหน้า",
             "0e080d820e": "โหลดใหม่",
+            "250a9b3e42": "ส่งต่อ",
             "40edfa75cb": "กลับ",
             "90d021f2ad": "เพิ่ม",
             "143204e423": "เปลี่ยน",
@@ -13344,6 +13985,12 @@
         }
       },
       "rightSidebar": {
+        "FolderWorkspacePrChecksPanel": {
+          "failingCountLabel_one": "ล้มเหลว {{count}}",
+          "failingCountLabel_other": "ล้มเหลว {{count}}",
+          "pendingCountLabel_one": "รอดำเนินการ {{count}}",
+          "pendingCountLabel_other": "รอดำเนินการ {{count}}"
+        },
         "parentPrChecks": {
           "rowSummary": {
             "checksPending": "การตรวจสอบรอดำเนินการ",
@@ -13560,7 +14207,9 @@
       "prCheckCounts": {
         "noChecksFound": "ไม่พบการตรวจสอบ",
         "checksFailing_one": "การตรวจสอบล้มเหลว {{count}} รายการ",
-        "checksFailing_other": "การตรวจสอบล้มเหลว {{count}} รายการ"
+        "checksFailing_other": "การตรวจสอบล้มเหลว {{count}} รายการ",
+        "checksPending_one": "check รอดำเนินการ {{count}} รายการ",
+        "checksPending_other": "check รอดำเนินการ {{count}} รายการ"
       },
       "cmdJ": {
         "quickActionUnavailable": {
@@ -15851,6 +16500,7 @@
     "agentSessionContinuation": {
       "handOffToAnotherAgent": "ส่งต่อให้ agent",
       "agent": "agent",
+      "noAgents": "ไม่พบ agent ที่เปิดใช้งานบนโฮสต์ของ workspace นี้",
       "context": "บริบท",
       "starting": "กำลังเริ่ม…",
       "copyPrompt": "คัดลอก prompt"
@@ -16520,6 +17170,7 @@
       "splitPaneLanding": {
         "agents": "agent",
         "browser": "เบราว์เซอร์",
+        "chooseAgent": "เลือก agent",
         "files": "ไฟล์",
         "markdown": "Markdown",
         "mobileEmulator": "emulator มือถือ",
@@ -17021,6 +17672,9 @@
     "codexSharedSettingsNotice": {
       "dismiss": "ปิด"
     },
+    "codexSharedServerBanner": {
+      "fix": "แก้ไข"
+    },
     "claudeDiffPanelNotice": {
       "gotIt": "เข้าใจแล้ว"
     },
@@ -17283,6 +17937,7 @@
       "linked": "ลิงก์แล้ว"
     },
     "changes": {
+      "staged": "stage แล้ว",
       "empty": "ไม่พบไฟล์ที่ตรงกัน"
     }
   },
@@ -17322,6 +17977,7 @@
       "ownerUnknown": "ไม่ทราบ",
       "workspace": "workspace",
       "binding": "แท็บ",
+      "pid": "PID",
       "idCopied": "คัดลอก ID เซสชันของ Orca แล้ว",
       "unassigned": "ยังไม่ได้มอบหมาย",
       "retry": "ลองอีกครั้ง",
