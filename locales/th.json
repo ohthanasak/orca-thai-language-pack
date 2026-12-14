@@ -340,6 +340,7 @@
       }
     },
     "history": {
+      "clearAllTime": "ตลอดเวลา",
       "clearToday": "วันนี้",
       "enterKey": "Enter",
       "escKey": "Esc",
@@ -2595,6 +2596,7 @@
           "9e2a9bb87b": "ดำเนินการต่อ",
           "09973b4d84": "OMP",
           "706b0fe68b": "GitHub Copilot",
+          "0baad2d5d2": "Grok",
           "760bc6883d": "Codex",
           "0708ed89f1": "Claude"
         }
@@ -2705,6 +2707,7 @@
         "31e57d1c70": "ใช้เครื่องที่มีอยู่ผ่าน SSH สำหรับไฟล์ terminal, Git และ workspace",
         "40d80bad8a": "Beta",
         "b351014180": "สถิติของ Orca รวมถึงการวิเคราะห์ token ของ Claude, Codex, OpenCode, Muse และการใช้งานแพ็กเกจ Grok",
+        "d72a58b5b9": "สถิติและการใช้งาน",
         "dcd0d9b74f": "ปุ่มลัดสำหรับการดำเนินการที่ใช้บ่อย",
         "94295ebfb3": "ปุ่มลัด",
         "2eece16ad1": "การแจ้งเตือน",
@@ -5289,69 +5292,212 @@
       },
       "stats": {
         "ClaudeUsageDailyChart": {
+          "2a6360c7cb": "เขียน cache",
+          "61c58f8976": "อ่าน cache",
           "7d2efeff5e": "ผลลัพธ์",
           "d7fb787e6b": "อินพุต",
-          "a7902d3c1d": "tokens"
+          "a7902d3c1d": "tokens",
+          "059945f71d": "ยอดรวม input, output, การอ่าน cache และการเขียน cache รายวัน",
+          "c9f7cd30e9": "การใช้งานรายวัน"
         },
         "ClaudeUsagePane": {
+          "21ea00bfa8": "cache",
           "a8b7487ff7": "ผลลัพธ์",
           "faf3444859": "อินพุต",
+          "0f03975d59": "รอบ",
           "1afc25eb06": "โมเดล",
           "c17bed0416": "โปรเจกต์",
+          "01476891c7": "ใช้งานล่าสุด",
+          "abfc4a4943": "อัตราการใช้ cache ซ้ำ:",
+          "7e76c84153": "เซสชันล่าสุด",
+          "f97435845c": "โปรเจกต์อันดับแรก:",
+          "7dc9e5613b": "ตามโปรเจกต์",
+          "c3fdbc5474": "โมเดลอันดับแรก:",
+          "0f394c24e3": "ตามโมเดล",
+          "51ae85fa00": "อัตราการใช้ cache ซ้ำคำนวณจาก token ที่อ่านจาก cache / (token input + token ที่อ่านจาก cache)",
+          "b26d4ddb58": "ค่าใช้จ่ายเทียบเท่า API โดยประมาณ",
+          "0f3e696ca9": "เซสชัน / รอบ",
+          "8cc23be4a3": "รอบที่ไม่มีการอ่าน cache",
+          "1634c4f404": "อัตราการใช้ cache ซ้ำ",
+          "b786fb4a70": "เขียน cache",
+          "268cf0af51": "อ่าน cache",
+          "2b8a2f14aa": "token output",
+          "ea71fae8fc": "token input",
+          "7dde9331fd": "ยังไม่พบการใช้งาน Claude ในเครื่องสำหรับขอบเขตนี้",
+          "424cd50412": "เปิดการวิเคราะห์การใช้งาน Claude",
           "8d18bbb771": "รีเฟรช",
+          "c5b9b344d0": "รีเฟรชการใช้งาน Claude",
+          "505be9aac4": "ช่วงเวลา",
           "f61cffb9c8": "ขอบเขต",
           "dd29209b21": "ตัวกรอง",
-          "cfe2282ffa": "ไม่ทราบ"
+          "e9bf9fce0e": "ตัวเลือกการใช้งาน Claude",
+          "6afacbee37": "การติดตามการใช้งาน Claude",
+          "0cb1a36d7d": "อ่าน log การใช้งาน Claude ในเครื่องเพื่อแสดงสถิติ token โมเดล และเซสชัน",
+          "5ce4842c2c": "การใช้งาน Claude ในเครื่องทั้งหมด",
+          "4f8368c272": "เฉพาะ worktree ของ Orca",
+          "cfe2282ffa": "ไม่ทราบ",
+          "7765a4c3e1": "ไม่มีข้อมูล",
+          "2d41fd45c6": "• ข้อผิดพลาดการสแกนครั้งล่าสุด: {{value0}}",
+          "rangeLast7Days": "7 วันที่ผ่านมา",
+          "rangeLast30Days": "30 วันที่ผ่านมา",
+          "rangeLast90Days": "90 วันที่ผ่านมา",
+          "rangeAllTime": "ตลอดเวลา"
         },
         "CodexUsageDailyChart": {
           "1e6f62d7e3": "การให้เหตุผล",
+          "c646e1783c": "input ที่ cache ไว้",
           "7b596a88b2": "ผลลัพธ์",
           "99a91d3143": "อินพุต",
-          "e4bdcf0071": "tokens"
+          "e4bdcf0071": "tokens",
+          "c756cda6a8": "ยอดรวม input, input ที่ cache ไว้, output และ reasoning รายวัน",
+          "609aa96e8b": "การใช้งานรายวัน"
         },
         "CodexUsagePane": {
+          "e0b988599d": "รวม",
           "bbd20344b8": "ผลลัพธ์",
           "3acc582214": "อินพุต",
+          "bd0822ca47": "เหตุการณ์",
           "c2478bcc3c": "โมเดล",
           "1a65900aea": "โปรเจกต์",
+          "0c36b100be": "ใช้งานล่าสุด",
+          "0bd8655475": "เซสชัน Codex ในเครื่องล่าสุดในขอบเขตนี้",
+          "0cb0983c07": "เซสชันล่าสุด",
+          "829ee743f2": "โปรเจกต์อันดับแรก:",
+          "b98718aaab": "ตามโปรเจกต์",
+          "95d2d89285": "โมเดลอันดับแรก:",
+          "5a0d1d69cd": "ตามโมเดล",
+          "94ac1f1ee7": "token ของ reasoning แสดงไว้ให้เห็น แต่ค่าใช้จ่ายคำนวณจาก input ที่ไม่ได้ cache, input ที่ cache ไว้ และ output เท่านั้น",
+          "1a18fbd56b": "ค่าใช้จ่ายเทียบเท่า API โดยประมาณ",
+          "907b31865f": "เซสชัน / เหตุการณ์",
+          "6e18146e9b": "output ของ reasoning",
+          "a9ac0f423a": "input ที่ cache ไว้",
+          "5d8eba87bd": "token output",
+          "e365eaa6fd": "token input",
+          "4c865393b4": "ยังไม่พบการใช้งาน Codex ในเครื่องสำหรับขอบเขตนี้",
+          "f7c1affbd5": "เปิดการวิเคราะห์การใช้งาน Codex",
           "3022cda443": "รีเฟรช",
+          "ec4d270e2c": "รีเฟรชการใช้งาน Codex",
+          "89162e019b": "ช่วงเวลา",
           "6d68e8399a": "ขอบเขต",
           "1af1a39b2f": "ตัวกรอง",
-          "bf6cf2d4dd": "ไม่ทราบ"
+          "70b5b8581f": "ตัวเลือกการใช้งาน Codex",
+          "408210470c": "การติดตามการใช้งาน Codex",
+          "13badcd8f2": "อ่าน log การใช้งาน Codex ในเครื่องเพื่อแสดงสถิติ token โมเดล และเซสชัน",
+          "4fe8820098": "การใช้งาน Codex ในเครื่องทั้งหมด",
+          "201766b754": "เฉพาะ worktree ของ Orca",
+          "bf6cf2d4dd": "ไม่ทราบ",
+          "8a6655f7a2": "• ข้อผิดพลาดการสแกนครั้งล่าสุด: {{value0}}",
+          "rangeLast7Days": "7 วันที่ผ่านมา",
+          "rangeLast30Days": "30 วันที่ผ่านมา",
+          "rangeLast90Days": "90 วันที่ผ่านมา",
+          "rangeAllTime": "ตลอดเวลา",
+          "costExcludesUnpricedModels": "• ไม่รวมโมเดลที่ไม่มีราคา"
         },
         "OpenCodeUsagePane": {
+          "349f7c3f5c": "รวม",
           "dfc4513657": "ผลลัพธ์",
           "0f2f266c9d": "อินพุต",
+          "d416f5cf92": "เหตุการณ์",
           "08c78441b7": "โมเดล",
           "a4738de041": "โปรเจกต์",
+          "d97bdf6e27": "ใช้งานล่าสุด",
+          "81817a641a": "เซสชัน OpenCode ในเครื่องล่าสุดในขอบเขตนี้",
+          "4799177b1c": "เซสชันล่าสุด",
+          "048ffe4d65": "โปรเจกต์อันดับแรก:",
+          "0f0a1684bb": "ตามโปรเจกต์",
+          "a15206a63a": "โมเดลอันดับแรก:",
+          "040c044d39": "ตามโมเดล",
+          "e5bb23d85e": "ค่าใช้จ่ายมาจากฐานข้อมูล OpenCode ในเครื่องเมื่อข้อความของผู้ช่วยบันทึกค่าใช้จ่ายไว้",
+          "15c34d4b08": "ค่าใช้จ่ายที่บันทึกไว้",
+          "7e9433469a": "เซสชัน / เหตุการณ์",
+          "5a65d68b77": "output ของ reasoning",
+          "603504ee3b": "input ที่ cache ไว้",
+          "7aa4d8ce35": "token output",
+          "d637a892ed": "token input",
+          "bb6363e08c": "ยังไม่พบการใช้งาน OpenCode ในเครื่องสำหรับขอบเขตนี้",
+          "f04131b3be": "เปิดการวิเคราะห์การใช้งาน OpenCode",
           "603cd138dc": "รีเฟรช",
+          "bed558df0b": "รีเฟรชการใช้งาน OpenCode",
+          "b5ed5c9fd0": "ช่วงเวลา",
           "40d283c837": "ขอบเขต",
           "01583b30aa": "ตัวกรอง",
-          "362231082f": "ไม่ทราบ"
+          "230d6de108": "ตัวเลือกการใช้งาน OpenCode",
+          "bea80ceae0": "การติดตามการใช้งาน OpenCode",
+          "b8b3522436": "อ่าน log การใช้งาน OpenCode ในเครื่องเพื่อแสดงสถิติ token โมเดล และเซสชัน",
+          "144a6050e9": "การใช้งาน OpenCode ในเครื่องทั้งหมด",
+          "e04c58327c": "เฉพาะ worktree ของ Orca",
+          "362231082f": "ไม่ทราบ",
+          "6cc7782458": "• ข้อผิดพลาดการสแกนครั้งล่าสุด: {{value0}}",
+          "rangeLast7Days": "7 วันที่ผ่านมา",
+          "rangeLast30Days": "30 วันที่ผ่านมา",
+          "rangeLast90Days": "90 วันที่ผ่านมา",
+          "rangeAllTime": "ตลอดเวลา"
         },
         "ShareUsageButton": {
+          "7d6b25323d": "แชร์บน X",
           "b295c1c75d": "คัดลอกรูปภาพ",
           "bd82c76a70": "คัดลอกแล้ว",
+          "bce08eccb9": "แชร์การใช้งาน",
           "cecefa7c32": "แชร์"
         },
         "ShareUsageCard": {
-          "da62578d9d": "การใช้งาน"
+          "4a4c6c79a3": "เซสชัน ·",
+          "66c83284cf": "token รายวัน",
+          "b760c0b622": "โมเดลอันดับแรก",
+          "2d9eb39264": "token ทั้งหมด",
+          "beb6f24f37": "ค่าใช้จ่ายโดยประมาณ",
+          "da62578d9d": "การใช้งาน",
+          "0eb31e79ee": "Orca IDE",
+          "960324e9b8": "เหตุการณ์",
+          "6adac63cfe": "รอบ"
         },
         "StatsPane": {
+          "42d3e0bdf7": "ผู้ให้บริการการวิเคราะห์การใช้งาน: {{value0}}",
+          "c79f073d4c": "การวิเคราะห์การใช้งาน",
+          "a58aba506f": "PR ที่สร้าง",
+          "1c96f433e2": "เวลาที่ agent ทำงาน",
+          "9dbec9e675": "agent ที่สร้าง",
+          "73ed07859c": "เริ่ม agent ตัวแรกเพื่อเริ่มติดตาม",
+          "1e696db2f6": "OpenCode",
           "7d26110cea": "Codex",
-          "85457c02fe": "Claude"
+          "85457c02fe": "Claude",
+          "b2cf4310ce": "ภาพรวม",
+          "grokUsageTab": "Grok",
+          "trackingSince": "ติดตามตั้งแต่ {{value0}}"
         },
         "UsageOverviewPane": {
           "33f7b043d2": "ผู้ให้บริการ",
-          "ca6bc5fded": "รีเฟรช"
+          "70f36452d4": "สัดส่วน cache",
+          "327603fe8b": "วันที่ใช้งาน",
+          "0eaf937335": "ค่าใช้จ่ายโดยประมาณ",
+          "3887b94ce5": "token ทั้งหมด",
+          "2d13e57f72": "เปิด OpenCode",
+          "2f1ee2878b": "เปิด Codex",
+          "0ea0cae435": "เปิด Claude",
+          "6c00c46815": "เปิดผู้ให้บริการเพื่อสแกน log ของ agent ในเครื่องและสร้างบัญชี token รวม",
+          "49405ccc8d": "เริ่มติดตาม token",
+          "ca6bc5fded": "รีเฟรช",
+          "e06d1baf5c": "รีเฟรชภาพรวมการใช้งาน",
+          "c760c481c5": "ภาพรวมการใช้งาน",
+          "55c910f4f1": "- บางโมเดลไม่มีราคา",
+          "enableMuse": "เปิด Muse",
+          "noLocalUsageYet": "ยังไม่พบการใช้งาน Claude, Codex, OpenCode หรือ Muse ในเครื่อง ภาพรวมจะแสดงข้อมูลหลังเซสชัน agent ถัดไปเขียน log ของ token",
+          "providersEnabledWithData": "เปิดใช้งาน {{enabled}} - มีข้อมูล {{withData}}",
+          "sessionCount_one": "{{formatted}} เซสชัน",
+          "sessionCount_other": "{{formatted}} เซสชัน"
         },
         "share": {
           "card": {
             "utils": {
+              "19f4b4dc75": "github.com/stablyai/orca",
+              "d864fc5f98": "output",
               "5d66fdd7c2": "input การป้อนข้อมูล",
               "7080aeaebb": "การให้เหตุผล",
+              "4ee864629a": "input ที่ cache ไว้",
               "33d38e2177": "ผลลัพธ์",
-              "c2d7b23d57": "อินพุต"
+              "c2d7b23d57": "อินพุต",
+              "9d166247ee": "เขียน cache",
+              "cc28cb965e": "อ่าน cache"
             }
           }
         },
@@ -5362,11 +5508,19 @@
             "6953af58e6": "opencode",
             "b77826fca3": "codex",
             "e9dc37d889": "claude",
+            "8efeae0b22": "การติดตาม",
+            "5acbe1fdf2": "เวลา",
+            "ef8bbf7739": "pr",
             "ce8533f02e": "agents agent",
+            "0bba8ca244": "สถิติ",
             "0e2a0b6431": "usage การใช้งาน",
+            "372debfac0": "สถิติ",
             "26bb901fcd": "สถิติของ Orca รวมถึงการวิเคราะห์ token ของ Claude, Codex, OpenCode, Muse และการใช้งานแพ็กเกจ Grok",
+            "cb2430ae6a": "สถิติและการใช้งาน",
             "f8a1b2c3d4": "grok",
             "e7f0a1b2c3": "subscription แพ็กเกจ",
+            "d6e9f0a1b2": "เครดิต",
+            "a3b6c7d8e9": "การใช้งาน grok",
             "9f2a3b4c5d": "xai",
             "museKeyword": "muse"
           }
@@ -5374,24 +5528,74 @@
         "usage": {
           "overview": {
             "model": {
+              "bc474051e5": "OpenCode",
               "eb220d193b": "Codex",
               "544d6d4c16": "Claude"
             },
             "sections": {
+              "32330a6e66": "{{value0}}: {{value1}} token",
               "f6df0d7d6d": "เพิ่มเติม",
+              "1dd166c920": "น้อย",
+              "52d9221dc0": "แผนภาพความร้อนของกิจกรรม token ล่าสุด",
+              "c424eb3f8e": "สูงสุด:",
+              "69e2b50427": "ความเข้มรายวัน",
+              "3a795542fa": "สัดส่วน token รวม",
+              "e65084cb4b": "reasoning",
+              "3bc4a01b24": "token input, output และ cache รวมจากผู้ให้บริการที่เปิดใช้งาน",
+              "4ff104da47": "สัดส่วน token",
+              "0015facc1f": "cache",
               "7f270458af": "ผลลัพธ์",
+              "9365b14a4e": "input ใหม่",
+              "3de9bf87fc": "ยังไม่มีโมเดล",
               "statusScanning": "กำลังสแกน",
               "statusOff": "ปิด",
+              "recentCombinedActivity": "กิจกรรม token ล่าสุดรวมของ Claude, Codex, OpenCode และ Muse",
+              "sessionCount_one": "{{formatted}} เซสชัน",
+              "sessionCount_other": "{{formatted}} เซสชัน",
+              "turnCount_one": "{{formatted}} รอบ",
+              "turnCount_other": "{{formatted}} รอบ",
+              "eventCount_one": "{{formatted}} เหตุการณ์",
+              "eventCount_other": "{{formatted}} เหตุการณ์",
+              "sessionsAndActivity": "{{sessions}} - {{activity}}",
               "tokenTotal": "{{tokens}} token"
             }
           }
         },
+        "UsageBreakdownSection": {
+          "7765a4c3e1": "ไม่มีข้อมูล",
+          "247c93ca92": "• ราคาที่อนุมาน"
+        },
         "GrokUsagePane": {
           "g8h9i0j1k2": "การใช้งาน Grok",
-          "d4f5a6b7c8": "รีเฟรช"
+          "b2d3e4f5c6": "เครดิตการสมัครสมาชิกรายสัปดาห์จาก OAuth ของ Grok CLI (~/.grok/auth.json) แหล่งเดียวกับแถบสถานะ",
+          "c3e4f5a6b7": "ตั้งค่าในบัญชี",
+          "h9i0j1k2l3": "• {{value0}}",
+          "i0j1k2l3m4": "รีเฟรชการใช้งาน Grok",
+          "d4f5a6b7c8": "รีเฟรช",
+          "e5a6b7c8d9": "เครดิตรายสัปดาห์ที่ใช้ไป",
+          "f6b7c8d9e0": "รีเซ็ตรอบการเรียกเก็บเงิน",
+          "a7b8c9d0e1": "การตั้งค่าบัญชี Grok"
+        },
+        "MuseUsagePane": {
+          "title": "การติดตามการใช้งาน Muse",
+          "enableLabel": "เปิดการวิเคราะห์การใช้งาน Muse",
+          "disabledDescription": "อ่าน log ของเซสชัน Muse ในเครื่องเพื่อแสดงสถิติ token โมเดล และเซสชัน",
+          "scopeAll": "การใช้งาน Muse ในเครื่องทั้งหมด",
+          "optionsLabel": "ตัวเลือกการใช้งาน Muse",
+          "refreshAriaLabel": "รีเฟรชการใช้งาน Muse",
+          "emptyMessage": "ยังไม่พบการใช้งาน Muse ในเครื่องสำหรับขอบเขตนี้",
+          "noCostNote": "log ของเซสชัน Muse บันทึก token แต่ไม่บันทึกค่าใช้จ่าย จึงไม่แสดงค่าใช้จ่ายโดยประมาณ",
+          "recentSessionsDescription": "เซสชัน Muse ในเครื่องล่าสุดในขอบเขตนี้"
         },
         "usageFormatters": {
-          "updatedAt": "อัปเดตเมื่อ {{time}}"
+          "notScannedYet": "ยังไม่ได้สแกน",
+          "updatedAt": "อัปเดตเมื่อ {{time}}",
+          "unknownLocation": "ไม่ทราบตำแหน่ง"
+        },
+        "StatsHostScope": {
+          "remoteCaption": "สถิติและการใช้งานที่บันทึกบน {{value0}} การเปิดใช้งานและการรีเฟรชจะทำบน {{value0}}",
+          "tooOldTitle": "{{value0}} ยังรายงานการใช้งานไม่ได้",
+          "tooOldBody": "เครื่องนั้นรัน Orca เวอร์ชันเก่า อัปเดต Orca บน {{value0}} เพื่อดูการใช้ token ที่นี่"
         }
       },
       "sparse": {
@@ -14360,6 +14564,13 @@
           "options": "ตัวเลือก"
         }
       },
+      "pet": {
+        "pet": {
+          "models": {
+            "a84d5677ff": "OpenCode"
+          }
+        }
+      },
       "onboarding": {
         "IntegrationsStep": {
           "80e3ce0bc9": "ตรวจสอบอีกครั้ง",
@@ -20458,6 +20669,7 @@
   },
   "workspaceSpace": {
     "table": {
+      "lastActive": "ใช้งานล่าสุด",
       "actions": "การดำเนินการ"
     },
     "compact": {
@@ -20763,6 +20975,7 @@
       "agent": "agent"
     },
     "botEvents": {
+      "label": "เหตุการณ์",
       "editInChat": "แก้ไขในแชต",
       "you": "ผู้ใช้",
       "andMore": "{{names}} และอีก {{count}} รายการ",
@@ -23917,6 +24130,7 @@
     "updating": "กำลังอัปเดต…",
     "tryAgain": "ลองอีกครั้ง",
     "claudeProduct": "Claude Code",
+    "opencodeProduct": "OpenCode",
     "ompProduct": "OMP",
     "commandCopied": "คัดลอกคำสั่งแล้ว",
     "copyCommand": "คัดลอก",
