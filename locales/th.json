@@ -331,6 +331,7 @@
     },
     "newTab": {
       "suggested": "แนะนำ",
+      "thisWorkspace": "workspace นี้",
       "undo": "เลิกทำ",
       "checks": {
         "failing": "check ล้มเหลว",
@@ -427,6 +428,7 @@
       "openAnyway": "เปิดต่อไป"
     },
     "markdownPreview": {
+      "preparing": "กำลังเตรียมตัวอย่าง…",
       "searching": "กำลังค้นหา…"
     },
     "gitBlame": {
@@ -2623,6 +2625,16 @@
           }
         }
       },
+      "folderWorkspacePathStatus": {
+        "title": {
+          "missing": "ไม่พบโฟลเดอร์"
+        },
+        "createError": {
+          "title": {
+            "missing": "ไม่พบโฟลเดอร์"
+          }
+        }
+      },
       "projectSkillRuntime": {
         "wslDefault": "ค่าเริ่มต้นของ WSL"
       },
@@ -4743,6 +4755,7 @@
           },
           "UsageOptionsMenu": {
             "title": "ตัวเลือกการใช้งาน",
+            "machine": "เครื่อง",
             "unreachable": "ติดต่อไม่ได้",
             "view": "มุมมอง"
           },
@@ -4864,52 +4877,146 @@
       "source": {
         "control": {
           "SourceControlActionVariableChips": {
-            "6b921a0ac2": "ตัวอย่าง"
+            "6b921a0ac2": "ตัวอย่าง",
+            "7377483644": "workspace นี้"
           }
         }
       },
       "skills": {
         "SkillsPage": {
           "cb142070b4": "รีเฟรช",
+          "a68dee6a32": "ค้นหา skill",
           "f43ad6edf3": "skill",
+          "ea72d6185b": "สแกน skill ไม่ได้",
+          "dc4c3328ee": "แสดงไฟล์",
+          "995fde8337": "แสดงไฟล์ของ skill ไม่ได้",
+          "08a321a984": "ไม่มี skill ที่ตรงกับการค้นหาและตัวกรองปัจจุบัน",
+          "4acd6d68ec": "ไม่พบ skill",
           "6a62a0168c": "ไม่พบรายการที่ตรงกัน",
+          "cd7893fbc1": "กำลังสแกน skill",
           "35b9a724a0": "พร้อมใช้งาน",
+          "c13b82793c": "จัดการการติดตั้ง",
+          "aee7b99cc6": "ติดตั้งจากลิงก์",
+          "filterProvider": "กรองตาม agent",
           "allSources": "ทั้งหมด",
           "clearFilters": "ล้างตัวกรอง",
+          "closeSkills": "ปิด skill",
           "closeTooltip": "ปิด · Esc",
           "moreActions": "การดำเนินการอื่น",
           "sharedLinks": "ลิงก์ที่แชร์",
-          "retry": "ลองอีกครั้ง"
+          "emptyCopy": "โฟลเดอร์ skill ที่สแกนว่างอยู่ ติดตั้ง bundle ที่แชร์ หรือรีเฟรชหลังเพิ่ม skill",
+          "retry": "ลองอีกครั้ง",
+          "remoteShareNotice": "skill เหล่านี้อยู่บน {{host}} เปิด skill บนเครื่องนั้นเพื่อแชร์",
+          "searchLinks": "ค้นหาลิงก์",
+          "deleteSkills": "ลบ skill…"
+        },
+        "SkillFreshnessNudge": {
+          "titleOne": "skill ของ Orca ที่ติดตั้งไว้ล้าสมัย",
+          "description": "อัปเดต {{value0}} เพื่อให้ agent ทำตามคำแนะนำปัจจุบันของ Orca เวอร์ชันนี้",
+          "updateOne": "อัปเดต skill",
+          "updateMany": "อัปเดต skill",
+          "title_other": "skill ของ Orca ที่ติดตั้งไว้ล้าสมัย {{count}} รายการ",
+          "title_one": "skill ของ Orca ที่ติดตั้งไว้ล้าสมัย {{count}} รายการ"
         },
         "SkillFreshnessUpdateDialog": {
+          "title": "อัปเดต skill",
+          "checking": "กำลังตรวจสอบ skill ของ Orca ที่ติดตั้งไว้…",
+          "none": "ไม่พบ skill ของ Orca ที่ติดตั้งไว้",
+          "success": "skill ของ Orca ที่ติดตั้งไว้เป็นปัจจุบันทั้งหมด",
           "progressAria": "กำลังอัปเดต skill",
+          "errorTitle": "การอัปเดตไม่เสร็จ",
           "updating": "กำลังอัปเดต…",
-          "checkNow": "ตรวจสอบอีกครั้ง"
+          "checkNow": "ตรวจสอบอีกครั้ง",
+          "finishedWithProblems": "บาง skill ต้องได้รับการแก้ไข",
+          "repair": "การอัปเดตก่อนหน้าถูกขัดจังหวะ อัปเดตเพื่อซ่อมแซม",
+          "hideFolders": "ซ่อนโฟลเดอร์",
+          "showFolders": "แสดงโฟลเดอร์",
+          "upToDateOne": "{{value0}} เป็นปัจจุบันแล้ว",
+          "updatedSkipped": "{{value0}} · ข้าม {{value1}}",
+          "noUpdates": "ไม่มีอัปเดต",
+          "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์เพื่ออัปเดต skill ของ Orca",
+          "connectHost": "เชื่อมต่อกับโฮสต์ SSH นี้เพื่อตรวจสอบ skill ของ Orca",
+          "upToDate_other": "skill {{count}} รายการเป็นปัจจุบันแล้ว",
+          "update_other": "มีอัปเดต {{count}} รายการ",
+          "current_other": "skill {{count}} รายการเป็นปัจจุบันแล้ว",
+          "updated_other": "อัปเดต skill {{count}} รายการแล้ว",
+          "updateAction_other": "อัปเดต skill {{count}} รายการ",
+          "update_one": "มีอัปเดต {{count}} รายการ",
+          "current_one": "skill {{count}} รายการเป็นปัจจุบันแล้ว",
+          "updated_one": "อัปเดต skill {{count}} รายการแล้ว",
+          "updateAction_one": "อัปเดต skill {{count}} รายการ",
+          "upToDate_one": "skill {{count}} รายการเป็นปัจจุบันแล้ว"
+        },
+        "SkillUpdateRow": {
+          "replaceWithOrca": "แทนที่ด้วยสำเนาของ Orca (เก็บสำรองไว้)"
         },
         "SkillFreshnessStatusPill": {
           "updateAvailable": "มีอัปเดต",
           "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
           "details": "รายละเอียด",
+          "needsAttention": "ตรวจทาน skill",
           "checking": "กำลังตรวจสอบ…",
           "checkFailed": "ตรวจหาไม่สำเร็จ",
-          "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์"
+          "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์",
+          "connectHost": "เชื่อมต่อโฮสต์ SSH"
         },
         "SkillShareDialog": {
-          "copied": "คัดลอกลิงก์แชร์แล้ว"
+          "reconnect": "เชื่อมต่อบัญชี Orca ใหม่ก่อนแชร์",
+          "unconfigured": "เชื่อมต่อบัญชี Orca Cloud ก่อนแชร์",
+          "prepareFailed": "เตรียม skill นี้สำหรับแชร์ไม่ได้",
+          "publishCancelled": "ยกเลิกการอัปโหลดแล้ว สำเนาที่เตรียมไว้ยังใช้ลองใหม่ได้",
+          "publishFailed": "เผยแพร่ skill นี้ไม่ได้ สำเนาที่เตรียมไว้ยังใช้ลองใหม่ได้",
+          "nameTaken": "ชื่อ skill “{{name}}” ถูกใช้แล้ว เปลี่ยนชื่อ skill เพื่อแชร์",
+          "copied": "คัดลอกลิงก์แชร์แล้ว",
+          "preparing": "กำลังเตรียมตัวอย่าง…",
+          "ready": "ลิงก์ skill พร้อมแล้ว",
+          "title": "แชร์ skill",
+          "0f07fa2a79": "เผยแพร่ skill",
+          "7aa4ba0dba": "เผยแพร่เวอร์ชันใหม่",
+          "3a51d0f34f": "ยกเลิกการอัปโหลด",
+          "e9d652ae3d": "กำลังยกเลิก…",
+          "publishBundle": "เผยแพร่ bundle",
+          "cancelRequestFailed": "Orca ส่งคำขอยกเลิกไม่ได้ การอัปโหลดอาจยังเสร็จได้"
         },
         "SkillCard": {
+          "d25a1b8ae6": "แชร์ skill",
           "01c5a16e01": "เลือก {{value0}}"
         },
+        "SkillInstallDialog": {
+          "39acb9e8f4": "ติดตั้ง skill",
+          "59c3b76cdd": "ลองติดตั้งอีกครั้ง",
+          "241e72f9d6": "กำลังติดตั้ง…",
+          "05588076a9": "ยกเลิกการติดตั้ง",
+          "fcbec627cc": "ติดตั้ง skill ที่แชร์",
+          "01c5a14e01": "ติดตั้ง skill ที่แชร์",
+          "opening": "กำลังเปิดลิงก์นี้…"
+        },
         "SkillInstallManagementDialog": {
-          "6cb1fbe039": "คอมพิวเตอร์เครื่องนี้"
+          "64c71cf7b9": "Orca ยังไม่ได้ติดตั้ง skill ใดบนเครื่องนี้",
+          "6cb1fbe039": "คอมพิวเตอร์เครื่องนี้",
+          "3677ae58e7": "skill ที่ Orca ติดตั้งจากลิงก์ ติดตั้งใหม่ ย้อนไปเวอร์ชันก่อนหน้า หรือนำออก",
+          "44d118a8f7": "ติดตั้งโดย Orca",
+          "dab29e4b54": "ติดตั้ง {{installed}} · อัปเดต {{updated}} · เก็บสำเนาในเครื่อง {{keptLocal}}"
         },
         "SkillInstallReviewContent": {
+          "157de228b4": "ตรวจดู skill",
           "69236de8d6": "กำลังตรวจสอบ…"
         },
         "SkillInstallTargetFields": {
+          "8e6a972229": "ไม่มี workspace ที่รู้จักบนเครื่องนี้",
           "7a366323e7": "โฟลเดอร์",
+          "d628c416a2": "Git worktree",
+          "5845cfe543": "เลือก worktree หรือโฟลเดอร์",
           "0e5b43a9e3": "workspace",
-          "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้"
+          "0c10a406fb": "WSL ·",
+          "e5b0d15e64": "ระบบปฏิบัติการของโฮสต์",
+          "cb47652227": "สภาพแวดล้อมที่รัน",
+          "a4dfd33095": "workspace เดียว",
+          "c779621aa0": "skill ส่วนกลาง",
+          "63cc9e31fe": "ปลายทาง",
+          "0785d0a503": "— ต้องอัปเดต",
+          "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้",
+          "b8a0b706ad": "เครื่อง"
         },
         "SkillInstallWorkspaceCombobox": {
           "search": "ค้นหา workspace...",
@@ -4917,87 +5024,305 @@
         },
         "SkillShareReviewContent": {
           "6d6233a3a4": "คัดลอกลิงก์",
-          "f0c0411549": "บันทึกประจำรุ่น"
+          "0142581727": "กำลังอัปโหลด…",
+          "bf02d6ed9e": "เวอร์ชันนี้เปลี่ยนอะไรบ้าง",
+          "f0c0411549": "บันทึกประจำรุ่น",
+          "c15d90c10b": "ต้องมีบัญชี Orca Cloud ที่เชื่อมต่ออยู่",
+          "b3b1d4b911": "SHA-256",
+          "2dca0b720b": "เผยแพร่ skill เวอร์ชันใหม่",
+          "bundleReady": "ลิงก์ bundle ของ skill พร้อมแล้ว",
+          "publishBundleVersion": "เผยแพร่ bundle ของ skill เวอร์ชันใหม่",
+          "shareBundle": "แชร์ bundle ของ skill",
+          "publishingLink": "กำลังเผยแพร่ลิงก์…",
+          "verifyingPackage": "กำลังตรวจสอบแพ็กเกจ…"
+        },
+        "SkillBundleInstallFlow": {
+          "01c5a13e02": "ยกเลิกการติดตั้ง",
+          "01c5a13e03": "กำลังติดตั้ง…"
         },
         "SkillBundleInstallOutcome": {
-          "01c5a12e03": "ไม่เปลี่ยนแปลง"
+          "01c5a12e03": "ไม่เปลี่ยนแปลง",
+          "01c5a12e04": "เก็บสำเนาในเครื่อง",
+          "01c5a12e07": "การติดตั้ง bundle ต้องได้รับการแก้ไข",
+          "01c5a12e08": "ติดตั้งและตรวจสอบ skill แล้ว",
+          "01c5a12e10": "ต้องลองใหม่",
+          "selectedChecked_one": "ตรวจสอบ skill ที่เลือกแล้ว {{count}} รายการ",
+          "selectedChecked_other": "ตรวจสอบ skill ที่เลือกแล้ว {{count}} รายการ"
         },
         "SkillBundleInstallReview": {
-          "01c5a11e0d": "เลือกทั้งหมด"
+          "01c5a11e09": "บันทึกประจำรุ่น:",
+          "01c5a11e0d": "เลือกทั้งหมด",
+          "01c5a11e11": "สำเนาในเครื่องต้องตัดสินใจ",
+          "01c5a11e12": "Orca จะเก็บสำเนาในเครื่องเหล่านี้ไว้ตามค่าเริ่มต้น เลือกเฉพาะสำเนาที่ต้องการทิ้งและแทนที่",
+          "01c5a11e13": "แทนที่ {{value0}} ({{value1}})"
         },
         "SkillShareSelectionControls": {
-          "01c5a15e02": "แชร์ skill"
+          "01c5a15e02": "แชร์ skill",
+          "01c5a15e06": "เปิด skill นี้บนเครื่องที่เป็นเจ้าของเพื่อแชร์",
+          "01c5a15e07": "ติดตั้ง skill นี้ก่อนแชร์",
+          "01c5a15e08": "แชร์ได้เฉพาะ skill ในโฮมและ workspace",
+          "01c5a15e09": "มี skill ชื่อนี้ที่เลือกจากแหล่งอื่นอยู่แล้ว"
+        },
+        "skill-install-progress-state": {
+          "currentSkill": "กำลังติดตั้ง {{value0}} จาก {{value1}}: {{value2}}…"
         },
         "SkillRow": {
+          "updatedUnknown": "ไม่มีวันที่",
           "pathCopied": "คัดลอกพาธแล้ว",
           "copyPath": "คัดลอกพาธ",
+          "notShareable": "แชร์ไม่ได้",
           "detailPath": "path",
-          "deleteSkill": "ลบ…"
+          "skillActions": "การดำเนินการสำหรับ {{value0}}",
+          "viewDetails": "ดูรายละเอียด",
+          "deleteSkill": "ลบ…",
+          "notDeletable": "ลบไม่ได้"
         },
         "SkillsList": {
           "listLabel": "skill"
         },
+        "sourceStatus": {
+          "missing": "ไม่พบโฟลเดอร์",
+          "remoteRepo": "repo ระยะไกล — ไม่ได้สแกน",
+          "unavailable": "ไม่ได้สแกน"
+        },
+        "sources": {
+          "heading": "โฟลเดอร์ skill"
+        },
         "sourceKind": {
           "home": "แชตหลัก",
           "workspace": "workspace",
+          "bundled": "มาพร้อม Orca",
           "plugin": "plugin"
         },
         "count": {
           "selected": "เลือก {{count}} รายการ",
+          "delete_one": "ลบ skill {{count}} รายการ",
+          "delete_other": "ลบ skill {{count}} รายการ",
           "deleteFolder_one": "{{count}} โฟลเดอร์",
           "deleteFolder_other": "{{count}} โฟลเดอร์",
+          "deleteLink_one": "{{count}} ลิงก์",
+          "deleteLink_other": "{{count}} ลิงก์",
           "skill_one": "{{count}} skill",
           "skill_other": "{{count}} skill",
+          "source_one": "{{count}} แหล่ง",
+          "source_other": "{{count}} แหล่ง",
           "file_one": "{{count}} ไฟล์",
-          "file_other": "{{count}} ไฟล์"
+          "file_other": "{{count}} ไฟล์",
+          "link_one": "{{count}} ลิงก์",
+          "link_other": "{{count}} ลิงก์",
+          "result_one": "{{count}} ผลลัพธ์",
+          "result_other": "{{count}} ผลลัพธ์",
+          "share_one": "แชร์ skill {{count}} รายการ",
+          "share_other": "แชร์ skill {{count}} รายการ",
+          "install_one": "ติดตั้ง skill {{count}} รายการ",
+          "install_other": "ติดตั้ง skill {{count}} รายการ",
+          "retry_one": "ลอง skill {{count}} รายการอีกครั้ง",
+          "retry_other": "ลอง skill {{count}} รายการอีกครั้ง",
+          "deleted_one": "ลบ skill {{count}} รายการแล้ว",
+          "deleted_other": "ลบ skill {{count}} รายการแล้ว"
+        },
+        "host": {
+          "local": "เครื่องนี้",
+          "remote": "runtime ที่เชื่อมต่อ"
         },
         "share": {
-          "releaseNotesVersion": "บันทึกประจำรุ่น"
+          "fileScript": "สคริปต์",
+          "reviewFiles": "ตรวจทานไฟล์ที่รันได้",
+          "reviewSkills": "ตรวจทาน skill ที่รวมไว้",
+          "releaseNotesVersion": "บันทึกประจำรุ่น",
+          "releaseNotesOptional": "เพิ่มบันทึกประจำรุ่น (ไม่บังคับ)",
+          "releaseNotesFirst": "อธิบายรุ่นนี้",
+          "manageLinks": "จัดการลิงก์",
+          "noExecutableContent": "ไม่มีสคริปต์หรือไฟล์ปฏิบัติการ",
+          "newVersionDescriptionPlain": "เพิ่มเวอร์ชันใหม่ในลิงก์ที่มีอยู่",
+          "accessSummaryPlain": "ลิงก์แบบไม่แสดงในรายการ ทุกคนที่มีลิงก์ติดตั้งได้",
+          "script_one": "{{count}} สคริปต์",
+          "script_other": "{{count}} สคริปต์",
+          "executable_one": "{{count}} ไฟล์ปฏิบัติการ",
+          "executable_other": "{{count}} ไฟล์ปฏิบัติการ"
         },
         "description": {
           "showLess": "แสดงน้อยลง",
           "showMore": "แสดงเพิ่มเติม"
         },
         "install": {
+          "authorizing": "กำลังอนุญาตการเข้าถึงแพ็กเกจ…",
+          "installing": "กำลังดาวน์โหลด ตรวจสอบ และติดตั้ง…",
+          "selectSkill": "เลือก skill อย่างน้อยหนึ่งรายการ",
+          "chooseWorkspace": "เลือก workspace",
+          "reconnectBeforeInstalling": "เชื่อมต่อบัญชี Orca ใหม่ก่อนติดตั้ง",
+          "bundleVerificationFailed": "การติดตั้งล้มเหลวก่อนที่ Orca จะตรวจสอบ bundle ที่ขอได้",
+          "destinationAlreadyFinished": "ปลายทางติดตั้งรายการนี้เสร็จไปแล้ว",
+          "enterShareLink": "กรอกลิงก์แชร์ skill ของ Orca",
+          "shareUnavailable": "การแชร์นี้ใช้ไม่ได้ ลิงก์อาจไม่ถูกต้อง หมดอายุ หรือถูกเพิกถอน",
+          "requestedVersionVerificationFailed": "การติดตั้งล้มเหลวก่อนที่ Orca จะตรวจสอบเวอร์ชันที่ขอได้",
+          "versionVerificationFailed": "Orca ตรวจสอบเวอร์ชันที่ขอไม่ได้",
+          "inspectManagedFailed": "Orca ตรวจดูการติดตั้งที่จัดการไว้บนเครื่องนี้ไม่ได้",
+          "reconnectForVersionHistory": "เชื่อมต่อบัญชี Orca ใหม่เพื่อโหลดประวัติเวอร์ชัน",
+          "versionHistoryUnavailable": "ไม่มีประวัติเวอร์ชันสำหรับ skill นี้",
+          "bundleSkillsMissing": "เวอร์ชันนี้ไม่มี skill ใดใน bundle ที่ติดตั้งไว้",
+          "reconnectBeforeVersionChange": "เชื่อมต่อบัญชี Orca ใหม่ก่อนเปลี่ยนเวอร์ชัน",
+          "removeFailed": "Orca นำ skill นี้ออกอย่างปลอดภัยไม่ได้",
           "agentsLabel": "agent",
           "agentNotInstalled": "ยังไม่ได้ติดตั้ง",
           "agentsNone": "ไม่ได้เลือก agent",
+          "agentsSelected": "กำลังติดตั้งสำหรับ: {{value0}}",
+          "rowNeedsDecision": "ต้องตัดสินใจ",
+          "rowInstalled": "ติดตั้งแล้ว",
+          "chooseSkills": "เลือกสิ่งที่จะติดตั้งจากลิงก์นี้",
           "agentsCountBadge": "เลือก {{count}} รายการ",
+          "targetAgentsHeader": "agent เป้าหมาย",
+          "deselectAll": "ยกเลิกการเลือกทั้งหมด",
           "selectAll": "เลือกทั้งหมด",
+          "canonicalHeader": "agent มาตรฐาน (รวมไว้เสมอ)",
+          "canonicalExplanation": "agent เหล่านี้อ่าน {{root}} ได้โดยตรง ซึ่ง Orca ติดตั้งไว้ตามค่าเริ่มต้น:",
+          "additionalAgentsHeader": "ไดเรกทอรี agent เพิ่มเติม",
           "agentCount_one": "agent {{count}} รายการ",
           "agentCount_other": "agent {{count}} รายการ"
         },
+        "filter": {
+          "allAgents": "agent ทั้งหมด",
+          "sharedAgent": "ใช้ร่วมกัน (.agents)"
+        },
         "SkillsSelectionHeader": {
-          "clear": "ล้าง"
+          "exit": "ออกจากการเลือก",
+          "exitTooltip": "ออกจากการเลือก · Esc",
+          "title": "เลือก skill ที่จะแชร์",
+          "selectAll": "เลือกทั้ง {{count}} รายการที่มีสิทธิ์",
+          "clear": "ล้าง",
+          "deleteTitle": "เลือก skill ที่จะลบ"
         },
         "SkillDetailDialog": {
           "agents": "agent",
           "copy": "คัดลอก"
         },
         "SkillSharedLinkRow": {
-          "moreActions": "การดำเนินการอื่นสำหรับ {{name}}"
+          "contentsUnavailable": "โหลดเนื้อหาของลิงก์นี้ไม่ได้",
+          "loading": "กำลังโหลดเนื้อหา…",
+          "deleteFailed": "Orca ลบรายการนี้จาก Cloud ไม่ได้",
+          "deleted": "ลบจาก Cloud แล้ว",
+          "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
+          "deletePackage": "ลบจาก Cloud"
         },
         "SkillSharedLinksView": {
-          "loading": "กำลังโหลดลิงก์ที่แชร์…"
+          "loading": "กำลังโหลดลิงก์ที่แชร์…",
+          "noMatches": "ไม่มีลิงก์ที่ตรงกับการค้นหานี้"
         },
         "managedInstall": {
+          "versionLabel": "เวอร์ชัน",
+          "editedWarning": "การแก้ไขจะยังเก็บไว้ เว้นแต่เลือกทิ้ง",
+          "finishInstall": "ติดตั้งให้เสร็จ",
+          "useVersion": "ใช้เวอร์ชันนี้",
+          "reinstall": "ติดตั้งใหม่",
+          "confirmRemove": "ยืนยันการนำออก",
           "remove": "นำออก",
+          "discardEditsRemove": "ทิ้งและนำออก",
+          "discardEdits": "ทิ้งและติดตั้งใหม่",
+          "titleMore": "{{name}} +{{count}}",
+          "scopeWorkspace": "workspace นี้",
           "scopeGlobal": "ทุกที่",
+          "installedOn": "ติดตั้งเมื่อ {{date}}",
+          "stateEdited": "แก้ไขหลังติดตั้ง",
+          "stateMissing": "ไฟล์หายไป",
           "skillEdited": "แก้ไขแล้ว",
-          "skillMissing": "ไม่พบ"
+          "skillMissing": "ไม่พบ",
+          "versionCurrent": "{{date}} (ติดตั้งแล้ว)",
+          "installElsewhere": "ติดตั้งที่อื่น…"
+        },
+        "skillWarningPreview": {
+          "bundleDescription": "bundle ตัวอย่างที่ครอบคลุมคำเตือนทุกระดับ",
+          "instructionsOnlyDescription": "คำแนะนำทั้งหมดอยู่ใน SKILL.md",
+          "supportingFilesDescription": "มีไฟล์อ้างอิงที่อ่านได้นอกเหนือจากคำแนะนำหลัก",
+          "runnableFilesDescription": "มีสคริปต์ที่ agent อาจรันด้วยสิทธิ์ของผู้ใช้",
+          "binaryFilesDescription": "มี asset ที่อ่านไม่ได้และไฟล์ไบนารีที่รันได้"
         },
         "SkillDelete": {
           "dismissResults": "ปิด",
-          "statusDeleted": "ลบแล้ว"
+          "reasonBundled": "มาพร้อม Orca — จะถูกกู้คืน",
+          "reasonPlugin": "ติดตั้งโดย plugin — ให้นำ plugin ออกแทน",
+          "reasonUnowned": "skill นี้อยู่นอกโฟลเดอร์ skill ของ Orca — ลบในที่ที่จัดเก็บไว้",
+          "reasonMissing": "skill นี้ไม่อยู่บนดิสก์แล้ว",
+          "reasonStale": "skill นี้เปลี่ยนไปหลังโหลดรายการ — รีเฟรชแล้วลองอีกครั้ง",
+          "blockedLine": "{{count}} × {{reason}}",
+          "resultLine": "{{count}} × {{label}}",
+          "statusBusy": "ไม่ว่าง — มีการดำเนินการกับ skill อื่นอยู่",
+          "statusPartial": "นำออกบางส่วน — บางไฟล์ยังอยู่บนดิสก์ภายใต้ชื่อที่ซ่อน",
+          "statusFailed": "ล้มเหลว — ไม่มีอะไรเปลี่ยน",
+          "statusDeleted": "ลบแล้ว",
+          "confirmHost": "บน {{host}}",
+          "confirmPermanent": "การดำเนินการนี้ย้อนกลับไม่ได้",
+          "failed": "ลบ skill ไม่ได้",
+          "hostUnavailable": "ติดต่อเครื่องที่เลือกไม่ได้ รีเฟรชแล้วลองอีกครั้ง",
+          "hostUnresolved": "ยังหาเครื่องที่เป็นเจ้าของ skill เหล่านี้อยู่",
+          "hostUpdateRequired": "อัปเดต Orca บนเครื่องที่เลือกเพื่อลบ skill",
+          "nothingOne": "ลบ skill นั้นจากที่นี่ไม่ได้",
+          "placementSummaryParts": "นำ {{parts}} ออกจาก {{roots}}",
+          "placementJoin": "และ",
+          "retainedSource": "ตัว skill ยังอยู่ที่ {{path}}",
+          "nothing_other": "ไม่มี skill ใดใน {{count}} รายการที่เลือกซึ่งลบจากที่นี่ได้",
+          "nothing_one": "ไม่มี skill ใดใน {{count}} รายการที่เลือกซึ่งลบจากที่นี่ได้"
         },
         "skillPlanOpCopy": {
+          "busy": "การติดตั้งอื่นยังทำงานอยู่",
           "installFor": "ติดตั้งสำหรับ {{value0}}",
+          "keep": "ไม่มีการเปลี่ยนแปลง",
+          "leftAsIs": "สำเนานี้ถูกเก็บไว้ตามเดิม",
           "link": "ลิงก์",
           "linked": "ลิงก์แล้ว",
           "needsAttention": "ต้องดำเนินการ",
+          "other": "skill อื่นใช้ชื่อนี้",
           "replace": "แทนที่",
           "replacedWithBackup": "แทนที่แล้ว · บันทึกสำเนาเดิมเป็นข้อมูลสำรองแล้ว",
-          "updateAvailable": "มีอัปเดต"
+          "sharedNotCurrent": "สำเนาที่ใช้ร่วมกันไม่ใช่ของ Orca",
+          "unwritable": "Orca เขียนลงโฟลเดอร์นี้ไม่ได้",
+          "unreadable": "Orca อ่านไฟล์ได้ไม่ครบ",
+          "keepLink": "ลิงก์ ไม่มีการเปลี่ยนแปลง",
+          "repair": "ซ่อมแซม",
+          "sharedFolder": "โฟลเดอร์ที่ใช้ร่วมกัน",
+          "updateSkipped": "ข้ามการอัปเดต: {{value0}}",
+          "updateAvailable": "มีอัปเดต",
+          "repairAvailable": "ซ่อมแซมได้",
+          "installAvailable": "ติดตั้งได้",
+          "otherBuild": "ติดตั้งโดย Orca เวอร์ชันอื่น",
+          "otherBuildKept": "เก็บไว้: เขียนโดย Orca เวอร์ชันอื่น",
+          "differsFromOrca": "สำเนานี้ต่างจากของ Orca",
+          "replaceMovesFolder": "การแทนที่จะย้ายทั้งโฟลเดอร์ รวมถึงไฟล์เพิ่มเติม ไปที่ {{folder}}",
+          "replaceMovesFolderOnHost": "การแทนที่จะย้ายทั้งโฟลเดอร์ รวมถึงไฟล์เพิ่มเติม ไปที่ {{folder}} บน {{host}}",
+          "replaceMovesLink": "การแทนที่จะย้ายลิงก์นี้ไปที่ {{folder}}",
+          "replaceMovesLinkOnHost": "การแทนที่จะย้ายลิงก์นี้ไปที่ {{folder}} บน {{host}}",
+          "replaceMovesFile": "การแทนที่จะย้ายไฟล์นี้ไปที่ {{folder}}",
+          "replaceMovesFileOnHost": "การแทนที่จะย้ายไฟล์นี้ไปที่ {{folder}} บน {{host}}",
+          "replaceMovesCopy": "การแทนที่จะย้ายสำเนานี้ไปที่ {{folder}}",
+          "replaceMovesCopyOnHost": "การแทนที่จะย้ายสำเนานี้ไปที่ {{folder}} บน {{host}}"
+        },
+        "managedRemoval": {
+          "removed": "นำออก {{removed}}",
+          "removedPreserved_one": "นำออก {{removed}} · เก็บ skill ที่แก้ไขไว้ {{count}} รายการ",
+          "removedPreserved_other": "นำออก {{removed}} · เก็บ skill ที่แก้ไขไว้ {{count}} รายการ"
+        },
+        "skillFreshnessAutoUpdate": {
+          "strandedTitle": "Orca สำรองการแก้ไขไปที่ {{value0}} ไม่ได้",
+          "strandedDescription": "การแก้ไขยังอยู่ใน {{value0}} คัดลอกไปไว้ที่ปลอดภัยก่อนอัปเดตอีกครั้ง",
+          "preservedTitle": "บันทึกการแก้ไขใน {{value0}} แยกไว้แล้ว",
+          "preservedDescription": "Orca อัปเดต skill และบันทึกการแก้ไขไว้ที่ {{value0}} แล้ว",
+          "preservedBackupOnly": "Orca บันทึกการแก้ไขไว้ที่ {{value0}} แล้ว",
+          "uncertainTitle": "Orca ยืนยันการอัปเดต skill บน {{value0}} ไม่ได้",
+          "uncertainDescriptionKept": "Orca อาจอัปเดต skill บน {{value0}} แล้วแต่ยืนยันผลไม่ได้ หากแก้ไข skill ระหว่างการอัปเดต สำเนาจะอยู่ใน {{value1}} หรือยังอยู่ในโฟลเดอร์ skill"
+        },
+        "SkillBackupPathLine": {
+          "movedTo": "ย้ายสำเนาเดิมไปที่:",
+          "movedToOnHost": "ย้ายสำเนาเดิมไปที่ {{host}}:",
+          "showFolder": "แสดงโฟลเดอร์"
+        },
+        "skillBackupRefusal": {
+          "inPlaceReason": "สำรองไม่ได้: อยู่บนไดรฟ์อื่น",
+          "tryAgain": "ย้ายออกจากโฟลเดอร์ skill แล้วลองอีกครั้ง",
+          "leftoverReason": "สำรองสำเนาที่เหลือไม่ได้: อยู่บนไดรฟ์อื่น",
+          "movedAsideReason": "สำรองสำเนาเดิมไม่ได้: อยู่บนไดรฟ์อื่น",
+          "keepIt": "ย้ายออกจากโฟลเดอร์ skill เพื่อเก็บไว้",
+          "noReminder": "ย้ายออกจากโฟลเดอร์ skill Orca จะไม่เตือนอีก",
+          "copyPathFor": "คัดลอกพาธของ {{value0}}",
+          "copyFailed": "คัดลอกพาธไม่ได้"
         }
       },
       "sidebar": {
@@ -13475,7 +13800,8 @@
       },
       "repo": {
         "NestedRepoChecklist": {
-          "91b5bcadb6": "เลือกทั้งหมด"
+          "91b5bcadb6": "เลือกทั้งหมด",
+          "929734aea5": "ยกเลิกการเลือกทั้งหมด"
         },
         "NestedRepoScanLimitNotice": {
           "repositories_one": "{{count}} repository",
@@ -13797,8 +14123,12 @@
               }
             }
           },
+          "FeatureWallBrowserAction": {
+            "5f97caf76b": "กำลังติดตั้ง…"
+          },
           "ConnectIntegrationsList": {
             "list_end": "และ",
+            "list_pair": "และ",
             "list_mid": ","
           },
           "connect": {
@@ -18771,6 +19101,8 @@
       "selectLabel": "โปรไฟล์สำหรับแท็บใหม่"
     },
     "managed-runtime": {
+      "cancelling": "กำลังยกเลิก…",
+      "reinstallShort": "ติดตั้งใหม่",
       "removing": "กำลังนำออก…",
       "verifying": "กำลังตรวจสอบ…",
       "tryAgain": "ลองอีกครั้ง",
@@ -19258,6 +19590,8 @@
   "sessionSearch": {
     "panel": {
       "retry": "ลองอีกครั้ง",
+      "resultCount_one": "{{count}} ผลลัพธ์",
+      "resultCount_other": "{{count}} ผลลัพธ์",
       "hostSkipReason": {
         "unavailable": "ใช้ไม่ได้"
       }
@@ -19574,7 +19908,8 @@
       "actions": "การดำเนินการ"
     },
     "compact": {
-      "linked": "ลิงก์แล้ว"
+      "linked": "ลิงก์แล้ว",
+      "notScanned": "ไม่ได้สแกน"
     },
     "changes": {
       "staged": "stage แล้ว",
@@ -19582,9 +19917,15 @@
     }
   },
   "wslMove": {
+    "repair": {
+      "action": "ซ่อมแซม"
+    },
     "preview": {
       "folderBadge": "โฟลเดอร์",
       "checkAgain": "ตรวจสอบอีกครั้ง"
+    },
+    "progress": {
+      "cancelling": "กำลังยกเลิก…"
     },
     "runtime": {
       "label": "runtime ของโปรเจกต์"
@@ -22998,6 +23339,7 @@
     }
   },
   "languages": {
+    "installing": "กำลังติดตั้ง…",
     "current": "ปัจจุบัน",
     "continue": "ดำเนินการต่อ",
     "retry": "ลองอีกครั้ง",
