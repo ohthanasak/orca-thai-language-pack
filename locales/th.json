@@ -2599,20 +2599,159 @@
       "agent": {
         "catalog": {
           "5dff448636": "OpenClaw",
+          "8a9ba743cc": "Hermes",
+          "4e63c7b956": "Rovo Dev",
+          "bee242fe3d": "Qwen Code",
+          "ca73055bd0": "Mistral Vibe",
+          "28810273af": "Kimi",
+          "739a930554": "Droid",
           "667c104cff": "เคอร์เซอร์",
           "9e2a9bb87b": "ดำเนินการต่อ",
+          "6f8056a565": "Command Code",
+          "4238b771b5": "Codebuff",
+          "freebuff_label": "Freebuff",
+          "cbaf0c2e0b": "Cline",
+          "1f8a19e9ad": "Autohand Code",
+          "5e8eff11b3": "Auggie",
+          "9477377a2a": "Charm",
+          "e0247254f2": "Kiro",
+          "918ba4ffed": "Kilocode",
+          "c73c573939": "Amp",
+          "8da11d876c": "Goose",
+          "b32627f09b": "Aider",
+          "691dd11789": "Antigravity",
+          "12e6baa4f7": "Gemini",
           "09973b4d84": "OMP",
+          "302934c5d9": "Pi",
           "706b0fe68b": "GitHub Copilot",
           "0baad2d5d2": "Grok",
           "760bc6883d": "Codex",
-          "0708ed89f1": "Claude"
+          "a5fc0cb622": "OpenClaude",
+          "bf53f09bf8": "Claude Agent Teams",
+          "0708ed89f1": "Claude",
+          "da41abbdd4": "Ante",
+          "060d152fb5": "Trae",
+          "muse_label": "Muse",
+          "dsh_label": "DeepSeek Harness",
+          "qoder_label": "Qoder CLI",
+          "zcode_label": "ZCode",
+          "d443a47995": "Prime Agent",
+          "mimo_code_label": "MiMo Code",
+          "opencode2_label": "OpenCode 2",
+          "codebuddy_label": "CodeBuddy",
+          "qoder_cn_label": "Qoder CLI China",
+          "jcode_label": "Jcode",
+          "reasonix_label": "Reasonix",
+          "minimax_code_label": "MiniMax Code"
+        },
+        "skill": {
+          "cli": {
+            "prerequisite": {
+              "79371593b0": "ยังไม่พบ Orca CLI ใน PATH",
+              "e99d7dc36f": "การลงทะเบียน Orca CLI ต้องได้รับการแก้ไข",
+              "2db0bd7515": "ลงทะเบียน Orca CLI ไม่ได้",
+              "8d6eedf97e": "ลงทะเบียน Orca CLI ใน PATH ไม่สำเร็จ",
+              "0f116999f1": "รีสตาร์ต shell หรือเพิ่มไดเรกทอรีของ Orca CLI ลงใน PATH ก่อนตั้งค่า",
+              "15cbedc3e3": "ติดตั้ง Orca CLI ก่อนตั้งค่า skill ของ agent",
+              "windowsPathUnknown": "Orca ตรวจสอบ PATH ของผู้ใช้ Windows ไม่ได้",
+              "refreshCliRegistration": "รีเฟรชสถานะการลงทะเบียน CLI แล้วลองอีกครั้ง"
+            }
+          }
+        }
+      },
+      "remotePairingCopy": {
+        "invalidInput": "ป้อนลิงก์เข้าถึง Orca หรือรหัสจับคู่เปล่า ๆ",
+        "extraTextOrQuotes": "นำเครื่องหมายคำพูดหรือข้อความส่วนเกินรอบลิงก์ orca://pair?... ออก",
+        "whitespaceInCode": "รหัสจับคู่นี้มีช่องว่างหรือการขึ้นบรรทัดใหม่ คัดลอกเป็นบรรทัดเดียวที่ไม่ขาดตอน",
+        "incompleteCode": "รหัสจับคู่นี้ดูเหมือนไม่ครบหรือถูกตัด คัดลอกลิงก์ทั้งหมดแล้วลองอีกครั้ง",
+        "expiredLink": "ลิงก์เข้าถึงนี้หมดอายุแล้ว สร้างลิงก์ใหม่บนโฮสต์อีกเครื่อง",
+        "unsupportedVersion": "ลิงก์เข้าถึงนี้ใช้เวอร์ชันที่ไม่รองรับ อัปเดต Orca บนทั้งสองอุปกรณ์แล้วสร้างลิงก์ใหม่",
+        "incompatiblePayload": "ลิงก์เข้าถึงนี้ไม่ถูกต้องหรือใช้กับ Orca เวอร์ชันนี้ไม่ได้ สร้างลิงก์ใหม่บนโฮสต์อีกเครื่อง",
+        "mobileOnly": "ลิงก์นี้ให้สิทธิ์เข้าถึงเฉพาะมือถือ สร้างลิงก์สำหรับไคลเอนต์ Orca อื่น",
+        "invalidDestination": "ลิงก์เข้าถึงนี้มีปลายทางที่ไม่ถูกต้อง",
+        "unsupportedDestination": "ลิงก์เข้าถึงนี้มีปลายทางที่ไม่รองรับ",
+        "nonConnectableDestination": "ลิงก์เข้าถึงนี้มีปลายทางที่เชื่อมต่อไม่ได้",
+        "loopback": "Loopback",
+        "tailscale": "ที่อยู่ Tailscale",
+        "lan": "ที่อยู่ LAN ส่วนตัว",
+        "public": "ที่อยู่สาธารณะ",
+        "custom": "ชื่อโฮสต์ที่กำหนดเอง"
+      },
+      "ensure": {
+        "simulator": {
+          "tab": {
+            "372d21d428": "อีมูเลเตอร์มือถือ"
+          }
+        }
+      },
+      "fix": {
+        "checks": {
+          "agent": {
+            "launch": {
+              "027228a06b": "ไม่พบ workspace สำหรับ check เหล่านี้",
+              "03c1d61f83": "เปิด workspace ที่ผูกกับ check เหล่านี้ไม่ได้",
+              "dfb4dd7c00": "ไม่พบ workspace ที่ผูกกับ check เหล่านี้",
+              "9f00d7df0c": "prompt สำหรับแก้ check ว่างเปล่า อัปเดตการตั้งค่า AI ของ source control",
+              "2ebf794906": "ไม่พบ AI agent ที่เปิดใช้งานบนโฮสต์ workspace นี้",
+              "4c7f783a7a": "agent สำหรับ check ที่บันทึกไว้ใช้ไม่ได้บนโฮสต์ workspace นี้"
+            }
+          }
+        }
+      },
+      "floating": {
+        "workspace": {
+          "availability": {
+            "desktopOnly": "ใช้ได้เฉพาะในแอปเดสก์ท็อป"
+          }
+        }
+      },
+      "launch": {
+        "agent": {
+          "in": {
+            "new": {
+              "tab": {
+                "11cce5cc77": "เปิด {{value0}} ใน terminal ใหม่ไม่ได้",
+                "a5a1f7033f": "{{value0}} ยังไม่ได้ส่ง — วางอีกครั้งเมื่อ agent พร้อม",
+                "agentExited": "agent ออกไปก่อนที่ prompt จะถูกส่ง"
+              }
+            }
+          },
+          "background": {
+            "session": {
+              "4ca0651d56": "prompt ของระบบอัตโนมัติยังไม่ได้ส่ง — เปิด workspace แล้ววางเอง"
+            }
+          }
+        },
+        "work": {
+          "item": {
+            "direct": {
+              "3de6371df3": "สร้างคำสั่งเปิด agent ไม่ได้",
+              "67e103dd60": "สร้าง workspace แล้วแต่เปิดใช้งานไม่ได้",
+              "19c7683acf": "agent ที่เลือกใช้ไม่ได้ ตรวจสอบการตั้งค่า agent ของ workspace แล้วลองอีกครั้ง",
+              "8bc45efdbc": "อ่าน pull request ไม่ได้ ตรวจสอบว่าเปิดได้ แล้วลองอีกครั้ง",
+              "agent": {
+                "ceeeb509b5": "agent ใช้เวลาเริ่มนานเกินไป workspace พร้อมแล้ว — วาง {{value0}} เมื่อ agent ว่าง"
+              }
+            }
+          }
         }
       },
       "local": {
+        "path": {
+          "open": {
+            "guard": {
+              "edc1908653": "เปิด path ระยะไกลในระบบปฏิบัติการเครื่องนี้ไม่ได้"
+            }
+          }
+        },
         "file": {
           "manager": {
             "label": {
-              "f2aa906c95": "ตัวสำรวจไฟล์"
+              "eb052ab0f6": "Finder",
+              "f2aa906c95": "ตัวสำรวจไฟล์",
+              "8247848395": "ตัวจัดการไฟล์",
+              "85cc2c844c": "เปิดใน {{name}}",
+              "57b632c0bd": "เปิดใน"
             }
           }
         }
@@ -2621,8 +2760,33 @@
         "in": {
           "app": {
             "catalog": {
-              "d62b12e98a": "เคอร์เซอร์"
+              "f8b8ca2711": "Zed",
+              "d62b12e98a": "เคอร์เซอร์",
+              "173553f73a": "VS Code"
             }
+          }
+        },
+        "mobile": {
+          "emulator": {
+            "tab": {
+              "bf4f2a8a72": "เริ่มอีมูเลเตอร์ไม่ได้ ตรวจสอบการตั้งค่าอีมูเลเตอร์ iOS หรือ Android แล้วลองอุปกรณ์อื่น"
+            }
+          }
+        }
+      },
+      "orchestration": {
+        "usage": {
+          "examples": {
+            "f91fe27f2a": "แบ่งการเปลี่ยนแปลงขนาดใหญ่เป็น PR ย่อย",
+            "9e37a5b1b3": "รันงานที่เป็นอิสระต่อกันแบบขนาน",
+            "bddc4c09b8": "รันเวิร์กโฟลว์แบบเป็นระยะ",
+            "ab0e9803b7": "ส่งต่อไปยัง worktree อื่น",
+            "5e0d489fe1": "ส่งต่องานที่กำลังทำอยู่",
+            "handoffSummary": "ย้ายความรับผิดชอบไปยัง agent อื่นพร้อมบริบทที่เพียงพอให้ทำต่อได้",
+            "worktreeHandoffSummary": "ย้ายงานไปยัง agent ที่กำลังทำงานอยู่ใน branch อื่น",
+            "childSequenceSummary": "ใช้ agent ย่อยทีละตัวเมื่อแต่ละระยะขึ้นอยู่กับระยะก่อนหน้า",
+            "childParallelSummary": "แบ่งงานสืบค้นหรือพัฒนาที่ไม่ทับซ้อนกันให้ agent ย่อยหลายตัว",
+            "prSplitSummary": "ให้ agent ย่อยแต่ละตัวมี worktree ของตัวเอง เพื่อให้งานที่ทำแบบขนานยังตรวจทานได้"
           }
         }
       },
@@ -2630,27 +2794,188 @@
         "comment": {
           "audience": {
             "64deee36a9": "บอต",
+            "a7150a17bc": "มนุษย์",
             "27ce73211c": "ทั้งหมด",
             "empty": {
+              "bot": "ไม่มีความคิดเห็นจาก bot",
+              "human": "ไม่มีความคิดเห็นจากมนุษย์",
               "all": "ยังไม่มีความคิดเห็น"
+            }
+          }
+        },
+        "bot": {
+          "author": {
+            "overrides": {
+              "6d5d52b53f": "ถึงขีดจำกัดการกำหนดผู้เขียนที่เป็น bot แล้ว"
             }
           }
         }
       },
+      "resume": {
+        "sleeping": {
+          "agent": {
+            "session": {
+              "f235f604fd": "เซสชัน agent นี้ทำต่อไม่ได้"
+            }
+          }
+        }
+      },
+      "source": {
+        "control": {
+          "agent": {
+            "action": {
+              "plan": {
+                "3f0ea9aa0d": "สร้างคำสั่งเปิด agent ไม่ได้",
+                "46f1a2c9bd": "ช่องป้อนคำสั่งว่างเปล่า",
+                "8eb541cc83": "ไม่พบ agent ที่เลือกบนโฮสต์ workspace นี้",
+                "b96e091fc9": "agent ที่เลือกถูกปิดไว้ในการตั้งค่า",
+                "a7ac8717c7": "เลือก agent ก่อนเริ่ม"
+              }
+            }
+          },
+          "generation": {
+            "plan": {
+              "dc480d5897": "ช่องป้อนคำสั่งว่างเปล่า"
+            }
+          }
+        }
+      },
+      "sparse": {
+        "preset": {
+          "draft": {
+            "5915a0a1f6": "ใช้ไดเรกทอรีแบบอิงกับ repo ห้ามใช้ root, path แบบสัมบูรณ์ หรือส่วนที่ชี้ไปยังโฟลเดอร์แม่",
+            "efc05d1820": "เพิ่มอย่างน้อยหนึ่งไดเรกทอรี"
+          }
+        }
+      },
+      "terminal": {
+        "shortcut": {
+          "capture": {
+            "notification": {
+              "b0536028c9": "เปิดปุ่มลัด",
+              "141ad6c004": "terminal จัดการปุ่มลัดแล้ว"
+            }
+          }
+        }
+      },
+      "workspace": {
+        "create": {
+          "error": {
+            "format": {
+              "37cf0bc991": "Orca หา base ref ที่ใช้ได้สำหรับ workspace นี้ไม่ได้",
+              "64555d0014": "ไม่พบ base branch"
+            }
+          }
+        },
+        "browser": {
+          "tab": {
+            "open": {
+              "urlFailed": "เปิด URL ไม่ได้",
+              "searchFailed": "ค้นหาด้วย {{value0}} ไม่ได้",
+              "failure": {
+                "stageError": "ข้อผิดพลาด · {{value0}} · {{value1}}",
+                "hostNotFound": "ไม่พบคอมพิวเตอร์ของ workspace",
+                "linkBlocked": "การเปิดลิงก์ถูกบล็อก",
+                "notWebLink": "ไม่ใช่ลิงก์เว็บ"
+              }
+            }
+          }
+        },
+        "ports": {
+          "serverPortForward": {
+            "updateServer": "ส่งต่อพอร์ต {{port}} จาก {{host}} ไม่ได้ อัปเดต Orca บน {{host}} แล้วลองอีกครั้ง",
+            "unavailableInWeb": "ส่งต่อพอร์ต {{port}} จาก {{host}} ไม่ได้ เว็บไคลเอนต์ส่งต่อพอร์ตไม่ได้",
+            "failed": "ส่งต่อพอร์ต {{port}} จาก {{host}} ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง",
+            "forwarded": "ส่งต่อพอร์ต {{port}} จาก {{host}} แล้ว",
+            "opened": "เปิด {{address}} ในเบราว์เซอร์เริ่มต้นแล้ว",
+            "otherMachine": "ส่งต่อพอร์ต {{port}} ไม่ได้: workspace นี้ไม่ได้รันบน {{host}} โดยตรง",
+            "useSshPorts": "ส่งต่อพอร์ต {{port}} จาก {{host}} ไม่ได้ ส่งต่อพอร์ตนี้ใน พอร์ต แล้วลองอีกครั้ง",
+            "restoredMoved": "ส่งต่อพอร์ต {{port}} จาก {{host}} ไปยัง localhost:{{localPort}} แล้ว",
+            "restoredMovedReason": "localhost:{{previousPort}} ถูกใช้อยู่บนคอมพิวเตอร์เครื่องนี้"
+          },
+          "forwardedUrl": {
+            "openedIpv4": "เปิด 127.0.0.1:{{port}} แทน localhost แล้ว",
+            "openedIpv4Reason": "แอปอื่นบนคอมพิวเตอร์เครื่องนี้ใช้ localhost:{{port}} อยู่"
+          }
+        },
+        "duplicateProjectMore": "{{firstDetail}} (และอีก {{count}} รายการ)"
+      },
+      "worktree": {
+        "activation": {
+          "cannotOpenFolderWorkspace": "เปิด workspace แบบโฟลเดอร์ไม่ได้"
+        }
+      },
       "folderWorkspacePathStatus": {
         "title": {
-          "missing": "ไม่พบโฟลเดอร์"
+          "missing": "ไม่พบโฟลเดอร์",
+          "notDirectory": "path ไม่ใช่โฟลเดอร์",
+          "ambiguousConnection": "ระบุการเชื่อมต่อไม่ได้",
+          "unavailable": "ตรวจสอบโฟลเดอร์ไม่ได้",
+          "unrecognized": "ใช้โฟลเดอร์นี้ไม่ได้"
+        },
+        "description": {
+          "missing": "Orca ไม่พบ {{path}} นำ workspace แบบโฟลเดอร์นี้ออกแล้วนำเข้าใหม่",
+          "notDirectory": "{{path}} มีอยู่ แต่ไม่ใช่โฟลเดอร์",
+          "ambiguousConnection": "Orca บอกไม่ได้ว่าการเชื่อมต่อ SSH ใดเป็นเจ้าของขอบเขตโฟลเดอร์นี้",
+          "unavailable": "Orca ยืนยันโฟลเดอร์นี้ไม่ได้ในขณะนี้ ตรวจสอบ runtime หรือการเชื่อมต่อ SSH แล้วลองอีกครั้ง",
+          "unrecognized": "Orca ใช้ {{path}} ไม่ได้ และเวอร์ชันนี้ไม่รู้จักสาเหตุ อัปเดต Orca เพื่อดูรายละเอียด"
         },
         "createError": {
           "title": {
-            "missing": "ไม่พบโฟลเดอร์"
+            "missing": "ไม่พบโฟลเดอร์",
+            "notDirectory": "path ไม่ใช่โฟลเดอร์",
+            "ambiguousConnection": "ระบุการเชื่อมต่อไม่ได้",
+            "unavailable": "ตรวจสอบโฟลเดอร์ไม่ได้",
+            "generic": "สร้าง workspace แบบโฟลเดอร์ไม่สำเร็จ"
+          },
+          "description": {
+            "missing": "Orca ไม่พบ {{path}} นำโฟลเดอร์ออกแล้วนำเข้าใหม่",
+            "notDirectory": "{{path}} มีอยู่ แต่ไม่ใช่โฟลเดอร์",
+            "ambiguousConnection": "Orca บอกไม่ได้ว่าการเชื่อมต่อ SSH ใดเป็นเจ้าของขอบเขตโฟลเดอร์นี้",
+            "unavailable": "Orca ยืนยันโฟลเดอร์นี้ไม่ได้ในขณะนี้ ตรวจสอบ runtime หรือการเชื่อมต่อ SSH แล้วลองอีกครั้ง"
           }
         }
       },
       "projectSkillRuntime": {
+        "wslUnavailable": "runtime ของโปรเจกต์ต้องใช้ WSL ก่อนจึงจะติดตั้ง skill นี้ได้",
+        "distroRequired": "เลือก WSL distro สำหรับโปรเจกต์นี้ก่อนติดตั้ง skill นี้",
+        "distroMissing": "WSL distro ที่เลือกใช้ไม่ได้ เลือก distro ที่ใช้ได้หรือเปลี่ยนโปรเจกต์นี้ไปใช้ Windows",
         "wslDefault": "ค่าเริ่มต้นของ WSL"
       },
+      "sidebarWorktreeActivation": {
+        "wakeEphemeralVmFailed": "ปลุก workspace บน VM ชั่วคราวไม่สำเร็จ"
+      },
+      "ephemeralVmWorkspaceTarget": {
+        "projectRootRegistrationFailed": "ลงทะเบียน root ของโปรเจกต์ที่สร้างจาก recipe บน runtime ไม่สำเร็จ",
+        "provisionedRootRequiresSsh": "recipe ที่จัดเตรียม root ไว้ต้องใช้การเชื่อมต่อ SSH โดยตรงในขณะนี้"
+      },
+      "blocked": {
+        "notification": {
+          "fallback": {
+            "de50bef680": "macOS กำลังบล็อกการแจ้งเตือนของ Orca"
+          }
+        }
+      },
       "linear": {
+        "usage": {
+          "examples": {
+            "readTicket": "อ่าน ticket ที่ลิงก์ไว้",
+            "postUpdate": "โพสต์ความคืบหน้า",
+            "moveState": "เลื่อน ticket ไปขั้นถัดไป",
+            "attachPr": "แนบลิงก์ review",
+            "triageFollowups": "คัดกรองและสร้างงานติดตามผล",
+            "readTicketSummary": "ดึงบริบททั้งหมดของ issue Linear ที่ลิงก์ไว้ก่อนเริ่มงาน",
+            "readTicketPrompt": "ใช้ {{value0}} อ่าน issue Linear ที่ลิงก์กับ worktree นี้ แล้วสรุปเป้าหมายและเกณฑ์การยอมรับก่อนเริ่ม",
+            "postUpdateSummary": "แสดงความคิดเห็นความคืบหน้าหรือสรุปเมื่อเสร็จกลับไปที่ issue Linear",
+            "postUpdatePrompt": "ใช้ {{value0}} โพสต์อัปเดตเมื่อเสร็จงานลงใน issue Linear ที่ลิงก์ไว้ ระบุสิ่งที่เปลี่ยนและวิธีตรวจสอบ",
+            "moveStateSummary": "เลื่อนสถานะเวิร์กโฟลว์ของ Linear ตามความคืบหน้าของงาน",
+            "moveStatePrompt": "ใช้ {{value0}} ย้าย issue Linear ที่ลิงก์ไว้ไปที่ In Review เพราะการเปลี่ยนแปลงพร้อมแล้ว",
+            "attachPrSummary": "ลิงก์ pull request หรือ merge request กับ issue Linear เมื่อเปิด",
+            "attachPrPrompt": "ใช้ {{value0}} แนบ pull request หรือ merge request นี้กับ issue Linear ที่ลิงก์ไว้",
+            "triageFollowupsSummary": "กำหนดผู้รับผิดชอบ ลำดับความสำคัญ หรือค่าประมาณ และสร้าง ticket ติดตามผลที่มี ticket แม่",
+            "triageFollowupsPrompt": "ใช้ {{value0}} คัดกรอง issue Linear ที่ลิงก์ไว้ — กำหนดลำดับความสำคัญและค่าประมาณ — และสร้าง ticket ติดตามผลที่มี ticket แม่สำหรับงานเก็บกวาดที่เลื่อนออกไป"
+          }
+        },
         "issue": {
           "workspace": {
             "open": {
@@ -2662,7 +2987,35 @@
       "codex": {
         "session": {
           "restart": {
-            "4bd4a3a9c7": "ค่าเริ่มต้นของระบบ"
+            "4bd4a3a9c7": "ค่าเริ่มต้นของระบบ",
+            "9f0b1c2d3e": "บัญชี Codex"
+          }
+        }
+      },
+      "browser": {
+        "cookie": {
+          "import": {
+            "toast": {
+              "undecryptableAppBound": "Orca ถอดรหัสคุกกี้ {{value0}} รายการของเบราว์เซอร์นี้ไม่ได้ เพราะใช้การเข้ารหัสแบบผูกกับแอป นำเข้าคุกกี้จากไฟล์ได้ด้วย “จากไฟล์…”",
+              "undecryptableAppBoundMixed": "Orca ถอดรหัสคุกกี้ {{value0}} รายการของเบราว์เซอร์นี้ไม่ได้ เพราะใช้การเข้ารหัสแบบผูกกับแอป และอีก {{value1}} รายการถอดรหัสไม่ได้ด้วยสาเหตุอื่น นำเข้าคุกกี้จากไฟล์ได้ด้วย “จากไฟล์…”",
+              "undecryptableKeyring": "ถอดรหัสคุกกี้ {{value0}} รายการไม่ได้ เพราะ keyring ของระบบใช้ไม่ได้ ปลดล็อก login keyring (หรือติดตั้งผู้ให้บริการ Secret Service เช่น gnome-keyring) แล้วนำเข้าอีกครั้ง",
+              "undecryptableKeyringMixed": "ถอดรหัสคุกกี้ {{value0}} รายการไม่ได้ เพราะ keyring ของระบบใช้ไม่ได้ และอีก {{value1}} รายการถอดรหัสไม่ได้ด้วยสาเหตุอื่น ปลดล็อก login keyring (หรือติดตั้งผู้ให้บริการ Secret Service เช่น gnome-keyring) แล้วนำเข้าอีกครั้ง",
+              "secretToolMissing": "Orca อ่านคุกกี้ที่เข้ารหัสของ {{browser}} {{count}} รายการไม่ได้ เพราะยังไม่ได้ติดตั้ง secret-tool ติดตั้ง libsecret-tools (หรือแพ็กเกจที่เทียบเท่าใน distribution ที่ใช้) แล้วนำเข้าอีกครั้ง",
+              "cookieKeyLocked": "Orca อ่านคุกกี้ที่เข้ารหัสของ {{browser}} {{count}} รายการไม่ได้ เพราะการเข้าถึง keyring ของระบบถูกล็อกหรือถูกปฏิเสธ ปลดล็อก login keyring อนุญาตการเข้าถึงหากมีการถาม แล้วนำเข้าอีกครั้ง",
+              "cookieKeyUnavailable": "Orca อ่านคุกกี้ที่เข้ารหัสของ {{browser}} {{count}} รายการไม่ได้ เพราะอ่านคีย์เข้ารหัสคุกกี้ไม่ได้ ลองนำเข้าอีกครั้ง นำเข้าคุกกี้ด้วย “จากไฟล์…” หรือลงชื่อเข้าใช้โดยตรงใน Orca",
+              "otherUndecryptableCookies": "ถอดรหัสคุกกี้อีก {{count}} รายการไม่ได้ด้วยสาเหตุอื่น",
+              "undecryptableUnknown": "ถอดรหัสคุกกี้ {{value0}} รายการไม่ได้และข้ามไปแล้ว ปิดเบราว์เซอร์ต้นทางให้สนิทแล้วลองนำเข้าอีกครั้ง",
+              "unrecognizedWarning": "การนำเข้าคุกกี้เสร็จสิ้นพร้อมคำเตือนที่ Orca เวอร์ชันนี้ไม่รู้จัก อัปเดต Orca เพื่อดูรายละเอียด แล้วตรวจสอบโปรไฟล์นี้ก่อนใช้คุกกี้ของโปรไฟล์",
+              "undecryptableUnrecognizedReason": "ถอดรหัสคุกกี้ {{value0}} รายการไม่ได้และข้ามไปด้วยสาเหตุที่ Orca เวอร์ชันนี้ไม่รู้จัก อัปเดต Orca เพื่อดูรายละเอียด แล้วลองนำเข้าอีกครั้ง",
+              "cookiesSkipped": "ข้ามคุกกี้ {{value0}} รายการ",
+              "partitionSkippedCounts": "คุกกี้ที่อ่านพาร์ทิชันของไซต์ไม่ได้: {{value0}} คุกกี้ที่เกี่ยวข้องที่ข้ามไปด้วย: {{value1}} ตรวจสอบไซต์เหล่านี้ในโปรไฟล์นี้ก่อนลงชื่อเข้าใช้อีกครั้ง",
+              "partitionSkipped": "ไม่ได้นำเข้าคุกกี้ {{value0}} รายการ เพราะอ่านพาร์ทิชันของไซต์ไม่ได้ ลงชื่อเข้าใช้ไซต์เหล่านั้นอีกครั้งใน Orca",
+              "locationClientHosted": "อ่านจากอุปกรณ์นี้และจัดเก็บไว้ที่นี่สำหรับ workspace {{value0}}",
+              "locationRemoteHost": "อ่านจากเบราว์เซอร์บน {{value0}} และจัดเก็บไว้ที่นั่น",
+              "googleCookiesSkippedLocal": "ไม่ได้นำเข้าคุกกี้ของ Google เปิดเบราว์เซอร์ใน Orca ด้วยโปรไฟล์นี้ แล้วลงชื่อเข้าใช้ Google",
+              "googleCookiesSkippedClientHosted": "ไม่ได้นำเข้าคุกกี้ของ Google เปิดแท็บเบราว์เซอร์ใน workspace {{value0}} ด้วยโปรไฟล์นี้ — แท็บจะเปิดบนอุปกรณ์นี้ — แล้วลงชื่อเข้าใช้ Google",
+              "googleCookiesSkippedRemoteWorkspace": "ไม่ได้นำเข้าคุกกี้ของ Google เปิดแท็บเบราว์เซอร์ใน workspace {{value0}} ด้วยโปรไฟล์นี้ แล้วลงชื่อเข้าใช้ Google"
+            }
           }
         }
       },
@@ -2672,32 +3025,399 @@
       "feedback": {
         "image": {
           "attachments": {
-            "fallbackName": "รูปภาพที่แนบ"
+            "fallbackName": "รูปภาพที่แนบ",
+            "unsupportedType": "{{fileName}} ไม่ใช่ประเภทรูปภาพที่รองรับ",
+            "empty": "{{fileName}} ว่างเปล่า",
+            "tooLarge": "{{fileName}} มีขนาดใหญ่กว่า {{maxSize}}",
+            "tooMany": "แนบรูปภาพได้สูงสุด {{maxCount}} รูป",
+            "totalTooLarge": "{{fileName}} จะทำให้ไฟล์แนบรวมเกิน {{maxSize}}",
+            "dimensionsTooLarge": "{{fileName}} มีขนาดภาพใหญ่เกินกว่าจะแสดงตัวอย่างได้อย่างปลอดภัย",
+            "invalidImage": "{{fileName}} ไม่ใช่รูปภาพที่รองรับและถูกต้อง",
+            "additionalErrors_one": "แนบรูปภาพเพิ่มเติมอีก {{count}} รูปไม่ได้",
+            "additionalErrors_other": "แนบรูปภาพเพิ่มเติมอีก {{count}} รูปไม่ได้",
+            "compressed": "บีบอัด {{fileName}} จาก {{originalSize}} เหลือ {{size}} เพื่อให้อยู่ในขีดจำกัดไฟล์แนบ"
           }
         }
       },
       "activateAiVaultStructuredSession": {
+        "gone": "แชตนี้ไม่ได้อยู่บนโฮสต์นี้แล้ว จึงเปิดอีกครั้งที่นี่ไม่ได้",
+        "hostCannotOpen": "แชตนี้เปิดอีกครั้งไม่ได้จนกว่าจะอัปเดต Orca",
+        "notLocatedNamed": "Orca ไม่พบว่า {{agent}} กำลังทำงานอยู่ที่ใด จึงเปิดไม่ได้",
+        "notLocated": "Orca ไม่พบว่า agent นี้กำลังทำงานอยู่ที่ใด จึงเปิดไม่ได้",
+        "pairedServerUnpaired": "{{agent}} ทำงานบนคอมพิวเตอร์ที่ Orca เครื่องนี้ไม่ได้จับคู่ไว้แล้ว จึงเปิดไม่ได้",
+        "pairedServerUnreachable": "Orca เชื่อมต่อ {{server}} เพื่อเปิด {{agent}} ไม่ได้",
+        "pairedServerGone": "{{agent}} ไม่ได้ทำงานบน {{server}} แล้ว",
+        "pairedServerElsewhere": "{{agent}} ทำงานบนคอมพิวเตอร์ที่จับคู่กับ {{server}} ไม่ใช่เครื่องนี้ Orca จึงเปิดที่นี่ไม่ได้",
+        "thisAgent": "agent นี้",
+        "theAgent": "agent",
+        "worktreeDeleted": "worktree ถูกลบแล้ว",
+        "projectRemoved": "โปรเจกต์ถูกนำออกจาก Orca แล้ว",
+        "folderWorkspaceRemoved": "workspace แบบโฟลเดอร์ถูกนำออกแล้ว",
+        "chatStillStarting": "แชตนี้ยังเริ่มไม่เสร็จ ลองอีกครั้งในอีกสักครู่",
+        "chatOpenFailed": "เปิดแชตไม่ได้",
         "chatOpenDismiss": "ปิด",
         "chatOpenRetry": "ลองอีกครั้ง",
         "chatOpenShowDetails": "แสดงรายละเอียด",
-        "chatOpenHideDetails": "ซ่อนรายละเอียด"
+        "chatOpenHideDetails": "ซ่อนรายละเอียด",
+        "permissionDenied": "ไม่ได้รับอนุญาต"
+      },
+      "ephemeralVmWorktreeCreation": {
+        "sparseCheckoutUnsupported": "recipe ที่จัดเตรียม root ไว้ไม่รองรับ sparse checkout",
+        "hostLocalProjectUnsupported": "VM ชั่วคราวต้องใช้โปรเจกต์ที่มี Git remote บนเครือข่าย เช่น GitHub เพิ่ม remote ให้ repository นี้ แล้วลองอีกครั้งหลัง Orca ตรวจสอบใหม่ ซึ่งอาจใช้เวลาไม่กี่นาที",
+        "remoteIdentityPending": "Orca ยังตรวจสอบ Git remote ของ repository นี้อยู่ ลองอีกครั้งในอีกสักครู่"
+      },
+      "worktreeJumpNavigation": {
+        "filteredNotice": "worktree นี้ถูกซ่อนด้วยตัวกรองของแถบด้านข้าง workspace เปิดแล้ว แต่ไม่แสดงใน Spaces"
+      },
+      "file": {
+        "preview": {
+          "webClientUnavailable": "เว็บไคลเอนต์แสดงตัวอย่างเอกสารไม่ได้"
+        }
+      },
+      "clipboardWriteFailure": {
+        "tooLarge": "ข้อความใหญ่เกินกว่าจะคัดลอกได้"
+      },
+      "dropFailureReason": {
+        "tooLarge": "ใหญ่เกินกว่าจะอัปโหลดไปยังโฮสต์นี้",
+        "noSpace": "พื้นที่ดิสก์ของโฮสต์เต็ม",
+        "changed": "ไฟล์เปลี่ยนไประหว่างอัปโหลด ลองอีกครั้ง",
+        "hostUnreachable": "การเชื่อมต่อกับโฮสต์เปลี่ยนไปหรือหลุด ลองอีกครั้ง",
+        "disconnected": "โฮสต์ตัดการเชื่อมต่อแล้ว",
+        "unknownOne": "อัปโหลดไฟล์นี้ไม่ได้",
+        "unknownMany": "อัปโหลดไฟล์เหล่านี้ไม่ได้"
+      },
+      "dropSkipReason": {
+        "missing": "ไม่ได้อยู่ที่ path เดิมแล้ว",
+        "symlink": "แนบลิงก์สัญลักษณ์ไม่ได้",
+        "permissionDenied": "ไม่ได้รับอนุญาต",
+        "unsupported": "ประเภทไฟล์ที่ไม่รองรับ"
+      },
+      "dropTempCopyFailure": {
+        "changed": "ไฟล์เปลี่ยนไประหว่างที่ Orca คัดลอก ลองลากวางอีกครั้ง",
+        "outOfSpace": "พื้นที่ดิสก์ไม่พอสำหรับคัดลอกไฟล์ที่ลากวาง",
+        "storageUnavailable": "Orca สร้างที่จัดเก็บสำหรับไฟล์ที่ลากวางไม่ได้",
+        "storageNotPrivate": "ผู้ใช้อื่นอ่านที่จัดเก็บไฟล์ที่ลากวางของ Orca ได้ จึงไม่ได้คัดลอกอะไรเลย",
+        "timedOut": "คัดลอกนานเกินไป ลองลากวางอีกครั้ง",
+        "busy": "ยังมีการลากวางที่กำลังคัดลอกอยู่มากเกินไป รอสักครู่แล้วลองอีกครั้ง",
+        "tooLarge": "ใหญ่เกินกว่าจะคัดลอก Orca จึงส่งต่อให้ agent ไม่ได้",
+        "storageFull": "ที่จัดเก็บไฟล์ที่ลากวางของ Orca เต็ม Orca จึงส่งต่อให้ agent ไม่ได้",
+        "generic": "ลองลากวางอีกครั้ง"
+      },
+      "reveal": {
+        "in": {
+          "file": {
+            "manager": {
+              "notFound": "ไม่พบไฟล์ อาจถูกย้ายหรือลบไปแล้ว",
+              "launchFailed": "แสดงไฟล์ไม่ได้"
+            }
+          }
+        }
+      },
+      "aiVaultResumeRefusal": {
+        "openInChat": "บทสนทนา {{value0}} นี้เปิดอยู่ในแชต รีเฟรชประวัติเซสชันเพื่อเปิด",
+        "ownershipUnknown": "Orca ยืนยันไม่ได้ว่าใครเป็นเจ้าของบทสนทนา {{value0}} นี้ รีเฟรชประวัติเซสชันแล้วลองอีกครั้ง",
+        "preparationRefused": "Orca เตรียมบทสนทนา {{value0}} นี้ไม่ได้ เริ่มแชตใหม่เพื่อทำต่อ"
       },
       "composerCreateHandoff": {
-        "reopen": "เปิดอีกครั้ง"
+        "reopen": "เปิดอีกครั้ง",
+        "preparationTimedOut": "การเตรียม worktree หมดเวลา",
+        "needsInput": "ไม่ได้สร้าง worktree เพราะต้องการข้อมูลเพิ่มเติม"
+      },
+      "pendingWorktreeCreation": {
+        "checkingOutFiles": "กำลัง checkout ไฟล์… {{percent}}%",
+        "provisioningVm": "กำลังจัดเตรียม VM…",
+        "settingUpWorkspace": "กำลังตั้งค่า workspace…",
+        "preparingWorkspace": "กำลังเตรียม workspace…",
+        "creatingWorktree": "กำลังสร้าง worktree…",
+        "fetchingBaseBranch": "กำลัง fetch base branch…",
+        "checkingVmEnvironment": "กำลังตรวจสอบสภาพแวดล้อมของ VM…",
+        "vmChecksFailed": "การตรวจสอบสภาพแวดล้อมล้มเหลว"
+      },
+      "duplicatePairedServers": {
+        "ambiguousSameServer": "{{value0}} และ {{value1}} เป็นเซิร์ฟเวอร์เดียวกันที่จับคู่ไว้สองครั้ง นำออกหนึ่งรายการใน การตั้งค่า > Remote Orca Servers"
+      },
+      "bundled": {
+        "skill": {
+          "install": {
+            "error": {
+              "message": {
+                "homeUnavailable": "Orca ไม่พบโฟลเดอร์ home สำหรับติดตั้ง skill",
+                "wslUnavailable": "เครื่องนี้ไม่มี WSL ให้ใช้ Orca จึงติดตั้ง skill ใน WSL ไม่ได้",
+                "environmentMismatch": "เครื่องนี้ติดตั้ง skill ลงใน WSL ไม่ได้",
+                "wslDetectionFailed": "Orca ตรวจสอบไม่ได้ว่ามี agent ใดติดตั้งอยู่ใน WSL บ้าง ตรวจสอบว่า distro เริ่มทำงานได้ แล้วลองอีกครั้ง",
+                "unknown": "Orca ติดตั้ง skill ไม่ได้"
+              }
+            }
+          }
+        }
+      },
+      "claudeAgentRowView": {
+        "openParentConversation": "เปิดบทสนทนาแม่",
+        "parentViewFailed": "Claude เปิดบทสนทนาแม่ไม่ได้ ลองอีกครั้งในบานหน้าต่าง Claude",
+        "childViewFailed": "Claude เปิด agent นี้ไม่ได้ ลองอีกครั้งในบานหน้าต่าง Claude",
+        "parentNavigationSetup": "Claude เปิดบทสนทนาแม่ไม่ได้ เปิดการนำทาง subagent ใน การตั้งค่า → agent แล้วรีสตาร์ต Claude ในบานหน้าต่างนี้",
+        "subagentNavigationSetup": "เปิดการนำทาง subagent ของ Claude ใน การตั้งค่า → agent แล้วเปิด Claude 2.1.300 ขึ้นไปใน Orca ตรวจสอบว่า keybindings.json ยังผูก Ctrl+Alt+G, H หรือ V กับ command:orca-agent-view",
+        "permissionPrompt": "ตอบ prompt ขอสิทธิ์ของ Claude ก่อนสลับ agent"
+      },
+      "wslHostWindowsDriveRefusal": {
+        "addOnThisComputer": "เพิ่มบนคอมพิวเตอร์เครื่องนี้",
+        "title": "เพิ่มโฟลเดอร์บนไดรฟ์ Windows บนคอมพิวเตอร์เครื่องนี้",
+        "descriptionWithPath": "{{value0}} อยู่บนไดรฟ์ Windows Git ใน WSL จะรายงานการเปลี่ยนแปลงการขึ้นบรรทัดใหม่ที่ไม่จริง พลาดการแก้ไขที่ทำจาก Windows และค้นหาได้ช้า",
+        "description": "โฟลเดอร์นี้อยู่บนไดรฟ์ Windows Git ใน WSL จะรายงานการเปลี่ยนแปลงการขึ้นบรรทัดใหม่ที่ไม่จริง พลาดการแก้ไขที่ทำจาก Windows และค้นหาได้ช้า"
+      },
+      "environmentSetupAgentLaunch": {
+        "noAgent": "ไม่พบ AI agent ที่เปิดใช้งานสำหรับ workspace นี้",
+        "noWorkspace": "เปิด workspace ของโปรเจกต์นี้ก่อน แล้วลองอีกครั้ง"
+      },
+      "ephemeralVmEnvironmentCheck": {
+        "backgroundFailed": "การตรวจสอบสภาพแวดล้อมของ workspace บน VM ใหม่ล้มเหลว เปิดในแถบด้านข้างเพื่อดำเนินการต่อ",
+        "openedDegraded": "กำลังสร้าง workspace บน VM ที่การตรวจสอบสภาพแวดล้อมล้มเหลว",
+        "unreachable": "การตรวจสอบสภาพแวดล้อมทำไม่เสร็จ: {{error}}"
+      },
+      "cli": {
+        "detail": {
+          "registerForWsl": "ลงทะเบียน {{path}} เพื่อใช้ Orca จาก WSL",
+          "registerForTerminal": "ลงทะเบียน {{path}} เพื่อใช้ Orca จาก terminal",
+          "registerForWindowsShell": "ลงทะเบียน {{path}} เพื่อใช้ Orca จาก Command Prompt หรือ PowerShell",
+          "devLauncherOnly": "โหมดพัฒนาใช้ launcher ที่สร้างขึ้นเพื่อการตรวจสอบเท่านั้น",
+          "differentLauncher": "{{path}} ชี้ไปยัง launcher อื่น",
+          "launcherMissing": "ไม่มี launcher ของ CLI ที่มากับบิลด์ Orca นี้",
+          "noWslDistro": "ไม่มี WSL distribution ให้ใช้",
+          "notOrcaLauncherScript": "{{path}} มีอยู่แต่ไม่ใช่สคริปต์ launcher ของ Orca",
+          "notOrcaSymlink": "{{path}} มีอยู่แต่ไม่ใช่ symlink ของ Orca",
+          "olderLauncher": "{{path}} มี launcher ของ Orca รุ่นเก่า",
+          "platformUnsupported": "ยังไม่รองรับการลงทะเบียน CLI บนแพลตฟอร์มนี้",
+          "readlinkPermissionDenied": "Orca ไม่มีสิทธิ์ตรวจสอบ {{path}} ตรวจสอบ path และสิทธิ์ของไดเรกทอรีแม่ แล้วลองอีกครั้ง",
+          "registeredAt": "ลงทะเบียนไว้ที่ {{path}}",
+          "registeredInDistroAt": "ลงทะเบียนใน {{distro}} ที่ {{path}}",
+          "registrationUnavailable": "บิลด์นี้ลงทะเบียน CLI ไม่ได้",
+          "unreadableSymlink": "อ่าน {{path}} ไม่ได้ ลงทะเบียนอีกครั้งเพื่อซ่อมแซม",
+          "windowsLauncherMissing": "ไม่มี launcher ของ Orca CLI สำหรับ Windows",
+          "windowsPathCheckFailed": "มี launcher ของ Orca แล้ว แต่ Orca ตรวจสอบ PATH ของผู้ใช้ Windows ไม่ได้",
+          "windowsPathTimedOut": "คำสั่ง PATH ของ Windows หมดเวลาหลังจาก {{ms}} มิลลิวินาที",
+          "wslCommandTimedOut": "คำสั่ง WSL หมดเวลาหลังจาก {{ms}} มิลลิวินาที",
+          "wslDistroUnreachable": "เชื่อมต่อ WSL distro ไม่ได้ ลองอีกครั้ง",
+          "wslHomeUnresolved": "หาไดเรกทอรี home ของ WSL ไม่ได้",
+          "wslInteropUnavailable": "WSL Windows interop ใช้ไม่ได้ Orca จึงเปิด CLI ของ Windows จาก WSL ไม่ได้",
+          "wslRegistrationUnavailable": "ลงทะเบียน CLI ใน WSL ไม่ได้",
+          "wslWindowsOnly": "การลงทะเบียน CLI ใน WSL ใช้ได้บน Windows เท่านั้น",
+          "appImagePayloadStale": "{{commandPath}} ไม่ได้ชี้ไปยัง payload AppImage ของ Orca ปัจจุบัน",
+          "wslDistroRemoved": "{{distro}} ไม่ได้เป็น WSL distro ที่ติดตั้งอยู่แล้ว จึงไม่มีอะไรลงทะเบียนไว้",
+          "wslNotResponding": "WSL ({{distro}}) ไม่ตอบสนองทันเวลา อาจกำลังเริ่มทำงานอยู่ รีเฟรชเพื่อลองอีกครั้ง",
+          "wslNotRespondingRetry": "WSL ({{distro}}) ไม่ตอบสนองทันเวลา อาจกำลังเริ่มทำงานอยู่ ลองอีกครั้ง"
+        }
+      },
+      "ephemeralVm": {
+        "provisionedRootNeedsUpdate": "เซิร์ฟเวอร์ Orca บน VM นี้รับ root ที่จัดเตรียมไว้ไม่ได้ อัปเดต Orca บน VM"
+      },
+      "executionHostFacts": {
+        "sshPlatformWithheld": "host SSH ยังไม่ได้รายงานระบบปฏิบัติการ เชื่อมต่อแล้วลองอีกครั้ง",
+        "runtimePlatformWithheld": "เซิร์ฟเวอร์ Orca ยังไม่ได้รายงานระบบปฏิบัติการ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+        "runtimePlatformUpdate": "เซิร์ฟเวอร์ Orca นี้ไม่รายงานระบบปฏิบัติการ อัปเดตเซิร์ฟเวอร์เพื่อเปิด agent บนเซิร์ฟเวอร์นั้น",
+        "hostUnresolvedWithheld": "Orca ยังบอกไม่ได้ว่า host ใดเป็นเจ้าของ workspace นี้",
+        "relayedWslHostMachine": "คอมพิวเตอร์ที่ใช้รัน",
+        "relayedWslHostMachineOffline": "Orca บน {{machine}} ไม่ได้เชื่อมต่ออยู่ เชื่อมต่อใหม่แล้วลองอีกครั้ง",
+        "relayedWslHostNeedsUpdate": "อัปเดต Orca ใน host WSL นี้บน {{machine}} เพื่อเปิด agent บน host นั้นจากที่นี่",
+        "relayedWslHostStopped": "host WSL นี้หยุดทำงานอยู่ เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง",
+        "relayedWslHostAsleep": "{{distro}} บน {{machine}} อยู่ในโหมดพัก ปลุกเพื่อดำเนินการต่อ",
+        "relayedWslHostUnreachable": "{{machine}} เชื่อมต่อ host WSL นี้ไม่ได้ในขณะนี้ หากหยุดทำงานอยู่ ให้เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง"
       },
       "fileOwnerRuntimeTarget": {
         "unresolved": "ยืนยันไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
       },
+      "nativeChatCliFork": {
+        "sourceChanged": "แชตต้นทางเปลี่ยนไปก่อนการเตรียม",
+        "hostUnavailable": "host ของบทสนทนาใช้ไม่ได้",
+        "preparationTimedOut": "การเตรียมบทสนทนาหมดเวลา",
+        "noSavedConversation": "แชตนี้ไม่มีบทสนทนาที่บันทึกไว้ให้คัดลอก"
+      },
+      "projectHostSetupOptions": {
+        "locationNotSet": "ยังไม่ได้กำหนดตำแหน่งโปรเจกต์",
+        "hostLocalGitProject": "ไม่มี Git remote ที่ตรงกันสำหรับโปรเจกต์นี้",
+        "hostLocalFolderProject": "โปรเจกต์แบบโฟลเดอร์ลิงก์กับ host อื่นไม่ได้",
+        "pendingNotSetUp": "host นี้ติดตามโปรเจกต์อยู่แต่ยังไม่ได้ตั้งค่า",
+        "pendingSettingUp": "กำลังตั้งค่าโปรเจกต์",
+        "pendingError": "การตั้งค่าโปรเจกต์ต้องได้รับการแก้ไข",
+        "pendingUnsupported": "host นี้ไม่รองรับโปรเจกต์นี้"
+      },
+      "updateCheckClickOptions": {
+        "releaseHint": "{{rcKey}}+คลิก เพื่อตรวจหา RC ล่าสุด {{perfKey}}+คลิก เพื่อตรวจหาบิลด์ perf ล่าสุด",
+        "localMacBuildHint": "⌥+คลิก เพื่อเลือกบิลด์ macOS ในเครื่อง"
+      },
+      "workspacePortScan": {
+        "serverSshUpdateRequired": "อัปเดตเซิร์ฟเวอร์เพื่อดูพอร์ตบน host SSH ของเซิร์ฟเวอร์",
+        "hostMismatch": "เซิร์ฟเวอร์สแกน host คนละเครื่องกับที่ workspace นี้รันอยู่"
+      },
       "rateLimits": {
         "errors": {
+          "chatgptAuthRequired": "ต้องยืนยันตัวตนด้วย ChatGPT เพื่ออ่านขีดจำกัดอัตรา",
+          "claudeKeychainUnavailable": "ข้อมูลรับรอง Claude ใน Keychain ใช้ไม่ได้",
+          "claudeOauthTokenUnavailable": "OAuth access token ของ Claude ใช้ไม่ได้",
+          "claudePlanUsageUnavailable": "ไม่มีข้อมูลการใช้งานแพ็กเกจ Claude สำหรับเซสชัน Claude CLI นี้",
+          "claudeRateLimited": "การใช้งาน Claude ถูกจำกัดอัตราอยู่ในขณะนี้",
           "claudeUsageUnavailable": "ขณะนี้ไม่มีข้อมูลการใช้งาน Claude",
+          "claudeWaitingCredentialRotate": "การรีเฟรชการใช้งาน Claude กำลังรอ terminal Claude ที่ทำงานอยู่หมุนเวียนข้อมูลรับรอง",
+          "cliExitedBeforeStatus": "CLI ออกไปก่อนจะได้สถานะ",
+          "cliExitedBeforeUsage": "CLI ออกไปก่อน /usage จะแสดงผล",
+          "codexCliCannotRun": "พบ Codex CLI แต่รันไม่ได้ — Node.js อาจไม่อยู่ใน PATH",
+          "codexCliNotFound": "ไม่พบ Codex CLI",
+          "codexHomeUnavailable": "ไดเรกทอรี home ของ Codex ใช้ไม่ได้",
+          "codexNotSignedIn": "ยังไม่ได้ลงชื่อเข้าใช้ Codex",
+          "codexRebuildingIndex": "Codex กำลังสร้างดัชนีเซสชันใหม่ การใช้งานจะรีเฟรชเมื่อกู้คืนเสร็จ",
+          "codexResetFailedHttp": "รีเซ็ต Codex ไม่สำเร็จ: HTTP {{status}}",
+          "codexResetIdempotencyRequired": "ต้องมีคีย์ idempotency สำหรับการรีเซ็ต Codex",
+          "codexResetUnknownOutcome": "ไม่ทราบผลการรีเซ็ต Codex",
+          "codexSignInCheckTimeout": "หมดเวลาขณะตรวจสอบสถานะการลงชื่อเข้าใช้ Codex",
+          "codexSignInStatusUnavailable": "สถานะการลงชื่อเข้าใช้ Codex ใช้ไม่ได้",
+          "couldNotParseUsageAnyWorkspace": "แยกวิเคราะห์ข้อมูลการใช้งานจาก workspace ใดก็ไม่ได้",
+          "couldNotParseUsagePage": "แยกวิเคราะห์ข้อมูลการใช้งานจากหน้าเว็บไม่ได้",
+          "failedToLoadUsage": "โหลดข้อมูลการใช้งานไม่สำเร็จ",
+          "failedToParseCliOutput": "แยกวิเคราะห์ output ของ CLI ไม่สำเร็จ",
+          "fetchAborted": "ยกเลิกการ fetch ขีดจำกัดอัตราแล้ว",
+          "geminiCredentialsNotFound": "ไม่พบข้อมูลรับรองของ Gemini CLI",
+          "geminiOauthDisabled": "OAuth ของ Gemini CLI ถูกปิดไว้ในการตั้งค่า",
+          "geminiProjectIdLoadFailed": "โหลด ID โปรเจกต์ของ Gemini ไม่สำเร็จ (HTTP {{status}})",
+          "geminiProjectIdMissingInResponse": "ไม่พบ ID โปรเจกต์ของ Gemini ในการตอบกลับของ API",
+          "geminiProjectIdNotFound": "ไม่พบ ID โปรเจกต์ของ Gemini",
+          "grokAuthInvalid": "ไฟล์ auth ของ Grok ไม่ถูกต้อง",
+          "grokAuthUnreadable": "อ่านไฟล์ auth ของ Grok ไม่ได้",
+          "grokBillingConfigMissing": "การตอบกลับด้านการเรียกเก็บเงินของ Grok ไม่มี config",
+          "grokBillingUsageMissing": "การตอบกลับด้านการเรียกเก็บเงินของ Grok ไม่มีข้อมูลการใช้เครดิต",
+          "grokBuild2UsageUnsupported": "ยังไม่มีข้อมูลการใช้งาน Grok สำหรับการลงชื่อเข้าใช้ Grok Build 2.0",
+          "grokNotSignedIn": "ยังไม่ได้ลงชื่อเข้าใช้ Grok — รัน grok login",
+          "grokSignInExpired": "การลงชื่อเข้าใช้ Grok หมดอายุ — รัน grok บนคอมพิวเตอร์ที่รัน Orca และลงชื่อเข้าใช้หากมีการถาม ไม่ต้องส่งข้อความแชต",
+          "grokUsageFailedHttp": "คำขอการใช้งาน Grok ล้มเหลว (HTTP {{status}})",
+          "grokUsageRequestFailed": "คำขอการใช้งาน Grok ล้มเหลว",
+          "grokUsageUnauthorizedHttp": "คำขอการใช้งาน Grok ไม่ได้รับอนุญาต (HTTP {{status}})",
+          "kimiCredentialsInvalid": "ไฟล์ข้อมูลรับรองของ Kimi ไม่ถูกต้อง",
+          "kimiCredentialsMissingToken": "ไฟล์ข้อมูลรับรองของ Kimi ไม่มี access token",
+          "kimiCredentialsUnreadable": "อ่านข้อมูลรับรองของ Kimi ไม่ได้",
+          "kimiNotSignedIn": "ยังไม่ได้ลงชื่อเข้าใช้ Kimi Code",
+          "kimiQuotaWindowsMissing": "การตอบกลับการใช้งานของ Kimi ไม่มีช่วงโควตา",
+          "kimiSessionExpiredLocal": "เซสชัน Kimi หมดอายุ — รัน kimi บนคอมพิวเตอร์ที่รัน Orca แล้วลองดึงการใช้งานอีกครั้ง",
+          "kimiSessionExpiredWsl": "เซสชัน Kimi หมดอายุ — รัน kimi ใน WSL ({{distro}}) แล้วลองดึงการใช้งานอีกครั้ง",
+          "kimiSessionExpiredWslDefault": "เซสชัน Kimi หมดอายุ — รัน kimi ใน WSL distro เริ่มต้น แล้วลองดึงการใช้งานอีกครั้ง",
+          "kimiUsageFailedHttp": "คำขอการใช้งาน Kimi ล้มเหลว (HTTP {{status}})",
+          "kimiUsageRequestFailed": "คำขอการใช้งาน Kimi ล้มเหลว",
+          "kimiUsageUnauthorizedHttp": "คำขอการใช้งาน Kimi ไม่ได้รับอนุญาต (HTTP {{status}})",
+          "minimaxAuthCookieMissing": "ไม่พบคุกกี้ auth ของ MiniMax — วาง Cookie header ที่มี _token",
+          "minimaxCookieDecryptFailed": "ถอดรหัสคุกกี้เซสชัน MiniMax ไม่ได้",
+          "minimaxCookieNotConfigured": "ยังไม่ได้กำหนดค่าคุกกี้เซสชัน MiniMax",
+          "minimaxInvalidUsageResponse": "การตอบกลับการใช้งานของ MiniMax ไม่ถูกต้อง",
+          "minimaxModelUsageMissing": "ไม่พบข้อมูลการใช้งาน MiniMax สำหรับโมเดลที่กำหนดค่าไว้",
+          "minimaxReturnedError": "MiniMax ส่งข้อผิดพลาดกลับมา",
+          "minimaxSessionExpired": "เซสชัน MiniMax หมดอายุ เปลี่ยนคุกกี้ MiniMax ในการตั้งค่า",
+          "minimaxUnknownUsageError": "ข้อผิดพลาดการใช้งาน MiniMax ที่ไม่ทราบสาเหตุ",
+          "minimaxUsageFetchFailed": "fetch การใช้งาน MiniMax ไม่สำเร็จ ({{status}})",
+          "noCredentials": "ไม่มีข้อมูลรับรอง",
+          "noSubscriptionApiKeyBilling": "ไม่มีแพ็กเกจสมาชิก — เรียกเก็บเงินตาม API key",
+          "opencodeInvalidWorkspaceId": "รูปแบบ workspace ID ไม่ถูกต้อง",
+          "opencodeNoAuthCookie": "ไม่พบคุกกี้ auth — วาง Cookie header ทั้งหมดจาก DevTools ของ opencode.ai",
+          "opencodeNoWorkspaceId": "ไม่พบ workspace ID — กำหนด workspace ID แทนค่าเดิมในการตั้งค่า",
+          "opencodeNoWorkspaceIdShort": "ไม่พบ workspace ID",
+          "ptyTimeout": "PTY หมดเวลา",
+          "ptyUsageTimeout": "PTY หมดเวลา — แผง /usage ไม่แสดงผล",
+          "quotaFetchFailed": "fetch โควตาไม่สำเร็จ ({{status}})",
+          "rpcFailed": "RPC ล้มเหลว",
+          "rpcProcessExited": "กระบวนการ RPC ออกโดยไม่คาดคิด",
+          "rpcTimeout": "RPC หมดเวลา",
+          "sessionCookieNotConfigured": "ยังไม่ได้กำหนดค่าคุกกี้เซสชัน",
+          "signInWithChatgpt": "ลงชื่อเข้าใช้ด้วย ChatGPT",
+          "tokenRefreshFailed": "รีเฟรช token ไม่สำเร็จ",
           "unknown": "ข้อผิดพลาดที่ไม่ทราบสาเหตุ",
-          "waitingForClaudeSession": "กำลังรอเซสชัน Claude"
+          "usagePageFetchFailed": "fetch หน้าการใช้งานไม่สำเร็จ ({{status}})",
+          "waitingForClaudeSession": "กำลังรอเซสชัน Claude",
+          "workspacesFetchFailed": "fetch workspace ไม่สำเร็จ ({{status}})",
+          "wslClaudeConfigUnavailable": "config ของ Claude ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
+          "wslCodexHomeUnavailable": "ไดเรกทอรี home ของ Codex ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
+          "wslKimiHomeUnavailable": "ไดเรกทอรี home ของ Kimi ใน WSL ใช้ไม่ได้สำหรับ {{distro}}",
+          "codexTemporarilyRateLimited": "การใช้งาน Codex ถูกจำกัดอัตราชั่วคราว",
+          "copilotNoLocalSignIn": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI บนคอมพิวเตอร์นี้ — รัน `copilot login` ใน terminal",
+          "copilotNoWslSignIn": "ไม่พบการลงชื่อเข้าใช้ GitHub Copilot CLI ใน WSL ({{distro}}) — รัน `copilot login` ที่นั่น",
+          "copilotUnexpectedUsageResponse": "การตอบกลับที่ไม่คาดคิดจาก API การใช้งานของ GitHub Copilot",
+          "copilotCreditsNotReadYet": "พบการลงชื่อเข้าใช้ Copilot CLI แต่ยังอ่านเครดิต AI ไม่ได้ รันคำสั่ง Copilot CLI สักคำสั่ง หรือลงชื่อเข้าใช้บัญชีเดียวกันด้วย `gh auth login`",
+          "grokRefreshCancelled": "ยกเลิกการรีเฟรชการใช้งาน Grok แล้ว",
+          "grokCapabilityCheckFailed": "การตรวจสอบความสามารถของ Grok CLI ล้มเหลว",
+          "grokUsageTimedOut": "คำขอการใช้งาน Grok หมดเวลา",
+          "grokUsageUnparseable": "แยกวิเคราะห์การตอบกลับการใช้งานของ Grok ไม่ได้",
+          "museApiKeySignIn": "ไม่มีข้อมูลการใช้งาน Muse เพราะ Muse ลงชื่อเข้าใช้ด้วย API key ไม่ใช่แพ็กเกจสมาชิก",
+          "museNoAllowance": "ไม่มีข้อมูลการใช้งาน Muse เพราะบัญชีนี้ไม่มีโควตาแพ็กเกจสมาชิก Muse",
+          "museAllowanceNotReported": "ไม่มีข้อมูลการใช้งาน Muse เพราะ Muse ไม่ได้รายงานโควตาแพ็กเกจสมาชิก",
+          "opencodeGoFailedStatus": "คำขอการใช้งาน OpenCode Go ล้มเหลว ({{status}})",
+          "opencodeGoFailedNetwork": "คำขอการใช้งาน OpenCode Go ล้มเหลว (ข้อผิดพลาดเครือข่าย)",
+          "opencodeGoFailedErrorName": "คำขอการใช้งาน OpenCode Go ล้มเหลว ({{errorName}})",
+          "opencodeGoUnparseable": "แยกวิเคราะห์การตอบกลับการใช้งานของ OpenCode Go ไม่ได้",
+          "opencodeGoNoSubscription": "บัญชี OpenCode นี้ไม่มีแพ็กเกจ OpenCode Go สมัครที่ opencode.ai เพื่อดูการใช้งาน Go",
+          "opencodeConsoleSignInRejected": "OpenCode Console ปฏิเสธการลงชื่อเข้าใช้ที่บันทึกไว้ เปิด OpenCode แล้วรัน /connect หรือเพิ่มคีย์ OpenCode Go ในการตั้งค่า",
+          "opencodeGoApiKeyRejected": "API key ของ OpenCode Go ถูกปฏิเสธ รัน /connect ใน OpenCode หรือเปลี่ยนคีย์ในการตั้งค่า",
+          "opencodeGoCancelled": "ยกเลิกคำขอการใช้งาน OpenCode Go แล้ว",
+          "opencodeGoNoCredentials": "ยังไม่ได้กำหนดค่า API key หรือคุกกี้เซสชันของ OpenCode Go",
+          "opencodeCredentialDatabaseUnreadable": "อ่านฐานข้อมูลข้อมูลรับรองของ OpenCode ไม่ได้ จึงไม่ได้ใช้ OPENCODE_API_KEY ซึ่งอาจเป็นคีย์ Zen เพิ่มคีย์ OpenCode Go ในการตั้งค่า หรือลองอีกครั้ง",
+          "antigravityRateLimited": "ไม่มีข้อมูลการใช้งาน Antigravity ในขณะนี้ API ของ Antigravity กำลังจำกัดอัตราบัญชีนี้",
+          "antigravityNotEntitled": "ไม่มีข้อมูลการใช้งาน Antigravity บัญชีนี้ลงชื่อเข้าใช้แล้วแต่ไม่มีสิทธิ์ใช้โควตา Antigravity",
+          "antigravityServerError": "ไม่มีข้อมูลการใช้งาน Antigravity ในขณะนี้ API ของ Antigravity ส่งข้อผิดพลาดของเซิร์ฟเวอร์กลับมา",
+          "antigravityUsageCommandUnsupported": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI เวอร์ชันนี้ตอบ `/usage` เป็น prompt แทนคำสั่ง Orca จึงหยุดถามเพื่อไม่ให้เสียโควตา อัปเดต `agy` แล้วรีสตาร์ต Orca",
+          "antigravityCliStartFailed": "ไม่มีข้อมูลการใช้งาน Antigravity เริ่ม Antigravity CLI ไม่ได้: {{error}}",
+          "antigravityUnsupportedSystemProxy": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซีระบบของ OS ใช้โปรโตคอล (SOCKS4/QUIC) ที่ `agy` ไม่รองรับ กำหนดค่าพร็อกซี HTTP, HTTPS หรือ SOCKS5 ใน การตั้งค่า → ขั้นสูง → เครือข่าย",
+          "antigravityConflictingSystemProxy": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซี PAC ของ OS ส่งปลายทางโควตาและ OAuth ของ Antigravity ผ่านพร็อกซีต่างกัน ซึ่ง `agy` แทนพร้อมกันไม่ได้ กำหนดค่าพร็อกซีเดียวใน การตั้งค่า → ขั้นสูง → เครือข่าย",
+          "antigravityProxyAuthRequired": "ไม่มีข้อมูลการใช้งาน Antigravity พร็อกซีเครือข่ายต้องยืนยันตัวตน (HTTP 407) กำหนดค่าข้อมูลรับรองพร็อกซีใน การตั้งค่า → ขั้นสูง → เครือข่าย",
+          "antigravityQuotaUnreadable": "ไม่มีข้อมูลการใช้งาน Antigravity CLI อ่านโควตาของบัญชีนี้ไม่ได้",
+          "antigravityAgyReported": "ไม่มีข้อมูลการใช้งาน Antigravity agy รายงานว่า: {{detail}}",
+          "antigravityAgyReportedExit": "ไม่มีข้อมูลการใช้งาน Antigravity agy รายงาน (exit {{code}}): {{detail}}",
+          "antigravityNoQuotaReported": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI ไม่ได้รายงานโควตา",
+          "antigravityNoQuotaReportedExit": "ไม่มีข้อมูลการใช้งาน Antigravity Antigravity CLI ไม่ได้รายงานโควตา (exit {{code}})",
+          "antigravitySignedOut": "ไม่มีข้อมูลการใช้งาน Antigravity ลงชื่อเข้าใช้ด้วย `agy` เพื่อรายงานโควตาของบัญชีนี้",
+          "antigravityRefreshCancelled": "ยกเลิกการรีเฟรชการใช้งาน Antigravity แล้ว",
+          "zcodeAccountChanged": "บัญชี ZCode Coding Plan เปลี่ยนไประหว่างรีเฟรช"
         }
       },
+      "workspacePortBrowserOpen": {
+        "systemBrowserHint": "{{shortcut}}+คลิก เพื่อเปิดในเบราว์เซอร์ของระบบ",
+        "tooltip": "{{label}} {{hint}}"
+      },
       "worktreePaletteEvidence": {
+        "workspaceComment": "ความคิดเห็นของ workspace",
         "createdByAutomation": "สร้างโดยระบบอัตโนมัติ",
-        "pullRequest": "pull request"
+        "linkedTask": "งานที่ลิงก์ไว้",
+        "pullRequest": "pull request",
+        "mergeRequest": "Merge request",
+        "linkedIssue": "issue ที่ลิงก์ไว้",
+        "listeningPort": "พอร์ตที่รอรับการเชื่อมต่อ"
+      },
+      "simulator": {
+        "runtime": {
+          "emulatorRuntimeAttach": {
+            "serverAndroid": "ยังไม่รองรับอีมูเลเตอร์ Android บน {{host}} เลือก iOS simulator",
+            "updateServer": "แสดง simulator ของ {{host}} ที่นี่ไม่ได้ อัปเดต Orca บน {{host}} แล้วลองอีกครั้ง"
+          },
+          "emulatorRuntimeTarget": {
+            "ambiguousOwner": "บอกไม่ได้ว่าคอมพิวเตอร์เครื่องใดรัน workspace นี้ เปิดใหม่แล้วลองอีกครั้ง"
+          }
+        }
+      },
+      "agentSkillCliPrerequisite": {
+        "registrationToastDescription": "อนุมัติ prompt ของระบบเพื่อให้การตั้งค่า skill ใช้คำสั่ง Orca CLI ได้",
+        "registrationToastTitle": "Orca ต้องลงทะเบียน CLI ใน PATH"
+      },
+      "clientCreationActionPolicy": {
+        "floatingBrowserUnavailable": "แท็บเบราว์เซอร์ที่ Orca จัดการใช้ไม่ได้ใน workspace ลอยของเว็บไคลเอนต์",
+        "localBrowserUnavailable": "แท็บเบราว์เซอร์ที่ Orca จัดการในเว็บไคลเอนต์ต้องสร้างโดย runtime ที่จับคู่ไว้และรองรับ",
+        "managedBrowserUnavailable": "แท็บเบราว์เซอร์ที่ Orca จัดการใช้ไม่ได้ เพราะ runtime ที่จับคู่กับเว็บไคลเอนต์นี้ไม่รองรับการสตรีมเบราว์เซอร์",
+        "mobileEmulatorUnavailable": "อีมูเลเตอร์มือถือใช้ไม่ได้ในเว็บไคลเอนต์",
+        "runtimeBrowserUnavailable": "แท็บเบราว์เซอร์ที่ Orca จัดการใช้ไม่ได้ เพราะ runtime ที่จับคู่ไว้ไม่รองรับการสตรีมเบราว์เซอร์",
+        "sharedHostEmulatorUnavailable": "อีมูเลเตอร์มือถือต้องใช้ Orca เวอร์ชันใหม่กว่านี้บนคอมพิวเตอร์ของ workspace ที่แชร์นี้"
+      },
+      "editor": {
+        "fileOperations": {
+          "ownerChanged": "ยืนยันไม่ได้ว่า host ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งหลังการเชื่อมต่อเสถียร",
+          "retargetReasonCollision": "ชนกัน",
+          "retargetReasonStale": "ล้าสมัย",
+          "retargetOpenEditorsFailed": "เปลี่ยนเป้าหมายของตัวแก้ไขที่เปิดอยู่สำหรับการย้ายไม่ได้ ({{reason}})",
+          "retargetOpenEditorsRollbackFailed": "{{base}} ย้อนการย้ายบนดิสก์ไม่ได้ และไฟล์อาจยังอยู่ที่ path ใหม่: {{error}}"
+        }
+      },
+      "workspacePorts": {
+        "targetUnavailable": "พอร์ตของ workspace ใช้ไม่ได้สำหรับ host ที่รันนี้"
       }
     },
     "hooks": {
@@ -2723,6 +3443,7 @@
         "93d88d20bf": "ลักษณะที่ปรากฏ",
         "2d0659f6f0": "แท็บ terminal เบราว์เซอร์ และ Markdown ส่วนกลาง",
         "3d65d3f1b9": "กำหนดค่าการรองรับ emulator มือถือสำหรับ Orca และ agent",
+        "1e761cff2b": "อีมูเลเตอร์มือถือ",
         "e815fd01bd": "หน้าแรก การส่งต่อลิงก์ และ cookie ของเซสชัน",
         "8c197f74a1": "เบราว์เซอร์",
         "42ae40842f": "คำสั่ง terminal ที่บันทึกไว้ ทั้งแบบส่วนกลางหรือต่อโปรเจกต์",
@@ -20786,6 +21507,7 @@
       "chatContinue": "ดำเนินการต่อ",
       "retry": "ลองอีกครั้ง",
       "remove": "นำออก",
+      "title": "Antigravity",
       "keyword": {
         "antigravity": "antigravity",
         "google": "google"
@@ -21346,6 +22068,11 @@
   "pet": {
     "importErrors": {
       "fileUnreadable": "อ่านไฟล์ที่เลือกไม่ได้"
+    }
+  },
+  "relayedWsl": {
+    "errors": {
+      "machineCantReach": "{{machine}} เชื่อมต่อ host WSL นี้ไม่ได้ในขณะนี้ หากหยุดทำงานอยู่ ให้เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง"
     }
   },
   "bots": {
@@ -24438,7 +25165,12 @@
     "tryAgain": "ลองอีกครั้ง",
     "claudeProduct": "Claude Code",
     "opencodeProduct": "OpenCode",
+    "opencode2Product": "OpenCode 2",
     "ompProduct": "OMP",
+    "auggieProduct": "Auggie",
+    "mimoCodeProduct": "MiMo Code",
+    "qwenCodeProduct": "Qwen Code",
+    "dshProduct": "DeepSeek Harness",
     "commandCopied": "คัดลอกคำสั่งแล้ว",
     "copyCommand": "คัดลอก",
     "thisComputer": "คอมพิวเตอร์เครื่องนี้",
