@@ -361,6 +361,9 @@
         "noUsername": "(ไม่มีชื่อผู้ใช้)"
       }
     },
+    "toolbar": {
+      "copyAllNotes": "คัดลอกบันทึกทั้งหมด"
+    },
     "annotatePalette": {
       "positionLeft": "เหลือ",
       "positionRight": "ขวา",
@@ -406,6 +409,10 @@
   "editor": {
     "richMarkdown": {
       "openAnyway": "เปิดต่อไป"
+    },
+    "gitBlame": {
+      "uncommitted": "การเปลี่ยนแปลงที่ยังไม่ commit",
+      "openCommitFailed": "โหลด diff ของ commit ไม่สำเร็จ"
     },
     "reloadFromDisk": {
       "retry": "ลองอีกครั้ง"
@@ -3241,6 +3248,7 @@
         "issueFilterState": "สถานะ",
         "8ff6fdc368": "กำลังสร้าง…",
         "1f0fce91e3": "เลือก {{value0}}",
+        "f161bf9ede": "คำอธิบาย (ไม่บังคับ)",
         "16cba35bee": "ชื่อเรื่อง",
         "ae592fee62": "ประเภท issue",
         "7d63e2626e": "กำลังโหลด...",
@@ -3743,6 +3751,10 @@
         "cleanup": {
           "WorkspaceCleanupDialog": {
             "bbb1ab6a6f": "เลือก {{value0}}"
+          },
+          "candidateRow": {
+            "unpushedCommits": "commit ที่ยังไม่ push",
+            "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit"
           },
           "workspace": {
             "cleanup": {
@@ -4600,9 +4612,11 @@
       },
       "stats": {
         "ClaudeUsageDailyChart": {
+          "d7fb787e6b": "อินพุต",
           "a7902d3c1d": "tokens"
         },
         "ClaudeUsagePane": {
+          "faf3444859": "อินพุต",
           "1afc25eb06": "โมเดล",
           "c17bed0416": "โปรเจกต์",
           "8d18bbb771": "รีเฟรช",
@@ -4610,9 +4624,11 @@
           "cfe2282ffa": "ไม่ทราบ"
         },
         "CodexUsageDailyChart": {
+          "99a91d3143": "อินพุต",
           "e4bdcf0071": "tokens"
         },
         "CodexUsagePane": {
+          "3acc582214": "อินพุต",
           "c2478bcc3c": "โมเดล",
           "1a65900aea": "โปรเจกต์",
           "3022cda443": "รีเฟรช",
@@ -4620,6 +4636,7 @@
           "bf6cf2d4dd": "ไม่ทราบ"
         },
         "OpenCodeUsagePane": {
+          "0f2f266c9d": "อินพุต",
           "08c78441b7": "โมเดล",
           "a4738de041": "โปรเจกต์",
           "603cd138dc": "รีเฟรช",
@@ -4644,7 +4661,8 @@
         "share": {
           "card": {
             "utils": {
-              "5d66fdd7c2": "input การป้อนข้อมูล"
+              "5d66fdd7c2": "input การป้อนข้อมูล",
+              "c2d7b23d57": "อินพุต"
             }
           }
         },
@@ -4742,6 +4760,9 @@
         "SkillShareReviewContent": {
           "6d6233a3a4": "คัดลอกลิงก์"
         },
+        "SkillBundleInstallOutcome": {
+          "01c5a12e03": "ไม่เปลี่ยนแปลง"
+        },
         "SkillBundleInstallReview": {
           "01c5a11e0d": "เลือกทั้งหมด"
         },
@@ -4792,7 +4813,8 @@
           "skillMissing": "ไม่พบ"
         },
         "SkillDelete": {
-          "dismissResults": "ปิด"
+          "dismissResults": "ปิด",
+          "statusDeleted": "ลบแล้ว"
         },
         "skillPlanOpCopy": {
           "installFor": "ติดตั้งสำหรับ {{value0}}",
@@ -11770,7 +11792,10 @@
             "2ef90c9819": "เริ่ม agent AI สำหรับการตรวจสอบที่เสียแล้ว",
             "5594400d73": "ไม่มีการตรวจสอบที่เสียให้แก้",
             "7f4489f370": "รีเฟรช",
+            "5c88c6db07": "เปิดบน {{value0}}",
             "71026ca2cb": "กำลังรีเฟรช…",
+            "b6ce28da5b": "{{value0}} #{{value1}} เปิดอยู่แล้ว",
+            "192e686e57": "เปิดบน {{value0}}",
             "786e3c143f": "ลบ",
             "review": {
               "retry": "ลองอีกครั้ง"
@@ -11779,6 +11804,7 @@
           "FileExplorerRow": {
             "addc01145f": "ลบ",
             "fc747429bf": "เปลี่ยนชื่อ",
+            "c2112579f6": "ดาวน์โหลด",
             "a06551beee": "Enter",
             "98a79948b3": "คัดลอก"
           },
@@ -11824,23 +11850,102 @@
             "a1f2c8d901": "มุมมอง"
           },
           "SourceControl": {
+            "1406954883": "ล้างบันทึกทั้งหมด...",
             "conflictsSection": "ขัดแย้ง",
+            "cc05b2d088": "เปิดใน File Explorer",
+            "03194cfff4": "สถานะเซสชันในเครื่องที่ได้จาก conflict ที่เปิดที่นี่",
+            "27a50fe970": "review conflict",
+            "f6cb48b6fe": "แก้ด้วย AI",
+            "3eeccbb221": "ไฟล์ที่แก้แล้วจะกลับไปเป็นการเปลี่ยนแปลงปกติหลังออกจากสถานะ conflict",
+            "c321542ee2": "ลบบันทึกในบรรทัด {{value0}}",
             "b656381c18": "ลบบันทึก",
+            "c085946bda": "คัดลอกบันทึกในบรรทัด {{value0}}",
+            "1623bf4e19": "คัดลอกบันทึก",
+            "655633c08a": "ส่งแล้ว",
+            "3eb9b2805e": "เปิดบันทึกที่ {{value0}}",
+            "0d963bf982": "เปิด {{value0}}",
+            "59654650d3": "ล้างบันทึกของ {{value0}}",
+            "ac8cbe3bf5": "ชี้เมาส์ที่บรรทัดในมุมมอง diff แล้วคลิก + เพื่อเพิ่มบันทึก",
             "286dbda4d6": "ลองอีกครั้ง",
+            "ed34038d0d": "รีเฟรชการเปรียบเทียบ branch",
+            "493f963029": "เปลี่ยน ref ฐาน",
+            "a9bf7c171a": "commit ไม่สำเร็จ",
+            "011f9713fc": "commit ถูกบล็อก",
+            "cc199ccc5f": "การดำเนินการอื่นของ commit และ remote",
             "4d6e1fd7f3": "การดำเนินการอื่น",
+            "37a81f29ad": "กำลังสร้างข้อความ commit คลิกเพื่อหยุด",
             "b94112eb9e": "ข้อความ commit",
             "0d0a8359d3": "ข้อความ",
+            "15b7f210d7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม",
+            "054ead86b1": "แก้ commit ที่ล้มเหลวด้วย AI",
+            "9e5ccd00aa": "ไม่มีบริบทของ commit ที่ล้มเหลว",
+            "f0a2dc9e46": "ปรับแต่งการเริ่ม...",
+            "ec7bfced55": "เลือก agent เพื่อแก้ commit ที่ล้มเหลว",
+            "dd43c47089": "เลือก agent สำหรับ commit ที่ล้มเหลวนี้",
+            "30b8d4f181": "แก้ commit ที่ล้มเหลวด้วย AI",
+            "4b37ae99b0": "เริ่ม agent AI เริ่มต้นเพื่อแก้ commit ที่ล้มเหลวนี้",
+            "ae743199cd": "เลือก branch ฐานอื่นก่อนสร้าง {{value0}}",
+            "318e2a7f88": "รอให้ AI สร้างเสร็จ",
+            "f76307c1f7": "เลือก branch ฐาน",
+            "4f76c0a9de": "branch ฐานต้องต่างจาก branch head",
+            "c5e4175139": "การดำเนินการอื่นของ {{value0}} และ remote",
+            "78ddfd0bb4": "สร้างเป็นฉบับร่าง",
             "e64a632456": "main",
+            "6055949c50": "branch ฐานของ {{value0}}",
+            "9484270f45": "กำลังสร้างชื่อเรื่องและคำอธิบาย…",
+            "a0dc20fc93": "คำอธิบาย (ไม่บังคับ)",
+            "a8873e1d62": "คำอธิบาย {{value0}}",
             "7d6a8f0082": "ชื่อเรื่อง",
+            "a6eda33521": "ชื่อเรื่อง {{value0}}",
+            "02d8c04339": "สร้างรายละเอียด {{value0}} ด้วย AI",
+            "b355e740b2": "หยุดสร้างรายละเอียด {{value0}}",
+            "e1970d327d": "{{value0}} ใหม่",
+            "48db37cca9": "ดูทั้งหมด",
+            "c05fe04839": "push ไปยัง fork ที่ {{value0}} (ไม่ใช่ origin)",
+            "c35baf2f1e": "กรองไฟล์…",
+            "2fe2a67580": "การดำเนินการอื่นของบันทึก",
+            "eae2d051af": "คัดลอกบันทึกทั้งหมด",
             "cc474e0b8c": "โน้ต",
+            "e131cd7128": "Source Control ใช้ได้เฉพาะกับ repository ของ Git",
+            "c07b236287": "เลือก workspace เพื่อดูการเปลี่ยนแปลง",
+            "discardStagedFailed": "ละทิ้งการเปลี่ยนแปลงที่ stage แล้วไม่ได้",
+            "8a5ba6a988": "โหลด diff ของ commit ไม่สำเร็จ",
+            "fe5bd1a610": "กำลังสร้าง {{value0}}...",
+            "812cb992ee": "เปิดบน {{value0}}",
+            "eef5446523": "{{value0}} #{{value1}} เปิดอยู่แล้ว",
+            "0453ca3a9a": "สร้าง {{value0}} แล้ว แต่ Orca ยังรีเฟรชไม่ได้",
+            "df5040e3c3": "ยกเลิก stage",
+            "8cde1a2fb0": "stage",
+            "d54dd48b0b": "ละทิ้งการเปลี่ยนแปลง",
+            "989f3d5e34": "กู้คืนไฟล์",
+            "11463f7a98": "ลบไฟล์ untracked",
+            "ab31221779": "ยกเลิก stage โฟลเดอร์",
+            "bfe9011a0e": "stage โฟลเดอร์",
+            "6d7f2a47e5": "ละทิ้งโฟลเดอร์",
+            "9b367363b6": "ลบไฟล์ untracked ในโฟลเดอร์",
+            "540ca8f78c": "ยกเลิก merge",
+            "425f138269": "ยกเลิก rebase",
+            "d7a5942e41": "{{value0}}: ยังไม่ได้แก้ {{value1}}",
+            "c56ba7fa06": "diff",
+            "94c42b252e": "MD",
+            "b6922abb13": "โหลดการเปรียบเทียบ branch ไม่ได้",
+            "715d229c86": "เปรียบเทียบ branch ไม่ได้",
+            "97d8b03cdf": "เปรียบเทียบ branch ไม่สำเร็จ",
+            "834cb3f23d": "แก้ด้วย AI",
+            "60bd988f0b": "AI แก้ไข",
+            "461575b9bc": "สร้างข้อความ commit ด้วย AI",
             "bf5082de46": "คัดลอก {{value0}} แล้ว",
             "e283b50179": "ข้อความ commit",
             "pushRecovery": {
-              "03d238218c": "รายละเอียด"
+              "15b7f210d7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม",
+              "60bd988f0b": "AI แก้ไข",
+              "03d238218c": "รายละเอียด",
+              "834cb3f23d": "แก้ด้วย AI"
             },
             "rebaseContinue": "ดำเนินการต่อ",
             "rebaseStepUnreadableShort": "ตรวจหาไม่สำเร็จ",
             "rebaseRetryInspect": "ลองอีกครั้ง",
+            "rebaseAbortLabel": "ยกเลิก rebase",
             "scopeNone": "ไม่มี",
             "scopeRetryCommits": "ลองอีกครั้ง",
             "scopeNoCommitsYet": "ยังไม่มี commit",
@@ -12022,6 +12127,7 @@
             "activeFolder": "โฟลเดอร์"
           },
           "AiVaultSessionLimitMenu": {
+            "recommended": "แนะนำ",
             "unlimited": "ไม่จำกัด"
           },
           "GitHubPRStackMap": {
@@ -12294,8 +12400,10 @@
             "54a093c52d": "ชื่อเรื่อง",
             "3b9b96d6a6": "main",
             "ce7d5d3a18": "branch ฐาน",
+            "ea0100dd15": "ดูทั้งหมด",
             "a079083a6c": "commit",
-            "7347fa5839": "ข้อความ"
+            "7347fa5839": "ข้อความ",
+            "d1a7f15876": "สร้างข้อความ commit ด้วย AI"
           },
           "TasksAnimatedVisual": {
             "b68c92fbdc": "เริ่ม workspace"
@@ -12335,6 +12443,9 @@
               }
             }
           },
+          "ConnectIntegrationsList": {
+            "list_mid": ","
+          },
           "connect": {
             "integration": {
               "step": {
@@ -12345,6 +12456,7 @@
           "FullDiskAccessSetupPrompt": {
             "bbb3f1e404": "กำลังตรวจสอบ",
             "48d87edcd2": "ได้รับสิทธิ์",
+            "6db9a69f4e": "แนะนำ",
             "fa809e8ada": "เปิด Privacy & Security ของ macOS แล้ว",
             "bfa3402305": "ขอสิทธิ์ไม่ได้",
             "c566bca278": "Full Disk Access"
@@ -12417,6 +12529,7 @@
         },
         "CombinedDiffViewer": {
           "b6c3b84476": "แสดงแผนผังไฟล์",
+          "39f8007549": "review conflict",
           "ec5053c7f5": "เคียงข้างกัน",
           "f786fd54e1": "ในบรรทัด",
           "ea08dae15b": "ยุบทั้งหมด",
@@ -12453,6 +12566,7 @@
         },
         "EditorViewToggle": {
           "e408aa9cd5": "ตาราง",
+          "167f45888c": "การเปลี่ยนแปลงที่ยังไม่ commit",
           "ac3bb87913": "แก้ไข",
           "0d193dc03c": "ตัวอย่าง",
           "4d6ccb7ba6": "แหล่งที่มา"
@@ -12497,7 +12611,8 @@
           "232d9ed853": "คัดลอกแล้ว",
           "983b9576b4": "Markdown",
           "8c4a3fa02d": "HTML",
-          "706fd85738": "GraphQL"
+          "706fd85738": "GraphQL",
+          "bf6ee5caaa": "diff"
         },
         "RichMarkdownErrorBoundary": {
           "aad0998127": "ลองอีกครั้ง"
@@ -12565,7 +12680,9 @@
           "f2fe8a4e8f": "คำอธิบายประกอบ",
           "cdbfda4dec": "คำอธิบายประกอบ",
           "49731703ea": "งาน",
-          "ee07b33924": "ไม่ทราบ"
+          "ee07b33924": "ไม่ทราบ",
+          "834cb3f23d": "แก้ด้วย AI",
+          "c8f1a2d4e7": "เลือก agent และแก้ไขอินพุตคำสั่งทั้งหมดก่อนเริ่ม"
         },
         "CheckRunJobs": {
           "stepsSkipped_one": "ข้าม {{count}} รายการ",
@@ -12938,6 +13055,7 @@
           "advanced": "ขั้นสูง"
         },
         "automationPageParts": {
+          "never": "ไม่เลย",
           "now": "ตอนนี้",
           "runStatusDispatching": "กำลังเริ่ม",
           "runStatusSkippedUnavailable": "ใช้งานไม่ได้"
@@ -13003,9 +13121,11 @@
       "jira": {
         "connect": {
           "dialog": {
+            "4a2ab52781": "กำลังตรวจสอบ…",
             "7b3967c12f": "API token ของ Atlassian",
             "3d81bf3ab3": "API token",
             "e91b9a4073": "you@example.com",
+            "2849ddb295": "อีเมล Atlassian",
             "8d1223fa5c": "ชื่อผู้ใช้"
           }
         }
@@ -13355,7 +13475,8 @@
       "agentSurface": {
         "chat": {
           "shortLabel": "แชต",
-          "label": "Chat UI"
+          "label": "Chat UI",
+          "recommended": "แนะนำ"
         },
         "terminal": {
           "label": "terminal"
@@ -13384,7 +13505,8 @@
       "turnDiff": {
         "changedFiles_one": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
         "changedFiles_other": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
-        "showMoreFiles": "แสดงเพิ่มอีก {{count}}"
+        "showMoreFiles": "แสดงเพิ่มอีก {{count}}",
+        "deleted": "ลบแล้ว"
       },
       "receipt": {
         "thisComputer": "คอมพิวเตอร์นี้"
@@ -13428,9 +13550,11 @@
         "row": {
           "editing": "กำลังแก้ไข",
           "added": "เพิ่มแล้ว",
+          "deleted": "ลบแล้ว",
           "task": "งาน"
         },
-        "runPair": "{{value0}} และ {{value1}}"
+        "runPair": "{{value0}} และ {{value1}}",
+        "runListSeparator": ","
       },
       "status": {
         "stopping": "กำลังหยุด…"
@@ -13442,7 +13566,8 @@
         "groupWorkflows": "เวิร์กโฟลว์",
         "groupTasks": "งาน",
         "countAgents_one": "agent {{count}} รายการ",
-        "countAgents_other": "agent {{count}} รายการ"
+        "countAgents_other": "agent {{count}} รายการ",
+        "openAgent": "เปิด {{value0}}"
       },
       "find": {
         "label": "ค้นหาในแชต"
@@ -13457,6 +13582,7 @@
       "railMatchCount": "{{count}} จาก {{total}}",
       "question": {
         "sending": "กำลังส่ง…",
+        "recommended": "แนะนำ",
         "back": "กลับ"
       },
       "approval": {
@@ -13597,11 +13723,13 @@
         "summaryChanges_one": "{{count}} การเปลี่ยนแปลง",
         "summaryChanges_other": "{{count}} การเปลี่ยนแปลง",
         "summaryRemoved_one": "นำออก {{count}} รายการ",
-        "summaryRemoved_other": "นำออก {{count}} รายการ"
+        "summaryRemoved_other": "นำออก {{count}} รายการ",
+        "summarySeparator": ","
       },
       "automationRun": {
         "github": "GitHub",
         "linear": "Linear",
+        "instructions": "คำสั่ง",
         "openOnGitHub": "เปิดบน GitHub",
         "openLink": "เปิดลิงก์",
         "openAutomation": "เปิดระบบอัตโนมัติ",
@@ -13617,7 +13745,9 @@
             "message": "ข้อความ"
           }
         },
-        "finished": "เสร็จแล้ว"
+        "couldNotFinish": "ทำไม่เสร็จ",
+        "finished": "เสร็จแล้ว",
+        "thenLine": "จากนั้น"
       },
       "slackMirror": {
         "retry": "ลองอีกครั้ง"
@@ -13673,6 +13803,7 @@
         "addNote": "เพิ่มบันทึก",
         "clear": "ล้าง",
         "discard": "ละทิ้ง",
+        "download": "ดาวน์โหลด",
         "remove": "นำออก",
         "removed": "นำออก {{count}} รายการ",
         "removed_one": "นำออก {{count}} รายการ",
@@ -13704,6 +13835,7 @@
           "dismiss": "ปิด"
         },
         "deleting": {
+          "statusDeleted": "ลบแล้ว",
           "statusDeleting": "กำลังลบ…"
         }
       },
@@ -13726,10 +13858,25 @@
       }
     },
     "settings": {
+      "TerminalRendering": {
+        "boldBrightTitle": "ตัวหนาเป็นสีสว่าง",
+        "boldBrightDescription": "วาดข้อความตัวหนาด้วยสีแบบสว่างของสี ANSI พื้นฐานแปดสี ปิดเพื่อคงสีปกติไว้"
+      },
+      "TerminalInteraction": {
+        "copyTrimsGutterDescription": "ตัดระยะขอบซ้ายที่วาดไว้หลังผลลัพธ์ของ agent ออก ข้อความที่คัดลอกจึงไม่มีการเยื้อง จะนำออกเฉพาะการเยื้องที่ทุกบรรทัดที่เลือกมีร่วมกัน",
+        "copyOnSelectDescription": "คัดลอกข้อความที่เลือกใน terminal หรือแชตไปยังคลิปบอร์ดโดยอัตโนมัติ",
+        "scrollOnUserInputDescription": "การพิมพ์หรือวางขณะเลื่อนขึ้นไปจะกระโดดไปยังผลลัพธ์ล่าสุด ปิดเพื่อคงตำแหน่งไว้",
+        "4ed43d5060": "ตัดระยะขอบเมื่อคัดลอก",
+        "4c690cdfc3": "เลื่อนไปล่างสุดเมื่อป้อนข้อมูล"
+      },
       "terminal": {
         "clipboard": {
           "search": {
+            "copyOnSelectDescription": "คัดลอกข้อความที่เลือกใน terminal หรือแชตไปยังคลิปบอร์ดโดยอัตโนมัติทันทีที่เลือก",
+            "highlight": "highlight ไฮไลต์",
             "chat": "chat แชต",
+            "gutter": "gutter ระยะขอบ",
+            "indent": "indent การเยื้อง",
             "margin": "margin ระยะขอบ",
             "leading": "leading",
             "whitespace": "whitespace ช่องว่าง",
@@ -13739,49 +13886,153 @@
         "search": {
           "typing": "typing การพิมพ์",
           "input": "input การป้อนข้อมูล",
+          "jump": "jump กระโดด",
+          "bottom": "bottom ล่างสุด",
           "scrollback": "scrollback",
+          "snap": "snap",
+          "position": "position ตำแหน่ง",
           "bold": "bold ตัวหนา",
+          "bright": "bright สว่าง",
           "ansi": "ansi",
+          "predictive": "predictive คาดการณ์",
+          "localEcho": "local echo",
+          "echo": "echo",
           "remote": "remote ระยะไกล",
           "ssh": "ssh",
+          "latency": "latency ความหน่วง",
+          "lag": "lag ความหน่วง",
           "underline": "underline ขีดเส้นใต้",
           "dim": "dim หรี่",
+          "style": "style รูปแบบ",
+          "image": "image รูปภาพ",
+          "images": "images รูปภาพ",
           "inline": "inline ในบรรทัด",
-          "accessibility": "accessibility การช่วยการเข้าถึง"
+          "picture": "picture รูปภาพ",
+          "drop": "drop ลาก",
+          "accessibility": "accessibility การช่วยการเข้าถึง",
+          "washedOut": "washed out สีซีด",
+          "fastScroll": "fast scroll เลื่อนเร็ว"
         },
         "claudeCodeThemeSync": {
-          "claude": "claude"
+          "description": "Claude Code บนคอมพิวเตอร์นี้ใช้สีของ terminal และเปลี่ยนตามธีมแบบสด รวมถึงนอก Orca การปิดจะคืนธีม Claude Code เดิม การเลือกธีมใน Claude Code จะหยุดการซิงก์",
+          "claude": "claude",
+          "9353305ea6": "ให้ Claude Code ตรงกับธีม terminal"
         }
       },
       "nativeChat": {
+        "followUpBehaviorTitle": "เข้าคิวข้อความติดตามผล",
+        "scrollToLatestOnSendTitle": "เลื่อนไปยังข้อความล่าสุดเมื่อส่ง",
+        "scrollToLatestOnSendCopy": "การส่งขณะเลื่อนขึ้นไปจะกระโดดไปยังข้อความล่าสุดและติดตามคำตอบ ปิดเพื่อคงตำแหน่งไว้",
+        "scrollToLatestOnSendSearchPosition": "position ตำแหน่ง",
+        "markNewMessagesTitle": "ทำเครื่องหมายข้อความใหม่เมื่อกลับมาที่แชต",
+        "markNewMessagesCopy": "เมื่อกลับมาที่แชต จะวาดเส้น New เหนือข้อความที่เข้ามาระหว่างที่ไม่อยู่ และเลื่อนไปที่นั่นหากกำลังอ่านข้อความล่าสุด",
+        "inlineVisualsTitle": "ภาพในบรรทัด",
+        "inlineVisualsCopy": "ให้ agent แสดงแผนภูมิ แผนภาพ และ mockup ภายในคำตอบ มีผลกับแชตที่เริ่มใหม่",
+        "inlineVisualsToggleLabel": "สลับภาพในบรรทัด",
+        "followUpBehaviorCopy": "ข้อความที่ส่งขณะ agent ทำงานจะรอเป็นการ์ดจนกว่ารอบจะจบ แทนที่จะเข้าไปในรอบที่กำลังทำงาน Cmd/Ctrl+Enter จะทำตรงข้ามสำหรับข้อความเดียว และเมื่อไม่ได้พิมพ์อะไรจะส่งการ์ดแรกที่รออยู่เข้าไปในรอบที่กำลังทำงาน ข้อความที่มีรูปภาพจะรอเป็นการ์ดเช่นกัน",
+        "behaviorTitle": "ลักษณะการทำงาน",
+        "resumeSearchRelaunch": "relaunch เปิดใหม่",
+        "queueSearchSteer": "steer",
+        "shellEnvSearchVariables": "environment variables ตัวแปรสภาพแวดล้อม",
+        "shellEnvSearchPath": "PATH",
         "shellEnvSearchProxy": "proxy",
+        "linkPreviewsToggleLabel": "สลับตัวอย่างลิงก์",
+        "linkPreviewsTitle": "ตัวอย่างลิงก์",
+        "linkPreviewsCopy": "การชี้เมาส์ที่ลิงก์เว็บจะแสดงการ์ดตัวอย่าง Orca ดึงหน้าเว็บเพื่อสร้างการ์ด ไซต์จึงเห็นคำขอนั้น",
+        "linkPreviewsSearchUnfurl": "unfurl",
+        "linkPreviewsSearchHover": "hover card การ์ดเมื่อชี้เมาส์",
+        "composerSpellcheckTitle": "ตรวจตัวสะกดและแก้คำอัตโนมัติ",
+        "composerSpellcheckCopy": "ขีดเส้นใต้คำที่สะกดผิดและใช้การแทนที่ข้อความของระบบในกล่องข้อความ ปิดเพื่อหยุดทั้งสองอย่างที่นี่โดยไม่เปลี่ยนทั้งระบบ",
         "composerSpellcheckSearchSpelling": "spellcheck ตรวจการสะกด",
+        "composerSpellcheckSearchAutocorrect": "autocorrect แก้คำอัตโนมัติ",
+        "usageLimitContinueTitle": "ทำแชตต่ออัตโนมัติเมื่อขีดจำกัดการใช้งานรีเซ็ต",
+        "usageLimitContinueCopy": "Orca จะส่ง \"Continue where you left off. Retry with the same models you were using, including for subagents.\" เมื่อขีดจำกัดรีเซ็ต มีผลกับแชตทั้งหมดที่ทราบเวลารีเซ็ต",
+        "usageLimitContinueSearchLimit": "usage limit ขีดจำกัดการใช้งาน",
         "usageLimitContinueSearchReset": "reset รีเซ็ต",
+        "usageLimitContinueToggleLabel": "สลับการทำแชตต่อเมื่อขีดจำกัดการใช้งานรีเซ็ต",
         "usageLimitContinueUnsupported": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการตั้งค่านี้ที่นั่น",
+        "usageLimitContinueUpdateFailed": "อัปเดตการตั้งค่าบน {{host}} ไม่ได้",
+        "usageLimitContinueForcedBySwitching": "เปิดอยู่เสมอขณะที่ สลับบัญชีอัตโนมัติ เปิดอยู่",
+        "idleStopTitle": "หยุด agent ที่ว่างหลังจาก",
+        "idleStopCopy": "ปิด agent ของแชตเมื่อแชตว่างนานเท่านี้เพื่อคืนหน่วยความจำ แชตยังอยู่ และข้อความถัดไปจะเริ่ม agent อีกครั้ง เลือก ไม่เลย สำหรับ agent ที่ทำงานเบื้องหลังระหว่างรอบ",
+        "idleStopSearchTimeout": "timeout หมดเวลา",
+        "idleStopSearchKeepAlive": "keep alive",
+        "idleCompactionTitle": "compact แชต Claude ที่ว่าง",
+        "idleCompactionCopy": "เมื่อแชต Claude ที่เกิน 200k token ว่างเกือบชั่วโมง จะ compact ก่อนแคช prompt ของ Claude หมดอายุ ข้อความถัดไปจึงใช้โควตาน้อยลงมาก Claude Code ทำแบบเดียวกันใน terminal",
         "idleCompactionSearchCompact": "compact กะทัดรัด",
         "idleCompactionSearchCache": "cache แคช",
         "idleCompactionSearchUsage": "usage การใช้งาน",
+        "idleCompactionToggleLabel": "สลับการ compact แชต Claude ที่ว่าง",
+        "claudeArtifactToolTitle": "เครื่องมือ Artifact ของ Claude",
+        "claudeArtifactToolCopy": "ให้ Claude เผยแพร่หน้าไปยัง claude.ai จากแชต เครื่องมือนี้เพิ่มบริบทในทุกคำขอ ซึ่งนับรวมในการใช้งาน Claude มีผลเมื่อ agent ของแชตเริ่มครั้งถัดไป",
         "claudeArtifactToolSearchArtifacts": "artifacts artifact",
         "claudeArtifactToolSearchTokens": "tokens",
+        "idleStopNever": "ไม่เลย",
+        "openedPullRequestsTitle": "pull request ที่เปิด",
+        "openedPullRequestsCopy": "แสดง pull request ที่แต่ละรอบเปิด พร้อมชื่อเรื่องและจำนวนบรรทัด ใต้คำตอบ",
         "openedPullRequestsSearchPr": "PR",
+        "openedPullRequestsSearchCard": "pull request card การ์ด pull request",
+        "ciResultLinesTitle": "บรรทัดผล CI",
+        "ciResultLinesCopy": "บรรทัดในแชตเมื่อ CI ทำงานเสร็จบน pull request ที่ agent เปิดหรือ push ไป",
         "ciResultLinesSearchChecks": "checks",
         "ciResultLinesSearchPr": "PR",
+        "turnActivityTitle": "กิจกรรมของรอบ",
+        "turnDiffsTitle": "diff ของรอบ",
+        "turnDiffsCopy": "แสดงไฟล์ที่แต่ละรอบเปลี่ยน พร้อมจำนวนบรรทัด ใต้คำตอบ",
+        "turnDiffsSearchChangedFiles": "changed files ไฟล์ที่เปลี่ยน",
+        "turnDiffsSearchEdits": "edits การแก้ไข",
+        "promptSuggestionsTitle": "prompt ที่แนะนำ",
+        "promptSuggestionsCopy": "หลัง Claude หรือ Codex ตอบ ข้อความถัดไปที่คาดเดาจะแสดงในกล่องข้อความที่ว่างอยู่ กด Tab เพื่อใช้ การคาดเดาแต่ละครั้งเป็นคำขอเพิ่มที่นับรวมในการใช้งานของ agent นั้น",
+        "promptSuggestionsSearchNext": "next prompt prompt ถัดไป",
+        "promptSuggestionsSearchGhost": "ghost text",
+        "displayFolderAndBranchDetailsTitle": "แสดงรายละเอียดโฟลเดอร์และ branch",
+        "composerDetailsSearchComposer": "composer ตัวเขียน",
+        "composerDetailsSearchRow": "bottom row แถวล่าง",
         "composerDetailsSearchBranch": "branch",
         "composerDetailsSearchFolder": "folder โฟลเดอร์",
-        "composerMarkdownSearchMarkdown": "markdown"
+        "composerMarkdownTitle": "จัดรูปแบบ Markdown ขณะพิมพ์",
+        "composerMarkdownCopy": "แสดงตัวหนา รายการ หัวข้อ และบล็อกโค้ดตามรูปแบบในกล่องข้อความ agent ยังได้รับ Markdown ตามที่พิมพ์ทุกประการ",
+        "composerMarkdownSearchMarkdown": "markdown",
+        "composerMarkdownSearchRichText": "rich text"
       },
       "voice": {
+        "dictationLanguage": {
+          "unsupported": "{{model}} ไม่รองรับ {{language}} จึงตรวจหาภาษาเอง",
+          "auto": "ตรวจหาอัตโนมัติ",
+          "rated": "ภาษาที่พูด คุณภาพจะประเมินตามภาษานี้",
+          "alwaysUses": "ภาษาที่พูด {{model}} ใช้ {{language}} เสมอ",
+          "detectsItself": "ภาษาที่พูด {{model}} ตรวจหาเอง"
+        },
+        "modelUnload": {
+          "cloud": "โมเดลบนคลาวด์ทำงานบนเซิร์ฟเวอร์ของผู้ให้บริการ จึงไม่มีอะไรโหลดค้างไว้ที่นี่"
+        },
         "fillerWords": {
-          "0134406785": "ตัดคำเติม"
+          "0134406785": "ตัดคำเติม",
+          "short": "ตัด “อืม” และ “เอ่อ” ออก"
         },
         "openAiCompatible": {
+          "updateFailed": "อัปเดตผู้ให้บริการไม่ได้",
+          "title": "ผู้ให้บริการที่เข้ากันได้กับ OpenAI",
+          "description": "เสียงจะส่งไปยังบริการนี้เฉพาะเมื่อเลือกโมเดลที่เข้ากันได้กับ OpenAI ใช้ได้กับ Groq, Mistral, OpenAI และเซิร์ฟเวอร์ในเครื่อง",
+          "baseUrl": "Base URL",
+          "baseUrlPlaceholder": "https://api.groq.com/openai/v1",
           "model": "โมเดล",
+          "modelPlaceholder": "whisper-large-v3-turbo",
+          "apiKey": "API key",
+          "keySaved": "คง key ที่บันทึกไว้",
+          "keyOptional": "ไม่บังคับสำหรับเซิร์ฟเวอร์ในเครื่อง",
+          "rowConfigured": "บันทึก base URL และโมเดลสำหรับโมเดลที่เข้ากันได้กับ OpenAI แล้ว",
+          "rowMissing": "เพิ่ม base URL และโมเดลก่อนเลือกโมเดลที่เข้ากันได้กับ OpenAI",
           "edit": "แก้ไข",
+          "removeLabel": "นำผู้ให้บริการที่เข้ากันได้กับ OpenAI ออก",
           "setUp": "ตั้งค่า"
         },
         "input": {
+          "title": "อินพุต",
           "shortcut": "ปุ่มลัด",
-          "changeShortcut": "เปลี่ยน"
+          "changeShortcut": "เปลี่ยน",
+          "missing": "{{microphone}} ไม่ได้เชื่อมต่อ ใช้ค่าเริ่มต้นของระบบจนกว่าจะกลับมา",
+          "description": "ใช้ตามการตั้งค่าระบบ เว้นแต่จะเลือกเอง"
         },
         "language": {
           "title": "ภาษา"
@@ -13789,107 +14040,431 @@
         "advanced": {
           "title": "ขั้นสูง"
         },
+        "setup": {
+          "savedMicrophone": "ไมโครโฟน"
+        },
+        "quality": {
+          "unsupported": "ไม่รองรับภาษาที่ใช้",
+          "unmeasured": "ไม่ได้วัด",
+          "poor": "แย่",
+          "fair": "พอใช้",
+          "good": "ดี",
+          "veryGood": "ดีมาก",
+          "excellent": "ยอดเยี่ยม"
+        },
         "models": {
+          "retired": "ไม่มีให้บริการแล้ว ลบเพื่อคืนพื้นที่",
+          "sendsToOpenAi": "ส่งเสียงไปยัง OpenAI",
+          "sendsToCompatible": "ส่งเสียงไปยังบริการที่ตั้งค่าไว้",
+          "openAiCompatibleLabel": "เข้ากันได้กับ OpenAI",
           "delete": "ลบ",
+          "inUse": "ใช้อยู่",
+          "use": "ใช้",
           "setUpCloud": "ตั้งค่า",
+          "download": "ดาวน์โหลด",
+          "cloud": "คลาวด์",
+          "where": "ตำแหน่งที่โมเดลทำงาน",
+          "local": "บนคอมพิวเตอร์นี้",
+          "downloadingProgress": "กำลังดาวน์โหลด {{done}} จาก {{total}} MB ({{percent}}%)",
+          "needsUpdate": "ต้องดาวน์โหลดหนึ่งครั้งสำหรับ engine ที่เร็วกว่า",
+          "recommended": "แนะนำ",
           "columnModel": "โมเดล",
-          "columnSize": "ขนาด"
+          "columnQuality": "คุณภาพ",
+          "columnSize": "ขนาด",
+          "about": {
+            "parakeetV3": "เร็ว รองรับ {{languages}} ภาษายุโรป",
+            "parakeetV2": "เร็ว เฉพาะภาษาอังกฤษ และแม่นยำที่สุดสำหรับภาษาอังกฤษ",
+            "parakeetUnifiedEn": "เฉพาะภาษาอังกฤษ คำจะแสดงขณะพูด",
+            "whisperTiny": "ดาวน์โหลดเล็กที่สุด เหมาะสำหรับลองใช้การพิมพ์ด้วยเสียง",
+            "whisperTurbo": "รองรับภาษามากที่สุด ประมาณ 100 ภาษา ช้าหากไม่มี GPU",
+            "senseVoice": "เร็ว สำหรับภาษาจีน ญี่ปุ่น และเกาหลี",
+            "nemotron": "{{languages}} ภาษา รวมถึงอาหรับ ฮินดี และญี่ปุ่น"
+          }
         },
         "vocabulary": {
           "title": "คำศัพท์",
-          "add": "เพิ่ม"
+          "description": "ชื่อและคำในโค้ดที่จะสะกดตามที่ต้องการ เพิ่มคำที่โมเดลได้ยินผิด หากยังผิดอยู่เรื่อยๆ",
+          "repoScope": "ใช้เฉพาะขณะพิมพ์ด้วยเสียงใน {{repo}}",
+          "personalScope": "ใช้ในทุก repo",
+          "scope": "คำศัพท์สำหรับ",
+          "personal": "ส่วนตัว · {{total}}",
+          "repo": "{{repo}} · {{total}}",
+          "heardAsChip": "← {{heardAs}}",
+          "remove": "นำ {{term}} ออก",
+          "term": "คำหรือวลี",
+          "heardAs": "ได้ยินเป็น (ไม่บังคับ)",
+          "heardAsLabel": "ได้ยินเป็น",
+          "add": "เพิ่ม",
+          "repoNameHint": "ใช้ชื่อ repo เป็นคำใบ้",
+          "repoNameHintDescription": "ช่วยให้จำชื่อของ repo ได้",
+          "repoSaveFailed": "บันทึกคำศัพท์ของ repo ไม่ได้ host ที่รัน repo นี้อาจต้องอัปเดต Orca"
         },
         "micTest": {
-          "test": "ทดสอบ"
+          "test": "ทดสอบ",
+          "recording": "กำลังบันทึก {{elapsed}} จาก {{limit}}",
+          "hint": "พูดหนึ่งประโยคตามปกติที่ใช้พิมพ์ด้วยเสียง",
+          "playing": "กำลังเล่น {{elapsed}}",
+          "levelGood": "ระดับเสียงดี",
+          "levelQuiet": "เบามาก ตรวจไมโครโฟนหรือขยับเข้าใกล้",
+          "playAgain": "เล่นอีกครั้ง",
+          "testAgain": "ทดสอบอีกครั้ง",
+          "listening": "{{model}} กำลังฟังด้วย…",
+          "heardLabel": "{{model}} ได้ยินว่า",
+          "heardNothing": "ไม่มีคำ ลองพูดให้ดังขึ้น",
+          "heardFailed": "{{model}} ถอดเสียงจากการบันทึกไม่ได้",
+          "cleaningUp": "กำลังเกลา…",
+          "tryCleanup": "ลองเกลา",
+          "cleanupFailed": "เกลาไม่สำเร็จ: {{reason}}",
+          "cleanupTimedOut": "การเกลาใช้เวลานานเกินไป",
+          "cleanupOff": "ปิดการเกลาด้วย AI อยู่",
+          "afterCleanup": "หลังเกลา · {{agent}}, {{model}} · {{seconds}} วินาที"
         },
         "silenceStop": {
           "off": "ปิด",
-          "label": "หยุดหลังเงียบ"
+          "label": "หยุดหลังเงียบ",
+          "short": "หยุดการพิมพ์ด้วยเสียงเมื่อหยุดพูด"
         },
+        "pageDescription": "พูดแทนการพิมพ์ในบานหน้าต่างใดก็ได้",
         "dictation": {
+          "needsUpdate": "อัปเดต {{model}} ด้านล่างเพื่อพิมพ์ด้วยเสียงต่อ",
+          "downloading": "ใช้ได้เมื่อ {{model}} ดาวน์โหลดเสร็จ",
+          "noModel": "ดาวน์โหลดโมเดลเสียงพูดด้านล่างเพื่อเริ่ม โมเดลทำงานบนคอมพิวเตอร์นี้ เสียงจึงอยู่ที่นี่",
+          "ready": "กด {{shortcut}} ในบานหน้าต่างใดก็ได้",
+          "off": "เปิดเพื่อพิมพ์ด้วยเสียงด้วย {{shortcut}} ในบานหน้าต่างใดก็ได้",
           "label": "การพิมพ์ด้วยเสียง"
         },
+        "mode": {
+          "label": "โหมด",
+          "auto": "แตะ {{shortcut}} เพื่อเริ่มและหยุด หรือกดค้างขณะพูด",
+          "hold": "พูดขณะกด {{shortcut}} ค้างไว้",
+          "toggle": "กด {{shortcut}} เพื่อเริ่ม และกดอีกครั้งเพื่อหยุด"
+        },
         "keepLoaded": {
-          "label": "โหลดโมเดลค้างไว้"
+          "always": "เสมอ",
+          "never": "ไม่เลย",
+          "label": "โหลดโมเดลค้างไว้",
+          "description": "การพิมพ์ด้วยเสียงเริ่มทันทีขณะโหลดอยู่"
+        },
+        "words": {
+          "title": "คำ"
+        },
+        "gpu": {
+          "description": "ปิดหากการพิมพ์ด้วยเสียงทำให้คอมพิวเตอร์ค้าง"
         },
         "cleanup": {
           "instructions": {
+            "label": "คำสั่ง",
+            "custom": "คำสั่งที่กำหนดเอง",
+            "builtIn": "ในตัว: แก้เครื่องหมายวรรคตอน ตัวเลข และคำแก้ คงถ้อยคำเดิมไว้",
             "edit": "แก้ไข",
+            "emptyHint": "เว้นว่างเพื่อใช้คำสั่งในตัว",
             "reset": "รีเซ็ต"
           },
+          "saveFailed": "บันทึกการเกลาด้วย AI ไม่ได้",
+          "noAgent": "ไม่มี agent ที่รันการเกลาด้วย AI ได้ เลือกด้านล่าง",
           "title": "ล้างข้อมูล",
+          "label": "การเกลาด้วย AI",
+          "description": "แก้เครื่องหมายวรรคตอน ตัวเลข และคำแก้ที่พูดก่อนใส่ข้อความ ส่งข้อความไปยัง {{agent}} ไม่ส่งเสียง",
+          "anAgent": "agent AI",
+          "agent": "agent และโมเดล",
+          "agentDescription": "ทำงานบนคอมพิวเตอร์นี้ โมเดลเล็กที่เร็วช่วยให้รอไม่นาน",
+          "correctionWord": "คำแก้",
+          "correctionWordDescription": "พูดคำนี้เพื่อยกเลิกสิ่งที่เพิ่งพูด: “at four, {{word}}, at five”",
           "correctionWordOff": "ไม่มี"
+        },
+        "localOnlyNotice": "พูดแทนการพิมพ์ในบานหน้าต่างใดก็ได้ การตั้งค่าเหล่านี้ใช้กับคอมพิวเตอร์นี้เท่านั้น {{host}} มีการตั้งค่าของตัวเอง"
+      },
+      "advanced": {
+        "localOnlyNotice": "การตั้งค่าความเข้ากันได้ระดับล่างสำหรับแก้ปัญหา บันทึกไว้บนคอมพิวเตอร์นี้ ไม่ใช่บน {{host}}"
+      },
+      "mobile": {
+        "remoteHostDescription": "ควบคุม terminal และ agent บน {{host}} จากโทรศัพท์",
+        "remote": {
+          "title": "จับคู่โทรศัพท์กับ {{host}}",
+          "overview": "โทรศัพท์เชื่อมต่อกับ {{host}} โดยตรง",
+          "offline": "{{host}} ออฟไลน์ เชื่อมต่อ {{host}} อีกครั้งเพื่อจับคู่โทรศัพท์",
+          "updateRequired": "อัปเดต Orca บน {{host}} เพื่อจับคู่โทรศัพท์จากที่นี่",
+          "terminalFallback": "ระหว่างนี้ ให้เรียกใช้คำสั่งนี้ใน terminal บน {{host}}:",
+          "pathGroup": "วิธีที่โทรศัพท์เชื่อมต่อถึง {{host}}",
+          "relayDescription": "โทรศัพท์ใช้เครือข่ายมือถือหรือ Wi‑Fi ใดก็ได้ ใช้บัญชี Orca ของ {{host}}",
+          "localDescription": "โทรศัพท์ต้องอยู่ในเครือข่ายหรือ Tailscale เดียวกับ {{host}}",
+          "relaySignedOutTitle": "{{host}} ต้องลงชื่อเข้าใช้ Orca สำหรับ Relay",
+          "signInWaiting": "อนุมัติการลงชื่อเข้าใช้ในเบราว์เซอร์ รหัสยืนยัน: {{code}}",
+          "signInHost": "ลงชื่อเข้าใช้ Orca ให้ {{host}}",
+          "relayNotEntitled": "บัญชี Orca ที่ {{host}} ลงชื่อเข้าใช้ไม่รวม Orca Relay",
+          "useRelay": "ใช้ Relay",
+          "relayOnlyNote": "Relay เท่านั้น: {{host}} รับการเชื่อมต่อเฉพาะจากตัวเอง โทรศัพท์จึงเชื่อมต่อผ่าน Orca Relay"
         }
       },
+      "repositoryHooks": {
+        "availableEnvVars": "ตัวแปรสภาพแวดล้อมที่ใช้ได้"
+      },
       "RepositoryHooksSection": {
+        "folderRunPolicyDescription": "ลักษณะการทำงานเริ่มต้นเมื่อสร้าง workspace ใหม่",
+        "folderTitle": "hook ของ workspace",
+        "folderDescription": "สคริปต์ที่รันในโฟลเดอร์นี้เมื่อสร้างหรือนำ workspace ออก ทุก workspace ใช้โฟลเดอร์ร่วมกัน สคริปต์ในเครื่องจัดเก็บบนเครื่องนี้ ส่วนสคริปต์ใน `orca.yaml` ใช้ร่วมกับทีม",
+        "folderSetupDescription": "สคริปต์ในเครื่องและที่ใช้ร่วมกันซึ่งรันหลังสร้าง workspace ใหม่",
+        "folderArchiveDescription": "สคริปต์ในเครื่องและที่ใช้ร่วมกันซึ่งรันก่อนนำ workspace ออก",
+        "folderSetupFieldDescription": "รันหลังสร้าง workspace ใหม่ ใช้สร้าง worktree ลูก ติดตั้ง dependency คัดลอกไฟล์ env",
+        "folderArchiveFieldDescription": "รันก่อนนำ workspace ออก",
+        "orcaYamlApprovalTitle": "สคริปต์ใน orca.yaml",
+        "orcaYamlApprovalDescription": "อนุมัติสคริปต์ของ repository ที่ใช้ร่วมกันให้รันได้โดยไม่ต้องถาม",
+        "orcaYamlNeedsApproval": "ต้องอนุมัติ",
+        "approveOrcaYamlAria": "อนุมัติสคริปต์ใน orca.yaml",
         "revokeOrcaYamlApproval": "เพิกถอน",
+        "revokeOrcaYamlApprovalAria": "เพิกถอนการอนุมัติสคริปต์ใน orca.yaml",
+        "keywordApproval": "approval การอนุมัติ",
+        "keywordTrust": "trust ความน่าเชื่อถือ",
         "keywordRevoke": "revoke เพิกถอน"
       },
       "workspaceCleanup": {
+        "title": "การล้าง workspace",
+        "description": "นำ workspace ที่ใช้เสร็จแล้วออก ก่อนนำอะไรออก Orca จะตรวจหางานที่ยังไม่บันทึกอีกครั้ง",
+        "unsupportedHost": "host นี้รัน Orca เวอร์ชันที่ไม่มีการล้างอัตโนมัติ อัปเดต Orca บน host เพื่อใช้การตั้งค่าเหล่านี้",
+        "previewFailed": "ตรวจไม่ได้ว่าการเปลี่ยนแปลงนี้ตรงกับ workspace ใด",
+        "pinFailed": "เก็บ {{name}} ไว้ไม่ได้",
         "rules": {
+          "branchNote": "branch ที่ merge แล้วจะถูกลบพร้อม workspace ส่วน branch ที่ยังไม่ merge จะเก็บไว้",
+          "recommended": "แนะนำ",
+          "inactiveDescription": "ไม่มีกิจกรรมเป็นเวลา {{count}} วัน",
+          "advancedDescription": "workspace ของระบบอัตโนมัติและ worker ของ orchestration",
+          "inactiveFor": "ไม่มีความเคลื่อนไหวนาน",
+          "days": "วัน",
+          "then": "จากนั้น",
+          "archiveDescription": "archive จะคืนพื้นที่ดิสก์และคง workspace ไว้ในแถบด้านข้าง",
+          "deleteDescription": "ลบ จะนำ workspace และโฟลเดอร์ออก",
           "delete": "ลบ",
+          "inactiveDescription_one": "ไม่มีกิจกรรมเป็นเวลา 1 วัน",
+          "inactiveDescription_other": "ไม่มีกิจกรรมเป็นเวลา {{count}} วัน",
+          "checking": "กำลังตรวจว่า workspace ใดตรงกัน…",
+          "checkFailed": "ตรวจไม่ได้ว่า workspace ใดตรงกัน",
+          "previewRuleAria": "ดูตัวอย่าง {{rule}}",
+          "workspaceCountWithSize_one": "1 workspace · {{size}}",
+          "workspaceCountWithSize_other": "{{count}} workspace · {{size}}",
           "workspaceCount_one": "1 workspace",
-          "workspaceCount_other": "{{count}} workspace"
+          "workspaceCount_other": "{{count}} workspace",
+          "matchingNowWithSize": "ตรงกันตอนนี้ {{count}} รายการ · {{size}}",
+          "matchingNow": "ตรงกันตอนนี้ {{count}} รายการ",
+          "workspaceCountWithSizeHide_one": "1 workspace · {{size}} · ซ่อน",
+          "workspaceCountWithSizeHide_other": "{{count}} workspace · {{size}} · ซ่อน",
+          "workspaceCountHide_one": "1 workspace · ซ่อน",
+          "workspaceCountHide_other": "{{count}} workspace · ซ่อน",
+          "previewMatches": "ดูตัวอย่างรายการที่ตรงกัน",
+          "previewEmpty": "ตอนนี้ไม่มี workspace ที่ตรงกับกฎนี้",
+          "dryRunNote": "ทดลองเท่านั้น จะไม่มีอะไรถูกลบจนกว่าจะเปิดกฎนี้",
+          "nextRunNote": "จะถูกนำออกในการล้างครั้งถัดไป"
+        },
+        "protection": {
+          "title": "การป้องกัน",
+          "alwaysKeptLabel": "เก็บไว้เสมอ",
+          "alwaysKeptList": "workspace ที่ปักหมุด agent หรือ terminal ที่ทำงานอยู่ การเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก การเปลี่ยนแปลงที่ยังไม่ commit และ commit ที่ยังไม่ push (workspace ของ bot บน branch ที่มีชื่อจะเก็บ branch ไว้)"
         },
         "activity": {
+          "loadFailed": "โหลดกิจกรรมไม่ได้: {{error}}",
+          "empty": "ยังไม่ได้รันการล้าง",
+          "unfinished": "ทำไม่เสร็จ",
+          "nothingRemoved": "ไม่มีอะไรให้ล้าง",
           "removedCount": "นำออก {{count}} รายการ",
+          "keptCount": "เก็บไว้ {{count}} รายการ",
           "failedCount": "ล้มเหลว {{count}} รายการ",
+          "removed": "นำออกแล้ว · {{count}}",
+          "failed": "ล้มเหลว · {{count}}",
+          "deleted": "ลบแล้ว",
+          "kept": "เก็บไว้ · {{count}}",
           "showMore": "แสดงเพิ่มอีก {{count}}",
-          "showFewer": "แสดงน้อยลง"
+          "showFewer": "แสดงน้อยลง",
+          "waiting": "ไม่มีความเคลื่อนไหว {{elapsed}} จาก {{after}} วัน",
+          "notListed_one": "มี workspace ที่เก็บไว้อีก 1 รายการที่ไม่ได้แสดง",
+          "notListed_other": "มี workspace ที่เก็บไว้อีก {{count}} รายการที่ไม่ได้แสดง",
+          "chatsDeletedCount_one": "ลบแชต 1 รายการแล้ว",
+          "chatsDeletedCount_other": "ลบแชต {{count}} รายการแล้ว",
+          "chatsDeleted_one": "ลบแชต 1 รายการจาก workspace ที่ลบแล้ว",
+          "chatsDeleted_other": "ลบแชต {{count}} รายการจาก workspace ที่ลบแล้ว",
+          "chatsFailed_one": "ลบแชต 1 รายการไม่ได้",
+          "chatsFailed_other": "ลบแชต {{count}} รายการไม่ได้"
+        },
+        "runFailed": "รันการล้างไม่ได้",
+        "updateFailed": "บันทึกกฎการล้างไม่ได้",
+        "reason": {
+          "unchanged": "ไม่เปลี่ยนแปลง",
+          "automationRun": "การรันระบบอัตโนมัติ",
+          "orchestrationWorker": "worker ของ orchestration",
+          "mergedNumber": "{{label}} · #{{number}}",
+          "botWorkspace": "workspace ของ bot"
+        },
+        "keep": {
+          "noRuleMatched": "ไม่มีกฎที่ตรงกัน",
+          "recentlyActive": "ใช้ในชั่วโมงที่ผ่านมา",
+          "activeWorkspace": "เปิดอยู่ตอนนี้",
+          "agentRunning": "agent ทำงานอยู่",
+          "terminalRunning": "terminal กำลังรันโปรเซส",
+          "terminalUnknown": "ไม่ทราบสถานะ terminal",
+          "unsavedEditorChanges": "การเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก",
+          "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
+          "unpushedCommits": "commit ที่ยังไม่ push",
+          "ignoredFiles": "ไฟล์ที่ละเว้น",
+          "gitUnknown": "อ่านสถานะ Git ไม่ได้",
+          "archiveUnavailable": "archive ไม่ได้",
+          "archiveScript": "มีสคริปต์ archive",
+          "removing": "กำลังนำออกอยู่แล้ว",
+          "folderWorkspaceSibling": "repository อื่นใน workspace นี้ยังใช้งานอยู่",
+          "notRemovable": "workspace หลักหรือโปรเจกต์โฟลเดอร์",
+          "projectOff": "ปิดการล้างสำหรับโปรเจกต์นี้",
+          "rulesOff": "ไม่มีกฎที่เปิด",
+          "withDetail": "{{cause}} · {{detail}}",
+          "botWorkActive": "งานของ bot ยังทำอยู่",
+          "botWorkspaceShared": "bot ยังต้องใช้",
+          "botStorageUnverified": "ตรวจสถานะ bot ไม่ได้",
+          "openPr": "pull request ยังเปิดอยู่"
         },
         "trigger": {
-          "hourly": "รายชั่วโมง"
+          "startup": "เมื่อเริ่มแอป",
+          "hourly": "รายชั่วโมง",
+          "settings": "หลังเปลี่ยนกฎ",
+          "runNow": "รันกฎตอนนี้",
+          "cli": "จาก CLI"
         },
         "status": {
-          "justNow": "เมื่อสักครู่"
+          "lastRunFailed": "การรันล่าสุด {{when}} ทำไม่เสร็จ: {{error}}",
+          "lastRunNothing": "การรันล่าสุด {{when}} ไม่ได้นำอะไรออก",
+          "lastRunFreed_one": "การรันล่าสุด {{when}} นำ workspace ออก 1 รายการและคืนพื้นที่ {{size}}",
+          "lastRunFreed_other": "การรันล่าสุด {{when}} นำ workspace ออก {{count}} รายการและคืนพื้นที่ {{size}}",
+          "lastRunRemoved_one": "การรันล่าสุด {{when}} นำ workspace ออก 1 รายการ",
+          "lastRunRemoved_other": "การรันล่าสุด {{when}} นำ workspace ออก {{count}} รายการ",
+          "nextRun": "การรันครั้งถัดไป {{when}}",
+          "justNow": "เมื่อสักครู่",
+          "inUnderAMinute": "ภายในหนึ่งนาที",
+          "lastRunChats_one": "การรันล่าสุด {{when}} ลบแชต 1 รายการจาก workspace ที่ลบแล้ว",
+          "lastRunChats_other": "การรันล่าสุด {{when}} ลบแชต {{count}} รายการจาก workspace ที่ลบแล้ว"
         },
+        "rulesLoadFailed": "โหลดกฎการล้างของ host นี้ไม่ได้: {{error}}",
         "retry": "ลองอีกครั้ง",
+        "listSeparator": ",",
         "summary": {
-          "off": "ปิด"
+          "merged": "ลบที่ merge แล้ว",
+          "unchanged": "ลบที่ไม่เปลี่ยนแปลง",
+          "inactiveCleanUp": "ล้างที่ไม่มีความเคลื่อนไหว",
+          "inactive": "ลบที่ไม่มีความเคลื่อนไหว",
+          "automationRuns": "workspace ของระบบอัตโนมัติ",
+          "orchestrationWorkers": "worker ของ orchestration",
+          "off": "ปิด",
+          "botWorkspaces": "workspace ของ bot ที่เสร็จแล้ว"
+        },
+        "chatHistory": {
+          "title": "ประวัติแชต"
+        },
+        "manual": {
+          "title": "ล้างเอง",
+          "label": "ลบ workspace ที่เลือก"
         },
         "automatic": {
+          "offDetail": "เปิดกฎเพื่อนำ workspace ออกตามกำหนดเวลา",
+          "running": "กำลังนำรายการที่ตรงกับกฎออก…",
           "on": "เปิด",
-          "off": "ปิด"
+          "off": "ปิด",
+          "runNow": "รันกฎตอนนี้"
         }
       },
       "repository": {
         "workspaceCleanup": {
+          "title": "การล้าง workspace",
+          "description": "กฎสำหรับ {{name}} เท่านั้น ใช้ค่าส่วนกลาง จะใช้ตาม การตั้งค่า / Workspace Cleanup",
           "useGlobal": "ใช้ค่าส่วนกลาง",
           "off": "ปิด",
           "custom": "กำหนดเอง",
+          "rules": "กฎการล้าง",
+          "rulesDescription": "กฎการล้าง workspace ที่ใช้กับโปรเจกต์นี้",
           "keywordCleanup": "cleanup ล้างข้อมูล",
-          "keywordDelete": "delete ลบ"
+          "keywordDelete": "delete ลบ",
+          "dialogRuleTitle": "กฎการล้างสำหรับ {{name}}",
+          "paused": "หยุดการล้างอัตโนมัติสำหรับ {{name}} ชั่วคราว",
+          "followingGlobal": "ใช้ตามกฎส่วนกลาง: {{rules}}"
+        }
+      },
+      "bitbucket": {
+        "credentials": {
+          "dialog": {
+            "createToken": "สร้างใหม่",
+            "environmentManagedLine": "ตั้งค่าโดยตัวแปรสภาพแวดล้อม ORCA_BITBUCKET_* ยกเลิกตัวแปรเหล่านั้นเพื่อบันทึกที่นี่",
+            "accessTokenNeeds": "ต้องมีสิทธิ์อ่าน pull request",
+            "atlassianEmail": "อีเมล Atlassian",
+            "requiredScopes": "scope ที่จำเป็น",
+            "apiBaseUrl": "URL ฐานของ API",
+            "verifyingEllipsis": "กำลังตรวจสอบ…",
+            "savedOnSelectedServer": "ส่งไปยังเซิร์ฟเวอร์ที่เลือกและจัดเก็บที่นั่น โดยเข้ารหัสเมื่อเซิร์ฟเวอร์รองรับ"
+          }
         }
       },
       "notifications": {
         "server": {
           "fallbackHost": "เซิร์ฟเวอร์นี้",
+          "updateFailed": "อัปเดตการแจ้งเตือนบน {{host}} ไม่ได้",
+          "unsupported": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการแจ้งเตือนจากที่นี่",
+          "enabledDescription": "การแจ้งเตือนที่ {{host}} ส่งสำหรับ agent และ terminal รวมถึงการ push ไปยังโทรศัพท์",
+          "sectionDescription": "การแจ้งเตือนที่ {{host}} ส่งสำหรับ agent และ terminal",
+          "loadFailed": "โหลดการแจ้งเตือนจาก {{host}} ไม่ได้",
           "retry": "ลองอีกครั้ง"
         }
       },
+      "orcaAccount": {
+        "server": {
+          "sectionDescription": "บัญชี Orca ที่ {{host}} ใช้ทำงาน สำหรับ Slack, GitHub, Linear และ webhook ของ bot",
+          "unread": "อ่านบัญชี Orca ของ {{host}} ไม่ได้ อัปเดตหรือเชื่อมต่อ {{host}} อีกครั้ง",
+          "signInThere": "เรียกใช้ `orca auth login` บน {{host}} เพื่อลงชื่อเข้าใช้",
+          "wslConnecting": "กำลังเชื่อมต่อ {{host}}…",
+          "wslNotConnected": "เชื่อมต่อ {{host}} ใน การตั้งค่า → Remote Orca servers เพื่อดูหรือลงชื่อเข้าใช้บัญชี Orca ของ host"
+        }
+      },
       "hostScope": {
+        "loadFailed": "โหลดการตั้งค่าของ host นี้ไม่ได้",
         "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการตั้งค่านี้ที่นั่น",
+        "updateFailed": "อัปเดตการตั้งค่าบน {{host}} ไม่ได้",
         "thisComputer": "คอมพิวเตอร์เครื่องนี้"
       },
+      "git": {
+        "branchPrefixHostGitUsername": "ชื่อผู้ใช้ Git บน {{host}}"
+      },
       "terminalThemes": {
+        "serverDescription": "ธีม terminal ที่ {{host}} ใช้สำหรับโทรศัพท์และ terminal แบบไม่มีหน้าจอ",
+        "serverLoadFailed": "โหลดธีม terminal จาก {{host}} ไม่ได้",
         "retry": "ลองอีกครั้ง"
       },
       "wslHosts": {
         "account": {
           "signedOutHeading": "ลงชื่อออกจาก Orca แล้ว",
           "expiredHeading": "การลงชื่อเข้าใช้หมดอายุ",
+          "signedOutDetail": "จำเป็นสำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
+          "updateFirst": "อัปเดต Orca เพื่อลงชื่อเข้าใช้สำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
+          "cantSave": "บันทึกการลงชื่อเข้าใช้ไม่ได้: {{reason}}",
+          "confirmCode": "ยืนยัน <userCode>{{code}}</userCode> ในเบราว์เซอร์",
           "signIn": "ลงชื่อเข้าใช้",
           "signInAgain": "ลงชื่อเข้าใช้อีกครั้ง",
+          "mobileGroupHeader": "ลงชื่อเข้าใช้ host WSL สำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
           "mobileSignedOutShort": "ลงชื่อออกแล้ว",
-          "mobileExpiredShort": "การลงชื่อเข้าใช้หมดอายุ"
+          "mobileExpiredShort": "การลงชื่อเข้าใช้หมดอายุ",
+          "mobileUpdateFirstShort": "อัปเดต Orca ก่อน",
+          "mobileSingleSignedOut": "ยังไม่ได้ลงชื่อเข้าใช้ — จำเป็นสำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
+          "mobileSingleExpired": "การลงชื่อเข้าใช้หมดอายุ — จำเป็นสำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
+          "mobileSingleUpdateFirst": "ต้องอัปเดต Orca สำหรับการเข้าถึงจากโทรศัพท์โดยตรง",
+          "mobileSingleCantSave": "บันทึกการลงชื่อเข้าใช้ไม่ได้: {{reason}}"
         }
       },
       "TerminalPredictiveEcho": {
+        "allRemoteHosts": "host ระยะไกลทั้งหมด",
+        "modeOffDescription": "ปิดอยู่ ทุกการกดแป้นจะรอให้ host ระยะไกลส่ง echo กลับ",
+        "modeAlwaysDescription": "คาดการณ์การพิมพ์บน terminal ระยะไกลเสมอเมื่อ prompt ยืนยัน echo แล้ว รหัสผ่านและหน้าจอที่ซ่อนเคอร์เซอร์จะยังซ่อนอยู่",
+        "modeAutoDescription": "คาดการณ์การพิมพ์อัตโนมัติบน terminal ระยะไกลที่มีความหน่วงสูง และปิดไว้บนการเชื่อมต่อที่เร็ว รหัสผ่านและ modal จะยังซ่อนอยู่",
+        "title": "local echo แบบคาดการณ์สำหรับระยะไกล",
+        "searchDescription": "แสดงอักขระที่พิมพ์ทันทีใน terminal SSH ระยะไกลและ terminal ของ runtime ระยะไกลที่มีความหน่วงสูง ก่อนที่ host จะส่ง echo กลับ",
         "applyTo": "ใช้กับ",
         "reset": "รีเซ็ต",
         "modeAuto": "อัตโนมัติ",
+        "modeAlways": "เสมอ",
         "modeOff": "ปิด",
+        "styleTitle": "รูปแบบข้อความที่คาดการณ์",
+        "styleDescription": "ลักษณะของอักขระที่พิมพ์แต่ยังไม่ได้ยืนยันบน terminal ระยะไกล จนกว่า host จะยืนยัน",
         "styleUnderline": "ขีดเส้นใต้",
+        "styleDim": "หรี่",
         "styleNone": "ไม่มี"
       }
     },
@@ -13911,8 +14486,15 @@
     },
     "managed-runtime": {
       "removing": "กำลังนำออก…",
+      "verifying": "กำลังตรวจสอบ…",
       "tryAgain": "ลองอีกครั้ง",
+      "stepDownload": "ดาวน์โหลด",
       "stepCheck": "ตรวจหา"
+    },
+    "orchestration": {
+      "workerAutoClose": {
+        "badgeTooltip": "worker ของ orchestration"
+      }
     },
     "bots": {
       "toolSignIn": {
@@ -13941,6 +14523,9 @@
     "dictation": {
       "cleanupNotice": {
         "dismiss": "ปิด"
+      },
+      "DictationIndicator": {
+        "cleaningUp": "กำลังเกลา…"
       }
     },
     "ui": {
@@ -14700,6 +15285,7 @@
       "binding": "แท็บ",
       "unassigned": "ยังไม่ได้มอบหมาย",
       "retry": "ลองอีกครั้ง",
+      "agentRunning": "agent ทำงานอยู่",
       "project": "โปรเจกต์",
       "selectedCount": "เลือก {{count}} รายการ",
       "clearSelection": "ล้าง"
@@ -14716,6 +15302,11 @@
     "teammateTerminal": "terminal",
     "cleanup": {
       "workspacesTitle": "workspace"
+    }
+  },
+  "nativeChat": {
+    "hiddenCharacters": {
+      "listSeparator": ","
     }
   },
   "keybindings": {
@@ -14925,6 +15516,7 @@
     "botTarget": {
       "channelLabel": "ช่องทาง",
       "linearIssueLabel": "issue ของ Linear",
+      "never": "ไม่เลย",
       "agent": "agent"
     },
     "botEvents": {
@@ -15204,8 +15796,12 @@
       "stateOff": "ปิด",
       "stateNotConnected": "ยังไม่ได้เชื่อมต่อ",
       "needsSetup": "ต้องตั้งค่า",
+      "use": "ใช้",
       "clearSearch": "ล้างการค้นหา",
-      "allCategories": "ทั้งหมด"
+      "allCategories": "ทั้งหมด",
+      "workspace-cleanup": {
+        "name": "การล้าง workspace"
+      }
     },
     "options": {
       "sortBy": "เรียงตาม",
@@ -15253,6 +15849,7 @@
       "more": "เพิ่มเติม",
       "contextEnvVars": "ตัวแปรสภาพแวดล้อม",
       "contextNone": "ไม่มี",
+      "contextInstructions": "คำสั่ง",
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
       "needYou_other": "{{count}} รายการรอการตอบกลับ",
       "working_one": "กำลังทำงาน {{count}}",
@@ -15311,6 +15908,7 @@
     },
     "chats": {
       "kindLinear": "issue ของ Linear",
+      "kindAutomation": "การรันระบบอัตโนมัติ",
       "showFewer": "แสดงน้อยลง",
       "needsYou": "รอการตอบกลับ",
       "statusUnknown": "ไม่ทราบสถานะ",
@@ -15327,7 +15925,11 @@
       "orcaAccount": "บัญชี Orca",
       "folder": "โฟลเดอร์",
       "schedule": "กำหนดการ",
+      "agent": "agent และโมเดล",
       "accountChecking": "กำลังตรวจสอบ…",
+      "itemsStale": {
+        "never": "ไม่เลย"
+      },
       "tidyUpShort": {
         "day": "ทุกวัน",
         "sevenDays": "ทุก 7 วัน"
@@ -15374,6 +15976,9 @@
         }
       },
       "selected": "เลือก {{count}} รายการ",
+      "stale": {
+        "reason": "ไม่มีกิจกรรมเป็นเวลา {{count}} วัน"
+      },
       "status": {
         "needsYou": "รอการตอบกลับ",
         "working": "กำลังดำเนินการ"
@@ -15389,6 +15994,7 @@
         "back": "กลับ"
       },
       "ask": {
+        "recommended": "แนะนำ",
         "gotIt": "เข้าใจแล้ว",
         "change": "เปลี่ยน",
         "send": "ส่ง",
@@ -15546,11 +16152,13 @@
     "retry": "ลองอีกครั้ง",
     "preparing": "กำลังเตรียม…",
     "offerRetry": "ลองอีกครั้ง",
+    "suggestionUse": "ใช้",
     "browseOnline": "เรียกดู"
   },
   "agentCliUpdate": {
     "mixed": "ผสม",
     "loading": "กำลังโหลด…",
+    "unchanged": "ไม่เปลี่ยนแปลง",
     "updating": "กำลังอัปเดต…",
     "tryAgain": "ลองอีกครั้ง",
     "claudeProduct": "Claude Code",
@@ -15665,6 +16273,7 @@
         "moreCount_other": "+อีก {{count}} รายการ",
         "details": "รายละเอียด",
         "reason": {
+          "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
           "workspaceMissing": "workspace ไม่มีอยู่แล้ว"
         }
       }
