@@ -359,6 +359,7 @@
     },
     "annotatePalette": {
       "positionLeft": "เหลือ",
+      "positionRight": "ขวา",
       "copy": "คัดลอก",
       "copied": "คัดลอกแล้ว",
       "undo": "เลิกทำ"
@@ -2535,6 +2536,8 @@
     "lib": {
       "agent": {
         "catalog": {
+          "667c104cff": "เคอร์เซอร์",
+          "9e2a9bb87b": "ดำเนินการต่อ",
           "760bc6883d": "Codex",
           "0708ed89f1": "Claude"
         }
@@ -2544,6 +2547,15 @@
           "manager": {
             "label": {
               "f2aa906c95": "ตัวสำรวจไฟล์"
+            }
+          }
+        }
+      },
+      "open": {
+        "in": {
+          "app": {
+            "catalog": {
+              "d62b12e98a": "เคอร์เซอร์"
             }
           }
         }
@@ -2641,6 +2653,9 @@
       }
     },
     "components": {
+      "hostPicker": {
+        "noHostsMatch": "ไม่มี host ที่ตรงกัน"
+      },
       "CodexRestartChip": {
         "c72a5fb234": "รีสตาร์ต"
       },
@@ -2787,6 +2802,7 @@
         "0aa8525950": "โมเดล",
         "dfc0c79bd8": "issue",
         "63b2abd3aa": "issue ของ Jira",
+        "83bce6be5c": "เชื่อมต่อ Jira",
         "8396825a14": "การดำเนินการ",
         "b797bdd7c3": "ล้างการค้นหา",
         "cb98f0350c": "สร้างเมื่อ {{value0}}",
@@ -2794,6 +2810,8 @@
         "0eacf48491": "กำลังโหลด…",
         "5ebff3a0aa": "ไม่มี",
         "727069bee5": "โปรเจกต์",
+        "9cd11ba218": "Jira",
+        "11a828abf8": "GitLab",
         "acef77f7ca": "GitHub",
         "c2268a9982": "ทั้งหมด",
         "5301ca0f20": "สร้างโปรเจกต์",
@@ -3114,12 +3132,17 @@
             "fdb2691425": "ยุบบานหน้าต่าง"
           },
           "SortableTabContextMenu": {
+            "be905e9b0a": "เขียว",
+            "69682e2ce4": "เหลือง",
+            "620aec6729": "แดง",
             "cb3eadefd2": "น้ำเงิน",
             "20baa43c05": "ไม่มี"
           },
           "TabBar": {
             "4833fb2cbe": "แท็บเบราว์เซอร์ใหม่",
-            "d1afac112b": "WSL"
+            "d1afac112b": "WSL",
+            "efb33546ff": "Git Bash",
+            "2148f65e04": "PowerShell"
           },
           "TabBarCreateEntry": {
             "2c38630a01": "workspace ไม่มีอยู่แล้ว",
@@ -3152,18 +3175,21 @@
               "menu": {
                 "options": {
                   "5501c2fb7a": "terminal",
+                  "9630dd5494": "shell",
                   "a094576900": "new terminal terminal ใหม่",
                   "4f23f4d01d": "new shell shell ใหม่",
                   "6d0e6a4b7a": "new browser เบราว์เซอร์ใหม่",
                   "c87ad57785": "browser tab แท็บเบราว์เซอร์",
                   "5f17fb9d0c": "markdown",
                   "fb50e3d874": "new markdown markdown ใหม่",
-                  "6d8b6b4117": "new file ไฟล์ใหม่"
+                  "6d8b6b4117": "new file ไฟล์ใหม่",
+                  "14965cc123": "mobile มือถือ"
                 }
               }
             }
           },
           "TabWorkspaceLayoutMenuSection": {
+            "right": "ขวา",
             "left": "เหลือ"
           }
         }
@@ -3819,12 +3845,18 @@
         }
       },
       "stats": {
+        "ClaudeUsageDailyChart": {
+          "a7902d3c1d": "tokens"
+        },
         "ClaudeUsagePane": {
           "1afc25eb06": "โมเดล",
           "c17bed0416": "โปรเจกต์",
           "8d18bbb771": "รีเฟรช",
           "dd29209b21": "ตัวกรอง",
           "cfe2282ffa": "ไม่ทราบ"
+        },
+        "CodexUsageDailyChart": {
+          "e4bdcf0071": "tokens"
         },
         "CodexUsagePane": {
           "c2478bcc3c": "โมเดล",
@@ -3856,8 +3888,16 @@
         },
         "stats": {
           "search": {
+            "eaf251e183": "tokens",
+            "6953af58e6": "opencode",
+            "b77826fca3": "codex",
+            "e9dc37d889": "claude",
             "ce8533f02e": "agents agent",
-            "26bb901fcd": "สถิติของ Orca รวมถึงการวิเคราะห์ token ของ Claude, Codex, OpenCode, Muse และการใช้งานแพ็กเกจ Grok"
+            "0e2a0b6431": "usage การใช้งาน",
+            "26bb901fcd": "สถิติของ Orca รวมถึงการวิเคราะห์ token ของ Claude, Codex, OpenCode, Muse และการใช้งานแพ็กเกจ Grok",
+            "f8a1b2c3d4": "grok",
+            "e7f0a1b2c3": "subscription แพ็กเกจ",
+            "9f2a3b4c5d": "xai"
           }
         },
         "usage": {
@@ -6948,167 +6988,714 @@
           "81d08bcddf": "เชื่อมต่อสำเร็จ",
           "a43de1d3ee": "ตัดการเชื่อมต่อไม่สำเร็จ",
           "e95d5ae10e": "เชื่อมต่อไม่สำเร็จ",
-          "addHost": "เพิ่ม host"
+          "c2a69510e3": "นำเป้าหมายออกไม่สำเร็จ",
+          "a0237eb1ca": "นำเป้าหมายออกแล้ว",
+          "2227ce47b6": "บันทึกเป้าหมายไม่สำเร็จ",
+          "f602009125": "เพิ่มเป้าหมายแล้ว",
+          "b4ba0ce33d": "อัปเดตเป้าหมายแล้ว",
+          "4db9afce1c": "พอร์ตต้องอยู่ระหว่าง 1 ถึง 65535",
+          "0e5aa04161": "ต้องระบุ host หรือ alias ใน SSH config",
+          "f1fc50dad2": "โหลดเป้าหมาย SSH ไม่สำเร็จ",
+          "0cda732f43": "ทดสอบการเชื่อมต่อไม่สำเร็จ",
+          "syncedServerSingular": "ซิงก์ {{count}} เซิร์ฟเวอร์แล้ว",
+          "syncedServerPlural": "ซิงก์ {{count}} เซิร์ฟเวอร์แล้ว",
+          "noFilterMatch": "ไม่มี host ที่ตรงกัน",
+          "addHost": "เพิ่ม host",
+          "alreadyInSync": "~/.ssh/config ซิงก์อยู่แล้ว"
+        },
+        "SshPassphraseDialog": {
+          "c3ce71aad6": "ป้อน passphrase",
+          "abaa0dc653": "ป้อนรหัสผ่าน",
+          "ce4fdf7914": "ป้อน passphrase สำหรับ",
+          "dbf9b6f2d0": "ป้อนรหัสผ่านสำหรับ",
+          "c55f105262": "ยกเลิกคำขอข้อมูลรับรอง SSH ไม่สำเร็จ",
+          "b8e88fd0de": "ส่งข้อมูลรับรอง SSH ไม่สำเร็จ",
+          "8a349e3fac": "passphrase สำหรับ {{value0}}",
+          "cab3d5f5a5": "รหัสผ่านสำหรับ {{value0}}",
+          "1f3dde805d": "passphrase ของ SSH key",
+          "106bd57f4a": "รหัสผ่าน SSH",
+          "a21f9e74c0": "การยืนยัน SSH",
+          "981352fb42": "ทำการยืนยันตัวตนให้เสร็จสำหรับ",
+          "456516603b": "ป้อนคำตอบ",
+          "c624f64b86": "ดำเนินการต่อ"
         },
         "SshTargetCard": {
           "1810b51482": "กำลังเชื่อมต่อ",
           "removing": "กำลังนำออก…",
-          "testConnection": "ทดสอบการเชื่อมต่อ"
+          "testing": "กำลังทดสอบ…",
+          "select": "เลือก {{label}}",
+          "orcaServer": "เซิร์ฟเวอร์ Orca",
+          "moreActions": "การดำเนินการเพิ่มเติมสำหรับ {{label}}",
+          "testConnection": "ทดสอบการเชื่อมต่อ",
+          "edit": "แก้ไข…",
+          "remove": "นำออก…"
         },
         "SshTargetDestructiveActions": {
+          "3bb0cf0ee4": "การดำเนินการนี้จะนำเป้าหมายออกและปิด terminal ระยะไกลที่ทำงานอยู่",
+          "bulkTitleSingular": "นำ host SSH {{count}} รายการออกหรือไม่",
+          "bulkTitlePlural": "นำ host SSH {{count}} รายการออกหรือไม่",
+          "bulkDescription": "host ที่นำออกจะหายไปจากตัวเลือก host ใน workspace ระบบอัตโนมัติ และแถบด้านข้าง ~/.ssh/config จะไม่เปลี่ยน และการซิงก์ครั้งต่อไปจะไม่นำกลับมา",
+          "bulkAction": "นำออก {{count}} รายการ",
+          "bulkProgress": "กำลังนำออก {{done}} จาก {{count}}…",
+          "bulkConnectedSingular": "มี {{count}} host ที่เชื่อมต่ออยู่ terminal ระยะไกลของ host นั้นจะถูกปิด",
+          "bulkConnectedPlural": "มี {{count}} host ที่เชื่อมต่ออยู่ terminal ระยะไกลของ host เหล่านั้นจะถูกปิด",
           "remove": "นำออก",
-          "removing": "กำลังนำออก"
+          "removing": "กำลังนำออก",
+          "916f480036": "นำเป้าหมาย SSH ออก"
         },
         "SshTargetForm": {
+          "feae1d1e69": "ไม่บังคับ เทียบเท่า ProxyJump / ssh -J",
+          "11bcb4507a": "bastion.example.com",
+          "b2ab248ded": "Jump Host",
+          "3b01ca44a0": "ไม่บังคับ ใช้สำหรับ tunnel (เช่น Cloudflare Access, ProxyCommand)",
+          "f42d844544": "เช่น cloudflared access ssh --hostname %h",
+          "c7d0e18ecb": "Proxy Command",
+          "cb91f6375c": "ไม่บังคับ ใช้ SSH agent โดยค่าเริ่มต้น",
+          "d6a5f2ee5c": "~/.ssh/id_ed25519 (เว้นว่างเพื่อใช้ SSH agent)",
           "c94cfa634c": "พอร์ต",
           "47e082bc17": "deploy",
           "dc1dc52aaa": "ชื่อผู้ใช้",
+          "2ee9bcd2e8": "server, deploy@server:2222, ssh://server",
+          "ce370ce674": "host หรือ alias *",
           "298de87a88": "label",
+          "8c922dffba": "ใช้การเชื่อมต่อ SSH ซ้ำเพื่อให้ตั้งค่าเร็วขึ้น",
+          "53e9aabfc0": "ใช้ multiplexing ของ OpenSSH เมื่อมี ปิดสำหรับ host ที่มีข้อจำกัด SSH เฉพาะ",
+          "proxyConnectionReuse": "ใช้การเชื่อมต่อ proxy เดียวซ้ำ",
+          "proxyConnectionReuseHelp": "เชื่อมต่อเร็วขึ้นผ่าน host ProxyCommand หรือ ProxyJump ที่ช้า เปิดเฉพาะเมื่อ ssh_config ไม่ได้อาศัยกฎ Match หรือ %h เฉพาะ host",
+          "reconnectOnLaunch": "เชื่อมต่อใหม่เมื่อเปิดแอป",
+          "reconnectOnLaunchHelp": "เมื่อปิด Orca จะไม่เชื่อมต่อ host นี้และเซิร์ฟเวอร์ Orca ที่เข้าถึงผ่าน host นี้เมื่อเปิดแอป จนกว่าจะเชื่อมต่อเอง",
+          "allowRemoteCliControl": "อนุญาตให้ host นี้ควบคุมแท็บเบราว์เซอร์ของ Orca ใน workspace ของ host นี้",
+          "allowRemoteCliControlHelp": "เปิดโดยค่าเริ่มต้นสำหรับ host ใหม่ agent และคำสั่ง orca บน host นี้เปิด อ่าน และใช้แท็บเบราว์เซอร์ของ Orca บนเดสก์ท็อปนี้ได้ เฉพาะใน workspace ของ host นี้และเฉพาะขณะเชื่อมต่ออยู่ แท็บที่ host ควบคุมจะแสดงชื่อ host terminal ที่ Orca รุ่นเก่าเริ่มบน host นี้ต้องเปิดตัวเลือกนี้ด้วยจึงจะเรียกใช้คำสั่ง orca orchestration ได้ host อ่านไฟล์ คลิปบอร์ด หรือ cookie ไม่ได้",
+          "editTitle": "แก้ไข host SSH",
           "addTitle": "เพิ่ม host SSH",
+          "editDescription": "อัปเดตรายละเอียดการเชื่อมต่อของเครื่องนี้ การเปลี่ยนแปลงมีผลเมื่อเชื่อมต่อครั้งถัดไป",
           "addDescription": "เพิ่มเครื่องที่ทำงานต่อเนื่องและลงชื่อเข้าใช้ผ่าน SSH ได้",
+          "editingPrefix": "กำลังแก้ไข",
           "addHost": "เพิ่ม host",
-          "8349b7b4fa": "ไฟล์ identity"
+          "bc9854a353": "เซิร์ฟเวอร์ของฉัน",
+          "8349b7b4fa": "ไฟล์ identity",
+          "92ea40234c": "บันทึกการเปลี่ยนแปลง"
         },
         "TasksPane": {
+          "6b23a34f6d": "Jira",
           "09ae2d7c51": "Linear",
+          "7c5d7fdc20": "GitLab",
           "e14063e727": "GitHub",
+          "connectProviderTitle": "เชื่อมต่อ {{provider}}",
+          "connectCodeHostDescription": "ติดตั้งและยืนยันตัวตน CLI ในส่วนการผสานรวม เพื่อให้ Orca โหลด issue ได้",
+          "connectionCheckUnavailable": "Orca ตรวจสอบการเชื่อมต่อนี้ไม่ได้ ลองอีกครั้ง หรือเปิดการผสานรวมเพื่อดูรายละเอียดการตั้งค่า",
           "retryConnection": "ลองอีกครั้ง",
           "openIntegrations": "การผสานรวม",
+          "connectInIntegrations": "เปิดการผสานรวม",
+          "connectJiraTitle": "เชื่อมต่อ Jira",
+          "connectJiraDescription": "เพิ่มไซต์ Jira Cloud หรืออินสแตนซ์ที่โฮสต์เอง ด้วย API token หรือ PAT",
+          "manageJira": "จัดการ key",
+          "addJira": "เพิ่มการเข้าถึง Jira",
+          "githubDescription": "เรียกดู issue ของ GitHub และเริ่ม workspace จาก issue",
+          "gitlabDescription": "เรียกดู issue ของ GitLab และเริ่ม workspace จาก issue",
+          "linearDescription": "เชื่อมต่อ Linear ติดตั้ง skill ของ agent และแสดงในงาน",
+          "jiraDescription": "เชื่อมต่อ Jira Cloud หรือ Jira ที่โฮสต์เอง และแสดงในงาน",
+          "setupTitle": "ตั้งค่าการจัดการงาน",
+          "setupDescription": "ตั้งค่าการเชื่อมต่อและการแสดงผลของผู้ให้บริการแต่ละรายในที่เดียว Linear ต้องมี skill ของ agent ด้วยเพื่อให้ agent อ่านและอัปเดตตั๋วได้ ต้องแสดงผู้ให้บริการไว้อย่างน้อยหนึ่งราย",
+          "incompleteBannerTitle": "ผู้ให้บริการที่แสดงอยู่บางรายยังต้องตั้งค่า",
+          "incompleteBannerBody": "ซ่อนผู้ให้บริการที่ไม่ได้ใช้ หรือขยายการ์ดแล้วทำขั้นตอนให้เสร็จ",
+          "providersDescription": "การ์ดแต่ละใบจะพาตั้งค่าการเชื่อมต่อ (และ skill สำหรับ Linear) และการแสดงในงาน",
+          "integrationsHint": "ข้อมูลรับรองของผู้ให้บริการทั้งหมดอยู่ใน",
           "integrationsLink": "การผสานรวม",
+          "skillHint": "ด้วย หลังเชื่อมต่อ Linear แล้ว ตัวอย่างการใช้งานอยู่ใน การตั้งค่า → Linear",
+          "incompleteBannerBodyWithLinear": "ซ่อนผู้ให้บริการที่ไม่ได้ใช้ หรือขยายการ์ดแล้วทำขั้นตอนให้เสร็จ สำหรับ Linear: การเข้าถึง API, skill ของ agent และ Show in Tasks",
           "30255b39dc": "ผู้ให้บริการงาน"
         },
         "TerminalAppearanceSection": {
+          "db632cb50e": "ความทึบที่ใช้กับบานหน้าต่างที่ไม่ได้ใช้งานอยู่",
+          "04cdf85dec": "ความทึบของเคอร์เซอร์ terminal",
+          "2de6b5a699": "ใช้เคอร์เซอร์รูปแบบที่เลือกแบบกะพริบ",
+          "74736cc9b1": "เคอร์เซอร์กะพริบ",
+          "2e5aec3cf6": "ขีดเส้นใต้",
+          "e070e8aeba": "แถบ",
+          "d455f2ef4f": "ลักษณะเคอร์เซอร์เริ่มต้นของบานหน้าต่าง terminal ใน Orca",
+          "abcb4dd019": "เคอร์เซอร์ terminal",
+          "31f6e61085": "ขณะนี้ ligature",
           "870377082f": "ปิด",
           "84bd22f2cd": "เปิด",
           "bc9ff84d61": "อัตโนมัติ",
+          "4b1f29598e": "อัตโนมัติ - ปิดสำหรับ \"{{value0}}\"",
+          "400e950ca5": "อัตโนมัติ - เปิดสำหรับ \"{{value0}}\"",
+          "04569feb07": "ปิดเสมอ แม้ฟอนต์จะมี ligature",
+          "7234abcd08": "เปิดเสมอ ฟอนต์ที่ไม่มี ligature จะแสดงตามปกติ",
           "855a76343a": "นำเข้าจาก Ghostty",
+          "dimUnfocusedPanes": "หรี่บานหน้าต่างที่ไม่ได้โฟกัส",
+          "kitty_import": "นำเข้าจาก Kitty",
+          "4adb9364f4": "รูปร่างเคอร์เซอร์",
+          "4d8b35c479": "ความทึบของบานหน้าต่างที่ไม่ได้ใช้งาน",
+          "55c3f22e7c": "ความทึบของเคอร์เซอร์",
+          "e4cccb139e": "ligature ของฟอนต์",
+          "0f6515bf50": "บานหน้าต่าง terminal",
           "d9c0df9673": "ความสูงบรรทัด",
-          "a157b95a08": "ชุดฟอนต์"
+          "bb4ac88514": "น้ำหนักฟอนต์",
+          "5ae74b7796": "ตัวอักษรของ terminal",
+          "a157b95a08": "ชุดฟอนต์",
+          "a14a427ae4": "ความหนาของเส้นแบ่งบานหน้าต่าง",
+          "835aad4f9d": "ความหนาของเส้นแบ่ง"
+        },
+        "TerminalAdvancedTypographyControls": {
+          "0e0d1ee15a": "ปรับแยกจากน้ำหนักฟอนต์ บางฟอนต์ใช้หน้าตัวอักษรเดียวกันสำหรับหลายค่า หากตัวหนาดูไม่เปลี่ยน ให้ลดน้ำหนักฟอนต์หรือเลือกฟอนต์อื่น",
+          "f40f6ef17c": "น้ำหนักฟอนต์ตัวหนา"
         },
         "TerminalFontSizeSetting": {
-          "9b5252c85a": "px"
+          "9b5252c85a": "px",
+          "0f4c92e595": "ขนาดฟอนต์เริ่มต้นของ terminal สำหรับบานหน้าต่างใหม่และการอัปเดตสด",
+          "a653570abf": "ขนาดฟอนต์"
         },
         "TerminalPane": {
+          "4263e940e0": "การกดปุ่ม Yen (¥) ของ JIS จะส่ง backslash (\\\\) แทน",
+          "19f4935159": "JIS Yen (¥) เป็น Backslash (\\\\)",
+          "1c337bef4a": "ควบคุมว่าการกดปุ่ม Yen (¥) ของ JIS จะส่ง backslash (\\\\) แทนหรือไม่",
           "3fe1c5bfe0": "ปิด",
+          "c73d510938": "ขวา",
           "e7aec1fd60": "เหลือ",
+          "badb1219fc": "ทั้งสอง",
           "43c2ff7b0e": "อัตโนมัติ",
+          "0a10420e1a": "Option เป็น Alt",
+          "ce3aadf0b2": "ปุ่ม Option {{value0}} ส่ง Alt/Esc ส่วนอีกปุ่มใช้พิมพ์อักขระพิเศษ",
+          "b62373091a": "ปุ่ม Option ทั้งสองส่งลำดับ Alt/Esc",
+          "d8998bb328": "Option ใช้พิมพ์อักขระพิเศษตามรูปแบบแป้นพิมพ์",
+          "d21c493808": "อัตโนมัติ — ตรวจพบ: {{value0}}",
+          "2561d3fc1b": "ควบคุมว่าปุ่ม Option ของ macOS จะส่งลำดับ Alt/Esc หรือใช้พิมพ์อักขระ",
+          "96be03b8eb": "PowerShell 7+",
+          "d26174e1dd": "Windows PowerShell",
+          "822f62ddcd": "ดาวน์โหลด PowerShell 7+",
+          "a016ffbeed": "อัตโนมัติจะใช้ Windows PowerShell ตอนนี้ และสลับเป็น PowerShell 7+ เมื่อติดตั้งแล้ว",
+          "5ed5c95344": "เลือกระหว่าง Windows PowerShell และ PowerShell 7+ สำหรับบานหน้าต่าง terminal ใหม่",
+          "3d88af864d": "เลือกว่าตัวเลือก shell PowerShell จะเปิด Windows PowerShell หรือ PowerShell 7+ สำหรับบานหน้าต่าง terminal ใหม่",
+          "12e06178fa": "แถว",
           "907b0b9d3e": "กำหนดเอง",
+          "5336c096af": "{{value0}} แถว",
+          "81d86b2dd2": "จำนวนแถวที่เก็บไว้ใน terminal บนเดสก์ท็อปสำหรับบานหน้าต่างใหม่และที่เปิดอยู่",
+          "c3810b2b42": "จำนวนแถวที่เก็บไว้ใน terminal บนเดสก์ท็อป",
+          "267d020745": "scrollback ขอบเขตคำ และลักษณะการทำงานของ terminal เฉพาะแพลตฟอร์ม",
           "5e5f06c82c": "ขั้นสูง",
+          "6e6480a7df": "ให้โปรแกรมใน terminal (Zellij, tmux, Neovim, fzf, Grok, SSH) คัดลอกไปยังคลิปบอร์ดของระบบได้",
+          "69c64a479c": "ให้ Zellij, tmux, Neovim, fzf และ Grok คัดลอกไปยังคลิปบอร์ดของระบบผ่าน PTY ได้ (รวมถึงผ่าน SSH)",
+          "9129b7e805": "การชี้เมาส์บนบานหน้าต่าง terminal จะเปิดใช้งานโดยไม่ต้องคลิก",
+          "96fe15def8": "ลักษณะการเลื่อน เมาส์ และคลิปบอร์ดของบานหน้าต่าง terminal",
           "9c0b1c1792": "เปิด",
+          "e0996d141a": "อัตโนมัติจะลองใช้ WebGL และใช้ DOM แทนสำหรับ renderer ที่ไม่รองรับหรือมีความเสี่ยง",
+          "7eaccc1424": "ลองใช้ WebGL กับบานหน้าต่าง terminal เสมอ",
+          "fe4acf36c6": "ปิด WebGL และใช้ DOM renderer เพื่อความเข้ากันได้สูงสุด",
+          "f07dfb4466": "ควบคุมว่า terminal จะใช้การแสดงผล WebGL ของ xterm.js หรือไม่ อัตโนมัติจะลองใช้ WebGL เมื่อ renderer รองรับ และบน Linux จะใช้ทางเลือกที่ปลอดภัยสำหรับ renderer แบบซอฟต์แวร์หรือ GPU ที่ไม่รู้จัก",
+          "72bc9334a0": "ลักษณะการแสดงผลของ terminal สำหรับบานหน้าต่างที่เปิดอยู่และบานหน้าต่างใหม่",
+          "2fba319f21": "การแสดงผล",
           "b637dd57a7": "WSL",
+          "f61ac77f16": "Git Bash",
+          "0f1b8669e6": "Command Prompt",
+          "eb7fc4d98a": "PowerShell",
+          "09bf02de9a": "shell ที่ใช้เมื่อเปิดบานหน้าต่าง terminal ใหม่ มีผลกับ terminal ใหม่",
+          "bd68f3170d": "เลือก shell เริ่มต้นสำหรับบานหน้าต่าง terminal ใหม่บน Windows",
+          "a55eee649f": "shell เริ่มต้นสำหรับบานหน้าต่าง terminal ใหม่บน Windows",
+          "16753eea48": "คลิกขวาเพื่อวางจากคลิปบอร์ด Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท",
+          "9c178cf8aa": "คลิกขวาเพื่อวาง",
+          "af0c3b6e39": "คลิกขวาเพื่อวางคลิปบอร์ดลงใน terminal ใช้ Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท",
           "scrollSpeed": {
-            "reset": "รีเซ็ต"
+            "description": "ปรับ scrollback ปกติของ terminal การเลื่อนเร็วด้วยปุ่มปรับแต่ง และความเร็วล้อเมาส์ของ TUI แบบเต็มหน้าจอ",
+            "helper": "ปรับความรู้สึกของล้อเมาส์ใน scrollback และในแอป terminal ที่รองรับเมาส์",
+            "reset": "รีเซ็ต",
+            "normal": "ปกติ",
+            "normalDescription": "ตัวคูณล้อเมาส์ของ scrollback",
+            "fast": "เร็ว",
+            "fastDescription": "ตัวคูณเพิ่มขณะเลื่อนพร้อมกดปุ่มปรับแต่ง",
+            "tui": "TUI",
+            "tuiDescription": "รายงานล้อเมาส์แบบแยกขั้นสำหรับแอป terminal แบบเต็มหน้าจอ",
+            "f7b030e015": "ความเร็วการเลื่อน"
           },
+          "8dbe0bc942": "อาร์กิวเมนต์ของ shell บรรทัดละหนึ่งรายการ",
+          "f58cb71f53": "--rcfile\n/path/to/rcfile",
+          "48b91a3ed2": "อาร์กิวเมนต์กำหนดเอง",
+          "7bd83fc1d0": "-l (ค่าเริ่มต้น)",
+          "5ffc4777b6": "โหมดอาร์กิวเมนต์ของ shell",
+          "578ec79449": "ป้อนอาร์กิวเมนต์บรรทัดละหนึ่งรายการ เว้นว่างเพื่อไม่ส่งอาร์กิวเมนต์",
+          "884a006065": "เริ่ม shell เป็น login shell ด้วย -l",
+          "01c600daff": "อาร์กิวเมนต์ของ shell",
+          "e3ae5aed18": "สลับไปใช้ shell ของระบบ หรือเลือกไฟล์ปฏิบัติการบน host นี้",
+          "59573d0b33": "ป้อนชื่อ shell ใน PATH หรือ path ของไฟล์ปฏิบัติการ Orca จะเริ่มเป็น login shell",
+          "5e06e87730": "ไฟล์ปฏิบัติการ shell ที่กำหนดเอง",
+          "c2bf02ce2f": "fish, nu หรือ /bin/zsh",
+          "f51cc79784": "shell ที่กำหนดเอง",
+          "dd3f4c35da": "shell ของระบบ ({{value0}})",
+          "fd05fb109c": "shell ของ terminal",
+          "69724e8f0c": "เลือกสิ่งที่ Orca เปิดสำหรับบานหน้าต่าง terminal ใหม่ในเครื่อง",
+          "c2ddb189e7": "rcfile",
+          "73c211e979": "wrapper",
+          "4faf688f78": "login",
           "44f8a56f66": "args",
           "af893aa433": "arguments",
-          "81694f1584": "terminal"
+          "d469840b75": "nushell",
+          "17ad899ba4": "bash",
+          "c9bc93d343": "zsh",
+          "0cbe5ad727": "fish",
+          "81694f1584": "terminal",
+          "a909136b3f": "shell",
+          "1c29734248": "shell ที่ใช้สำหรับบานหน้าต่าง terminal ใหม่",
+          "9589abc009": "shell เริ่มต้น",
+          "5a5eac2f44": "ไม่พบ shell: {{value0}}",
+          "d54811df09": "อนุญาตให้ TUI เขียนคลิปบอร์ด (OSC 52)",
+          "1be0263c55": "เวอร์ชัน PowerShell",
+          "8c07bc4d7a": "โฟกัสตามเมาส์",
+          "37389522c6": "การเร่งด้วย GPU",
+          "5aab473c7e": "shell ของ Windows",
+          "143ca8e340": "แถวของ scrollback",
+          "82e19f00f0": "การโต้ตอบกับ terminal",
+          "8f3e7bc91f": "คัดลอกเมื่อเลือก",
+          "8abcfcf8d3": "ตัวคั่นคำ",
+          "e9c84d0338": "shell เริ่มต้น"
+        },
+        "TerminalSettingsPreview": {
+          "a63953a48a": "ดูตัวอย่างธีม {{value0}}",
+          "2c248fcc27": "ดูตัวอย่างธีม"
         },
         "TerminalThemeSections": {
+          "d56af60e6f": "เลือกธีมที่ใช้เมื่อ Orca อยู่ในโหมดสว่าง",
+          "7add204bd5": "เลือกธีม terminal ที่ใช้ในโหมดมืด",
+          "target_aria": "โหมดธีมของ terminal",
           "target_dark": "มืด",
           "target_light": "สว่าง",
-          "undo": "เลิกทำ"
+          "match_dark_mode": "ตามโหมดมืด",
+          "light_preview_description": "แสดงลักษณะ terminal ในโหมดสว่างที่ใช้จริง",
+          "dark_preview_description": "แสดงลักษณะ terminal ในโหมดมืดที่ใช้จริง",
+          "deleted_imported_theme": "ลบ \"{{value0}}\" แล้ว",
+          "undo": "เลิกทำ",
+          "3ebb499929": "ตัวอย่างโหมดมืด",
+          "2a11e028ff": "ตัวอย่างโหมดสว่าง",
+          "a39d64fe4a": "ธีม terminal",
+          "2318e07c68": "โหมดธีม",
+          "3d91303d0d": "ธีมสว่าง",
+          "44a006ab99": "ธีมมืด",
+          "5e0c24b5c8": "ควบคุมเส้นแบ่งระหว่างบานหน้าต่างในโหมดสว่าง",
+          "cbe56a0f79": "ควบคุมเส้นแบ่งระหว่างบานหน้าต่างในโหมดมืด",
+          "match_dark_mode_description": "ใช้ธีม terminal และสีเส้นแบ่งของโหมดมืดในโหมดสว่างด้วย",
+          "match_dark_mode_theme_description": "ใช้ธีม terminal ของโหมดมืดในโหมดสว่างด้วย",
+          "43afde3df7": "สีเส้นแบ่งโหมดสว่าง",
+          "3a05b51211": "สีเส้นแบ่งโหมดมืด"
         },
         "TerminalWindowSection": {
+          "1705318506": "สี ANSI magenta",
+          "e86e09b5c7": "แทนที่สีของ terminal ทีละสี",
+          "1d1920dc8a": "ซ่อนเคอร์เซอร์เมาส์ขณะพิมพ์ใน terminal",
+          "1846f6ee6a": "ระยะขอบแนวตั้งรอบตาราง terminal เป็นพิกเซล",
+          "25e2f8e8e1": "ระยะขอบแนวนอนรอบตาราง terminal เป็นพิกเซล",
           "c65bb9ce63": "ต้องรีสตาร์ต",
+          "809f37738d": "ควบคุมความโปร่งใสของพื้นหลัง terminal 1 คือทึบทั้งหมด 0 คือโปร่งใสทั้งหมด",
+          "03acb60aa0": "ควบคุมความโปร่งใสของพื้นหลัง terminal",
+          "00eaa6b881": "การตั้งค่าลักษณะหน้าต่างและพื้นหลัง",
           "b96ba13ed1": "หน้าต่าง",
+          "42e01a6055": "สี ANSI bright white",
+          "1601140f03": "สี ANSI bright cyan",
+          "fe4d89ef85": "สี ANSI bright magenta",
+          "bef6c0f6bf": "สี ANSI bright blue",
+          "e2ef5f4ab7": "สี ANSI bright yellow",
+          "0ffb02f921": "สี ANSI bright green",
+          "667de68863": "สี ANSI bright red",
+          "f30c492769": "สี ANSI bright black",
+          "28846b1ca6": "สี ANSI white",
+          "0cb4459fb8": "ขาว",
+          "bd4c759327": "สี ANSI cyan",
+          "fb8bb4eb1f": "ฟ้าอมเขียว",
+          "d5e92fcd94": "ม่วงแดง",
+          "9635a71c51": "สี ANSI blue",
           "292a4c7316": "น้ำเงิน",
+          "09c1c6b096": "สี ANSI yellow",
+          "bb516de873": "เหลือง",
+          "8a673d4206": "สี ANSI green",
+          "8f2092b315": "เขียว",
+          "b41270f5ca": "สี ANSI red",
+          "3a78f30b50": "แดง",
+          "cf4437a2f7": "สี ANSI black",
+          "adfdee23cb": "ดำ",
+          "b2c0857c49": "สีข้อความที่เลือก",
+          "74d8555f85": "สีพื้นหลังของข้อความที่เลือก",
+          "7f4063076c": "สีข้อความใต้เคอร์เซอร์ (เคอร์เซอร์แบบบล็อก)",
+          "cd0700762b": "สีเคอร์เซอร์",
+          "c9e1fdf42f": "เคอร์เซอร์",
+          "da64e8f4c1": "สีพื้นหลัง terminal",
+          "cc1b2ffeb2": "พื้นหลัง",
+          "026a0b8013": "สีข้อความหลัก",
+          "79f6bfb76e": "พื้นหน้า",
+          "cf37ff69f6": "พื้นฐาน",
           "8abdab9f7c": "รีสตาร์ตเดี๋ยวนี้",
-          "907131d741": "กำลังรีสตาร์ต…"
+          "907131d741": "กำลังรีสตาร์ต…",
+          "605a35d600": "ตัวแสดงผล terminal ยังไม่ได้ใช้ค่านี้ — xterm.js ยังไม่มีช่องสีตัวหนา ค่าที่บันทึกไว้จะยังเก็บอยู่",
+          "color_overrides_dark_description": "แทนที่สีของธีม terminal โหมดมืดทีละสี",
+          "color_overrides_light_description": "แทนที่สีของธีม terminal โหมดสว่างทีละสี",
+          "reset_dark_color_overrides": "รีเซ็ตสีที่แทนที่ของโหมดมืด",
+          "reset_light_color_overrides": "รีเซ็ตสีที่แทนที่ของโหมดสว่าง",
+          "44c6f429e9": "ระยะขอบแนวตั้ง",
+          "8a4b23b3c4": "ฟ้าสว่าง",
+          "2e5ea3f11b": "ขาวสว่าง",
+          "b1dce93161": "สีข้อความที่เลือก",
+          "e3e70efcec": "ข้อความใต้เคอร์เซอร์",
+          "a649973dd3": "ซ่อนเมาส์ขณะพิมพ์",
+          "93e2bff3ed": "เขียวสว่าง",
+          "c863ae6b57": "แดงสว่าง",
+          "5bea0a1ca1": "ANSI ปกติ",
+          "db0a91c623": "ฟ้าอมเขียวสว่าง",
+          "c9d73aee44": "สีที่แทนที่",
+          "6ec3252c1f": "ข้อความตัวหนา",
+          "2b813ceecc": "ม่วงแดงสว่าง",
+          "0451b1e684": "เหลืองสว่าง",
+          "cd4ab89dc6": "พื้นหลังที่เลือก",
+          "e80b782206": "ความทึบของพื้นหลัง",
+          "9881daf4f5": "ANSI สว่าง",
+          "f5bda64f57": "ดำสว่าง",
+          "2d8a13cabd": "ระยะขอบแนวนอน"
         },
         "UIZoomControl": {
           "c2c64b24d0": "รีเซ็ต"
         },
         "VoicePane": {
           "6fa734ed95": "ลบ {{value0}}",
-          "dictationModeAuto": "อัตโนมัติ"
+          "68de13f72c": "ลบโมเดลไม่สำเร็จ",
+          "cfde55c7b0": "ดาวน์โหลดโมเดลไม่สำเร็จ",
+          "62d2a84d31": "ล้าง API key ของ OpenAI ไม่สำเร็จ",
+          "37aba8bb63": "ล้าง API key ของ OpenAI แล้ว",
+          "8572bbb537": "บันทึก API key ของ OpenAI ไม่สำเร็จ",
+          "506df81ba6": "บันทึก API key ของ OpenAI แล้ว",
+          "91980ce124": "{{value0}} MB",
+          "61a16c8141": "กำลังแตกไฟล์...",
+          "174da92062": "กดค้าง",
+          "118b3c2dee": "สลับ",
+          "ad5d036ecc": "ขอสิทธิ์ไมโครโฟนไม่ได้ จึงไม่ได้เปิดการพิมพ์ด้วยเสียง",
+          "f9a9cf6928": "ต้องได้รับสิทธิ์ไมโครโฟนก่อนเปิดการพิมพ์ด้วยเสียง",
+          "1eac933202": "เปิด Privacy & Security ของ macOS แล้ว เปิดการพิมพ์ด้วยเสียงอีกครั้งหลังให้สิทธิ์",
+          "cd9fe37556": "ได้รับสิทธิ์ไมโครโฟนแล้ว",
+          "openAiKeyName": "key การถอดเสียงของ OpenAI",
+          "dictationModeAuto": "อัตโนมัติ",
+          "speechGpuLabel": "ใช้ GPU",
+          "c5ea32143e": "โมเดลเสียงพูด",
+          "ba4a900d1d": "โหมดการพิมพ์ด้วยเสียง"
         },
         "WorktreeSymlinksSection": {
           "1c1e35b219": "นำ {{value0}} ออก",
-          "b2429aeb31": "เพิ่ม"
+          "b814c618e2": "path ที่ลิงก์",
+          "31ebab5403": "ยังไม่ได้กำหนดค่า path ที่ใช้ร่วมกันสำหรับ repository นี้",
+          "ea06227efa": "เพิ่มแล้ว",
+          "b2429aeb31": "เพิ่ม",
+          "ab40b8a5f1": "ไม่มีรายการที่ตรงกัน พิมพ์ต่อเพื่อเพิ่ม path ที่กำหนดเอง",
+          "4cd2a4c077": "พิมพ์ path (เช่น .env หรือ node_modules)…",
+          "7ff265071d": "เมื่อสร้าง worktree ใหม่ แต่ละ path ในรายการนี้จะถูกคัดลอกแบบ APFS clone บน macOS เมื่อทำได้ มิฉะนั้นจะ symlink จาก checkout หลัก",
+          "b07ef5a8b6": "path ที่จะสร้างจาก checkout หลักลงใน worktree ที่สร้างใหม่",
+          "d72ba8dc68": "{{value0}} path",
+          "9ea912d811": "1 path",
+          "9a7cd44772": "เพิ่ม path",
+          "a995ebf5ab": "path ที่ใช้ร่วมกันของ worktree"
         },
         "WslCliRegistration": {
           "119fef6cd2": "path เป้าหมาย:",
           "1dbb0377d9": "เป้าหมาย launcher ที่มีอยู่:",
           "554305956d": "path ของคำสั่ง:",
           "9b6627522c": "รีเฟรช",
+          "ab6b022a5c": "รีเฟรชสถานะ CLI ใน WSL",
+          "d9c6880dbd": "คำสั่ง shell ใน WSL",
+          "52d990420e": "นำ `{{value0}}` ออกจาก WSL ไม่สำเร็จ",
+          "89c7414cf5": "นำ `{{value0}}` ออกจาก WSL แล้ว",
+          "6f91ad1333": "ลงทะเบียน `{{value0}}` ใน WSL ไม่สำเร็จ",
+          "951536dda5": "ลงทะเบียน `{{value0}}` ใน WSL แล้ว",
+          "26b4b3b00f": "โหลดสถานะ CLI ใน WSL ไม่สำเร็จ",
           "290bfff3ab": "ลงทะเบียน",
-          "f951f85196": "นำออก"
+          "f951f85196": "นำออก",
+          "4c4a9178a3": "กำลังลงทะเบียน...",
+          "4598b18464": "กำลังนำออก...",
+          "7ee4e52b99": "Orca จะลงทะเบียน {{value0}} เพื่อให้ใช้คำสั่งได้จาก terminal ใน WSL",
+          "d8216eb22e": "การดำเนินการนี้นำคำสั่ง shell ใน WSL ออก ตัว Orca ยังติดตั้งอยู่บน Windows",
+          "e49688f67f": "ลงทะเบียน `{{value0}}` ใน WSL หรือไม่",
+          "61ac55278e": "นำ `{{value0}}` ออกจาก WSL หรือไม่",
+          "7aa456a460": "ลงทะเบียน `orca-ide` ใน ~/.local/bin ภายใน WSL",
+          "0307677bb9": "กำลังตรวจสอบการลงทะเบียน CLI ใน WSL..."
         },
         "accounts": {
           "search": {
+            "86edc96bc9": "status bar แถบสถานะ",
+            "e949b08ffb": "rate limit",
+            "7e67d7d1b6": "wrk",
+            "421c6be25e": "id",
+            "be8b621bdc": "workspace",
+            "8dcbef1856": "opencode",
             "38d22ff8d6": "แทนที่ workspace ID หากการค้นหาอัตโนมัติล้มเหลว (ไม่บังคับ)",
+            "9c4e40cf6b": "session เซสชัน",
+            "61f7d1fcbe": "cookie",
+            "37020a02c2": "console คอนโซล",
             "25591bf95b": "วาง header Cookie ทั้งหมดของ opencode.ai รวมถึง __Host-console_session เพื่อดึงขีดจำกัดอัตรา",
+            "b7c2cee442": "experimental ทดลอง",
+            "7118d2f908": "credentials ข้อมูลรับรอง",
+            "933deaf732": "oauth",
             "8630464352": "cli",
+            "e8e1ff3887": "gemini",
+            "bada4a3218": "ดึงข้อมูลรับรอง OAuth จาก Gemini CLI ที่ติดตั้งในเครื่องเพื่อยืนยันตัวตนกับ Google",
             "d819755b02": "ใช้ข้อมูลรับรองของ Gemini CLI",
+            "35b461d817": "sign in ลงชื่อเข้าใช้",
+            "f2d666a886": "optional ไม่บังคับ",
+            "5b3f18ef4a": "switch สลับ",
+            "06662af91e": "account บัญชี",
+            "70d1b8def5": "codex",
+            "87a4a8584e": "เลือกบัญชี Codex ที่บันทึกไว้ (ไม่บังคับ) ที่ใช้อ่านโควตาแบบสด",
+            "042885c07c": "out of date ล้าสมัย",
+            "02c438bc7b": "expired หมดอายุ",
+            "77e32a2ad3": "reauthenticate ยืนยันตัวตนใหม่",
+            "c759741d77": "quota โควตา",
+            "b40d5b6570": "การสลับบัญชี Codex (ไม่บังคับ) และการดึง rate limit แบบสด",
+            "e14049e1a8": "claude",
+            "dd75a73991": "การสลับบัญชี Claude (ไม่บังคับ) โดยคงบริบทแชตที่ใช้ร่วมกัน",
+            "e02c136ad0": "auth",
+            "9f70aa706c": "provider ผู้ให้บริการ",
+            "488a7e9206": "linux",
+            "0b4d948eb5": "wsl",
+            "bdbd1e668e": "windows",
             "593720c17f": "location ตำแหน่ง",
+            "b84a5b0c8a": "เลือกว่าจะตรวจสอบและเพิ่มบัญชีผู้ให้บริการบนอุปกรณ์นี้หรือใน WSL",
+            "f8374c3151": "กำหนดค่าการติดตามการใช้งาน MiniMax เลือก endpoint ต่างประเทศหรือจีน แล้ววาง cookie เซสชันหรือบันทึก API key ที่ใช้ได้กับทั้งสอง host",
+            "f4a8c2e1b7": "การใช้งาน Grok (xAI)",
+            "e3b7d1f9a2": "ลงชื่อเข้าใช้ OAuth ผ่าน Grok CLI (grok login) เพื่อดูการใช้เครดิตรายสัปดาห์",
+            "d2c6a0e8f1": "grok",
+            "c1b5f9d7e0": "xai",
+            "b0a4e8c6d9": "oauth",
+            "a9f3d7b5c8": "login",
+            "d16378a88f": "minimax",
+            "b2c4e7f1a8": "endpoint",
+            "3a9b6d2c4e": "api key",
+            "5d8f1a3b7c": "china จีน",
+            "7e2a4b8c1d": "overseas ต่างประเทศ",
             "cursor": {
+              "description": "การใช้งานแพ็กเกจที่อ่านจากการลงชื่อเข้าใช้ Cursor ที่มีอยู่บนคอมพิวเตอร์นี้ (cursor-agent login)",
               "kw": {
-                "cursor": "cursor"
-              }
+                "cursor": "cursor",
+                "usage": "usage การใช้งาน",
+                "spend": "spend ค่าใช้จ่าย",
+                "rateLimit": "rate limit",
+                "statusBar": "status bar แถบสถานะ"
+              },
+              "39bbdebe13": "การใช้งาน Cursor"
+            },
+            "zcodePlan": {
+              "description": "ติดตามการใช้งาน GLM Coding Plan ของ Z.AI หรือ Zhipu (BigModel) เลือกไซต์แล้วบันทึก API key ของแพ็กเกจ",
+              "kw": {
+                "glm": "glm",
+                "zai": "zai",
+                "zhipu": "zhipu",
+                "bigmodel": "bigmodel",
+                "codingPlan": "coding plan",
+                "rateLimit": "rate limit"
+              },
+              "0db9d0465f": "GLM coding plan"
             },
             "5e2101f61f": "ตำแหน่งบัญชี",
             "f0e6678f99": "cookie เซสชันของ OpenCode Go",
             "8eef999193": "workspace id ของ OpenCode Go",
             "54c541fc6e": "บัญชี Codex",
-            "be3a748ebb": "บัญชี Claude"
+            "4518496456": "บัญชี Codex ที่ใช้งานอยู่",
+            "be3a748ebb": "บัญชี Claude",
+            "9b6ce52c36": "การใช้งาน MiniMax",
+            "deepseek": {
+              "title": "DeepSeek API",
+              "description": "ติดตามยอดเงินเติมล่วงหน้าของ DeepSeek API ในแถบสถานะและบนมือถือ",
+              "kw": {
+                "deepseek": "deepseek",
+                "dsh": "dsh",
+                "balance": "balance ยอดคงเหลือ"
+              }
+            },
+            "copilot": {
+              "title": "การใช้งาน GitHub Copilot",
+              "description": "AI credit ที่อ่านจากการลงชื่อเข้าใช้ Copilot CLI บนคอมพิวเตอร์นี้",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "aic",
+                "credits": "ai credits"
+              }
+            }
           }
         },
         "advanced": {
           "search": {
+            "a7002e1ac4": "updater ตัวอัปเดต",
             "e61ed8ab33": "updates อัปเดต",
+            "6576fce4d2": "troubleshooting แก้ไขปัญหา",
+            "79e0947e95": "support ทีมสนับสนุน",
+            "4383251647": "vpn",
+            "f98a60af11": "proxy",
+            "65bf6af262": "compatibility ความเข้ากันได้",
+            "621233008b": "http/1.1",
+            "f8ff125ebe": "http1",
+            "a0f71bd909": "http/2",
+            "4b4ae4345a": "http2",
+            "48a1c8f534": "http",
+            "4d44352eea": "network เครือข่าย",
+            "2b4d26d11e": "networking เครือข่าย",
             "e04e9db503": "advanced",
+            "585f56fae0": "ใช้ HTTP/1.1 สำหรับเครือข่าย Electron เมื่อ HTTP/2 ล้มเหลวหลัง proxy",
             "11eea3da72": "ความเข้ากันได้ของ HTTP/1.1"
           }
         },
         "agents": {
           "search": {
+            "719f53350c": "path",
+            "839e82c81f": "detect ตรวจหา",
+            "f622b8eb2a": "linux",
+            "d608654c03": "wsl",
+            "77c02fa3c3": "windows",
             "d2952dfd74": "location ตำแหน่ง",
+            "01926b9d8c": "กำหนดค่า agent เขียนโค้ด AI, agent เริ่มต้น และการแทนที่คำสั่ง",
             "bb9ad95777": "agent",
             "167daeb5e9": "command",
+            "be59907510": "override แทนที่",
             "f2932bf22b": "ตรวจพบ",
+            "e2b7c0dcd7": "github",
+            "66b6b82eb4": "awake ตื่น",
             "dbc8aca6b0": "sleep พัก",
+            "845ad9128a": "power พลังงาน",
             "affbf130f6": "กำลังทำงาน",
+            "0d1c334987": "lid ฝาเครื่อง",
+            "ff8de8a2ad": "display จอแสดงผล",
+            "6984d4291a": "status สถานะ",
             "ea71995548": "remove นำออก",
+            "c1317fe641": "restore กู้คืน",
+            "5963143e00": "settings การตั้งค่า",
+            "042c551bc5": "config",
             "7e15b89f6e": "server เซิร์ฟเวอร์",
+            "ff457e1e7b": "daemon",
             "9f3becc4e8": "shared",
             "34337ed5c7": "isolate แยก",
+            "9a84e65118": "agents overview ภาพรวม agent",
+            "be7ea3553b": "tab แท็บ",
+            "6956646a1e": "title ชื่อ",
+            "32836788b0": "generated title ชื่อที่สร้าง",
+            "966890236d": "name ชื่อ",
+            "848dcae8d3": "generated สร้างอัตโนมัติ",
+            "52115d0d7c": "auto อัตโนมัติ",
+            "5784ae8c43": "rename เปลี่ยนชื่อ",
+            "8a17fd6026": "stable คงที่",
+            "a79d266f71": "session เซสชัน",
+            "afbf35be68": "stable session เซสชันคงที่",
+            "agentRuntimeDescription": "เลือกว่าจะตรวจหาและเปิด agent บน Windows หรือใน WSL โดยค่าเริ่มต้น",
             "runtime": "runtime",
+            "agentLocation": "agent location ตำแหน่ง agent",
+            "installedAgentsWsl": "installed agents in wsl agent ที่ติดตั้งใน wsl",
             "permission": "permission",
+            "permissions": "permissions สิทธิ์",
+            "yolo": "yolo",
+            "manual": "manual ด้วยตนเอง",
             "checks": "checks",
+            "1523c4190f": "runtime ของ agent",
             "788559d398": "สิทธิ์ของ agent"
           }
         },
         "appearance": {
           "search": {
             "4d5b9427b5": "เมื่อเปิด การปิดหน้าต่างจะให้ Orca ทำงานต่อใน system tray แทนการออก บน Linux หากยืนยัน system tray ไม่ได้ จะย่อหน้าต่างแทน",
+            "468448bba4": "watercolor สีน้ำ",
+            "f586abfa35": "blue น้ำเงิน",
+            "651f35b2c6": "switcher ตัวสลับ",
+            "e5bc35d59e": "window หน้าต่าง",
             "d18b54ca90": "dock",
+            "1f2880a9d5": "orca",
+            "2cfb3420c0": "app icon ไอคอนแอป",
             "e80c2af428": "เลือกไอคอนแอปที่แสดงใน Dock และตัวสลับหน้าต่าง",
+            "839fb1e3ed": "toolbox",
+            "6cf5f54ce1": "button ปุ่ม",
             "5bff6a2ef0": "แถบด้านข้าง",
+            "5e5b8878bf": "phone โทรศัพท์",
+            "74618577c7": "mobile มือถือ",
             "682293cadf": "แสดงปุ่ม Orca Mobile ที่ด้านบนของแถบด้านข้างซ้าย",
+            "4c920ab2d1": "schedule กำหนดเวลา",
+            "58f4e22fa2": "automation ระบบอัตโนมัติ",
+            "b186f3cefb": "automations ระบบอัตโนมัติ",
+            "ae13a0d340": "แสดงปุ่มระบบอัตโนมัติที่ด้านบนของแถบด้านข้างซ้าย",
+            "6b846424cc": "linear",
+            "2ee4810f38": "github",
+            "0d5a74b606": "tasks งาน",
+            "9a248333c7": "แสดงปุ่มงานที่ด้านบนของแถบด้านข้างซ้าย",
+            "a895d0f938": "brand แบรนด์",
+            "51f957ce39": "name ชื่อ",
+            "36e006efc1": "app แอป",
+            "bed343b03e": "titlebar แถบชื่อเรื่อง",
+            "18b4c4c30b": "แสดง Orca ในแถบชื่อเรื่อง",
             "c1bca1885a": "file explorer ตัวสำรวจไฟล์",
+            "9f2df826ac": "ignored ละเว้น",
+            "08c86bf58e": "gitignore",
             "bce3ac317a": "git",
+            "7164edf71a": "หรี่ไฟล์ที่ตรงกับ .gitignore ในตัวสำรวจไฟล์",
+            "2f12e1aa3a": "ui",
+            "5095258df2": "interface อินเทอร์เฟซ",
+            "fab91464dd": "ide",
             "8b36fb3f64": "typography",
             "a0e09aed9c": "typeface แบบอักษร",
+            "24094af355": "font ฟอนต์",
+            "07c7c38fac": "เลือกฟอนต์ที่ใช้ในอินเทอร์เฟซของ Orca",
+            "0c83659f48": "shortcut ปุ่มลัด",
+            "0952091186": "scale ขนาด",
+            "3ae5de6101": "zoom ซูม",
+            "adddb91a3d": "ปรับขนาดอินเทอร์เฟซของแอปทั้งหมด",
+            "3a9b69d734": "system ระบบ",
+            "44d873fd18": "light สว่าง",
+            "262fe1d24f": "dark มืด",
+            "0709c794f7": "เลือกลักษณะของ Orca ในหน้าต่างแอป",
             "71e06350b4": "ธีม",
+            "dc02c8759d": "workspace",
             "43cfba3b95": "server เซิร์ฟเวอร์",
+            "46d21eef62": "localhost",
+            "006e67b279": "ports พอร์ต",
+            "896eb53fd4": "status bar แถบสถานะ",
+            "0ececfa190": "แสดงพอร์ตของ workspace แบบสดในแถบสถานะ",
             "cf409b6c4d": "พอร์ต",
+            "cb1cc62cf8": "space พื้นที่",
             "90bdc043ea": "disk ดิสก์",
             "96b4fb0064": "terminal",
+            "4ddbde4999": "cpu",
             "4355f18ac6": "memory หน่วยความจำ",
+            "9c4d5f0894": "manager ตัวจัดการ",
+            "c690a15849": "resource ทรัพยากร",
+            "81ef5abc2f": "เปิด Resource Manager จากแถบสถานะเพื่อดู CPU หน่วยความจำ เซสชัน terminal และการใช้ดิสก์ของ workspace",
+            "fe192b060e": "host",
+            "f4997e0f8a": "connection การเชื่อมต่อ",
             "a278406ed5": "remote ระยะไกล",
             "6ecad74eb3": "ssh",
+            "f17d66d0d2": "แสดงสถานะการเชื่อมต่อ host ระยะไกลในแถบสถานะ",
+            "35565867cb": "moonshot",
+            "de586def95": "subscription แพ็กเกจ",
+            "00a028f25f": "usage การใช้งาน",
+            "40e5c3c285": "kimi",
+            "c927a155d5": "แสดงการใช้งานแพ็กเกจ Kimi ในแถบสถานะ",
+            "25e51b62ee": "rate limit",
+            "d9e7cef86f": "cookie",
+            "d16378a88f": "minimax",
+            "e46178eb1b": "แสดงการใช้งานแพ็กเกจ MiniMax ในแถบสถานะ",
+            "edbf0f63a0": "cost ค่าใช้จ่าย",
+            "afbb6a3767": "tokens",
+            "d77537b580": "opencode-go",
+            "a9d56852eb": "opencode",
+            "7f72de7cbe": "แสดงการใช้ token และค่าใช้จ่ายของ OpenCode Go ในแถบสถานะ",
+            "97957e374e": "openai",
+            "8dfd676c28": "codex",
+            "e9e4412545": "แสดงการใช้ token และค่าใช้จ่ายของ Codex ในแถบสถานะ",
+            "c9fe3a7876": "claude",
             "leftSidebarAppearance": {
               "tintDescription": "ใช้แถบด้านข้างซ้ายแบบค่าเริ่มต้นหรือแต้มสี หากต้องการให้ตาม terminal ให้เลือก Match Terminal เป็นธีมสว่างหรือมืด",
               "0a5d3677f0": "ลักษณะแถบด้านข้างซ้าย"
             },
             "showPinnedWorktreesInGroups": {
               "title": "แสดง worktree ที่ปักหมุดในรายการเดิมด้วย",
-              "description": "worktree ที่ปักหมุดจะอยู่ในส่วนที่ปักหมุดและแสดงใน ทั้งหมด, โปรเจกต์, สถานะ และ PR ด้วย"
+              "description": "worktree ที่ปักหมุดจะอยู่ในส่วนที่ปักหมุดและแสดงใน ทั้งหมด, โปรเจกต์, สถานะ และ PR ด้วย",
+              "workspace": "workspace",
+              "status": "status สถานะ"
             },
+            "d6c0a9e2f4": "grok",
+            "c5b9f8d1e3": "xai",
+            "zai": "zai",
+            "glm": "glm",
             "cursor": {
               "kw": {
                 "cursor": "cursor"
-              }
+              },
+              "34f2b8c539": "การใช้งาน Cursor"
             },
             "statusBarUsageFormat": {
               "template": "เทมเพลต",
@@ -7122,8 +7709,20 @@
             "4af9002a0c": "แสดงไฟล์ที่ Git ละเว้น",
             "19aa904233": "ไอคอนแอป",
             "9bc701a4d1": "แสดงปุ่มงาน",
+            "96e32c1118": "การใช้งาน MiniMax",
             "aff6e6afdf": "ฟอนต์ IDE",
-            "antigravityKeyword": "antigravity"
+            "antigravityKeyword": "antigravity",
+            "2804a920ad": "gemini",
+            "deepseek": "deepseek",
+            "balance": "balance ยอดคงเหลือ",
+            "copilot": {
+              "title": "การใช้งาน GitHub Copilot",
+              "kw": {
+                "copilot": "copilot",
+                "github": "github",
+                "aic": "ai credits"
+              }
+            }
           }
         },
         "auto": {
@@ -7135,6 +7734,8 @@
                 "40d21f2efc": "prompt",
                 "722551c5b3": "เทมเพลตคำสั่งตั้งชื่อ branch",
                 "3ef3cbe98c": "agent",
+                "7803423877": "auto อัตโนมัติ",
+                "55a1860e47": "rename เปลี่ยนชื่อ",
                 "ea94b9da8a": "เปลี่ยนชื่อ branch ที่สร้างอัตโนมัติตามงานเมื่อ agent เริ่มทำงาน",
                 "427f2cd1eb": "เปลี่ยนชื่อ branch และ worktree อัตโนมัติ"
               }
@@ -7143,9 +7744,15 @@
         },
         "browser": {
           "search": {
+            "854ef6ce83": "login",
+            "3910a41f32": "auth",
             "2e7f951773": "import นำเข้า",
+            "66dd641a47": "session เซสชัน",
             "a7a07d5415": "editor ตัวแก้ไข",
             "68d1db8929": "markdown",
+            "linkRoutingBackground": {
+              "tab": "tab แท็บ"
+            },
             "linkPlacement": {
               "group": "group กลุ่ม"
             },
@@ -7153,14 +7760,21 @@
               "terminal": "terminal",
               "chat": "chat แชต"
             },
+            "82ba1c80ea": "localhost",
+            "54f4ea55f7": "scale ขนาด",
+            "4a98ed195f": "zoom ซูม",
             "0628d5943b": "เครื่องมือค้นหาที่ใช้เมื่อพิมพ์ข้อความที่ไม่ใช่ URL ในแถบที่อยู่",
             "a942905148": "URL ที่เปิดเมื่อสร้างแท็บเบราว์เซอร์ใหม่ เว้นว่างเพื่อเปิดแท็บเปล่า",
+            "6f5199381e": "ports พอร์ต",
             "c4e3bf3282": "tabs แท็บ",
             "clientHostedRemote": {
-              "remote": "remote ระยะไกล"
+              "remote": "remote ระยะไกล",
+              "host": "host"
             },
             "sshWorkspaceRouting": {
-              "ssh": "ssh"
+              "ssh": "ssh",
+              "proxy": "proxy",
+              "network": "network เครือข่าย"
             },
             "f0eb09ce09": "การส่งต่อลิงก์",
             "5a70844e54": "เครื่องมือค้นหาเริ่มต้น",
@@ -7170,8 +7784,12 @@
           },
           "use": {
             "search": {
+              "96ce3d2de2": "auth",
+              "48557f639c": "login",
               "d5ad1f7aad": "import นำเข้า",
+              "02837ee497": "session เซสชัน",
               "2fb24d17db": "นำเข้า cookie จาก Chrome, Edge หรือเบราว์เซอร์อื่นเพื่อให้ agent ใช้การลงชื่อเข้าใช้ซ้ำได้",
+              "cee44fb442": "automation ระบบอัตโนมัติ",
               "9d97446873": "agent",
               "a7e82445fa": "ติดตั้ง skill Browser Use เพื่อให้ agent ใช้งานเบราว์เซอร์ของ Orca ได้",
               "9e2bfa1405": "นำเข้า cookie ของเบราว์เซอร์",
@@ -7197,6 +7815,8 @@
                 "0f29331fed": "arguments",
                 "18b6d38835": "agent, อาร์กิวเมนต์ CLI และเทมเพลตคำสั่งที่ปุ่ม AI แต่ละปุ่มของ Source Control ใช้",
                 "3c4e5e5938": "สูตรการดำเนินการ",
+                "542e1a00a7": "codex",
+                "f121bec167": "claude",
                 "0b946b2abe": "เพิ่มสูตรการดำเนินการสำหรับ commit, pull request, ชื่อ branch และการแก้ไขใน Source Control",
                 "24dbdfca78": "แสดงการดำเนินการ AI ของ Source Control"
               }
@@ -7206,6 +7826,7 @@
         "computer": {
           "use": {
             "search": {
+              "798be54d7e": "automation ระบบอัตโนมัติ",
               "c3c3d70b5e": "Computer Use"
             }
           }
@@ -7214,12 +7835,16 @@
           "permissions": {
             "search": {
               "bbf543a3a1": "Full Disk Access",
-              "2270ccff3f": "privacy ความเป็นส่วนตัว"
+              "7f145a3984": "window หน้าต่าง",
+              "5610022e1e": "automation ระบบอัตโนมัติ",
+              "2270ccff3f": "privacy ความเป็นส่วนตัว",
+              "a98aa11a9c": "permissions สิทธิ์"
             }
           }
         },
         "experimental": {
           "search": {
+            "0d24759f14": "experimental ทดลอง",
             "agentHibernation": {
               "agent": "agent",
               "agents": "agents agent",
@@ -7227,6 +7852,9 @@
               "sleep": "sleep พัก",
               "terminal": "terminal",
               "title": "พัก agent"
+            },
+            "newWorktreeCardStyle": {
+              "status": "status สถานะ"
             },
             "6b5a56ac35": "สัตว์เลี้ยงเคลื่อนไหวลอยอยู่ที่มุมขวาล่าง",
             "87d99e634b": "สัตว์เลี้ยง",
@@ -7245,6 +7873,7 @@
             "sharedCodexServers": {
               "title": "เซิร์ฟเวอร์ Codex ที่ใช้ร่วมกัน",
               "description": "แชต Codex ที่ตั้งค่าเหมือนกันจะใช้โปรเซสเบื้องหลังเดียวร่วมกัน แทนการเริ่มหนึ่งโปรเซสต่อแชต",
+              "codex": "codex",
               "memory": "memory หน่วยความจำ"
             },
             "activityCenter": {
@@ -7259,6 +7888,7 @@
         "floating": {
           "workspace": {
             "search": {
+              "94f4d013c8": "status bar แถบสถานะ",
               "884e5e6132": "markdown",
               "6410fe83d8": "terminal",
               "0eb607e5ef": "workspace ลอย"
@@ -7267,14 +7897,22 @@
         },
         "general": {
           "search": {
+            "b65665703a": "support ทีมสนับสนุน",
+            "06ea5a69a6": "github",
             "36a72f0d9e": "ให้ดาว Orca บน GitHub",
+            "95b63edde7": "claude",
+            "3462308bd3": "tokens",
+            "660528b048": "cost ค่าใช้จ่าย",
             "0efc9d96ad": "prompt",
             "9e86ccd05c": "version เวอร์ชัน",
             "baa263d6d8": "agents agent",
             "dbeb1f348e": "command",
             "88d3df9ce9": "terminal",
+            "fb4f338a3d": "path",
             "924a660a78": "cli",
             "327e3fa70d": "Orca CLI",
+            "fb84767421": "switch สลับ",
+            "2a254b725e": "tab แท็บ",
             "d05f629d2c": "markdown",
             "3ca5ab78a5": "code โค้ด",
             "716a4dfb1f": "แสดงภาพรวม minimap เมื่อแก้ไขไฟล์",
@@ -7285,18 +7923,25 @@
             "ecb9415c80": "รูปแบบที่ใช้แสดง git diff โดยค่าเริ่มต้น",
             "146728ac2c": "delay หน่วงเวลา",
             "8ea61ad55c": "ระยะเวลาที่ Orca รอหลังการแก้ไขครั้งล่าสุดก่อนบันทึกอัตโนมัติ",
+            "c56cb6f1c2": "network เครือข่าย",
+            "3566fce83f": "localhost",
+            "20b711ac9e": "proxy",
             "6c2ce8457c": "file explorer ตัวสำรวจไฟล์",
             "0cb3d94f00": "cursor",
             "e1ee631696": "editor ตัวแก้ไข",
             "a916662068": "เลือกแอปที่ใช้ได้จากเมนู Open in ของ workspace",
+            "7edf4f69e2": "automation ระบบอัตโนมัติ",
             "84c67d0108": "delete ลบ",
             "b9cffd374d": "สร้าง workspace ในโฟลเดอร์ย่อยที่ตั้งชื่อตาม repo",
+            "7baf524b04": "workspace",
             "d0bc793689": "ไดเรกทอรีหลักที่ใช้สร้างโฟลเดอร์ workspace",
             "4497e2e2bb": "แสดงเส้นใต้และคำแนะนำการสะกดของเบราว์เซอร์ขณะแก้ไข Rich Markdown",
             "005be5c699": "ตัดบรรทัดยาวในตัวแก้ไขไฟล์แทนการเลื่อนแนวนอน",
             "collapseUnchangedDesc": "แสดงเฉพาะบรรทัดที่เปลี่ยนและบริบทรอบข้างเล็กน้อยใน diff ของไฟล์ โดยซ่อนส่วนที่เหลือไว้ในแถบที่ขยายได้ diff ของ View All Changes จะยุบแบบนี้เสมอ",
             "externalWorktrees": "worktree ภายนอก",
+            "editorFontKw": "font ฟอนต์",
             "runtime": "runtime",
+            "wsl": "wsl",
             "sidebar": "แถบด้านข้าง",
             "terminal": "terminal",
             "agent": "agent",
@@ -7319,6 +7964,8 @@
         },
         "git": {
           "search": {
+            "d088806071": "github",
+            "b7e52124c7": "rate limit",
             "2b4a72885d": "header rate limit ของ GitLab CLI REST ปัจจุบันเมื่อมี",
             "1139f61512": "rate limit ปัจจุบันของ GitHub CLI REST, Search และ GraphQL",
             "769ddd7f81": "custom กำหนดเอง",
@@ -7338,20 +7985,33 @@
         },
         "input": {
           "search": {
+            "26c83b06c5": "linux",
             "874d88f4a6": "เปิดโดยค่าเริ่มต้นบน Linux และ macOS โดย Linux ใช้คลิปบอร์ด selection ของระบบ แพลตฟอร์มอื่นใช้บัฟเฟอร์ส่วนตัว",
             "0e98af0293": "วางจากข้อความที่เลือกด้วยคลิกกลาง"
           }
         },
         "integrations": {
           "search": {
+            "faa0b5a0d9": "api key",
+            "7319e3015b": "linear",
+            "20540996ef": "credentials ข้อมูลรับรอง",
             "8c568d761c": "pull request",
-            "371ee914d2": "merge request"
+            "371ee914d2": "merge request",
+            "b79c21bd42": "github"
           }
         },
         "jira": {
           "integration": {
             "card": {
               "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
+            }
+          }
+        },
+        "machine": {
+          "name": {
+            "search": {
+              "rename": "rename เปลี่ยนชื่อ",
+              "name": "name ชื่อ"
             }
           }
         },
@@ -7365,20 +8025,32 @@
           },
           "pane": {
             "search": {
+              "ad08035c5f": "phone โทรศัพท์",
+              "6cd2bfdb0e": "restore กู้คืน",
               "b34ad5b3a7": "terminal",
+              "6db86f445f": "mobile มือถือ",
               "1e711aca11": "เมื่อออกจากแอปมือถือ",
               "126afc5dbd": "remote ระยะไกล",
+              "87711f4b8f": "vpn",
+              "a023683767": "interface อินเทอร์เฟซ",
+              "7b37c2e557": "network เครือข่าย",
               "4a0c826f3d": "code โค้ด"
             }
           },
           "settings": {
             "search": {
+              "b730ff7049": "app แอป",
               "7e801801ac": "remote ระยะไกล",
               "59b1d75fd1": "code โค้ด",
+              "f4ed142753": "phone โทรศัพท์",
+              "f213400800": "mobile มือถือ",
               "671eb4173c": "ควบคุม terminal และ agent จากโทรศัพท์",
               "ffd52a96e4": "มือถือ",
               "682293cadf": "แสดงปุ่ม Orca Mobile ที่ด้านบนของแถบด้านข้างซ้าย",
+              "74618577c7": "mobile มือถือ",
+              "5e5b8878bf": "phone โทรศัพท์",
               "5bff6a2ef0": "แถบด้านข้าง",
+              "6cf5f54ce1": "button ปุ่ม",
               "b305668a18": "แสดงปุ่ม Orca Mobile"
             }
           }
@@ -7387,6 +8059,8 @@
           "search": {
             "c638ae989d": "terminal",
             "7fa07e9600": "agent",
+            "72539aede4": "system ระบบ",
+            "host": "host",
             "remote": "remote ระยะไกล",
             "ssh": "ssh",
             "b8bf5471d1": "permission",
@@ -7401,13 +8075,17 @@
         },
         "orchestration": {
           "search": {
+            "f278fd04db": "codex",
+            "32c5098e7b": "claude",
             "13ba5c6cbd": "agents agent",
             "abafc3f10f": "Agent orchestration"
           }
         },
         "privacy": {
           "search": {
+            "1686c07fee": "support ทีมสนับสนุน",
             "ead1deded2": "share แชร์",
+            "79c319948b": "usage การใช้งาน",
             "10124159f1": "privacy ความเป็นส่วนตัว",
             "a966af0840": "ความเป็นส่วนตัวและ telemetry",
             "6776226be7": "แชร์ข้อมูลการใช้งานแบบไม่ระบุตัวตน"
@@ -7417,6 +8095,7 @@
           "commands": {
             "search": {
               "89d2a9ad9f": "repo",
+              "d07d130849": "shortcut ปุ่มลัด",
               "0073cf8ce9": "terminal",
               "fecb031823": "command",
               "915776ccfa": "Quick Commands"
@@ -7426,6 +8105,7 @@
         "repository": {
           "search": {
             "603c68b68c": "orca.yaml",
+            "9dc60d7f6d": "github",
             "c00a549e03": "เลือกลักษณะการทำงานเริ่มต้นเมื่อมีสคริปต์ setup",
             "5e9445bbfd": "authoritative",
             "f1e1bfa89f": "source แหล่งที่มา",
@@ -7442,8 +8122,10 @@
             "343f0a508c": "mcp",
             "3c180a251c": "link ลิงก์",
             "c06adcf136": "symlink",
+            "ed885e589f": "path ที่จะสร้างจาก checkout หลักลงใน worktree ที่สร้างใหม่",
             "fff8834983": "prompt",
             "fa3131f223": "model",
+            "130d76dc16": "rename เปลี่ยนชื่อ",
             "5ff7fe1ade": "pull request",
             "3067595d82": "delete ลบ",
             "4f3c0230c2": "sparse",
@@ -7453,16 +8135,19 @@
             "a1f3a2bd47": "ไอคอนและสีของโปรเจกต์ที่ใช้ในแถบด้านข้างและแท็บ",
             "883aad2801": "รายละเอียดการแสดงผลเฉพาะโปรเจกต์สำหรับแถบด้านข้างและแท็บ",
             "projectRuntimeDescription": "เลือกว่าโปรเจกต์นี้จะทำงานบน Windows หรือ WSL",
+            "login": "login",
             "externalWorktrees": "worktree ภายนอก",
             "externalWorktreesDescription": "แทนที่การแสดง worktree ที่สร้างนอก Orca สำหรับโปรเจกต์นี้",
             "sidebar": "แถบด้านข้าง",
             "upstream": "upstream",
             "origin": "origin",
             "runtime": "runtime",
+            "wsl": "wsl",
             "0fe07b9e90": "ไอคอนโปรเจกต์",
             "810b9f4106": "สคริปต์ setup",
             "355868ac19": "preset ของ sparse checkout",
             "2e216fbad2": "ตำแหน่ง worktree",
+            "ea22e2187e": "path ที่ใช้ร่วมกันของ worktree",
             "aced2fc1be": "คำสั่ง issue ของ GitHub แบบกำหนดเอง",
             "7a89e2dc09": "runtime ของโปรเจกต์",
             "b1b5a4139d": "config ของ MCP",
@@ -7485,8 +8170,10 @@
         },
         "shortcuts": {
           "search": {
+            "ca6a0c2df7": "shortcut ปุ่มลัด",
             "groupShortcut": "ปุ่มลัด {{value0}}",
             "0f8cb15582": "agent",
+            "f1adebbe8c": "shell",
             "7e3fc707aa": "terminal",
             "ebd7d81e1d": "เลือกว่า Orca หรือ terminal ที่โฟกัสอยู่จะได้รับปุ่มลัดเมื่อซ้ำกัน",
             "d6b5c7dd6d": "ปุ่มลัดใน terminal"
@@ -7494,16 +8181,25 @@
         },
         "ssh": {
           "search": {
+            "237b391f7c": "connection การเชื่อมต่อ",
             "7efd17e816": "ssh",
+            "5220501141": "config",
             "3b12e064a4": "import นำเข้า",
             "f9493b80c0": "server เซิร์ฟเวอร์",
+            "8fb1cc87cc": "host",
             "d4bcd497c7": "remote ระยะไกล",
             "50416e3809": "ทดสอบการเชื่อมต่อ"
           }
         },
         "tasks": {
           "search": {
+            "44083ae418": "display จอแสดงผล",
+            "412ec3c702": "linear",
+            "c10ac2125e": "github",
             "3d81c26d78": "source แหล่งที่มา",
+            "cf0e3e0c2f": "provider ผู้ให้บริการ",
+            "2ec54bee51": "tasks งาน",
+            "apiKey": "api key",
             "12d2fdff3c": "ผู้ให้บริการงาน"
           }
         },
@@ -7511,16 +8207,31 @@
           "clipboard": {
             "search": {
               "d106f44fb4": "remote ระยะไกล",
-              "043b32faa1": "ssh"
+              "043b32faa1": "ssh",
+              "cf83ac3dbd": "linux",
+              "664789b73a": "auto อัตโนมัติ",
+              "grok": "grok",
+              "eacb392fe3": "อนุญาตให้ TUI เขียนคลิปบอร์ด (OSC 52)",
+              "5639f17c59": "คัดลอกเมื่อเลือก"
             }
           },
           "search": {
+            "d8bd6182b8": "override แทนที่",
+            "3023e01415": "แทนที่สีของ terminal ทีละสี",
             "6eaf7ee0e4": "cursor",
+            "77201c0bb2": "ซ่อนเคอร์เซอร์เมาส์ขณะพิมพ์ใน terminal",
+            "4655567c37": "ระยะขอบแนวตั้งรอบตาราง terminal เป็นพิกเซล",
+            "75691e4911": "ระยะขอบแนวนอนรอบตาราง terminal เป็นพิกเซล",
             "4f7f8f28ca": "transparency ความโปร่งใส",
             "71eb45e293": "blur เบลอ",
+            "0838b3717b": "window หน้าต่าง",
+            "4c643695aa": "ควบคุมความโปร่งใสของพื้นหลัง terminal",
             "f66a7cf715": "terminal",
             "3982d88725": "history ประวัติ",
             "9f2dda133c": "pty",
+            "f35400f7e8": "daemon",
+            "10f9fb6fea": "settings การตั้งค่า",
+            "2ade3ea490": "config",
             "fd752b3cac": "import นำเข้า",
             "a979df0083": "นำเข้าจาก Ghostty",
             "warp_import": {
@@ -7531,27 +8242,86 @@
               "title": "นำเข้าจาก YAML",
               "keyword_custom": "custom กำหนดเอง"
             },
+            "9bd7229927": "Option เป็น Alt",
             "56fff3d113": "memory หน่วยความจำ",
+            "rows": "แถว",
+            "f7d56b6281": "จำนวนแถวที่เก็บไว้ใน terminal บนเดสก์ท็อป",
+            "411229c636": "light สว่าง",
+            "1dee533bd9": "เลือกธีมที่ใช้เมื่อ Orca อยู่ในโหมดสว่าง",
+            "match_dark_mode_title": "ตามโหมดมืด",
+            "f785374072": "dark มืด",
+            "13f6310dd3": "เลือกธีม terminal ที่ใช้ในโหมดมืด",
+            "18dd5026c6": "ความทึบที่ใช้กับบานหน้าต่างที่ไม่ได้ใช้งานอยู่",
+            "d4f7d1ce5c": "ความทึบของเคอร์เซอร์ terminal",
+            "a27f6edf52": "ใช้เคอร์เซอร์รูปแบบที่เลือกแบบกะพริบ",
+            "b03d01fd49": "เคอร์เซอร์กะพริบ",
+            "275a9d6395": "ลักษณะเคอร์เซอร์เริ่มต้นของบานหน้าต่าง terminal ใน Orca",
+            "1abcf4d7de": "linux",
             "db82cb13b0": "gpu",
             "103cdb862f": "typography",
             "7341e3d00e": "line height ความสูงบรรทัด",
+            "b0bb76ae6b": "font ฟอนต์",
+            "0fe0073f0c": "ขนาดฟอนต์เริ่มต้นของ terminal สำหรับบานหน้าต่างใหม่และการอัปเดตสด",
+            "scrollSpeed": {
+              "description": "ปรับ scrollback ปกติของ terminal การเลื่อนเร็วด้วยปุ่มปรับแต่ง และความเร็วล้อเมาส์ของ TUI แบบเต็มหน้าจอ",
+              "dd481aaad2": "ความเร็วการเลื่อน"
+            },
+            "theme_target": {
+              "329882bdda": "โหมดธีม"
+            },
             "39ea7c0d28": "terminal",
             "command": "command",
             "agent": "agent",
             "prompt": "prompt",
+            "d31ed1ac1c": "rcfile",
+            "d9e29543a1": "wrapper",
+            "50ba80b6dd": "login",
             "36ba1a1357": "args",
             "5304b12d5c": "arguments",
+            "7c3ede6f12": "nushell",
+            "bf09070e31": "bash",
+            "d26257a80d": "zsh",
+            "454df22a5e": "fish",
+            "ddd5efe113": "shell",
+            "1733ccd3e9": "shell ของ terminal",
+            "kitty_import": "นำเข้าจาก Kitty",
+            "10344a316c": "ตัวคั่นคำ",
+            "b1061a2826": "การเร่งด้วย GPU",
+            "8afdce471f": "ขนาดฟอนต์",
+            "990137dab4": "รูปร่างเคอร์เซอร์",
+            "edd38f8bb8": "แถวของ scrollback",
+            "ee9665265e": "ธีมมืด",
+            "9b41f4be64": "ความทึบของพื้นหลัง",
+            "317af36f37": "ความทึบของเคอร์เซอร์",
+            "e3dae5017c": "ligature ของฟอนต์",
             "c1794a43d7": "ความสูงบรรทัด",
+            "7fabc609fa": "น้ำหนักฟอนต์",
+            "9d81f938fd": "ซ่อนเมาส์ขณะพิมพ์",
+            "a5e5d2bca5": "สีที่แทนที่",
+            "cfdaed8dae": "ระยะขอบแนวนอน",
+            "6e795fc619": "ความทึบของบานหน้าต่างที่ไม่ได้ใช้งาน",
             "bf8746544c": "จัดการเซสชัน",
-            "651c993c32": "ชุดฟอนต์"
+            "e4d3288a81": "ธีมสว่าง",
+            "3fdccf0277": "ระยะขอบแนวตั้ง",
+            "651c993c32": "ชุดฟอนต์",
+            "64f6b4fdf6": "โฟกัสตามเมาส์",
+            "77d9f9cd55": "ควบคุมเส้นแบ่งระหว่างบานหน้าต่างในโหมดสว่าง",
+            "9c32726f47": "ควบคุมเส้นแบ่งระหว่างบานหน้าต่างในโหมดมืด",
+            "e58d4040d0": "ความหนาของเส้นแบ่งบานหน้าต่าง",
+            "9ae234eae2": "ความหนาของเส้นแบ่ง",
+            "88f3d1cec0": "สีเส้นแบ่งโหมดมืด",
+            "18a9f63aff": "สีเส้นแบ่งโหมดสว่าง"
           }
         },
         "voice": {
           "pane": {
             "search": {
+              "2d206de105": "api key",
+              "04c25a6fb0": "openai",
               "080202facb": "model",
               "microphoneTitle": "ไมโครโฟน",
               "modelMemoryKeyword": "memory หน่วยความจำ",
+              "7f5a2416a6": "โมเดลเสียงพูด",
               "ffaa3efe7c": "การถอดเสียงของ OpenAI"
             }
           }
@@ -7590,6 +8360,7 @@
               "cards": {
                 "c90f2ef419": "ตรวจสอบอีกครั้ง",
                 "3e7c10d286": "กำลังทดสอบ...",
+                "e2ff968276": "เชื่อมต่อ Jira",
                 "account_scope_prefix": "ขอบเขตบัญชี",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
               }
@@ -7629,6 +8400,7 @@
           "9b02917027": "รีเซ็ตเป็นค่าเริ่มต้น"
         },
         "AgentRuntimeSetting": {
+          "label": "runtime ของ agent",
           "wsl": "WSL",
           "loadingWsl": "กำลังโหลด WSL",
           "wslUnavailable": "WSL ใช้ไม่ได้บนเครื่องนี้"
@@ -7668,7 +8440,8 @@
                 }
               },
               "search": {
-                "title": "Linear"
+                "title": "Linear",
+                "linear": "linear"
               }
             }
           }
@@ -7716,7 +8489,8 @@
           "tab": "แท็บ"
         },
         "PluginDevelopmentSection": {
-          "remove": "นำออก"
+          "remove": "นำออก",
+          "add": "เพิ่ม path"
         },
         "PluginMarketplaceBrowser": {
           "refreshing": "กำลังรีเฟรช…",
@@ -7733,8 +8507,12 @@
           }
         },
         "LinearAgentSkillGuide": {
+          "manageKeys": "จัดการ key",
           "setupChecking": "กำลังตรวจสอบ…",
           "c5cd02806b": "แหล่งงาน"
+        },
+        "TaskSourceLinearSetup": {
+          "manageAccess": "จัดการ key"
         },
         "TaskSourceProviderCard": {
           "statusChecking": "กำลังตรวจสอบ…",
@@ -7763,10 +8541,15 @@
         },
         "orcaAccount": {
           "account": "บัญชี Orca",
-          "signOut": "ลงชื่อออก"
+          "signOut": "ลงชื่อออก",
+          "keywordAccount": "account บัญชี",
+          "keywordLogin": "login",
+          "keywordSignIn": "sign in ลงชื่อเข้าใช้"
         },
         "automations": {
           "title": "ระบบอัตโนมัติ",
+          "keywordAutomations": "automations ระบบอัตโนมัติ",
+          "keywordSchedule": "schedule กำหนดเวลา",
           "keywordAgent": "agent",
           "d92f253d2d": "แสดงปุ่มระบบอัตโนมัติ"
         },
@@ -7802,6 +8585,7 @@
           "custom": "กำหนดเอง"
         },
         "CursorAccountsSection": {
+          "title": "เคอร์เซอร์",
           "loading": "กำลังโหลด…",
           "planTotal": "แพ็กเกจ",
           "usageLabel": "การใช้งาน"
@@ -7824,7 +8608,8 @@
             "keywordSsh": "ssh"
           },
           "kind": {
-            "terminalLease": "terminals terminal"
+            "terminalLease": "terminals terminal",
+            "automation": "automations ระบบอัตโนมัติ"
           }
         },
         "sshHostServer": {
@@ -7842,6 +8627,10 @@
         "SettingsHostScopePicker": {
           "label": "host"
         },
+        "wslHostsExperimental": {
+          "keywordWsl": "wsl",
+          "keywordLinux": "linux"
+        },
         "wslHosts": {
           "title": "host WSL",
           "add": "เพิ่ม distro WSL",
@@ -7856,6 +8645,7 @@
         "SshPaneToolbar": {
           "selected": "เลือก {{count}} รายการ",
           "clear": "ล้าง",
+          "removeSelected": "นำออก {{count}} รายการ",
           "hostCount_one": "{{count}} host",
           "hostCount_other": "{{count}} host"
         },
@@ -7867,6 +8657,7 @@
           "details": "รายละเอียด",
           "address": "ที่อยู่",
           "copyError": "คัดลอกข้อผิดพลาด",
+          "remove": "นำออก…",
           "connecting": "กำลังเชื่อมต่อ…",
           "thisComputer": "คอมพิวเตอร์เครื่องนี้",
           "updateAll": "อัปเดตทั้งหมด",
@@ -7890,14 +8681,23 @@
         "OrchestrationSkillPromptDialog": {
           "f08d45293d": "คัดลอกคำสั่ง"
         },
+        "claudeSubagentNavigation": {
+          "search": {
+            "shortcut": "shortcut ปุ่มลัด"
+          }
+        },
         "AppearanceInterfaceSection": {
           "pluginIconTheme": {
             "builtIn": "มีในตัว"
-          }
+          },
+          "lightTheme": "ธีมสว่าง",
+          "darkTheme": "ธีมมืด"
         },
         "editorTypography": {
           "fontSizeUnit": "px",
           "lineHeightAuto": "อัตโนมัติ",
+          "ligaturesAutoEnabled": "อัตโนมัติ - เปิดสำหรับ \"{{value0}}\"",
+          "ligaturesAutoDisabled": "อัตโนมัติ - ปิดสำหรับ \"{{value0}}\"",
           "ligaturesOff": "ปิด",
           "ligaturesAuto": "อัตโนมัติ",
           "ligaturesOn": "เปิด",
@@ -7905,10 +8705,15 @@
           "typographyKw": "typography",
           "lineHeightKw": "line height ความสูงบรรทัด"
         },
+        "TerminalConfigImportModal": {
+          "kitty_title": "นำเข้าจาก Kitty"
+        },
         "StatusBarUsageFormatSetting": {
           "reset": "รีเซ็ต"
         },
         "DeepSeekAccountsSection": {
+          "title": "DeepSeek API",
+          "subtitle": "ติดตามยอดเงินเติมล่วงหน้าของ DeepSeek API ในแถบสถานะและบนมือถือ",
           "keyTitle": "API key",
           "notSaved": "ยังไม่บันทึก",
           "replace": "แทนที่",
@@ -7946,6 +8751,7 @@
             "draftMoreActions": "การดำเนินการเพิ่มเติมของ {{value0}}"
           },
           "PortsPanel": {
+            "17bea6e391": "localhost",
             "e740075063": "นำออก",
             "b3548e59f4": "แก้ไข",
             "fe2730d050": "คัดลอก {{value0}}",
@@ -7984,6 +8790,7 @@
             "pushRecovery": {
               "03d238218c": "รายละเอียด"
             },
+            "rebaseContinue": "ดำเนินการต่อ",
             "rebaseStepUnreadableShort": "ตรวจหาไม่สำเร็จ",
             "rebaseRetryInspect": "ลองอีกครั้ง",
             "scopeNone": "ไม่มี",
@@ -8010,6 +8817,11 @@
                 "1e53e45072": "คัดลอกแล้ว",
                 "5e6e5a13fa": "มุมมอง",
                 "sendComment": "ส่ง"
+              },
+              "review": {
+                "auth_required": {
+                  "title": "เชื่อมต่อ {{provider}}"
+                }
               },
               "runTime": {
                 "justNow": "เมื่อสักครู่"
@@ -8181,13 +8993,19 @@
         },
         "ThemeStep": {
           "b3a99a2d29": "หน้าต่าง",
+          "ab2a583a97": "เคอร์เซอร์",
           "248c812283": "นำเข้า",
           "ad192706e6": "สว่าง",
           "fa7b673ea9": "มืด",
-          "827ea7b4a2": "ตามระบบ"
+          "827ea7b4a2": "ตามระบบ",
+          "906c4373fe": "settings การตั้งค่า"
         },
         "WindowsTerminalStep": {
-          "wsl": "WSL"
+          "powerShell": "PowerShell",
+          "commandPrompt": "Command Prompt",
+          "gitBash": "Git Bash",
+          "wsl": "WSL",
+          "rightClickPasteDescription": "คลิกขวาเพื่อวางจากคลิปบอร์ด Ctrl+คลิกขวาเพื่อเปิดเมนูบริบท"
         }
       },
       "new": {
@@ -8201,12 +9019,14 @@
             "0c9e668e3a": "ล้าง",
             "6f07a18604": "ชื่อ",
             "2e4c7c95fe": "branch",
+            "2cfc6be192": "GitLab",
             "7a47af0565": "Linear",
             "0a180280bd": "GitHub",
             "26824f60dd": "ทั้งหมด",
             "unavailable": "ใช้งานไม่ได้",
             "openSettings": "การตั้งค่า",
             "retryJira": "ลองอีกครั้ง",
+            "jiraMode": "Jira",
             "emoji": "อีโมจิ",
             "loadingLinearIssue": "กำลังโหลด issue ของ Linear…"
           },
@@ -8225,6 +9045,7 @@
       },
       "mobile": {
         "MobileHero": {
+          "a8fb43cf1c": "ดำเนินการต่อ",
           "b622eba64d": "กลับ",
           "010dddcf27": "คัดลอกรหัสจับคู่",
           "dfd2aa9d5d": "เครือข่าย",
@@ -8356,7 +9177,8 @@
             "ce7d5d3a18": "branch ฐาน"
           },
           "WorkbenchAnimatedVisual": {
-            "99f5224f1e": "แก้ไข"
+            "99f5224f1e": "แก้ไข",
+            "000106adfe": "claude"
           },
           "agent": {
             "capability": {
@@ -8402,6 +9224,9 @@
             "fa809e8ada": "เปิด Privacy & Security ของ macOS แล้ว",
             "bfa3402305": "ขอสิทธิ์ไม่ได้",
             "c566bca278": "Full Disk Access"
+          },
+          "FeatureWallTourSurface": {
+            "continue": "ดำเนินการต่อ"
           }
         },
         "tips": {
@@ -9057,6 +9882,7 @@
         "markup": {
           "clear": "ล้างทั้งหมด",
           "drawHintDismiss": "เข้าใจแล้ว",
+          "fontSize": "ขนาดฟอนต์",
           "redo": "ทำซ้ำ",
           "undo": "เลิกทำ"
         }
@@ -9183,7 +10009,8 @@
           "e9f3a7b1c0": "pull request",
           "c7d1e5f9a8": "GitHub",
           "c4e8f1a2b9": "MR",
-          "b3d7e0f1a8": "merge request"
+          "b3d7e0f1a8": "merge request",
+          "91b5c8d7e6": "GitLab"
         }
       }
     },
@@ -9255,6 +10082,9 @@
           "theme": "ลักษณะที่ปรากฏ",
           "notifications": "การแจ้งเตือน",
           "integrations": "การผสานรวม"
+        },
+        "actions": {
+          "continue": "ดำเนินการต่อ"
         }
       },
       "theme": {
@@ -9283,6 +10113,9 @@
       "install": {
         "cliRecheck": "ตรวจสอบอีกครั้ง",
         "openAgentSettings": "เปิดการตั้งค่า"
+      },
+      "failureWords": {
+        "usageLimitWindowSession": "session เซสชัน"
       },
       "taskList": {
         "title": "งาน",
@@ -9313,6 +10146,7 @@
         "optionValue": {
           "none": "ไม่มี",
           "off": "ปิด",
+          "fast": "เร็ว",
           "minimal": "Minimal"
         },
         "agents": "agent",
@@ -9324,6 +10158,7 @@
       "tool": {
         "failedCount": "{{value0}} ล้มเหลว",
         "row": {
+          "editing": "กำลังแก้ไข",
           "added": "เพิ่มแล้ว",
           "task": "งาน"
         }
@@ -9388,6 +10223,9 @@
         "retry": "ลองอีกครั้ง",
         "showLessRows": "แสดงน้อยลง",
         "moreRows": "+{{value0}} รายการ"
+      },
+      "interruptedContinue": {
+        "continue": "ดำเนินการต่อ"
       },
       "resumeCommand": {
         "replace": "แทนที่"
@@ -9576,11 +10414,17 @@
         "search": {
           "remote": "remote ระยะไกล",
           "ssh": "ssh"
+        },
+        "claudeCodeThemeSync": {
+          "claude": "claude"
         }
       },
       "nativeChat": {
+        "shellEnvSearchProxy": "proxy",
         "usageLimitContinueSearchReset": "reset รีเซ็ต",
         "usageLimitContinueUnsupported": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการตั้งค่านี้ที่นั่น",
+        "idleCompactionSearchUsage": "usage การใช้งาน",
+        "claudeArtifactToolSearchTokens": "tokens",
         "openedPullRequestsSearchPr": "PR",
         "ciResultLinesSearchChecks": "checks",
         "ciResultLinesSearchPr": "PR",
@@ -9682,6 +10526,7 @@
         "reset": "รีเซ็ต",
         "modeAuto": "อัตโนมัติ",
         "modeOff": "ปิด",
+        "styleUnderline": "ขีดเส้นใต้",
         "styleNone": "ไม่มี"
       }
     },
@@ -9691,6 +10536,7 @@
       "terminal": "terminal"
     },
     "RepositoryBrowserProfileSection": {
+      "keywordSignIn": "sign in ลงชื่อเข้าใช้",
       "selectLabel": "โปรไฟล์สำหรับแท็บใหม่"
     },
     "managed-runtime": {
@@ -9784,7 +10630,8 @@
       "openSettings": "เปิดการตั้งค่า",
       "dismiss": "ปิด",
       "demoBrowser": "เบราว์เซอร์",
-      "demoSession": "เซสชัน"
+      "demoSession": "เซสชัน",
+      "demoCookie": "cookie"
     },
     "botsTeammate": {
       "inProgress": "กำลังดำเนินการ",
@@ -9831,6 +10678,7 @@
     "agentStatus": {
       "working": "กำลังทำงาน"
     },
+    "workspaceFallback": "workspace",
     "agentFallback": "agent"
   },
   "sessionSearch": {
@@ -9919,6 +10767,7 @@
     "antigravity": {
       "chatCopyFailed": "คัดลอกลิงก์ไม่ได้",
       "chatStarting": "กำลังเริ่มลงชื่อเข้าใช้…",
+      "chatContinue": "ดำเนินการต่อ",
       "retry": "ลองอีกครั้ง",
       "remove": "นำออก",
       "keyword": {
@@ -9946,6 +10795,7 @@
     },
     "hostSignIn": {
       "copied": "คัดลอกแล้ว",
+      "continue": "ดำเนินการต่อ",
       "copyLink": "คัดลอกลิงก์"
     },
     "rename": {
@@ -9959,6 +10809,10 @@
     "search": {
       "clear": "ล้างการค้นหา",
       "clearButton": "ล้าง"
+    },
+    "rowMenu": {
+      "moreActionsFor": "การดำเนินการเพิ่มเติมสำหรับ {{label}}",
+      "remove": "นำออก…"
     }
   },
   "workspaceDeletion": {
@@ -10104,6 +10958,7 @@
       "chat": "แชต",
       "agents": "agent",
       "aab2837fa5": "Quick Commands",
+      "3492a954c8": "บานหน้าต่าง terminal",
       "bots": "บอต"
     }
   },
@@ -10235,6 +11090,7 @@
       "hostReconnecting": "กำลังเชื่อมต่อใหม่…",
       "noProjectsMatch": "ไม่พบโปรเจกต์ที่ตรงกัน",
       "colorSky": "ฟ้า",
+      "colorWhite": "ขาว",
       "computer": "host",
       "agent": "agent",
       "purposeLabel": "ตัวตน",
@@ -10368,18 +11224,23 @@
       "retry": "ลองอีกครั้ง",
       "add": {
         "notNow": "ไว้ทีหลัง"
+      },
+      "hostChoice": {
+        "continue": "ดำเนินการต่อ"
       }
     },
     "googleSetup": {
       "receipt": {
         "change": "เปลี่ยน"
       },
+      "continue": "ดำเนินการต่อ",
       "progress": {
         "working": "กำลังทำงาน"
       },
       "action": {
         "turnOn": "เปิดใช้",
-        "checkAgain": "ตรวจสอบอีกครั้ง"
+        "checkAgain": "ตรวจสอบอีกครั้ง",
+        "continue": "ดำเนินการต่อ"
       },
       "notNow": "ไว้ทีหลัง"
     },
@@ -10433,7 +11294,8 @@
       "add": "เพิ่ม",
       "copyLink": "คัดลอกลิงก์",
       "receive": {
-        "link": "ลิงก์"
+        "link": "ลิงก์",
+        "continue": "ดำเนินการต่อ"
       }
     },
     "apps": {
@@ -10522,7 +11384,8 @@
     },
     "cloudSignIn": {
       "signIn": "ลงชื่อเข้าใช้",
-      "needsSignIn": "ต้องลงชื่อเข้าใช้"
+      "needsSignIn": "ต้องลงชื่อเข้าใช้",
+      "continue": "ดำเนินการต่อ"
     },
     "settingsView": {
       "orcaAccount": "บัญชี Orca",
@@ -10551,7 +11414,8 @@
         "submit": "ความคิดเห็น"
       },
       "field": {
-        "chat": "แชต"
+        "chat": "แชต",
+        "title": "title ชื่อ"
       },
       "group": {
         "showMore": "แสดงเพิ่มอีก {{count}}"
@@ -10563,7 +11427,8 @@
         "more": "เพิ่มเติม",
         "waitingOn": {
           "deploy": "deploy",
-          "linearIssue": "issue ของ Linear"
+          "linearIssue": "issue ของ Linear",
+          "automation": "automation ระบบอัตโนมัติ"
         }
       },
       "selected": "เลือก {{count}} รายการ",
@@ -10672,6 +11537,7 @@
   },
   "languages": {
     "current": "ปัจจุบัน",
+    "continue": "ดำเนินการต่อ",
     "retry": "ลองอีกครั้ง",
     "preparing": "กำลังเตรียม…",
     "offerRetry": "ลองอีกครั้ง",
