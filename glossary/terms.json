@@ -8,7 +8,7 @@
     { "id": "diff", "en": "\\bdiffs?\\b", "required": [ "diff" ], "level": "error", "forbidden": [ "ดิฟฟ์" ] },
     { "id": "branch", "en": "\\bbranch(es)?\\b", "required": [ "branch" ], "level": "error", "forbidden": [ "แบรนช์", "บรานช์", "แบรนซ์" ] },
     { "id": "repository", "en": "\\b(repositor(y|ies)|repos?)\\b", "required": [ "repository", "repo" ], "level": "error", "forbidden": [ "รีโพสิทอรี", "รีโพซิทอรี", "รีโพ", "ที่เก็บโค้ด" ] },
-    { "id": "merge", "en": "\\bmerg(e|es|ed|ing)\\b", "required": [ "merge" ], "level": "error", "forbidden": [ "เมิร์จ", "เมอร์จ", "เมิร์ช" ] },
+    { "id": "merge", "en": "\\bmerg(e|es|ed|ing)\\b", "unlessEn": "\\brepeat", "required": [ "merge" ], "level": "error", "forbidden": [ "เมิร์จ", "เมอร์จ", "เมิร์ช" ] },
     { "id": "rebase", "en": "\\brebas(e|es|ed|ing)\\b", "required": [ "rebase" ], "level": "error", "forbidden": [ "รีเบส" ] },
     { "id": "stash", "en": "\\bstash(es|ed|ing)?\\b", "required": [ "stash" ], "level": "error", "forbidden": [ "สแตช", "สแตส" ] },
     { "id": "push", "en": "\\bpush(es|ed|ing)?\\b", "required": [ "push" ], "level": "warn", "forbidden": [ "พุช", "พุซ" ] },
