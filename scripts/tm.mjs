@@ -24,6 +24,7 @@ import {
   flatten,
   isCatalogObject,
   placeholderDiff,
+  placeholders,
   protectedPathPredicate,
   readJson,
   translatablePaths
@@ -169,7 +170,9 @@ function cmdApply(files, { force = false } = {}) {
     memory.set(item.en, th)
   }
   let applied = 0
-  const set = (key, th) => {
+  const set = (key, value) => {
+    // A `_one` English text like "1 agent" has no {{count}}: write the number instead.
+    const th = !placeholders(enFlat.get(key)).includes('{{count}}') && /_one$/.test(key) ? value.replaceAll('{{count}}', '1') : value
     if (!packFlat.get(key)) applied += 1
     packFlat.set(key, th)
   }

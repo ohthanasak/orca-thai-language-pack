@@ -7,33 +7,282 @@
     "insertRowBelow": "แทรกแถวด้านล่าง"
   },
   "sidebar": {
-    "worktreeCardsIntroNotice": {
-      "elements": {
-        "branch": "branch",
-        "ports": "พอร์ต"
-      },
-      "gotIt": "เข้าใจแล้ว"
+    "botsSplit": {
+      "resize": "ปรับขนาดบอตและโปรเจกต์"
     },
-    "agentSummary": {
-      "stateCount": {
-        "failed_one": "ล้มเหลว {{count}} รายการ",
-        "failed_other": "ล้มเหลว {{count}} รายการ"
+    "projectsSection": {
+      "collapse": "ยุบ {{title}}",
+      "expand": "ขยาย {{title}}"
+    },
+    "worktreeCardsIntroNotice": {
+      "classicTitle": "ลองการ์ดแบบ Minimal",
+      "v1Title": "พบกับการ์ดแบบ Minimal",
+      "minimalTitle": "ปรับแต่งการ์ด",
+      "dismiss": "ไว้ทีหลัง",
+      "classicBody": "กำลังแสดงตัวอย่างสดในแถบด้านข้าง เปรียบเทียบกับแบบ Classic หรือเลือกสิ่งที่การ์ดแต่ละใบแสดง",
+      "v1Body": "รูปแบบ PR focused ที่เบากว่า กำลังแสดงตัวอย่างสด เปรียบเทียบรูปแบบหรือปรับรายละเอียดการ์ด",
+      "minimalBodyGit": "เลือกรายละเอียดที่จะแสดงบนการ์ด workspace เช่น สถานะ agent, PR หรือชื่อ branch",
+      "minimalBodyFolder": "เลือกรายละเอียดที่จะแสดงบนการ์ด workspace เช่น สถานะ agent, path ของโฟลเดอร์, พอร์ต หรือโน้ต",
+      "minimalBodyMixed": "เลือกรายละเอียดที่จะแสดงบนการ์ด workspace เช่น สถานะ agent, PR หรือ path",
+      "showOnCards": "แสดงบนการ์ด",
+      "elements": {
+        "agents": "สถานะ agent",
+        "pr": "PR / MR",
+        "branch": "branch",
+        "folderPath": "path ของโฟลเดอร์",
+        "branchOrPath": "branch / path",
+        "issues": "issue",
+        "ports": "พอร์ต",
+        "notes": "โน้ต"
+      },
+      "switchLabel": "รูปแบบการ์ด",
+      "keepMinimal": "ใช้ Minimal ต่อ",
+      "keepClassic": "ใช้ Classic ต่อ",
+      "keepPrFocused": "ใช้ PR focused ต่อ",
+      "gotIt": "เข้าใจแล้ว",
+      "laterToast": "ลองการ์ดแบบ Minimal ได้ทุกเมื่อจากตัวเลือก workspace › รูปแบบการ์ด",
+      "minimalLaterToast": "ปรับแต่งการ์ดได้ทุกเมื่อจากตัวเลือก workspace › การแสดงการ์ด",
+      "saveFailedToast": "บันทึกรูปแบบการ์ดไม่สำเร็จ ลองอีกครั้ง",
+      "keptTitleMinimal": "เปิดใช้การ์ดแบบ Minimal แล้ว",
+      "keptTitleDisplay": "ปรับแต่งการ์ดได้ทุกเมื่อ",
+      "keptBodyWithStyle": "เปลี่ยนรูปแบบการ์ดหรือการแสดงการ์ดได้ที่นี่ทุกเมื่อ",
+      "keptBodyDisplayOnly": "เลือกสิ่งที่จะแสดงได้ที่การแสดงการ์ดตรงนี้"
+    },
+    "revealFiltered": {
+      "title": "แสดง workspace ที่ซ่อนอยู่หรือไม่",
+      "description": "workspace ที่ใช้งานอยู่ถูกซ่อนในแถบด้านข้าง การแสดงจะปรับเฉพาะตัวกรองที่ซ่อนอยู่",
+      "confirm": "ปรับและแสดง",
+      "cancel": "คงตัวกรองไว้"
+    },
+    "revealCurrent": {
+      "label": "แสดงรายการปัจจุบัน",
+      "noWorkspace": "ไม่มีรายการที่เปิดอยู่",
+      "fullPageView": "หน้านี้ไม่มีแถวในแถบด้านข้าง",
+      "archived": "workspace ที่เก็บถาวรแล้วจะไม่แสดงในแถบด้านข้าง",
+      "botsOff": "บอตถูกปิดอยู่ จึงไม่แสดงบอตนี้",
+      "botHidden": "บอตนี้หยุดชั่วคราวและถูกซ่อนโดยตัวเลือกบอต",
+      "renameBotPage": "หน้าของบอตหรือกลุ่มไม่ใช่ worktree หากต้องการเปลี่ยนชื่อ ให้ใช้เปลี่ยนชื่อในเมนูของแถวนั้น",
+      "renameUnlisted": "ขณะนี้ workspace นี้ไม่แสดงในแถบด้านข้าง จึงเปลี่ยนชื่อจากที่นั่นไม่ได้"
+    },
+    "wslMoved": {
+      "movedToHost": "ย้ายไปยัง host {{distro}} แล้ว",
+      "sectionTitle": "ย้ายไปยัง host WSL แล้ว ({{count}})",
+      "hide": "ซ่อนจากรายการนี้",
+      "hiddenToast": "ซ่อน {{name}} จากรายการนี้แล้ว",
+      "hiddenToastStillOnHost": "ยังแสดงอยู่ภายใต้ host {{distro}}",
+      "automationRunsOnHost": "ทำงานบน host {{distro}}",
+      "quitDuringMoveTitle": "ออกขณะที่โปรเจกต์กำลังย้ายหรือไม่",
+      "quitDuringMoveDescription": "มีโปรเจกต์กำลังย้ายไปยัง host WSL ออกต่อหรือไม่ การย้ายจะถูกยกเลิกเมื่อเปิดครั้งถัดไป",
+      "quitDuringMoveConfirm": "ออกต่อ"
+    },
+    "startupWorktreeRefresh": {
+      "loading": "กำลังโหลด workspace…"
+    },
+    "createProject": {
+      "errors": {
+        "nameEmpty": "ชื่อต้องไม่ว่าง",
+        "nameInvalid": "ชื่อต้องไม่มีเครื่องหมายทับ และต้องไม่เป็น \".\" / \"..\"",
+        "parentRequired": "ต้องระบุไดเรกทอรีแม่",
+        "parentNotAbsolute": "ไดเรกทอรีแม่ต้องเป็น absolute path",
+        "targetInaccessible": "เข้าถึง path ปลายทางไม่ได้: {{detail}}",
+        "targetNotEmpty": "มี \"{{name}}\" อยู่แล้วในตำแหน่งนี้และไม่ว่างเปล่า",
+        "targetNotFolder": "มี \"{{name}}\" อยู่แล้วในตำแหน่งนี้และไม่ใช่โฟลเดอร์",
+        "readDirectoryFailed": "อ่านไดเรกทอรีไม่สำเร็จ: {{detail}}",
+        "createDirectoryFailed": "สร้างไดเรกทอรีไม่สำเร็จ: {{detail}}",
+        "prepareDirectoryFailed": "เตรียมไดเรกทอรีไม่สำเร็จ: {{detail}}",
+        "gitIdentityMissing": "ยังไม่ได้ตั้งค่าตัวตนผู้เขียนของ git เรียกใช้ `git config --global user.name \"Your Name\"` และ `git config --global user.email \"you@example.com\"` แล้วลองอีกครั้ง",
+        "gitInitFailed": "เริ่มต้น git repository ไม่สำเร็จ: {{detail}}",
+        "initialCommitFailed": "สร้าง commit แรกไม่สำเร็จ: {{detail}}"
       }
     },
+    "wslHosts": {
+      "addErrors": {
+        "alreadyAdded": "{{distro}} เป็น host อยู่แล้ว",
+        "distroStopped": "{{distro}} หยุดทำงานหลังจากอ่านรายการ เลือกเริ่มและเพิ่มเพื่อเริ่มการทำงาน",
+        "distroUnverifiable": "WSL ไม่ได้ตอบว่า {{distro}} กำลังทำงานหรือไม่ รีเฟรชรายการ หรือเพิ่มจากกล่องโต้ตอบซึ่งจะเริ่มการทำงานให้หากจำเป็น",
+        "wsl1": "{{distro}} ใช้ WSL 1 ซึ่ง Orca ไม่รองรับแล้ว แปลงเป็น WSL 2 ใน terminal ของ Windows ด้วย: {{command}}",
+        "notRegistered": "{{distro}} ไม่ใช่ distro WSL ที่ติดตั้งไว้ เรียกใช้ {{command}} ใน terminal ของ Windows เพื่อดูรายการที่ติดตั้ง หรือติดตั้งใหม่แล้วลองอีกครั้ง",
+        "sshManaged": "{{distro}} รันเซิร์ฟเวอร์ Orca สำหรับ “{{server}}” อยู่แล้ว ซึ่งคอมพิวเตอร์เครื่องนี้เข้าถึงผ่าน SSH นำเซิร์ฟเวอร์นั้นออกก่อน เพราะยังไม่รองรับการย้ายไปยัง host WSL"
+      },
+      "statusDetails": {
+        "runningListUnavailable": "Windows ไม่ได้รายงานว่า distro กำลังทำงานหรือไม่",
+        "guestUnanswered": "distro กำลังทำงาน แต่ไม่ตอบการตรวจสอบของ Orca",
+        "orcadUnanswered": "เซิร์ฟเวอร์ Orca ใน distro ไม่ตอบสนอง",
+        "restartGaveUp_one": "รีสตาร์ตเซิร์ฟเวอร์ Orca ใน {{distro}} ไม่ได้หลังลอง {{count}} ครั้ง",
+        "restartGaveUp_other": "รีสตาร์ตเซิร์ฟเวอร์ Orca ใน {{distro}} ไม่ได้หลังลอง {{count}} ครั้ง",
+        "serviceUnconfirmed": "บริการ WSL ไม่ได้ยืนยันว่า distro กำลังทำงานหรือไม่",
+        "peerCheckFailed": "Orca สอบถาม host WSL ไม่ได้ว่ามี Orca ตัวอื่นบนคอมพิวเตอร์เครื่องนี้ใช้งานอยู่หรือไม่: {{detail}}",
+        "removalUnrecorded": "Orca บันทึกสิ่งที่การนำออกนี้ปล่อยให้ทำงานต่อไม่ได้: {{detail}}",
+        "serverIdentityReset": "host นี้รันเซิร์ฟเวอร์ที่ถูกรีเซ็ตหรือติดตั้งใหม่ ไม่ใช่ตัวที่เดสก์ท็อปนี้จับคู่ไว้ เพิ่ม host อีกครั้งเพื่อจับคู่",
+        "runsAsOtherUser": "ทำงานในชื่อ {{user}} หากต้องการใช้ {{defaultUser}} ให้นำ host ออกแล้วเพิ่มใหม่",
+        "installLockWait_one": "กำลังรอการติดตั้ง Orca ตัวอื่นใน distro นี้ให้เสร็จ หากไม่เสร็จ Orca จะเข้าควบคุมแทนในอีกประมาณ {{count}} นาที",
+        "installLockWait_other": "กำลังรอการติดตั้ง Orca ตัวอื่นใน distro นี้ให้เสร็จ หากไม่เสร็จ Orca จะเข้าควบคุมแทนในอีกประมาณ {{count}} นาที",
+        "installLockWaitGivesUp_one": "กำลังรอการติดตั้ง Orca ตัวอื่นใน distro นี้ให้เสร็จ หากไม่เสร็จ Orca จะหยุดรอในอีกประมาณ {{count}} นาที",
+        "installLockWaitGivesUp_other": "กำลังรอการติดตั้ง Orca ตัวอื่นใน distro นี้ให้เสร็จ หากไม่เสร็จ Orca จะหยุดรอในอีกประมาณ {{count}} นาที",
+        "installLockWaitHolderGone": "การติดตั้ง Orca ตัวอื่นใน distro นี้หยุดแล้ว Orca จะเข้าควบคุมแทนในไม่กี่วินาที"
+      }
+    },
+    "agentSummary": {
+      "state": {
+        "interrupted": "ถูกขัดจังหวะ",
+        "working": "กำลังทำงาน",
+        "monitoring": "กำลังเฝ้าดู",
+        "notReporting": "ไม่รายงานสถานะ",
+        "unconfirmed": "ยังไม่ยืนยัน",
+        "needsAttention": "ต้องดำเนินการ"
+      },
+      "mixedStates": "{{subject}}: {{states}}",
+      "agentIdentityState": "{{agent}} {{status}}",
+      "agentCount_one": "agent {{count}} รายการ",
+      "agentCount_other": "agent {{count}} รายการ",
+      "stateCount": {
+        "waiting_one": "รออยู่ {{count}}",
+        "waiting_other": "รออยู่ {{count}}",
+        "blocked_one": "ถูกบล็อก {{count}}",
+        "blocked_other": "ถูกบล็อก {{count}}",
+        "interrupted_one": "ถูกขัดจังหวะ {{count}}",
+        "interrupted_other": "ถูกขัดจังหวะ {{count}}",
+        "failed_one": "ล้มเหลว {{count}} รายการ",
+        "failed_other": "ล้มเหลว {{count}} รายการ",
+        "working_one": "กำลังทำงาน {{count}}",
+        "working_other": "กำลังทำงาน {{count}}",
+        "monitoring_one": "กำลังเฝ้าดู {{count}}",
+        "monitoring_other": "กำลังเฝ้าดู {{count}}",
+        "done_one": "เสร็จแล้ว {{count}}",
+        "done_other": "เสร็จแล้ว {{count}}",
+        "idle_one": "ว่าง {{count}}",
+        "idle_other": "ว่าง {{count}}",
+        "notReporting_one": "ไม่รายงานสถานะ {{count}}",
+        "notReporting_other": "ไม่รายงานสถานะ {{count}}",
+        "unconfirmed_one": "ยังไม่ยืนยัน {{count}}",
+        "unconfirmed_other": "ยังไม่ยืนยัน {{count}}",
+        "needsAttention_one": "ต้องดำเนินการ {{count}}",
+        "needsAttention_other": "ต้องดำเนินการ {{count}}"
+      },
+      "allInState": {
+        "waiting_one": "agent ทั้ง {{count}} รายการกำลังรอ",
+        "waiting_other": "agent ทั้ง {{count}} รายการกำลังรอ",
+        "blocked_one": "agent ทั้ง {{count}} รายการถูกบล็อก",
+        "blocked_other": "agent ทั้ง {{count}} รายการถูกบล็อก",
+        "interrupted_one": "agent ทั้ง {{count}} รายการถูกขัดจังหวะ",
+        "interrupted_other": "agent ทั้ง {{count}} รายการถูกขัดจังหวะ",
+        "failed_one": "agent ทั้ง {{count}} รายการล้มเหลว",
+        "failed_other": "agent ทั้ง {{count}} รายการล้มเหลว",
+        "working_one": "agent ทั้ง {{count}} รายการกำลังทำงาน",
+        "working_other": "agent ทั้ง {{count}} รายการกำลังทำงาน",
+        "monitoring_one": "agent ทั้ง {{count}} รายการกำลังเฝ้าดู",
+        "monitoring_other": "agent ทั้ง {{count}} รายการกำลังเฝ้าดู",
+        "done_one": "agent ทั้ง {{count}} รายการเสร็จแล้ว",
+        "done_other": "agent ทั้ง {{count}} รายการเสร็จแล้ว",
+        "idle_one": "agent ทั้ง {{count}} รายการว่างอยู่",
+        "idle_other": "agent ทั้ง {{count}} รายการว่างอยู่",
+        "notReporting_one": "agent ทั้ง {{count}} รายการไม่รายงานสถานะ",
+        "notReporting_other": "agent ทั้ง {{count}} รายการไม่รายงานสถานะ",
+        "unconfirmed_one": "agent ทั้ง {{count}} รายการยังไม่ยืนยัน",
+        "unconfirmed_other": "agent ทั้ง {{count}} รายการยังไม่ยืนยัน",
+        "needsAttention_one": "agent ทั้ง {{count}} รายการต้องดำเนินการ",
+        "needsAttention_other": "agent ทั้ง {{count}} รายการต้องดำเนินการ"
+      },
+      "idleChildCount": "ว่าง {{count}}",
+      "hideIdleChildren": "ซ่อน agent ย่อยที่ว่างอยู่ {{count}} รายการ",
+      "showIdleChildren": "แสดง agent ย่อยที่ว่างอยู่ {{count}} รายการ"
+    },
+    "cardProperties": {
+      "agentModel": "โมเดล agent"
+    },
+    "wslHostOffer": {
+      "title": "รัน {{distro}} เป็น host (แนะนำ)",
+      "why": "git ไฟล์ และ terminal จะทำงานบน Linux โดยตรง แทนที่จะผ่านการแชร์ไฟล์ของ Windows",
+      "accept": "รันเป็น host",
+      "projectNotFound": "ไม่พบโปรเจกต์ที่เพิ่มไว้เพื่อย้าย ใช้ \"Move to {{distro}} host…\" ที่โปรเจกต์ในแถบด้านข้าง",
+      "savedUnderAnotherPath": "โฟลเดอร์นี้เป็นโปรเจกต์อยู่แล้วในชื่อ {{path}} ซึ่งยังย้ายไปยัง host {{distro}} ไม่ได้ นำโปรเจกต์นั้นออก แล้วเพิ่มโฟลเดอร์อีกครั้งเพื่อย้าย",
+      "existingTitle": "เพิ่มบน host {{distro}} (แนะนำ)",
+      "existingWhy": "{{distro}} ทำงานเป็น host อยู่แล้ว git ไฟล์ และ terminal จึงทำงานบน Linux โดยตรง แทนที่จะผ่านการแชร์ไฟล์ของ Windows",
+      "existingAccept": "เพิ่มบน host"
+    },
     "hiddenProjects": {
-      "undo": "เลิกทำ"
+      "hidden": "ซ่อน {{name}} แล้ว",
+      "hiddenDescription": "terminal และ agent ของโปรเจกต์นี้ยังทำงานต่อ แสดงอีกครั้งได้จากโปรเจกต์ที่ซ่อนไว้ใต้รายการ",
+      "undo": "เลิกทำ",
+      "hideFailed": "ซ่อน {{name}} ไม่ได้ host อาจต้องอัปเดต Orca",
+      "showFailed": "แสดง {{name}} อีกครั้งไม่ได้",
+      "listLabel": "โปรเจกต์ที่ซ่อนไว้",
+      "showAriaLabel": "แสดง {{name}} ในแถบด้านข้าง",
+      "settingsTitle": "ซ่อนจากแถบด้านข้าง",
+      "settingsDescription": "ซ่อนสำเนาโปรเจกต์ของ host นี้จากแถบด้านข้าง ตัวเลือกโปรเจกต์ และตัวสลับ workspace โดย terminal, agent และระบบอัตโนมัติยังทำงานต่อ บนเซิร์ฟเวอร์ Orca ที่จับคู่ไว้ การซ่อนนี้มีผลกับทุกคนที่เชื่อมต่อกับเซิร์ฟเวอร์นั้น",
+      "settingsToggleLabel": "ซ่อน {{name}} จากแถบด้านข้าง",
+      "keywordSidebar": "แถบด้านข้าง",
+      "hideFromSidebar": "ซ่อนจากแถบด้านข้าง",
+      "sectionTitle": "โปรเจกต์ที่ซ่อนไว้ ({{count}})",
+      "allHidden": "ทุกโปรเจกต์ถูกซ่อนอยู่ แสดงได้จากโปรเจกต์ที่ซ่อนไว้ด้านล่าง",
+      "undoGone": "นำ {{name}} ออกจาก Orca แล้ว",
+      "settingsGroup": "แถบด้านข้าง",
+      "showOnHostAriaLabel": "แสดง {{name}} บน {{host}} ในแถบด้านข้าง",
+      "keywordUnhide": "เลิกซ่อน"
     },
     "windowMarker": {
-      "aggregateFailed": "ล้มเหลว {{count}} รายการ"
+      "inAnotherWindow": "อยู่ในหน้าต่างอื่น",
+      "inOtherWindows": "อยู่ในหน้าต่างอื่น",
+      "aggregateNeedsYou": "{{count}} รายการรอการตอบกลับ",
+      "aggregateFailed": "ล้มเหลว {{count}} รายการ",
+      "aggregateWorking": "กำลังทำงาน {{count}}",
+      "aggregateDone": "เสร็จแล้ว {{count}}"
     },
     "windowMenu": {
+      "openInNewWindow": "เปิดในหน้าต่างใหม่",
+      "openCountInNewWindow_one": "เปิด {{count}} workspace ในหน้าต่างใหม่",
+      "openCountInNewWindow_other": "เปิด {{count}} workspace ในหน้าต่างใหม่",
+      "openProjectInNewWindow": "เปิดโปรเจกต์ในหน้าต่างใหม่",
       "moveToWindow": "ย้ายไปยังหน้าต่าง",
       "showWindow": "แสดงหน้าต่าง",
       "mainWindow": "หน้าต่างหลัก",
-      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก"
+      "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก",
+      "moveCountBackToMainWindow": "ย้าย {{count}} รายการกลับไปหน้าต่างหลัก",
+      "showHostWindow": "{{host}} (แสดงหน้าต่าง)",
+      "moveHostBackToMain": "{{host}} (ย้ายกลับไปหน้าต่างหลัก)",
+      "floatingTerminal": "terminal แบบลอย",
+      "busy": "workspace กำลังย้ายระหว่างหน้าต่างอยู่แล้ว",
+      "archived": "workspace ที่เก็บถาวรแล้วเปิดในหน้าต่างใหม่ไม่ได้",
+      "notFound": "workspace ไม่มีอยู่แล้ว",
+      "failed": "ไม่สามารถย้าย workspace ไปยังหน้าต่างได้",
+      "projectOpenFailed": "เปิดโปรเจกต์ในหน้าต่างใหม่ไม่ได้",
+      "moveBackFailed": "ย้ายโปรเจกต์กลับไปหน้าต่างหลักไม่ได้",
+      "thisComputer": "คอมพิวเตอร์เครื่องนี้"
+    },
+    "cardSlot": {
+      "needsYouLabel": "รอการตอบกลับ",
+      "failedLabel": "turn ล่าสุดล้มเหลว",
+      "markedUnread": "ทำเครื่องหมายว่ายังไม่อ่านด้วยตนเอง",
+      "unread": "ผลลัพธ์ที่ยังไม่อ่าน",
+      "working": "กำลังทำงาน",
+      "monitoring": "กำลังเฝ้าดู",
+      "offlineLabel": "host ออฟไลน์",
+      "needYouCount": "{{count}} รายการรอการตอบกลับ",
+      "needsYou": "รอการตอบกลับ",
+      "workspaceUnread": "ยังไม่อ่านใน workspace นี้",
+      "unreadTab": "แท็บที่ยังไม่อ่าน",
+      "detailsRow": "แถวรายละเอียด"
+    },
+    "agentMarkStack": {
+      "summary": "{{agents}} · {{status}}"
+    },
+    "projectWindow": {
+      "searchProject": "ค้นหาใน {{project}}",
+      "settingsOpensInMain": "การตั้งค่า (เปิดในหน้าต่างหลัก)",
+      "emptyWorkspaces": "ไม่มี workspace ใน {{project}}",
+      "markerWindow": "หน้าต่าง {{number}}",
+      "markerOtherWindow": "หน้าต่างอื่น"
+    },
+    "botWindow": {
+      "offlineNotice": "host ออฟไลน์ การดำเนินการจะใช้ไม่ได้จนกว่าจะเชื่อมต่ออีกครั้ง",
+      "offlineBot": "บอตออฟไลน์"
     },
     "tabWindow": {
-      "unavailableWorkspaceFallback": "workspace"
+      "deletedBotFallback": "บอต",
+      "unavailableWorkspaceFallback": "workspace",
+      "botRemoved": "ลบบอตแล้ว",
+      "botUnavailable": "โหลดบอตไม่ได้",
+      "workspaceRemoved": "นำ workspace ต้นทางออกแล้ว"
     }
   },
   "app": {
@@ -77,6 +326,11 @@
         "reload": "โหลดใหม่"
       }
     },
+    "passwords": {
+      "savePrompt": {
+        "notNow": "ไว้ทีหลัง"
+      }
+    },
     "annotatePalette": {
       "positionLeft": "เหลือ",
       "copy": "คัดลอก",
@@ -93,7 +347,8 @@
       "unknownOrigin": "ไม่ทราบ"
     },
     "signInImport": {
-      "retry": "ลองอีกครั้ง"
+      "retry": "ลองอีกครั้ง",
+      "notNow": "ไว้ทีหลัง"
     },
     "cookieRefresh": {
       "actionShort": "รีเฟรช",
@@ -106,6 +361,11 @@
     }
   },
   "settings": {
+    "chat": {
+      "launch": {
+        "turnOn": "เปิดใช้"
+      }
+    },
     "terminal": {
       "limit": {
         "unknown": "ใช้งานไม่ได้",
@@ -193,7 +453,15 @@
       "settings": "การตั้งค่า"
     },
     "uninstall": {
-      "retry": "ลองอีกครั้ง"
+      "tryAgain": "ลองอีกครั้ง",
+      "retry": "ลองอีกครั้ง",
+      "hookTargets": {
+        "agents_one": "agent 1 รายการ",
+        "agents_other": "agent {{count}} รายการ"
+      },
+      "host": {
+        "ssh": "SSH"
+      }
     },
     "automaticUpdates": {
       "modeOff": "ปิด"
@@ -225,12 +493,14 @@
       },
       "status": {
         "updateFailed": "อัปเดตไม่สำเร็จ",
+        "notes": "โน้ต",
         "details": "รายละเอียด",
         "copied": "คัดลอกแล้ว"
       }
     },
     "linkedAccounts": {
-      "link": "ลิงก์"
+      "link": "ลิงก์",
+      "retry": "ลองอีกครั้ง"
     },
     "integrations": {
       "gitea": {
@@ -242,7 +512,8 @@
         "edit": "แก้ไข"
       },
       "secrets": {
-        "nameLabel": "ชื่อ"
+        "nameLabel": "ชื่อ",
+        "docsLink": "เอกสาร"
       }
     },
     "experimental": {
@@ -423,6 +694,14 @@
         },
         "worktrees": {
           "localBaseRefUndo": "เลิกทำ"
+        },
+        "repos": {
+          "a8e4b3af5b": "เพิ่มโปรเจกต์นี้ไว้แล้ว"
+        },
+        "runtime": {
+          "status": {
+            "tryAgain": "ลองอีกครั้ง"
+          }
         }
       }
     },
@@ -462,7 +741,10 @@
         "93d88d20bf": "ลักษณะที่ปรากฏ",
         "8c197f74a1": "เบราว์เซอร์",
         "a9fb10afca": "terminal",
-        "b49abbd2f7": "agent"
+        "ded9e9032f": "รายการตรวจสอบเริ่มต้นใช้งาน",
+        "b49abbd2f7": "agent",
+        "artifactsTitle": "artifact",
+        "automationsTitle": "ระบบอัตโนมัติ"
       },
       "useMacTccAttributionSeveredNotice": {
         "dismiss": "ปิด"
@@ -502,6 +784,7 @@
         "0b6b5646ed": "ยังไม่ได้มอบหมาย"
       },
       "Landing": {
+        "f9eaa9e12d": "เพิ่มโปรเจกต์",
         "preflightDismiss": "ปิด"
       },
       "LinearIssueMarkdownDescriptionEditor": {
@@ -521,7 +804,9 @@
       "LinearIssueWorkspace": {
         "b0eac92d85": "ลองอีกครั้ง",
         "543970c87a": "กิจกรรม",
+        "f63ef94ea8": "issue",
         "b51276c8d6": "โปรเจกต์",
+        "42589845bc": "สร้าง",
         "workspaceSection": "workspace",
         "issueUpdated": "อัปเดตเมื่อ {{time}}"
       },
@@ -530,8 +815,12 @@
       },
       "NewWorkspaceComposerCard": {
         "2688050e4b": "ชื่อ",
+        "d6b0a96f32": "เพิ่มโปรเจกต์",
         "969a8bff66": "โปรเจกต์",
+        "f660aa1454": "กำลังเชื่อมต่อ",
+        "addSshHost": "เพิ่ม host SSH",
         "hostConnectionFailed": "เชื่อมต่อไม่สำเร็จ",
+        "setupConfigSetupScript": "สคริปต์ setup",
         "branch": "branch",
         "moreOptions": "ตัวเลือกเพิ่มเติม"
       },
@@ -568,17 +857,23 @@
       },
       "TaskPage": {
         "issueFilterState": "สถานะ",
+        "8ff6fdc368": "กำลังสร้าง…",
         "1f0fce91e3": "เลือก {{value0}}",
+        "cfb56a7868": "ค้นหาโปรเจกต์…",
         "00022ec0ba": "โปรเจกต์",
         "42a9160321": "ยังไม่ได้มอบหมาย",
+        "ecbcc83140": "ชื่อโปรเจกต์",
         "b1eaa18ace": "issue",
         "9c57663908": "มุมมอง",
         "f397d513e3": "กลับ",
+        "dfc0c79bd8": "issue",
         "8396825a14": "การดำเนินการ",
         "3ace2e6bcf": "คำแนะนำ",
         "0eacf48491": "กำลังโหลด…",
         "727069bee5": "โปรเจกต์",
+        "acef77f7ca": "GitHub",
         "c2268a9982": "ทั้งหมด",
+        "5301ca0f20": "สร้างโปรเจกต์",
         "e224d76876": "MR",
         "0bfbf62f75": "ลองอีกครั้ง",
         "40eaf2c27c": "รายละเอียด",
@@ -586,6 +881,7 @@
         "backToCloseReasons": "กลับ",
         "jiraColumnRemainingEstimate": "คงเหลือ",
         "linearWorktreesColumn": "workspace",
+        "gitlabViewIssues": "issue",
         "linearProjectPlaceholder": "โปรเจกต์",
         "groupUnassigned": "ยังไม่ได้มอบหมาย"
       },
@@ -646,7 +942,8 @@
         },
         "project": {
           "GhAuthErrorHelp": {
-            "7e800068d8": "โหลดใหม่"
+            "7e800068d8": "โหลดใหม่",
+            "baa006f9af": "เอกสาร"
           },
           "ProjectCell": {
             "2219e945ef": "กำลังโหลด…",
@@ -688,6 +985,10 @@
         "GitHubMarkdownComposer": {
           "e3bd59143c": "แทรก"
         },
+        "PRFilterDropdowns": {
+          "79c54552f7": "ตัวกรอง",
+          "8a2ffbf9b3": "นำตัวกรอง {{value0}} ออก"
+        },
         "PRFilterPickers": {
           "472c12ae03": "ล้าง",
           "loading": "กำลังโหลด…",
@@ -695,13 +996,24 @@
         },
         "PRFilterSections": {
           "b69fa4fa20": "กลับ"
+        },
+        "github": {
+          "rate": {
+            "limit": {
+              "display": {
+                "c377a4f06a": "ค้นหา"
+              }
+            }
+          }
         }
       },
       "linear": {
         "project": {
           "view": {
             "surfaces": {
+              "bb1405eff8": "เป้าหมายสำคัญ",
               "a9785c7158": "รีเฟรช",
+              "ee3d2caabd": "issue",
               "85607ff793": "โปรเจกต์"
             }
           }
@@ -716,7 +1028,8 @@
         "creation": {
           "WorktreeCreationPanel": {
             "dabd226118": "ปิด",
-            "34dd5ee38b": "ลองอีกครั้ง"
+            "34dd5ee38b": "ลองอีกครั้ง",
+            "a3346fc6ed": "ยกเลิกการสร้าง worktree"
           },
           "VmBuildSheet": {
             "create": "สร้าง workspace"
@@ -802,11 +1115,17 @@
           },
           "TerminalRemoteRuntimeReconnectBanner": {
             "signInButton": "ลงชื่อเข้าใช้"
+          },
+          "WslHostUnavailableBanner": {
+            "turnOn": "เปิดใช้"
           }
         }
       },
       "tab": {
         "bar": {
+          "EditorFileTabContextMenu": {
+            "68cc610e7f": "เปลี่ยนชื่อ"
+          },
           "SortableTab": {
             "fdb2691425": "ยุบบานหน้าต่าง"
           },
@@ -1502,15 +1821,18 @@
       "stats": {
         "ClaudeUsagePane": {
           "c17bed0416": "โปรเจกต์",
-          "8d18bbb771": "รีเฟรช"
+          "8d18bbb771": "รีเฟรช",
+          "dd29209b21": "ตัวกรอง"
         },
         "CodexUsagePane": {
           "1a65900aea": "โปรเจกต์",
-          "3022cda443": "รีเฟรช"
+          "3022cda443": "รีเฟรช",
+          "1af1a39b2f": "ตัวกรอง"
         },
         "OpenCodeUsagePane": {
           "a4738de041": "โปรเจกต์",
-          "603cd138dc": "รีเฟรช"
+          "603cd138dc": "รีเฟรช",
+          "01583b30aa": "ตัวกรอง"
         },
         "ShareUsageButton": {
           "bd82c76a70": "คัดลอกแล้ว"
@@ -1555,8 +1877,15 @@
         "SkillCard": {
           "01c5a16e01": "เลือก {{value0}}"
         },
+        "SkillInstallManagementDialog": {
+          "6cb1fbe039": "คอมพิวเตอร์เครื่องนี้"
+        },
         "SkillInstallTargetFields": {
-          "0e5b43a9e3": "workspace"
+          "0e5b43a9e3": "workspace",
+          "8562dd1e6e": "คอมพิวเตอร์เครื่องนี้"
+        },
+        "SkillBundleInstallReview": {
+          "01c5a11e0d": "เลือกทั้งหมด"
         },
         "SkillsList": {
           "listLabel": "skill"
@@ -1567,9 +1896,15 @@
         "count": {
           "selected": "เลือก {{count}} รายการ"
         },
+        "description": {
+          "showLess": "แสดงน้อยลง"
+        },
         "install": {
           "agentsLabel": "agent",
-          "agentsCountBadge": "เลือก {{count}} รายการ"
+          "agentsCountBadge": "เลือก {{count}} รายการ",
+          "selectAll": "เลือกทั้งหมด",
+          "agentCount_one": "agent {{count}} รายการ",
+          "agentCount_other": "agent {{count}} รายการ"
         },
         "SkillsSelectionHeader": {
           "clear": "ล้าง"
@@ -1594,66 +1929,417 @@
             "ref": {
               "suggestion": {
                 "toast": {
-                  "dismiss": "ปิด"
+                  "84c62e4d7f": "เปิด {{value0}} ไม่ได้",
+                  "442552c656": "เปิดการตั้งค่าแล้วลองอีกครั้ง",
+                  "dismiss": "ปิด",
+                  "confirmedTitle": "เปิดซิงก์อัตโนมัติแล้ว",
+                  "confirmedBody": "Orca จะอัปเดต {{branch}} เมื่อสร้าง workspace <settings>การตั้งค่า</settings>",
+                  "promptTitle": "อัปเดต {{branch}} ให้เป็นปัจจุบันเสมอหรือไม่",
+                  "promptBody_one": "{{branch}} ในเครื่อง<count>ตามหลังอยู่ {{count}} commit</count> Orca ซิงก์ให้ได้เพื่อให้ diff ของ AI ถูกต้อง",
+                  "promptBody_other": "{{branch}} ในเครื่อง<count>ตามหลังอยู่ {{count}} commit</count> Orca ซิงก์ให้ได้เพื่อให้ diff ของ AI ถูกต้อง",
+                  "notNow": "ไว้ทีหลัง",
+                  "keepUpToDate": "อัปเดตเป็นปัจจุบันเสมอ"
                 }
               }
             }
           }
         },
+        "AddProjectFromFolderDialog": {
+          "7d1f51678c": "เพิ่มโปรเจกต์",
+          "046751dbfb": "เพิ่มโฟลเดอร์นี้เป็นโปรเจกต์ Orca แยกต่างหาก"
+        },
         "AddRepoCreateStep": {
-          "a8149a3a5a": "ชื่อ"
+          "0ae45b8238": "my-project",
+          "a8149a3a5a": "ชื่อ",
+          "11fd2a7db8": "git repository",
+          "c7b9f94456": "สร้างโปรเจกต์ใหม่",
+          "b100311784": "ตั้งชื่อ แล้ว Orca จะสร้างโปรเจกต์จริงพร้อมค่าเริ่มต้นที่เหมาะสม",
+          "685b5eefe1": "{{kind}} ใน {{parent}}",
+          "2a762f3b19": "กำลังตรวจสอบ git บน host นี้…",
+          "fe1e616c5b": "ต้องมี git เพื่อสร้างโปรเจกต์",
+          "c234df77f7": "เลือกหรือป้อนโฟลเดอร์แม่บน host ก่อนสร้าง",
+          "3a13f6e88b": "ยังไม่ได้เลือกตำแหน่ง",
+          "6ed14c0281": "ยังไม่ได้เลือกโฟลเดอร์บน host",
+          "5e97f0c4b9": "สร้างโปรเจกต์แล้ว",
+          "2c12db1511": "เพิ่มโปรเจกต์นี้ไว้แล้ว",
+          "875dda0995": "ป้อน path ของโฟลเดอร์แม่บน host",
+          "45b7c26034": "สร้างโปรเจกต์",
+          "85085d74d2": "กำลังสร้าง…"
+        },
+        "AddRepoHostSelector": {
+          "host": "host",
+          "connecting": "กำลังเชื่อมต่อ",
+          "addSshHost": "เพิ่ม host SSH",
+          "addRemoteServer": "เพิ่มเซิร์ฟเวอร์ระยะไกล",
+          "addRemoteHost": "เพิ่ม host ระยะไกล",
+          "addSshHostDetail": "เชื่อมต่อกับเครื่องผ่าน SSH",
+          "addRemoteServerDetail": "Orca บนคอมพิวเตอร์เครื่องอื่น ไม่ต้องใช้ SSH",
+          "addRemoteHostDetail": "host SSH หรือเซิร์ฟเวอร์ Orca",
+          "addWslHost": "เพิ่ม distro WSL",
+          "addRemoteHostDetailWithWsl": "host SSH, เซิร์ฟเวอร์ Orca หรือ distro WSL",
+          "turnOnWslHosts": "เปิดใช้",
+          "addWslHostDetailNative": "รันเซิร์ฟเวอร์ Orca ภายใน distro WSL 2"
+        },
+        "AddRepoNestedImportStep": {
+          "496f68cf8c": "กำลังสแกน repository คลิกเพื่อหยุด",
+          "2f8298f3c3": "หยุดสแกน",
+          "8db50afe1a": "นำเข้า repository จากโฟลเดอร์",
+          "aa0247680d": "นำเข้าแยกกัน",
+          "24eda6c8b2": "กำลังสแกน… {{value0}}",
+          "6149d5203f": "ไม่ได้เลือก repository ใด เปิดโฟลเดอร์แม่แทนเพื่อใช้ตัวแก้ไข terminal และการค้นหาโดยไม่มีฟีเจอร์ git",
+          "e52454b7f6": "เปิดเป็นโฟลเดอร์",
+          "foundRepositories_one": "พบ {{count}} repository ใน {{path}}",
+          "foundRepositories_other": "พบ {{count}} repository ใน {{path}}",
+          "multiRepoPromptTitle": "สร้างโปรเจกต์แบบหลาย repo หรือไม่",
+          "multiRepoPromptDescription": "แนะนำเมื่อ repository เหล่านี้เกี่ยวข้องกัน Orca จะสร้างโปรเจกต์เดียวที่มี worktree หลาย repo ทำงานประสานกัน และ Source Control รวมไว้ที่เดียว",
+          "projectNameLabel": "ชื่อโปรเจกต์",
+          "groupSeparatelyInSidebar": "จัดกลุ่มในแถบด้านข้างเมื่อนำเข้าแยกกัน",
+          "createMultiRepoProject": "สร้างโปรเจกต์แบบหลาย repo"
+        },
+        "AddRepoRemoteStep": {
+          "6680289908": "/home/user/project",
+          "ef410aa881": "path บน host",
+          "44637f43bd": "เป้าหมาย SSH",
+          "serverDescription": "เลือก host SSH ที่ {{server}} เชื่อมต่อ แล้วป้อน path ของ git repository บน host นั้น",
+          "serverEmpty": "{{server}} ยังไม่มี host SSH",
+          "serverAddHost": "เพิ่ม host SSH",
+          "91b93a90a4": "เปิดโปรเจกต์บน host SSH",
+          "007651bdf9": "ไปยังไดเรกทอรีแล้วคลิกเลือกเพื่อเลือกไดเรกทอรีนั้น",
+          "dd3ff65486": "เรียกดูระบบไฟล์ระยะไกล",
+          "36d427bb66": "เพิ่มโปรเจกต์ SSH",
+          "35831a7312": "กำลังเพิ่ม…"
+        },
+        "AddRepoServerStartStep": {
+          "ae990c86a0": "กลับไปที่ตัวเลือกการเพิ่ม",
+          "e1710bf831": "เปิดเป็นโฟลเดอร์",
+          "8da4d1a5be": "เพิ่มโปรเจกต์ git",
+          "ac66a3ed2d": "เรียกดูระบบไฟล์ของ host",
+          "92d25420a0": "/home/user/project",
+          "867692f505": "path บน host",
+          "423b5d3d31": "เพิ่ม git repository หรือโฟลเดอร์ที่มีอยู่แล้วบน host ที่เลือก",
+          "3d0c035483": "เปิดโปรเจกต์บน host",
+          "438493f214": "ป้อน path บน host",
+          "6b9958492a": "ต้องการนำเข้าหลาย repo พร้อมกันใช่ไหม เรียกดูไปที่โฟลเดอร์แม่",
+          "d40d751517": "repo หรือโฟลเดอร์ใหม่",
+          "a81ffa0a99": "สร้างบน host",
+          "a2ea37d549": "git repository ระยะไกล",
+          "47759c9491": "clone จาก URL",
+          "516187414c": "โปรเจกต์หรือโฟลเดอร์ที่มีอยู่",
+          "0adf083af7": "เรียกดู host",
+          "8efa930eb5": "เพิ่มโปรเจกต์อื่นจาก host ที่เลือก",
+          "39bd249b3a": "เพิ่มโปรเจกต์",
+          "0f8aba944c": "ไปยังไดเรกทอรีแล้วคลิกเลือกเพื่อเลือกไดเรกทอรีนั้น"
+        },
+        "AddRepoStartSteps": {
+          "87596c1446": "วิธีเพิ่มแบบอื่น",
+          "acf895cb42": "เพิ่มโปรเจกต์เพื่อเริ่มต้นใช้งาน Orca",
+          "d13757911c": "เพิ่มโปรเจกต์"
         },
         "AddRepoStepIndicator": {
           "3bb655c117": "กลับ"
         },
         "AddRepoSteps": {
-          "3e64e8a70d": "เชื่อมต่อไม่สำเร็จ"
+          "569326d9cc": "เลือกโฟลเดอร์",
+          "a93ef169b5": "เรียกดูระบบไฟล์ของ host",
+          "2ce3f6edf8": "/path/to/destination",
+          "b698a4a29d": "https://github.com/user/repo.git",
+          "3d4acbe693": "URL ของ git",
+          "5b2ea674b1": "ป้อน URL ของ git และเลือกตำแหน่งที่จะ clone",
+          "c05f88a31f": "clone จาก URL",
+          "fe8e629fe3": "ไปยังไดเรกทอรีแล้วคลิกเลือกเพื่อเลือกไดเรกทอรีนั้น",
+          "df8b0e6c22": "เพิ่มโปรเจกต์บน host SSH แล้ว",
+          "3e64e8a70d": "เชื่อมต่อไม่สำเร็จ",
+          "32a7256d85": "clone",
+          "69f5b5380d": "กำลัง clone…",
+          "cloneOnHostDescription": "ป้อน URL ของ git และเลือกตำแหน่งที่จะ clone บน {{value0}}",
+          "cloneParentFolder": "โฟลเดอร์แม่",
+          "remoteCloneParentPlaceholder": "/home/user/projects",
+          "cloneFolderName": "ชื่อโฟลเดอร์",
+          "cloneFolderTakenByRepo": "\"{{value0}}\" ในโฟลเดอร์นี้เป็น repository อื่นอยู่แล้ว การ clone นี้จึงต้องใช้โฟลเดอร์ของตัวเอง",
+          "cloneFolderNotEmpty": "มี \"{{value0}}\" อยู่แล้วในโฟลเดอร์นี้ การ clone นี้จึงต้องใช้โฟลเดอร์ของตัวเอง"
         },
         "AutoRenameFailedDialog": {
-          "a23b22d16f": "คัดลอกแล้ว"
+          "eab8b45238": "คัดลอกข้อผิดพลาด",
+          "a23b22d16f": "คัดลอกแล้ว",
+          "74fc00776f": "รายละเอียดข้อผิดพลาด",
+          "tryAgain": "ลองอีกครั้ง",
+          "errorDetailsAt": "รายละเอียดข้อผิดพลาด · {{time}}",
+          "reasonNothingYet": "ยังไม่มีการเปลี่ยนแปลงให้ใช้ตั้งชื่อ branch นี้",
+          "reasonBranchChanged": "branch เปลี่ยนไประหว่างที่ Orca กำลังตั้งชื่อ",
+          "reasonProjectMoving": "กำลังย้ายโปรเจกต์อยู่",
+          "reasonHistoryUnreadable": "Orca อ่านประวัติของ workspace นี้ไม่ได้ ลองอีกครั้ง",
+          "reasonInterrupted": "Orca ตั้งชื่อ branch ไม่เสร็จ ลองอีกครั้ง",
+          "reasonBranchPushed": "branch ถูก push แล้ว Orca จึงคงชื่อเดิมไว้",
+          "reasonBranchRenamed": "branch ถูกเปลี่ยนชื่อแล้ว Orca จึงคงชื่อเดิมไว้",
+          "reasonNameChosen": "ชื่อ branch นี้ตั้งด้วยตนเอง Orca จึงคงไว้",
+          "reasonSettingOff": "การตั้งชื่อ branch อัตโนมัติปิดอยู่ในการตั้งค่า",
+          "reasonNoDistinctName": "ชื่อที่สร้างตรงกับชื่อปัจจุบัน",
+          "reasonFirstMessageUnavailable": "Orca ไม่พบข้อความแรกของ workspace นี้",
+          "reasonAlreadyNamed": "workspace นี้ถูกเปลี่ยนชื่อแล้ว",
+          "reasonUnavailable": "Orca ตั้งชื่อ branch นี้ไม่ได้อีกแล้ว"
+        },
+        "CreateProjectLocationField": {
+          "95548e33bf": "เลือกโฟลเดอร์แม่…",
+          "632b456b1b": "เปลี่ยน",
+          "afaf54f245": "เปลี่ยนโฟลเดอร์แม่",
+          "f520f83a97": "เรียกดูระบบไฟล์ของ host",
+          "2a20a603a3": "/home/user/projects",
+          "134e37f711": "ตำแหน่ง",
+          "b589b77997": "ไปยังไดเรกทอรีแล้วคลิกเลือกเพื่อเลือกไดเรกทอรีนั้น"
         },
         "ImportedWorktreesVisibilityLine": {
+          "b7a87dc32f": "แสดง worktree",
+          "ad99f4eea9": "ซ่อนไว้ต่อ",
+          "9f4f14e821": "เปลี่ยนได้ภายหลังจากเมนูโปรเจกต์",
+          "b47ba1a9d2": "ตัวอย่าง {{value0}}",
+          "2251d41ebb": "กลุ่ม worktree ที่ซ่อนไว้",
+          "5a9688802a": "แสดงเพิ่มอีก {{value0}}",
+          "294de4aeb2": "แสดงน้อยลง",
+          "collapseAriaLabel": "ยุบ worktree ที่ซ่อนไว้ของ {{repo}}",
+          "expandAriaLabel": "ขยาย worktree ที่ซ่อนไว้ของ {{repo}}",
           "hiding_one": "กำลังซ่อน worktree ที่พบ {{count}} รายการ",
-          "hiding_other": "กำลังซ่อน worktree ที่พบ {{count}} รายการ"
+          "hiding_other": "กำลังซ่อน worktree ที่พบ {{count}} รายการ",
+          "keepHiddenAriaLabel_one": "ซ่อน worktree ที่พบ {{count}} รายการของ {{repo}} ต่อไป กู้คืนได้จากเมนูโปรเจกต์",
+          "keepHiddenAriaLabel_other": "ซ่อน worktree ที่พบ {{count}} รายการของ {{repo}} ต่อไป กู้คืนได้จากเมนูโปรเจกต์",
+          "keepHiddenTooltip": "ซ่อนไว้ต่อ - กู้คืนได้จากเมนูโปรเจกต์",
+          "repoOnHost": "{{repo}} บน {{host}}",
+          "moreLocations_one": "+ อีก {{count}} ตำแหน่ง",
+          "moreLocations_other": "+ อีก {{count}} ตำแหน่ง"
+        },
+        "NonGitFolderDialog": {
+          "e52454b7f6": "เปิดเป็นโฟลเดอร์",
+          "8fba4b8cbb": "โฟลเดอร์นี้ไม่ใช่ git repository ใช้ตัวแก้ไข terminal และการค้นหาได้ แต่ฟีเจอร์ที่ใช้ git จะใช้งานไม่ได้",
+          "c49fb13492": "เพิ่มโฟลเดอร์บน host นี้ไม่สำเร็จ",
+          "9a766f33ac": "ตรวจสอบ path นี้บน host SSH แล้ว",
+          "79fd02cf5f": "ตรวจสอบ path นี้บน {{hostName}} แล้ว",
+          "8851b77327": "ตรวจสอบ path นี้ในเครื่องแล้ว",
+          "sshConnectionUnavailable": "ไม่พบการเชื่อมต่อ SSH \"{{connection}}\" หรือยังไม่ได้เชื่อมต่อ"
+        },
+        "PendingWorktreeRow": {
+          "af21e953d1": "ยกเลิกการสร้าง worktree",
+          "creatingWorkspace": "กำลังสร้าง workspace…",
+          "creationFailed": "สร้างไม่สำเร็จ"
+        },
+        "ProjectGroupNameDialog": {
+          "83dfbc5313": "ชื่อกลุ่ม",
+          "4a64e78822": "กำลังบันทึก…",
+          "defaultGroupName": "กลุ่ม {{name}}",
+          "create": "สร้าง",
+          "rename": "เปลี่ยนชื่อ"
+        },
+        "RemoteFileBrowser": {
+          "2300612806": "พิมพ์เพื่อกรองหรือป้อน path…",
+          "9e060f5815": "เลือกโฟลเดอร์",
+          "51001182e3": "ไดเรกทอรีว่าง",
+          "971d85cc84": "เปิดเป็นโปรเจกต์บน host นี้ · {{value0}}",
+          "00c4235c10": "ไม่พบรายการที่ตรงกับ '{{value0}}'",
+          "largeInputNoMatches": "ไม่พบรายการที่ตรงกับข้อความยาวนี้",
+          "entriesLabel": "รายการในโฟลเดอร์",
+          "inputLabel": "ตัวกรองหรือ path",
+          "fileHint": "เปิดไฟล์เป็นโปรเจกต์ไม่ได้",
+          "invalidPathRepeatedSeparators": "path ไม่ถูกต้อง: มีตัวคั่นซ้ำ",
+          "invalidPathControlCharacters": "path ไม่ถูกต้อง: ไม่อนุญาตให้มีอักขระควบคุม",
+          "parentFolder": "โฟลเดอร์แม่",
+          "homeFolder": "โฟลเดอร์หลักของผู้ใช้"
+        },
+        "SleepTwinWorkspaceDialog": {
+          "title": "พัก workspace",
+          "alsoSleeps": "พักสำเนาบน {{hosts}} ด้วย",
+          "confirm": "พัก"
+        },
+        "SetupGuideSidebarEntry": {
+          "b0a7bfc34c": "ซ่อนจากแถบด้านข้าง",
+          "88d402b71d": "รายการตรวจสอบเริ่มต้นใช้งาน"
+        },
+        "SetupScriptCodeBlock": {
+          "showLess": "แสดงน้อยลง",
+          "showMore_one": "แสดงเพิ่มอีก {{count}} บรรทัด",
+          "showMore_other": "แสดงเพิ่มอีก {{count}} บรรทัด"
+        },
+        "SetupScriptPromptCard": {
+          "ff1e819a11": "เพิ่มสคริปต์ setup",
+          "70715947fb": "สคริปต์ setup ต้องไม่ว่าง",
+          "888b83bf78": "บันทึกสคริปต์ setup ไม่สำเร็จ",
+          "a49196d538": "ทำงานเมื่อ Orca สร้าง worktree ใหม่",
+          "savedSetupCommand": "บันทึกคำสั่ง setup แล้ว",
+          "savedInProjectSettings": "บันทึกไว้ใน<settings>การตั้งค่าของโปรเจกต์นี้</settings>",
+          "importTitle": "นำเข้าสคริปต์ setup"
         },
         "SetupScriptPromptCardViews": {
+          "3933401d28": "กำหนดค่า",
           "31b8b01a45": "การตั้งค่า",
           "4a98f907ae": "ลองอีกครั้ง",
-          "822ff300ad": "ปิด"
+          "0a98169776": "เพิ่มคำสั่ง setup ที่จะทำงานเมื่อ Orca สร้าง worktree ใหม่",
+          "aef6c0a213": "บันทึกคำสั่งที่ตรวจพบเพื่อเรียกใช้ทุกครั้งที่ Orca สร้าง worktree",
+          "0155fb9ed3": "ขณะนี้ตรวจสอบสคริปต์ setup ของ repo นี้ไม่ได้",
+          "eefa756190": "กำหนดค่าด้วยตนเอง",
+          "fdbc6cb064": "สคริปต์ setup ที่ตรวจพบ",
+          "822ff300ad": "ปิด",
+          "5bfd5c8779": "ปิดสคริปต์ setup",
+          "ignoresSharedSetup": "repo นี้ไม่ใช้สคริปต์ setup ใน <yaml>orca.yaml</yaml> ที่แชร์ เพิ่มคำสั่งในเครื่อง หรือเปลี่ยนแหล่งที่มาในการตั้งค่า",
+          "reviewSetupScript": "review สคริปต์ setup",
+          "foundSetupScriptIn": "พบสคริปต์ setup ใน <file>{{source}}</file>",
+          "7275f674cc": "setup ที่ตรวจพบ",
+          "detectedFromSource": "ตรวจพบจาก <file>{{source}}</file>"
+        },
+        "SetupScriptReviewDialog": {
+          "title": "review สคริปต์ setup",
+          "description": "เมื่อบันทึก คำสั่งนี้จะทำงานทุกครั้งที่ Orca สร้าง worktree สำหรับ {{repo}}",
+          "setupScript": "สคริปต์ setup",
+          "archiveScript": "สคริปต์ archive",
+          "save": "บันทึก setup ในเครื่อง",
+          "descriptionWithSource": "จาก <file>{{source}}</file> เมื่อบันทึก คำสั่งนี้จะทำงานทุกครั้งที่ Orca สร้าง worktree สำหรับ {{repo}}",
+          "notImported": "ไม่ได้นำเข้า",
+          "notImportedHint": "การตั้งค่าเหล่านี้ไม่มีรายการเทียบเท่าใน Orca และจะไม่ถูกบันทึก"
+        },
+        "SidebarFeedbackDialog": {
+          "8de03e23c5": "ส่งพร้อมข้อความความคิดเห็นที่พิมพ์ไว้เท่านั้น หรือเชื่อมต่อ `gh` เพื่อแนบตัวตน GitHub",
+          "d20439c560": "กำลังตรวจสอบตัวตน GitHub…",
+          "5b120b9634": "ส่งแบบไม่ระบุตัวตน",
+          "c9e5ea0791": "GitHub:",
+          "d46ddd66fc": "มีอะไรที่ควรปรับปรุงบ้าง",
+          "3460258a54": "ติดตามบน X",
+          "26108d3699": "เข้าร่วม Discord",
+          "d245c4ef6c": "issue บน GitHub",
+          "9b33530b3d": "ช่องทางอื่นในการติดต่อ",
+          "a828fa4aee": "บอกเราว่าอะไรใช้ได้ดี อะไรเสีย หรือ Orca ควรทำอะไรต่อไป",
+          "0eb643f07f": "ส่งความคิดเห็น",
+          "60b721e857": "ส่งความคิดเห็นไม่สำเร็จ ลองอีกครั้ง",
+          "7a46c228b8": "ขอบคุณสำหรับความคิดเห็น",
+          "a2fd890d9e": "ป้อนความคิดเห็นก่อนส่ง",
+          "f2e42e1307": "ส่ง",
+          "69969ba364": "กำลังส่ง…",
+          "imageReadFailed": "อ่านรูปภาพที่แนบไม่ได้ ลองแนบอีกครั้ง",
+          "attachWhileSending": "รอให้ส่งความคิดเห็นปัจจุบันเสร็จก่อนแนบรูปภาพเพิ่ม",
+          "imagesNotDelivered": "ส่งความคิดเห็นแล้ว แต่ยืนยันการส่งรูปภาพไม่ได้",
+          "imagesRejected": "ส่งความคิดเห็นแล้ว ภาพหน้าจอใหญ่เกินไปจึงไม่ได้แนบไปด้วย",
+          "imagesNotIncluded": "ส่งความคิดเห็นแล้ว อัปโหลดภาพหน้าจอไม่ได้จึงไม่ได้แนบไปด้วย",
+          "updateFirstTitle": "อัปเดต Orca ก่อนหรือไม่",
+          "updateFirstDescription": "มีเวอร์ชันใหม่ {{version}} แล้ว และอาจแก้ปัญหานี้แล้ว",
+          "updateFirstScreenshotsLost": "ภาพหน้าจอจะไม่ถูกเก็บไว้หลังรีสตาร์ต",
+          "sendAnyway": "ส่งต่อ",
+          "updateFirstStopped": "อัปเดตไม่เสร็จ",
+          "updateFirstTextKept": "ข้อความจะกลับมาในครั้งถัดไปที่ส่งความคิดเห็น"
         },
         "SidebarFilter": {
+          "e3b3898218": "เพิ่มโปรเจกต์",
+          "92a23e6d07": "รีเซ็ตตัวกรอง",
+          "81ded53722": "SSH",
+          "b9e8802e73": "ไม่พบโปรเจกต์ที่ตรงกัน",
           "779b7ba05d": "ล้าง",
+          "139877b384": "เลือกทั้งหมด",
           "5f7085a077": "โปรเจกต์",
-          "f506a1262a": "กรอง workspace"
+          "e5cb32a898": "ซ่อน branch เริ่มต้น",
+          "638a2d221d": "ซ่อนรายการที่พักอยู่",
+          "f506a1262a": "กรอง workspace",
+          "75405270ed": "แก้ไขตัวกรอง (ใช้งานอยู่ {{value0}})",
+          "489d1c8c9f": "ค้นหาโปรเจกต์…",
+          "ee240a39eb": "แก้ไขตัวกรอง",
+          "automationCreated": "ซ่อนรายการที่สร้างโดยระบบอัตโนมัติ",
+          "cliCreated": "ซ่อนรายการที่สร้างจาก CLI",
+          "detachedHead": "ซ่อน detached HEAD",
+          "keepDefaultBranch": "ยกเว้น branch เริ่มต้น",
+          "keepDefaultBranchAria": "แสดง branch เริ่มต้นไว้ขณะซ่อน workspace ที่พักอยู่"
+        },
+        "SidebarHeader": {
+          "92154beb7e": "workspace ใหม่",
+          "addProject": "เพิ่มโปรเจกต์",
+          "expandAllProjects": "ขยายโปรเจกต์ทั้งหมด",
+          "collapseAllProjects": "ยุบโปรเจกต์ทั้งหมด"
         },
         "SidebarNav": {
+          "80611a8b10": "ค้นหา",
+          "0c3395fd32": "ค้นหา worktree และแท็บเบราว์เซอร์",
+          "1b5c41caee": "Orca Mobile",
+          "f323383e9a": "ระบบอัตโนมัติ",
+          "e7ad3c540d": "เปิดงาน Jira",
+          "c39ab10000": "เปิดงาน Linear",
+          "196c1b5362": "เปิดงาน GitLab",
+          "0ccba862b8": "เปิดงาน GitHub",
           "fee535205b": "งาน",
+          "d599269755": "ซ่อนจากแถบด้านข้าง",
+          "artifacts": "artifact",
           "skills": "skill"
         },
         "SidebarRepositoryFilterSection": {
           "d3a9c4cea1": "ล้าง",
           "7679f0c268": "โปรเจกต์",
-          "83a820fa71": "กรองโปรเจกต์…"
+          "f10ca29601": "นำตัวกรอง {{value0}} ออก",
+          "2656053db4": "SSH",
+          "83a820fa71": "กรองโปรเจกต์…",
+          "5a273fbfce": "เพิ่มโปรเจกต์…",
+          "4815c70605": "ไม่พบโปรเจกต์ที่ตรงกัน",
+          "bbbc6e8e3b": "ไม่พบโปรเจกต์ที่ยังไม่เลือกที่ตรงกัน",
+          "allProjects": "โปรเจกต์ทั้งหมด",
+          "selectedProjects_one": "{{count}} โปรเจกต์",
+          "selectedProjects_other": "{{count}} โปรเจกต์"
         },
         "SidebarSettingsHelpMenu": {
+          "ad3d3ed7f1": "รีสตาร์ต Orca",
+          "29c56f30ee": "ตรวจหาอัปเดต",
+          "eb9884e55b": "Discord",
+          "5687ab246a": "GitHub",
+          "5f83d86d92": "บันทึกการเปลี่ยนแปลง",
+          "cdc87f897e": "เอกสาร",
+          "e565171a7c": "ปุ่มลัด",
+          "4cf5b868d7": "ส่งความคิดเห็น",
           "a428c25998": "การตั้งค่า",
-          "2991a0106c": "ความช่วยเหลือ"
+          "2991a0106c": "ความช่วยเหลือ",
+          "4e8f5710d3": "รีสตาร์ต Orca ไม่ได้",
+          "5161eef55d": "กำลังรีสตาร์ต Orca…",
+          "f8a2c91d4e": "เป้าหมายสำคัญ",
+          "b7e4d2a19c": "การเริ่มต้นใช้งาน",
+          "c4f8e1b72a": "X"
+        },
+        "SidebarToolbar": {
+          "87d0064026": "ย้ายบอร์ด workspace ไปที่แถบด้านล่างแล้ว",
+          "a30e34eb5c": "ปิดบอร์ด workspace",
+          "49f62c5665": "บอร์ด workspace"
+        },
+        "SidebarWorkspaceFilterSection": {
+          "c3fa13dc2e": "ซ่อน branch เริ่มต้น",
+          "ed1611b65b": "ซ่อนรายการที่พักอยู่",
+          "82594419ba": "ตัวกรอง",
+          "automationCreated": "ซ่อนรายการที่สร้างโดยระบบอัตโนมัติ",
+          "cliCreated": "ซ่อนรายการที่สร้างจาก CLI",
+          "detachedHead": "ซ่อน detached HEAD",
+          "keepDefaultBranch": "ยกเว้น branch เริ่มต้น",
+          "keepDefaultBranchAria": "แสดง branch เริ่มต้นไว้ขณะซ่อน workspace ที่พักอยู่",
+          "otherClients": "ซ่อน workspace จาก client อื่น",
+          "otherClientsAria": "ซ่อน workspace ที่สร้างจาก client Orca อื่นบนเซิร์ฟเวอร์ระยะไกลที่แชร์",
+          "poppedOut": "ซ่อน workspace ที่แยกหน้าต่างออกไป"
         },
         "sidebarHostOptions": {
-          "hosts": "host"
+          "3e102f111c": "host ทั้งหมด",
+          "hosts": "host",
+          "visibleHosts_other": "{{count}} host",
+          "visibleHosts_one": "{{count}} host"
         },
         "SidebarWorkspaceOptionsMenu": {
           "hosts": "host",
+          "selectionSection": "การเลือก",
+          "allHostsDetail": "แสดงทุก host",
+          "configuredSshHost": "SSH ที่กำหนดค่าไว้",
+          "projectSshHost": "SSH ของโปรเจกต์",
+          "activeRuntimeHost": "ค่าเริ่มต้นสำหรับโปรเจกต์ใหม่",
+          "projectRuntimeHost": "เซิร์ฟเวอร์ของโปรเจกต์",
           "2170d553cf": "โปรเจกต์",
           "3728165cdd": "ชื่อ",
           "25105b28cb": "แบบกะทัดรัด",
           "automation": "ระบบอัตโนมัติ",
           "b64d8bcca0": "พอร์ต",
+          "26c71e536c": "โน้ต",
+          "bdd23b4e07": "issue บน GitHub",
+          "host": "host",
           "cc17bd443b": "แบบละเอียด",
           "0f9b959b31": "PR",
-          "2d74665a56": "พอร์ต"
+          "8d62c68b35": "โน้ต",
+          "2d74665a56": "พอร์ต",
+          "65a9820bd1": "สถานะ agent",
+          "folderPathOnly": "path ของโฟลเดอร์"
         },
         "WorkspaceKanbanDrawerHeader": {
+          "c6a77ab0f4": "บอร์ด workspace",
           "selectedCount_one": "เลือก {{count}} รายการ",
           "selectedCount_other": "เลือก {{count}} รายการ"
         },
@@ -1673,6 +2359,7 @@
           "1b0a156717": "agent"
         },
         "WorktreeCardMeta": {
+          "93cbea12c2": "โน้ต",
           "automationHeader": "ระบบอัตโนมัติ"
         },
         "WorktreeCardPorts": {
@@ -1694,9 +2381,24 @@
         "WorktreeList": {
           "7a8b9c0d1e": "ต้องอัปเดต"
         },
+        "WorktreeMetaDialog": {
+          "61d6f612cf": "กำลังบันทึก…"
+        },
         "WorktreeVisibilityDialog": {
+          "c5e70a93b1": "ลองอีกครั้ง",
           "searchHiddenPlaceholder_one": "ค้นหา worktree {{count}} รายการ…",
           "searchHiddenPlaceholder_other": "ค้นหา worktree {{count}} รายการ…"
+        },
+        "add": {
+          "repo": {
+            "local": {
+              "start": {
+                "actions": {
+                  "7edb8ebe24": "clone จาก URL"
+                }
+              }
+            }
+          }
         },
         "delete": {
           "worktree": {
@@ -1730,9 +2432,13 @@
           "branchIdentity": "branch"
         },
         "AddRemoteHostDialog": {
+          "serverTitle": "เพิ่มเซิร์ฟเวอร์ระยะไกล",
+          "sshTitle": "เพิ่ม host SSH",
+          "saving": "กำลังบันทึก…",
           "port": "พอร์ต",
           "sshConfigPickerNoMatch": "ไม่พบ host ที่ตรงกัน",
-          "sshConfigPickerBack": "กลับ"
+          "sshConfigPickerBack": "กลับ",
+          "sshConfigPickerRetry": "ลองอีกครั้ง"
         },
         "MarkdownImageLightbox": {
           "image": "รูปภาพ"
@@ -1746,10 +2452,15 @@
           "copied": "คัดลอกแล้ว"
         },
         "AddWslHostFormPanel": {
+          "title": "เพิ่ม distro WSL",
           "refresh": "รีเฟรช"
         },
         "wslHostRowStatus": {
           "reconnecting": "กำลังเชื่อมต่อใหม่"
+        },
+        "hostSection": {
+          "thisComputer": "คอมพิวเตอร์เครื่องนี้",
+          "host": "host"
         },
         "AutoNameFailed": {
           "dismiss": "ปิด"
@@ -1777,14 +2488,25 @@
         },
         "AgentsPane": {
           "retryDetection": "ลองอีกครั้ง",
+          "fe4d630c94": "เอกสาร",
           "0d9e293a02": "รีเฟรช",
           "c9b33eb5c0": "กำลังรีเฟรช…"
         },
         "AppearancePane": {
+          "dc29f3cc0d": "แถบด้านข้าง",
           "terminalTitle": "terminal"
+        },
+        "AutoRenameBranchFromWorkSetting": {
+          "cfd82406dd": "กำลังบันทึก…"
         },
         "BaseRefPicker": {
           "d166ff883d": "ปัจจุบัน"
+        },
+        "BrowserPane": {
+          "86b7c83fee": "คอมพิวเตอร์เครื่องนี้",
+          "5e19a692f7": "host",
+          "64898ecdab": "สร้าง",
+          "7b649a578a": "กำลังสร้าง…"
         },
         "BrowserUseExamples": {
           "1199258ace": "คัดลอก"
@@ -1801,12 +2523,16 @@
         "DeveloperPermissionsPane": {
           "4c17304beb": "รีเฟรช",
           "e119f0d66b": "ระบบอัตโนมัติ",
+          "connectionTestHost": "host",
           "connectionTestPort": "พอร์ต"
         },
         "ExperimentalPane": {
           "dd6f0a1d45": "สัตว์เลี้ยง",
           "nativeChat": {
             "shellEnvNameRemove": "นำ {{value0}} ออก"
+          },
+          "worktreeCardStyle": {
+            "title": "รูปแบบการ์ด"
           }
         },
         "GeneralEditorSettingsSection": {
@@ -1814,7 +2540,9 @@
           "bf16ef0af2": "ปิด"
         },
         "WarpThemeImportModal": {
-          "clear_all": "ล้างทั้งหมด"
+          "clear_all": "ล้างทั้งหมด",
+          "select_all": "เลือกทั้งหมด",
+          "00aaf588da": "เลือกโฟลเดอร์"
         },
         "KagiSessionLinkForm": {
           "92f0b4e472": "ล้าง"
@@ -1846,8 +2574,16 @@
         },
         "RepositoryHooksSection": {
           "b113344b6a": "แก้ไข",
+          "81057d5f71": "กำลังบันทึก…",
           "da37d6f10e": "คัดลอก",
-          "3149964b66": "คัดลอกแล้ว"
+          "3149964b66": "คัดลอกแล้ว",
+          "bfdb1266ce": "สคริปต์ archive",
+          "1ecf0b115a": "สคริปต์ setup"
+        },
+        "RepositoryPane": {
+          "cloningHost": "กำลัง clone…",
+          "cloneHost": "clone",
+          "cloneFromUrl": "clone จาก URL"
         },
         "RepositorySourceControlAiActionRows": {
           "1cd88d470a": "ปรับแต่ง"
@@ -1865,11 +2601,15 @@
         "RuntimePairingGeneratedUrlRows": {
           "0495f68959": "คัดลอก {{value0}}"
         },
+        "RuntimePairingUrlGenerator": {
+          "thisComputer": "คอมพิวเตอร์เครื่องนี้"
+        },
         "Settings": {
           "9907545fa3": "การแจ้งเตือน",
           "2b4474780a": "ลักษณะที่ปรากฏ",
           "c46215ea03": "เบราว์เซอร์",
           "3de4bbb841": "terminal",
+          "6d119427ef": "รายการตรวจสอบเริ่มต้นใช้งาน",
           "8afa676615": "agent",
           "23931df7e8": "host ระยะไกล"
         },
@@ -1877,7 +2617,9 @@
           "74bcecd5ec": "ล้าง"
         },
         "SettingsSidebar": {
-          "5c9669ff9c": "โปรเจกต์"
+          "e0900f83e7": "SSH",
+          "5c9669ff9c": "โปรเจกต์",
+          "6503182299": "รายการตรวจสอบเริ่มต้นใช้งาน"
         },
         "ShortcutFilterRail": {
           "filterAll": "ทั้งหมด",
@@ -1885,6 +2627,9 @@
         },
         "ShortcutsPane": {
           "cb02e00202": "terminal"
+        },
+        "SourceControlAiActionRecipeDefaults": {
+          "4f549a5fa8": "กำลังบันทึก…"
         },
         "SparsePresetSettingsSection": {
           "6fa754d20f": "ลบ",
@@ -1894,8 +2639,16 @@
           "a43de1d3ee": "ตัดการเชื่อมต่อไม่สำเร็จ",
           "e95d5ae10e": "เชื่อมต่อไม่สำเร็จ"
         },
+        "SshTargetCard": {
+          "1810b51482": "กำลังเชื่อมต่อ"
+        },
         "SshTargetForm": {
-          "c94cfa634c": "พอร์ต"
+          "c94cfa634c": "พอร์ต",
+          "addTitle": "เพิ่ม host SSH"
+        },
+        "TasksPane": {
+          "e14063e727": "GitHub",
+          "retryConnection": "ลองอีกครั้ง"
         },
         "TerminalAppearanceSection": {
           "870377082f": "ปิด"
@@ -1922,17 +2675,45 @@
         },
         "agents": {
           "search": {
-            "bb9ad95777": "agent"
+            "bb9ad95777": "agent",
+            "affbf130f6": "กำลังทำงาน"
           }
         },
         "appearance": {
           "search": {
+            "5bff6a2ef0": "แถบด้านข้าง",
             "cf409b6c4d": "พอร์ต"
           }
         },
         "experimental": {
           "search": {
-            "87d99e634b": "สัตว์เลี้ยง"
+            "87d99e634b": "สัตว์เลี้ยง",
+            "worktreeCardStyle": {
+              "title": "รูปแบบการ์ด"
+            },
+            "appRail": {
+              "sidebar": "แถบด้านข้าง"
+            }
+          }
+        },
+        "general": {
+          "search": {
+            "19baae651b": "แถบด้านข้าง",
+            "sidebar": "แถบด้านข้าง"
+          }
+        },
+        "mobile": {
+          "settings": {
+            "search": {
+              "5bff6a2ef0": "แถบด้านข้าง"
+            }
+          }
+        },
+        "repository": {
+          "search": {
+            "sidebar": "แถบด้านข้าง",
+            "810b9f4106": "สคริปต์ setup",
+            "1617bc353d": "สคริปต์ archive"
           }
         },
         "cli": {
@@ -1977,6 +2758,7 @@
           "usagePercentageDisplayRemaining": "คงเหลือ"
         },
         "MobilePairingConnectionOptions": {
+          "connecting": "กำลังเชื่อมต่อ",
           "reconnecting": "กำลังเชื่อมต่อใหม่",
           "unavailable": "ใช้งานไม่ได้"
         },
@@ -1991,7 +2773,8 @@
         },
         "PluginMarketplaceBrowser": {
           "refreshing": "กำลังรีเฟรช…",
-          "refresh": "รีเฟรช"
+          "refresh": "รีเฟรช",
+          "tryAgain": "ลองอีกครั้ง"
         },
         "RuntimeHostAccessForm": {
           "incompatible": "เวอร์ชัน Orca เข้ากันไม่ได้",
@@ -1999,6 +2782,12 @@
         },
         "VoiceMicrophoneSetting": {
           "systemDefault": "ค่าเริ่มต้นของระบบ"
+        },
+        "artifacts": {
+          "title": "artifact"
+        },
+        "automations": {
+          "title": "ระบบอัตโนมัติ"
         },
         "AgentAwakeSetting": {
           "off": "ปิด"
@@ -2022,6 +2811,9 @@
           "usageLabel": "การใช้งาน"
         },
         "managedServers": {
+          "row": {
+            "notNow": "ไว้ทีหลัง"
+          },
           "access": {
             "retry": "ลองอีกครั้ง"
           }
@@ -2034,21 +2826,29 @@
             "weekly": "รายสัปดาห์"
           }
         },
+        "SettingsHostScopePicker": {
+          "label": "host"
+        },
         "wslHosts": {
-          "title": "host WSL"
+          "title": "host WSL",
+          "add": "เพิ่ม distro WSL"
         },
         "restartServer": {
           "confirm": "รีสตาร์ต"
         },
         "SshPaneToolbar": {
           "selected": "เลือก {{count}} รายการ",
-          "clear": "ล้าง"
+          "clear": "ล้าง",
+          "hostCount_one": "{{count}} host",
+          "hostCount_other": "{{count}} host"
         },
         "SshRestoreRemovedHosts": {
           "confirm": "คืนขนาด"
         },
         "serverList": {
           "details": "รายละเอียด",
+          "copyError": "คัดลอกข้อผิดพลาด",
+          "thisComputer": "คอมพิวเตอร์เครื่องนี้",
           "retry": "ลองอีกครั้ง",
           "editName": "แก้ไข",
           "serversCaption": "เซิร์ฟเวอร์",
@@ -2086,6 +2886,7 @@
           },
           "FileExplorerRow": {
             "addc01145f": "ลบ",
+            "fc747429bf": "เปลี่ยนชื่อ",
             "a06551beee": "Enter",
             "98a79948b3": "คัดลอก"
           },
@@ -2100,15 +2901,20 @@
             "f59c783b7a": "สแกนพอร์ตบน {{value0}} ไม่ได้: {{value1}}",
             "98e9a414f8": "เปิดเบราว์เซอร์ไม่สำเร็จ",
             "a00f3a2840": "รีเฟรชพอร์ตไม่สำเร็จ",
+            "d7c83cfd24": "กำลังบันทึก…",
             "1004af16ab": "คัดลอก {{value0}}",
             "unknownProcess": "โปรเซสที่ไม่รู้จัก",
             "unassigned": "ยังไม่ได้มอบหมาย"
+          },
+          "SearchHeader": {
+            "693cbeadd0": "ค้นหา"
           },
           "SourceControlEntryContextMenu": {
             "a1f2c8d901": "มุมมอง"
           },
           "SourceControl": {
             "286dbda4d6": "ลองอีกครั้ง",
+            "cc474e0b8c": "โน้ต",
             "pushRecovery": {
               "03d238218c": "รายละเอียด"
             },
@@ -2127,7 +2933,8 @@
                 "dcb3c546fe": "ลองอีกครั้ง",
                 "ee07b33924": "ไม่ทราบ",
                 "1e53e45072": "คัดลอกแล้ว",
-                "5e6e5a13fa": "มุมมอง"
+                "5e6e5a13fa": "มุมมอง",
+                "sendComment": "ส่ง"
               },
               "runTime": {
                 "justNow": "เมื่อสักครู่"
@@ -2178,10 +2985,12 @@
           "AiVaultPanelControls": {
             "allScope": "ทั้งหมด",
             "agents": "agent",
+            "selectAllAgents": "เลือกทั้งหมด",
             "clearAgents": "ล้าง",
             "workspaceScope": "workspace",
             "projectScope": "โปรเจกต์",
-            "project": "โปรเจกต์"
+            "project": "โปรเจกต์",
+            "host": "host"
           },
           "AiVaultSessionDetails": {
             "sessionRole": "เซสชัน",
@@ -2208,6 +3017,13 @@
         }
       },
       "repo": {
+        "NestedRepoChecklist": {
+          "91b5bcadb6": "เลือกทั้งหมด"
+        },
+        "RepoCombobox": {
+          "b3e15f4525": "เพิ่มโปรเจกต์",
+          "3639fd9da2": "SSH"
+        },
         "repo": {
           "icon": {
             "3eba7387ab": "terminal"
@@ -2221,6 +3037,7 @@
       },
       "onboarding": {
         "IntegrationsStep": {
+          "217beb0658": "GitHub",
           "d6e5dba05a": "ลงชื่อเข้าใช้"
         },
         "OnboardingFlow": {
@@ -2235,10 +3052,15 @@
       },
       "new": {
         "workspace": {
+          "SetProjectLocationDialog": {
+            "cloneFromUrl": "clone จาก URL"
+          },
           "SmartWorkspaceNameField": {
+            "e57c53727c": "เพิ่มโปรเจกต์…",
             "0c9e668e3a": "ล้าง",
             "6f07a18604": "ชื่อ",
             "2e4c7c95fe": "branch",
+            "0a180280bd": "GitHub",
             "26824f60dd": "ทั้งหมด",
             "unavailable": "ใช้งานไม่ได้",
             "openSettings": "การตั้งค่า",
@@ -2246,6 +3068,7 @@
             "loadingLinearIssue": "กำลังโหลด issue ของ Linear…"
           },
           "ProjectCombobox": {
+            "addProject": "เพิ่มโปรเจกต์",
             "label": "โปรเจกต์",
             "listLabel": "โปรเจกต์",
             "projectDetail": "โปรเจกต์"
@@ -2257,16 +3080,24 @@
       },
       "mobile": {
         "MobileHero": {
-          "b622eba64d": "กลับ"
+          "b622eba64d": "กลับ",
+          "5410d55d79": "Orca Mobile"
+        },
+        "MobilePageToolbar": {
+          "c669abcf8f": "ซ่อนจากแถบด้านข้าง"
         },
         "slides": {
           "HomeSlide": {
             "a4c3f7b7aa": "งาน",
             "af761a0c0d": "การตั้งค่า",
             "5d94e8ddcc": "Orca",
-            "005afbad3d": "ตอนนี้"
+            "609517273b": "กำลังทำงาน",
+            "005afbad3d": "ตอนนี้",
+            "d08ee9c466": "workspace ใหม่",
+            "eda5c8d01b": "ระบบอัตโนมัติ"
           },
           "TerminalSlide": {
+            "0bb39f8fe6": "ส่ง",
             "fa22927f13": "วาง",
             "8fd998acd3": "กลับ"
           },
@@ -2277,7 +3108,8 @@
         },
         "DesktopPairingNotificationToast": {
           "dismiss": "ปิด",
-          "revokedTitle": "สิทธิ์เข้าถึงถูกเพิกถอน"
+          "revokedTitle": "สิทธิ์เข้าถึงถูกเพิกถอน",
+          "localBadge": "คอมพิวเตอร์เครื่องนี้"
         }
       },
       "gitlab": {
@@ -2317,6 +3149,17 @@
             "a26a68d30c": "หัวข้อ 2",
             "722170663a": "หัวข้อ 1"
           },
+          "FeatureWallSetupChecklist": {
+            "713cc529a5": "เป้าหมายสำคัญ"
+          },
+          "FeatureWallSetupWorkflowActions": {
+            "88469e926b": "สคริปต์ setup",
+            "a7463915b6": "บันทึกสคริปต์ setup ไม่สำเร็จ",
+            "522cce9e33": "เพิ่มโปรเจกต์"
+          },
+          "ReviewPRViewAnimatedVisual": {
+            "8e715588e4": "ค้นหา"
+          },
           "WorkbenchAnimatedVisual": {
             "99f5224f1e": "แก้ไข"
           },
@@ -2328,6 +3171,13 @@
               "UsagePage": {
                 "0470aaed99": "รายสัปดาห์",
                 "f421abf962": "เซสชัน"
+              }
+            }
+          },
+          "connect": {
+            "integration": {
+              "step": {
+                "0f47ff17c6": "เปลี่ยน"
               }
             }
           },
@@ -2357,6 +3207,9 @@
       },
       "emulator": {
         "pane": {
+          "MobileEmulatorAgentSetupGuide": {
+            "3756cbeca7": "ไว้ทีหลัง"
+          },
           "MobileEmulatorTabIntroCallout": {
             "1924982130": "ปิด"
           }
@@ -2365,6 +3218,9 @@
       "editor": {
         "CodeBlockCopyButton": {
           "28921f5bf9": "คัดลอกแล้ว"
+        },
+        "CombinedDiffFileTree": {
+          "eafe1aeb53": "รีเซ็ตตัวกรอง"
         },
         "CombinedDiffViewer": {
           "changedFiles_one": "ไฟล์ที่เปลี่ยนแปลง {{count}} ไฟล์",
@@ -2382,6 +3238,9 @@
         },
         "EditorContent": {
           "2a512bb46a": "ลองอีกครั้ง"
+        },
+        "EditorPanelHeader": {
+          "84cdc0794b": "เปลี่ยนชื่อ"
         },
         "EditorViewToggle": {
           "e408aa9cd5": "ตาราง",
@@ -2414,7 +3273,8 @@
           "6bbf827ef5": "หัวข้อ 5"
         },
         "UntitledFileRenameDialog": {
-          "b6ed807cc6": "ชื่อ"
+          "b6ed807cc6": "ชื่อ",
+          "nameEmpty": "ชื่อต้องไม่ว่าง"
         },
         "rich": {
           "markdown": {
@@ -2466,6 +3326,13 @@
           "retry": "ลองอีกครั้ง"
         }
       },
+      "diff": {
+        "comments": {
+          "DiffCommentPopover": {
+            "5e9b3d0c2e": "กำลังเพิ่ม…"
+          }
+        }
+      },
       "dictation": {
         "DictationController": {
           "bb7f599ee7": "เปิดการตั้งค่า"
@@ -2476,8 +3343,12 @@
       },
       "dashboard": {
         "DashboardAgentRow": {
+          "912e136cd9": "ส่ง",
           "5ae84475cc": "ปิด",
           "justNow": "เมื่อสักครู่"
+        },
+        "DashboardAgentRowMessage": {
+          "0a01046763": "ถูกขัดจังหวะ"
         }
       },
       "crash": {
@@ -2592,10 +3463,12 @@
             "7baca7b1b8": "ไม่พบรายการที่ตรงกัน"
           },
           "BrowserPane": {
+            "ac39b9366b": "ส่ง",
             "781d6459ad": "ลองอีกครั้ง",
             "2fdca7df09": "ปิด",
             "0e080d820e": "โหลดใหม่",
             "40edfa75cb": "กลับ",
+            "143204e423": "เปลี่ยน",
             "2a4c4b8e1f": "คัดลอก",
             "undo": "เลิกทำ",
             "redo": "ทำซ้ำ",
@@ -2604,6 +3477,8 @@
             "selectAll": "เลือกทั้งหมด"
           },
           "BrowserToolbarMenu": {
+            "569bce8eb1": "สร้าง",
+            "bf648471c5": "กำลังสร้าง…",
             "zoom": "ซูม",
             "appearance": "ลักษณะที่ปรากฏ"
           },
@@ -2628,15 +3503,18 @@
       },
       "automations": {
         "AutomationPromptDisclosure": {
+          "showLess": "แสดงน้อยลง",
           "copied": "คัดลอกแล้ว"
         },
         "AutomationDetail": {
+          "host": "host",
           "15ea446b93": "เซสชัน",
           "usageUnavailable": "ใช้งานไม่ได้"
         },
         "AutomationEditorDialog": {
           "b28b140eaf": "workspace",
-          "02d351877e": "โปรเจกต์"
+          "02d351877e": "โปรเจกต์",
+          "e46c1aa9ad": "สร้าง"
         },
         "AutomationRunHistory": {
           "149c0b49c7": "workspace"
@@ -2649,23 +3527,34 @@
         },
         "AutomationsPage": {
           "f4612e3f78": "แก้ไข",
+          "77c2778945": "ระบบอัตโนมัติ",
           "8a3226f172": "เปิดการตั้งค่า",
           "usageUnavailable": "ไม่มีข้อมูลการใช้งาน",
           "retryFullOutput": "ลองอีกครั้ง",
           "tableName": "ชื่อ",
-          "tableProject": "โปรเจกต์"
+          "tableProject": "โปรเจกต์",
+          "tableHost": "host"
         },
         "ExternalAutomationManagers": {
           "92405f1431": "ใช้งานไม่ได้"
         },
+        "AutomationProjectCombobox": {
+          "addProject": "เพิ่มโปรเจกต์"
+        },
         "AutomationListFilterMenu": {
-          "all": "ทั้งหมด"
+          "removeFilter": "นำตัวกรอง {{value0}} ออก",
+          "all": "ทั้งหมด",
+          "bot": "บอต"
+        },
+        "hostPicker": {
+          "allHosts": "host ทั้งหมด"
         },
         "ownerConflict": {
           "dismiss": "ปิด"
         },
         "hostStatus": {
           "execution": {
+            "connecting": "กำลังเชื่อมต่อ",
             "unavailable": "ใช้งานไม่ได้"
           },
           "action": {
@@ -2675,7 +3564,12 @@
         "externalScope": {
           "retryUncheckedHosts": "ลองอีกครั้ง"
         },
+        "createDestination": {
+          "label": "host"
+        },
         "AutomationRunsDashboard": {
+          "filters": "ตัวกรอง",
+          "host": "host",
           "automation": "ระบบอัตโนมัติ"
         },
         "automationPageParts": {
@@ -2695,10 +3589,19 @@
       "activity": {
         "ActivityPrototypePage": {
           "8c3b621ddf": "โปรเจกต์",
+          "search": "ค้นหา",
+          "state": {
+            "working": "กำลังทำงาน"
+          },
+          "filtersSection": "ตัวกรอง",
           "viewSection": "มุมมอง"
         },
         "clearCompleted": {
           "undo": "เลิกทำ"
+        },
+        "ActivityScopeFilterControls": {
+          "hideAutomationCreated": "ซ่อนรายการที่สร้างโดยระบบอัตโนมัติ",
+          "hideCliCreated": "ซ่อนรายการที่สร้างจาก CLI"
         }
       },
       "confirmation": {
@@ -2724,6 +3627,22 @@
           }
         }
       },
+      "task": {
+        "project": {
+          "source": {
+            "combobox": {
+              "allProjects": "โปรเจกต์ทั้งหมด",
+              "searchProjects": "ค้นหาโปรเจกต์…",
+              "hostCount_other": "{{count}} host",
+              "hostCount_one": "{{count}} host"
+            }
+          }
+        }
+      },
+      "taskSourceContextSummary": {
+        "projectCount_other": "{{count}} โปรเจกต์",
+        "projectCount_one": "{{count}} โปรเจกต์"
+      },
       "star": {
         "nag": {
           "StarNagToastHost": {
@@ -2735,6 +3654,9 @@
         "contextMenu": {
           "copy": "คัดลอก"
         }
+      },
+      "linear-issue-attribute-filter-dropdowns": {
+        "removeFilter": "นำตัวกรอง {{value0}} ออก"
       },
       "linear-issue-attribute-filter-sections": {
         "countSelected": "เลือก {{count}} รายการ",
@@ -2752,6 +3674,9 @@
         "PluginCatalogLayout": {
           "all": "ทั้งหมด",
           "updates": "อัปเดต"
+        },
+        "PluginListGroup": {
+          "showAll": "แสดงเพิ่มอีก {{value0}}"
         }
       },
       "WorktreeBaseFallbackDialog": {
@@ -2760,15 +3685,18 @@
       "artifacts": {
         "ArtifactsPage": {
           "delete": "ลบ",
+          "title": "artifact",
           "refresh": "รีเฟรช",
           "retry": "ลองอีกครั้ง"
         },
         "ArtifactPublishButton": {
-          "signIn": "ลงชื่อเข้าใช้"
+          "signIn": "ลงชื่อเข้าใช้",
+          "tryAgain": "ลองอีกครั้ง"
         },
         "ArtifactListTableHeader": {
           "name": "ชื่อ",
-          "size": "ขนาด"
+          "size": "ขนาด",
+          "selectAll": "เลือกทั้งหมด"
         },
         "ArtifactListSelectionBar": {
           "delete": "ลบ",
@@ -2796,6 +3724,9 @@
       "plainSshTerminal": {
         "minimize": "ย่อหน้าต่าง"
       },
+      "AgentStateDot": {
+        "working": "กำลังทำงาน"
+      },
       "cmdJ": {
         "quickActionUnavailable": {
           "workspaceLoading": "เรียกใช้ “{{action}}” ไม่ได้ — workspace ยังโหลดอยู่",
@@ -2816,17 +3747,24 @@
           "justNow": "เมื่อสักครู่"
         }
       },
+      "NewWorkspaceComposerFooter": {
+        "create": "สร้าง"
+      },
       "NativeChatResumeToast": {
         "details": "รายละเอียด",
         "listLabel": "agent",
         "dismiss": "ปิด",
-        "retry": "ลองอีกครั้ง"
+        "retry": "ลองอีกครั้ง",
+        "stateNeedsYou": "รอการตอบกลับ",
+        "needYou_one": "{{count}} รายการรอการตอบกลับ",
+        "needYou_other": "{{count}} รายการรอการตอบกลับ"
       }
     },
     "i18n": {
       "hostedReview": {
         "copy": {
           "f0a4b8c2d1": "PR",
+          "c7d1e5f9a8": "GitHub",
           "c4e8f1a2b9": "MR"
         }
       }
@@ -2881,6 +3819,11 @@
           }
         }
       }
+    },
+    "startup": {
+      "webPairingRefused": {
+        "retry": "ลองอีกครั้ง"
+      }
     }
   },
   "components": {
@@ -2918,9 +3861,11 @@
       },
       "notices": {
         "plan": "แพ็กเกจ",
-        "dismiss": "ปิด"
+        "dismiss": "ปิด",
+        "copyError": "คัดลอกข้อผิดพลาด"
       },
       "composer": {
+        "send": "ส่ง",
         "loadingFiles": "กำลังโหลดไฟล์…",
         "skills": "skill",
         "retrySkills": "ลองอีกครั้ง",
@@ -2937,8 +3882,12 @@
         }
       },
       "backgroundTasks": {
+        "stateWorking": "กำลังทำงาน",
+        "stateMonitoring": "กำลังเฝ้าดู",
         "groupAgents": "agent",
-        "groupTasks": "งาน"
+        "groupTasks": "งาน",
+        "countAgents_one": "agent {{count}} รายการ",
+        "countAgents_other": "agent {{count}} รายการ"
       },
       "copyMessage": {
         "copied": "คัดลอกแล้ว"
@@ -2946,16 +3895,29 @@
       "loadingEarlier": "กำลังโหลด…",
       "loadEarlierRetry": "ลองอีกครั้ง",
       "question": {
+        "sending": "กำลังส่ง…",
         "back": "กลับ"
       },
       "approval": {
-        "escKey": "Esc"
+        "escKey": "Esc",
+        "record": {
+          "showLess": "แสดงน้อยลง"
+        }
       },
       "subagents": {
         "state": {
+          "working": "กำลังทำงาน",
+          "workingCount_one": "กำลังทำงาน {{count}}",
+          "workingCount_other": "กำลังทำงาน {{count}}",
+          "idleCount_one": "ว่าง {{count}}",
+          "idleCount_other": "ว่าง {{count}}",
           "failedCount_one": "ล้มเหลว {{count}} รายการ",
           "failedCount_other": "ล้มเหลว {{count}} รายการ"
-        }
+        },
+        "stateHeading": {
+          "working": "กำลังทำงาน"
+        },
+        "needsYou": "รอการตอบกลับ"
       },
       "agentMessage": {
         "kind": {
@@ -2964,10 +3926,16 @@
       },
       "dismissDeliveryNotice": "ปิด",
       "editDeliveryNotice": "แก้ไข",
+      "userMessage": {
+        "showLess": "แสดงน้อยลง"
+      },
       "queuedMessages": {
+        "send": "ส่ง",
         "delete": "ลบ",
+        "showLess": "แสดงน้อยลง",
         "clearAll": "ล้างทั้งหมด",
-        "retry": "ลองอีกครั้ง"
+        "retry": "ลองอีกครั้ง",
+        "showLessRows": "แสดงน้อยลง"
       },
       "transcript": {
         "imageFallback": "รูปภาพ"
@@ -2975,13 +3943,20 @@
       "githubPeek": {
         "retry": "ลองอีกครั้ง"
       },
+      "usageLimitActions": {
+        "copyError": "คัดลอกข้อผิดพลาด"
+      },
       "composerWorkspace": {
         "copyIdentity": "คัดลอก {{value0}}"
       },
       "botCreateOffer": {
-        "edit": "แก้ไข"
+        "edit": "แก้ไข",
+        "rename": "เปลี่ยนชื่อ"
       },
       "usage": {
+        "retry": "ลองอีกครั้ง"
+      },
+      "mcpApp": {
         "retry": "ลองอีกครั้ง"
       },
       "mcp": {
@@ -2999,9 +3974,12 @@
         }
       },
       "offerCard": {
+        "notNow": "ไว้ทีหลัง",
         "dismiss": "ปิด"
       },
       "automationRun": {
+        "github": "GitHub",
+        "showLess": "แสดงน้อยลง",
         "what": {
           "github": {
             "comment": "ความคิดเห็น"
@@ -3011,21 +3989,37 @@
       "slackMirror": {
         "retry": "ลองอีกครั้ง"
       },
+      "eventRow": {
+        "showLess": "แสดงน้อยลง"
+      },
       "signInNotice": {
         "signIn": "ลงชื่อเข้าใช้"
+      },
+      "pairedServerAsk": {
+        "notNow": "ไว้ทีหลัง"
       },
       "workerDock": {
         "retry": "ลองอีกครั้ง",
         "dismiss": "ปิด",
         "clear": "ล้าง",
+        "showLess": "แสดงน้อยลง",
+        "needsYou": "รอการตอบกลับ",
         "task": "งาน",
-        "failedCount": "ล้มเหลว {{count}} รายการ"
+        "failedCount": "ล้มเหลว {{count}} รายการ",
+        "needsYouCount": "{{count}} รายการรอการตอบกลับ"
+      },
+      "webhookSetup": {
+        "send": "ส่ง"
+      },
+      "needsYou": {
+        "tag": "รอการตอบกลับ"
       },
       "botFold": {
         "count": "อัปเดต {{count}} รายการ"
       },
       "notes": {
         "clear": "ล้าง",
+        "title": "โน้ต",
         "undo": "เลิกทำ"
       }
     },
@@ -3055,6 +4049,9 @@
         "openAiCompatible": {
           "edit": "แก้ไข"
         },
+        "input": {
+          "changeShortcut": "เปลี่ยน"
+        },
         "models": {
           "delete": "ลบ",
           "columnSize": "ขนาด"
@@ -3073,11 +4070,13 @@
           "delete": "ลบ"
         },
         "activity": {
-          "failedCount": "ล้มเหลว {{count}} รายการ"
+          "failedCount": "ล้มเหลว {{count}} รายการ",
+          "showFewer": "แสดงน้อยลง"
         },
         "status": {
           "justNow": "เมื่อสักครู่"
         },
+        "retry": "ลองอีกครั้ง",
         "summary": {
           "off": "ปิด"
         },
@@ -3089,6 +4088,17 @@
         "workspaceCleanup": {
           "off": "ปิด"
         }
+      },
+      "notifications": {
+        "server": {
+          "retry": "ลองอีกครั้ง"
+        }
+      },
+      "hostScope": {
+        "thisComputer": "คอมพิวเตอร์เครื่องนี้"
+      },
+      "terminalThemes": {
+        "retry": "ลองอีกครั้ง"
       },
       "wslHosts": {
         "account": {
@@ -3105,6 +4115,9 @@
     "automations": {
       "terminal": "terminal"
     },
+    "managed-runtime": {
+      "tryAgain": "ลองอีกครั้ง"
+    },
     "contextualTours": {
       "projectsCollapseAll": {
         "intro": {
@@ -3117,6 +4130,7 @@
         "agents": "agent",
         "browser": "เบราว์เซอร์",
         "noMatches": "ไม่พบรายการที่ตรงกัน",
+        "searchShort": "ค้นหา",
         "terminal": "terminal"
       }
     },
@@ -3125,11 +4139,24 @@
         "dismiss": "ปิด"
       }
     },
+    "ui": {
+      "dialog": {
+        "tryAgain": "ลองอีกครั้ง"
+      }
+    },
+    "notes": {
+      "sendButton": {
+        "sending": "กำลังส่ง…"
+      }
+    },
     "integrations": {
       "statusUnavailable": "ใช้งานไม่ได้"
     }
   },
   "dashboardPopout": {
+    "bucket": {
+      "working": "กำลังทำงาน"
+    },
     "title": "agent",
     "card": {
       "time": {
@@ -3137,6 +4164,7 @@
       }
     },
     "filters": {
+      "active": "ตัวกรอง",
       "clear": "ล้าง",
       "review": {
         "open": "เปิดอยู่",
@@ -3162,8 +4190,10 @@
       "demoSession": "เซสชัน"
     },
     "botsTeammate": {
+      "needsYou": "รอการตอบกลับ",
       "activity": "กิจกรรม",
-      "now": "ตอนนี้"
+      "now": "ตอนนี้",
+      "needsYouCount": "{{count}} รายการรอการตอบกลับ"
     }
   },
   "quickOpen": {
@@ -3179,6 +4209,9 @@
   "sourceControl": {
     "thinking": {
       "off": "ปิด"
+    },
+    "projectSecrets": {
+      "configure": "กำหนดค่า"
     }
   },
   "agentsSidebarIntro": {
@@ -3186,9 +4219,21 @@
       "dismiss": "เข้าใจแล้ว"
     }
   },
+  "notifications": {
+    "agentStatus": {
+      "working": "กำลังทำงาน"
+    }
+  },
+  "sessionSearch": {
+    "panel": {
+      "retry": "ลองอีกครั้ง"
+    }
+  },
   "sessionHistory": {
     "settings": {
-      "delete": "ล้าง"
+      "delete": "ล้าง",
+      "thisComputer": "คอมพิวเตอร์เครื่องนี้",
+      "showFewer": "แสดงน้อยลง"
     },
     "dialog": {
       "select": "เลือก"
@@ -3223,6 +4268,9 @@
     "paneTopBanner": {
       "dismiss": "ปิด"
     },
+    "newerDaemonBanner": {
+      "tryAgain": "ลองอีกครั้ง"
+    },
     "attentionDeprecated": {
       "gotIt": "เข้าใจแล้ว"
     }
@@ -3246,6 +4294,7 @@
     },
     "antigravity": {
       "retry": "ลองอีกครั้ง",
+      "location": "ตำแหน่ง",
       "chatCopied": "คัดลอกแล้ว"
     },
     "claude": {
@@ -3253,6 +4302,7 @@
       "systemDefaultIsSavedDismiss": "ปิด",
       "signIn": "ลงชื่อเข้าใช้",
       "switchSessions": {
+        "busy": "กำลังทำงาน",
         "hostAskRestart": "รีสตาร์ต",
         "restartNowOne": "รีสตาร์ตเดี๋ยวนี้"
       }
@@ -3262,6 +4312,9 @@
     },
     "hostSignIn": {
       "copied": "คัดลอกแล้ว"
+    },
+    "rename": {
+      "action": "เปลี่ยนชื่อ"
     },
     "order": {
       "moveDown": "ย้ายลง",
@@ -3284,9 +4337,13 @@
   },
   "workspace": {
     "links": {
+      "notes": "โน้ต",
       "terminal": "terminal",
       "loadingLinear": "กำลังโหลด issue ของ Linear…",
       "retrySource": "ลองอีกครั้ง"
+    },
+    "activity": {
+      "working": "กำลังทำงาน"
     }
   },
   "tabHoverCard": {
@@ -3333,6 +4390,7 @@
       "move": "ย้าย"
     },
     "bridgePrompt": {
+      "notNow": "ไว้ทีหลัง",
       "dontAskAgain": "ไม่ต้องถามอีก"
     },
     "removalNotice": {
@@ -3361,6 +4419,7 @@
       "browser": "เบราว์เซอร์",
       "agents": "agent"
     },
+    "homeFolder": "โฟลเดอร์หลักของผู้ใช้",
     "teammateTerminal": "terminal",
     "cleanup": {
       "workspacesTitle": "workspace"
@@ -3378,8 +4437,15 @@
       "agents": "agent"
     }
   },
+  "wslDriveRuntimeAsk": {
+    "notNow": "ไว้ทีหลัง"
+  },
+  "wslDriveUnc": {
+    "label": "ตำแหน่ง"
+  },
   "runtime": {
     "health": {
+      "connecting": "กำลังเชื่อมต่อ",
       "serverReplaced": "เซิร์ฟเวอร์อื่น"
     }
   },
@@ -3430,13 +4496,21 @@
       },
       "browser": {
         "name": "เบราว์เซอร์"
+      },
+      "notes": {
+        "name": "โน้ต"
       }
     }
   },
   "bots": {
+    "row": {
+      "rename": "เปลี่ยนชื่อ"
+    },
     "new": {
       "noProjectsMatch": "ไม่พบโปรเจกต์ที่ตรงกัน",
+      "computer": "host",
       "wslSetup": {
+        "connecting": "กำลังเชื่อมต่อ",
         "details": "รายละเอียด",
         "retry": "ลองอีกครั้ง"
       },
@@ -3451,12 +4525,23 @@
       }
     },
     "whoCanAsk": {
-      "selected": "เลือก {{count}} รายการ"
+      "showLess": "แสดงน้อยลง",
+      "selected": "เลือก {{count}} รายการ",
+      "retry": "ลองอีกครั้ง"
     },
     "activity": {
       "title": "กิจกรรม",
       "workspace": "workspace",
-      "branch": "branch"
+      "branch": "branch",
+      "needsYou": "รอการตอบกลับ"
+    },
+    "workspaces": {
+      "showFewer": "แสดงน้อยลง",
+      "botHeader": "บอต"
+    },
+    "connectors": {
+      "needYou_one": "{{count}} รายการรอการตอบกลับ",
+      "needYou_other": "{{count}} รายการรอการตอบกลับ"
     },
     "avatar": {
       "intake": {
@@ -3469,9 +4554,16 @@
     "github": {
       "connection": {
         "refresh": "รีเฟรช"
+      },
+      "account": {
+        "title": "GitHub"
       }
     },
+    "automations": {
+      "title": "ระบบอัตโนมัติ"
+    },
     "webhooks": {
+      "showFewer": "แสดงน้อยลง",
       "calls": {
         "unavailable": "ใช้งานไม่ได้"
       },
@@ -3482,21 +4574,51 @@
       "dismiss": "ปิด",
       "title": "คำแนะนำ"
     },
+    "firstScreen": {
+      "tryAgain": "ลองอีกครั้ง"
+    },
     "groups": {
       "name": "ชื่อ",
+      "create": "สร้าง",
+      "thisComputer": "คอมพิวเตอร์เครื่องนี้",
       "retryOpen": "ลองอีกครั้ง",
-      "tabKey": "แท็บ"
+      "tabKey": "แท็บ",
+      "items": {
+        "filterBot": "บอต"
+      }
+    },
+    "google": {
+      "retry": "ลองอีกครั้ง",
+      "add": {
+        "notNow": "ไว้ทีหลัง"
+      }
+    },
+    "googleSetup": {
+      "receipt": {
+        "change": "เปลี่ยน"
+      },
+      "progress": {
+        "working": "กำลังทำงาน"
+      },
+      "action": {
+        "turnOn": "เปิดใช้"
+      },
+      "notNow": "ไว้ทีหลัง"
     },
     "import": {
       "copied": "คัดลอกแล้ว",
       "back": "กลับ"
     },
     "composio": {
+      "key": {
+        "change": "เปลี่ยน"
+      },
       "card": {
         "dismiss": "ปิด"
       },
       "filterAll": "ทั้งหมด",
-      "signIn": "ลงชื่อเข้าใช้"
+      "signIn": "ลงชื่อเข้าใช้",
+      "tryAgain": "ลองอีกครั้ง"
     },
     "templates": {
       "stateOff": "ปิด",
@@ -3515,6 +4637,9 @@
     },
     "apps": {
       "back": "กลับ",
+      "category": {
+        "monitoring": "กำลังเฝ้าดู"
+      },
       "chip": {
         "all": "ทั้งหมด",
         "more": "เพิ่มเติม"
@@ -3522,6 +4647,11 @@
     },
     "panel": {
       "more": "เพิ่มเติม",
+      "needYou_one": "{{count}} รายการรอการตอบกลับ",
+      "needYou_other": "{{count}} รายการรอการตอบกลับ",
+      "working_one": "กำลังทำงาน {{count}}",
+      "working_other": "กำลังทำงาน {{count}}",
+      "working": "กำลังทำงาน {{count}}",
       "settings": {
         "title": "การตั้งค่า"
       },
@@ -3533,6 +4663,17 @@
     "settingsPage": {
       "off": "ปิด",
       "today": "วันนี้"
+    },
+    "host": {
+      "signIn": {
+        "readAgain": "ลองอีกครั้ง"
+      }
+    },
+    "chats": {
+      "showFewer": "แสดงน้อยลง",
+      "needsYou": "รอการตอบกลับ",
+      "searchRetry": "ลองอีกครั้ง",
+      "needsYouCount": "{{count}} รายการรอการตอบกลับ"
     },
     "cloudSignIn": {
       "signIn": "ลงชื่อเข้าใช้"
@@ -3549,6 +4690,7 @@
       },
       "comment": {
         "label": "ความคิดเห็น",
+        "showLess": "แสดงน้อยลง",
         "submit": "ความคิดเห็น"
       },
       "link": {
@@ -3558,15 +4700,22 @@
         "more": "เพิ่มเติม"
       },
       "selected": "เลือก {{count}} รายการ",
+      "status": {
+        "needsYou": "รอการตอบกลับ"
+      },
       "view": {
-        "activity": "กิจกรรม"
+        "activity": "กิจกรรม",
+        "showLess": "แสดงน้อยลง"
       },
       "retry": "ลองอีกครั้ง",
       "snooze": {
         "back": "กลับ"
       },
       "ask": {
-        "gotIt": "เข้าใจแล้ว"
+        "gotIt": "เข้าใจแล้ว",
+        "change": "เปลี่ยน",
+        "send": "ส่ง",
+        "sending": "กำลังส่ง…"
       }
     },
     "search": {
@@ -3577,6 +4726,11 @@
     },
     "windowMenu": {
       "moveBackToMainWindow": "ย้ายกลับไปหน้าต่างหลัก"
+    },
+    "discord": {
+      "account": {
+        "title": "Discord"
+      }
     },
     "telegram": {
       "card": {
@@ -3589,6 +4743,7 @@
   },
   "speechModelUpdate": {
     "pill": {
+      "tryAgain": "ลองอีกครั้ง",
       "dismiss": "ปิด"
     }
   },
@@ -3598,7 +4753,8 @@
     }
   },
   "crashReport": {
-    "details": "รายละเอียด"
+    "details": "รายละเอียด",
+    "sending": "กำลังส่ง…"
   },
   "tabBar": {
     "createRow": {
@@ -3623,11 +4779,14 @@
   "languages": {
     "current": "ปัจจุบัน",
     "retry": "ลองอีกครั้ง",
-    "preparing": "กำลังเตรียม…"
+    "preparing": "กำลังเตรียม…",
+    "offerRetry": "ลองอีกครั้ง"
   },
   "agentCliUpdate": {
     "loading": "กำลังโหลด…",
+    "tryAgain": "ลองอีกครั้ง",
     "copyCommand": "คัดลอก",
+    "thisComputer": "คอมพิวเตอร์เครื่องนี้",
     "copied": "คัดลอกแล้ว",
     "retry": "ลองอีกครั้ง",
     "dismiss": "ปิด"
@@ -3674,11 +4833,13 @@
     "reset": "รีเซ็ตลำดับแท็บ"
   },
   "activityInbox": {
+    "itemNeedsYou": "รอการตอบกลับ",
     "select": "เลือก",
     "clear": "ล้าง",
     "pickAll": "ทั้งหมด",
     "pickedCount": "เลือก {{count}} รายการ",
-    "statusAll": "ทั้งหมด"
+    "statusAll": "ทั้งหมด",
+    "statusAttention": "รอการตอบกลับ"
   },
   "statusBar": {
     "attention": {

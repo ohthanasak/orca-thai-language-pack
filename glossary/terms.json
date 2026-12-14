@@ -47,7 +47,7 @@
   ],
   "style": [
     { "id": "polite-particle", "level": "error", "pattern": "ครับ|ค่ะ|นะคะ", "message": "no polite particles (ครับ/ค่ะ) in UI text" },
-    { "id": "second-person", "level": "warn", "pattern": "คุณ(?!ภาพ|สมบัติ|ลักษณะ|ค่า|ประโยชน์|ธรรม|วุฒิ|ูปการ)", "message": "avoid addressing the user with คุณ; use neutral phrasing" },
+    { "id": "second-person", "level": "warn", "pattern": "(?<!ขอบ)คุณ(?!ภาพ|สมบัติ|ลักษณะ|ค่า|ประโยชน์|ธรรม|วุฒิ|ูปการ)", "message": "avoid addressing the user with คุณ; use neutral phrasing" },
     { "id": "ellipsis", "level": "error", "pattern": "\\.\\.\\.", "unlessEnglish": "\\.\\.\\.", "message": "use … (U+2026), not ..." },
     { "id": "thai-latin-spacing", "level": "warn", "pattern": "[\\u0E01-\\u0E4E][A-Za-z]|[A-Za-z][\\u0E01-\\u0E4E]", "message": "put a space between Thai and English words (สร้าง worktree)" },
     { "id": "thai-placeholder-spacing", "level": "warn", "pattern": "\\}\\}[\\u0E01-\\u0E4E]|[\\u0E01-\\u0E4E]\\{\\{", "message": "put a space between Thai text and {{placeholders}}" },
