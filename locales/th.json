@@ -5334,13 +5334,28 @@
         "6714206e5a": "ดาวน์โหลด Orca v{{value0}} แล้ว รีสตาร์ตเมื่อพร้อม",
         "93794ea932": "กำลังดาวน์โหลด Orca v{{value0}}",
         "8acbdd3961": "ย่อไปที่แถบสถานะ",
+        "17412483da": "พร้อมติดตั้ง",
+        "47126bcf57": "ดาวน์โหลดเอง",
         "3553a8672f": "รายละเอียด",
+        "558842597d": "กำลังดาวน์โหลดอัปเดต",
         "44324ef542": "บันทึกประจำรุ่น",
+        "05ad78a6d1": "Orca v{{value0}} พร้อมแล้ว",
+        "318d3b4bc7": "ปิดการแจ้งอัปเดต",
+        "9abc59f814": "มีอัปเดต",
         "aad383aecc": "บันทึกประจำรุ่น",
+        "b1d867f4fb": "เซสชัน terminal จะไม่ถูกขัดจังหวะระหว่างการอัปเดต",
         "09a55c39b5": "กำลังติดตั้ง…",
+        "ea2a41adbe": "ใช้เวอร์ชันล่าสุดอยู่แล้ว",
+        "ba5ffc949c": "กำลังตรวจหาอัปเดต...",
+        "7274ef6e59": "ปิดเคล็ดลับ",
         "a726967bd3": "ปิด",
         "5194358929": "ซ่อนรายละเอียด",
-        "8bc9e17d8f": "แสดงรายละเอียด"
+        "8bc9e17d8f": "แสดงรายละเอียด",
+        "7f1a4c9e02": "Orca ติดตั้งผ่านตัวจัดการแพ็กเกจของระบบ จึงต้องอัปเดตจากที่นั่น Orca ติดตั้งรุ่นนี้เองไม่ได้",
+        "compatibilityModeFailed": "เปิดโหมดความเข้ากันได้ไม่ได้ {{message}}",
+        "moreSinceLastUpdate": "และอีก {{count}} รายการตั้งแต่อัปเดตครั้งล่าสุด",
+        "downloadingPercent": "กำลังดาวน์โหลด... {{percent}}%",
+        "2d6c3703a9": "เซสชัน terminal และแชตส่วนใหญ่จะไม่ถูกขัดจังหวะระหว่างการอัปเดต"
       },
       "WorktreeJumpPalette": {
         "ac037cfac2": "ย้าย",
@@ -5679,37 +5694,103 @@
         }
       },
       "linear": {
+        "api": {
+          "key": {
+            "dialog": {
+              "834a52c084": "กำลังตรวจสอบ...",
+              "e603ee9156": "การตั้งค่า API ของ workspace",
+              "dc7ccb0f7c": "API key ส่วนตัว",
+              "e3100b36b9": "หาก API key ของสมาชิกถูกบล็อก ให้ขอผู้ดูแล workspace อนุญาตจากการตั้งค่า API ของ workspace",
+              "d56d3629f4": "เลือกสิทธิ์เต็มเมื่อต้องการให้ Orca แสดงทุกทีมที่บัญชีเข้าถึงได้ใน workspace นั้น key แบบจำกัดจะแสดงเฉพาะทีมที่ได้รับอนุญาต และทีมส่วนตัวต้องให้เจ้าของ key มีสิทธิ์เข้าถึง",
+              "af52a6227f": "สร้าง Personal API key จาก Account > Security & Access",
+              "edec49dfae": "lin_api_...",
+              "7d498f653c": "Personal API key",
+              "c9889a09f8": "ใช้ Linear เลือก workspace ที่ต้องการก่อนสร้าง key"
+            }
+          }
+        },
         "project": {
           "view": {
             "surfaces": {
               "8bbecb2510": "ไม่มี",
+              "e1fa97d21d": "เลือกโปรเจกต์เพื่อดูภาพรวม",
               "1748d3b9af": "label",
               "65bda65159": "สมาชิก",
+              "c5f79616c3": "ทีม",
               "25a2196732": "เป้าหมาย",
               "3fb6473111": "เริ่ม",
               "111bef9aa8": "ผู้นำ",
               "3be47aed6f": "ลำดับความสำคัญ",
               "f5ef24cf46": "สถานะสุขภาพ",
               "9ddb58edbd": "สถานะ",
+              "0a6a5a7dd6": "อัปเดตล่าสุด",
+              "c8db98b73b": "แหล่งข้อมูล",
               "bb1405eff8": "เป้าหมายสำคัญ",
+              "5d99315fb8": "การวางแผน",
               "563501f191": "ความคืบหน้า",
+              "bb5664d456": "ไม่มีคำอธิบายโปรเจกต์",
               "7b147907dc": "Linear",
               "a9785c7158": "รีเฟรช",
               "ee3d2caabd": "issue",
+              "5f79bc76b0": "กลับไปที่โปรเจกต์",
               "aac9a4afc6": "เปิดใน Linear",
+              "7616c986c6": "เปิด issue {{value0}} รายการ",
               "openInLinear": "เปิด {{value0}} ใน Linear",
               "93e1f6bfca": "กำลังโหลด",
               "linearLoginUnreadable": "อ่านการลงชื่อเข้าใช้ Linear ที่บันทึกไว้ไม่ได้ เชื่อมต่อใหม่ในการตั้งค่า",
+              "f2cc1e0ff6": "Linear / โปรเจกต์",
+              "906b5e4cb8": "Linear / โปรเจกต์ / {{value0}}",
               "85607ff793": "โปรเจกต์",
               "20b9d09b7d": "ไม่ทราบ",
+              "f059181bd9": "ส่วนตัว",
               "27d91cb1a6": "ใช้ร่วมกัน",
-              "f4c79cff5f": "ตรวจทานข้อผิดพลาดของ workspace ด้านล่าง แล้วรีเฟรช"
+              "9f0f51fd9e": "สร้างหรือบันทึกมุมมองใน Linear แล้วรีเฟรช",
+              "f4c79cff5f": "ตรวจทานข้อผิดพลาดของ workspace ด้านล่าง แล้วรีเฟรช",
+              "ef90b21366": "ไม่พบมุมมอง",
+              "c0a50f96a4": "โหลดมุมมองไม่ได้",
+              "30402d2c6e": "ลองค้นหาหรือรีเฟรช",
+              "a2f31c4cd6": "ไม่พบโปรเจกต์ Linear",
+              "c9b6e9f90d": "โหลดโปรเจกต์ Linear ไม่ได้",
+              "scopedIssueCount_one": "issue ในขอบเขต {{count}} รายการ",
+              "scopedIssueCount_other": "issue ในขอบเขต {{count}} รายการ",
+              "backlog": "Backlog"
             }
           }
         },
         "scope": {
           "selector": {
-            "05baa5ae90": "workspace"
+            "91c8871dad": "เพิ่มสิทธิ์เข้าถึงทีม",
+            "7783361266": "ทุกทีม",
+            "e1ae6bebb0": "ทีม",
+            "a14ce4df2b": "ทุก workspace",
+            "05baa5ae90": "workspace",
+            "89f6580dbf": "ค้นหาทีม...",
+            "b3488fad3c": "ไม่ได้ fetch ทีมใดมา สิทธิ์เข้าถึงอาจขึ้นกับขอบเขตของ key การเป็นสมาชิกทีมส่วนตัว ทีมที่เก็บถาวร สิทธิ์ หรือการ fetch ที่ล้มเหลว",
+            "405b33c378": "ไม่มีทีมที่ fetch มาซึ่งตรงกับการค้นหา",
+            "teamCount_one": "{{count}} ทีม",
+            "teamCount_other": "{{count}} ทีม"
+          }
+        },
+        "priority": {
+          "icon": {
+            "priorityValue": "ลำดับความสำคัญ: {{label}}"
+          }
+        }
+      },
+      "notification": {
+        "sound": {
+          "options": {
+            "e38b0a2e68": "Beep",
+            "0acd3d384e": "Clack",
+            "79919c832d": "Ding",
+            "2b44847d8d": "Blop",
+            "020826ef17": "Sonar",
+            "588c90487d": "Blip",
+            "1e4b81d892": "Thump",
+            "86af8d938c": "Bong",
+            "80f7cc95b3": "สองโทน",
+            "silent": "เงียบ",
+            "017abebfa6": "ค่าเริ่มต้นของระบบ"
           }
         }
       },
@@ -5757,11 +5838,34 @@
         },
         "cleanup": {
           "WorkspaceCleanupDialog": {
-            "bbb1ab6a6f": "เลือก {{value0}}"
+            "bbb1ab6a6f": "เลือก {{value0}}",
+            "7eee951968": "กำลังสแกน workspace",
+            "662b8ec3f8": "สแกนล้าง workspace ไม่สำเร็จ",
+            "0e2d235c63": "สแกน workspace เสร็จแล้ว",
+            "47123d0108": "กำลังรวบรวมข้อมูล workspace ปิดหน้านี้แล้วกลับมาทีหลังได้"
+          },
+          "backgroundRemoval": {
+            "skippedAncestor": "ข้ามเพราะนำ workspace ที่ซ้อนอยู่ออกไม่ได้",
+            "timedOut": "การนำ {{value0}} ออกใช้เวลานานกว่าที่คาด จะทำงานต่อในเบื้องหลัง",
+            "stillRemoving": "ยังคงนำ workspace ออก: {{value0}}",
+            "skippedPendingAncestor": "ข้ามเพราะ workspace ที่ซ้อนอยู่ยังนำออกไม่เสร็จ"
           },
           "candidateRow": {
             "unpushedCommits": "commit ที่ยังไม่ push",
+            "unpushedCommitsCount": "commit ที่ยังไม่ push: {{value0}}",
             "uncommittedChanges": "การเปลี่ยนแปลงที่ยังไม่ commit",
+            "mainWorkspaceBlocker": "workspace หลัก",
+            "folderProjectBlocker": "โปรเจกต์โฟลเดอร์",
+            "activeWorkspaceBlocker": "workspace ที่ใช้งานอยู่",
+            "runningTerminalBlocker": "โปรเซส terminal ที่กำลังทำงาน",
+            "terminalLivenessUnknownBlocker": "ไม่ทราบสถานะของ terminal",
+            "dirtyEditorBufferBlocker": "บัฟเฟอร์ตัวแก้ไขที่ยังไม่บันทึก",
+            "recentVisibleContextBlocker": "แท็บที่เข้าชมล่าสุด",
+            "liveAgentBlocker": "agent ที่ทำงานอยู่",
+            "sshDisconnectedBlocker": "remote ใช้ไม่ได้",
+            "gitStatusErrorBlocker": "ไม่มีสถานะ Git",
+            "dirtyFilesBlocker": "ไฟล์ที่เปลี่ยนแปลง",
+            "unknownBaseBlocker": "ตรวจสอบ commit ที่ยังไม่ push ไม่ได้",
             "dismissedBlocker": "ละเว้น"
           },
           "workspace": {
@@ -6202,18 +6306,35 @@
       "tab": {
         "group": {
           "TabGroupPanel": {
-            "814fb04c43": "กำลังโหลดตัวแก้ไข..."
+            "814fb04c43": "กำลังโหลดตัวแก้ไข...",
+            "9acaf92093": "การดำเนินการของบานหน้าต่าง",
+            "addCommand": "เพิ่มคำสั่ง…",
+            "addCommandOnHost": "เพิ่มคำสั่งบน {{value0}}…",
+            "closePaneColumn": "ปิดบานหน้าต่างที่แยก"
           },
           "AiVaultSessionDropLayer": {
+            "dropOntoTerminalPane": "วางบนบานหน้าต่าง terminal เพื่อดำเนินเซสชันนี้ต่อ",
+            "couldNotReadPayload": "อ่านข้อมูลการลากเซสชันไม่ได้",
+            "sessionQueued": "เข้าคิวเซสชันแล้ว",
             "openSupportedWorkspace": "เปิด workspace ก่อนทำเซสชันต่อ",
+            "sessionHostMismatchUnsupported": "เซสชันนี้เป็นของ host อื่น วางลงบน workspace บน host เดียวกัน",
             "oldPayload": "เซสชันนี้ถูกลากมาจากหน้าต่าง Orca รุ่นเก่า ให้ทำเซสชันต่อจากประวัติเซสชันแทน",
-            "legacyDragCannotRetarget": "เซสชันนี้ถูกลากมาจากหน้าต่าง Orca รุ่นเก่า Orca จึงเปลี่ยนไปใช้บัญชี Codex ที่เลือกไม่ได้ ให้ทำเซสชันต่อจากแผงประวัติเซสชันแทน"
+            "legacyDragCannotRetarget": "เซสชันนี้ถูกลากมาจากหน้าต่าง Orca รุ่นเก่า Orca จึงเปลี่ยนไปใช้บัญชี Codex ที่เลือกไม่ได้ ให้ทำเซสชันต่อจากแผงประวัติเซสชันแทน",
+            "legacyDragPrepareFailed": "Orca เตรียมเซสชัน Codex แบบเก่านี้ไม่ได้ ลองดำเนินการต่ออีกครั้ง"
+          },
+          "TabGroupDropOverlay": {
+            "paneColumnLabel": "แยกใหม่"
+          },
+          "useTabGroupCreationCommands": {
+            "duplicateBrowserTabFailed": "runtime ที่จับคู่ไว้ทำสำเนาแท็บเบราว์เซอร์ที่จัดการอยู่ไม่ได้"
           }
         },
         "bar": {
           "BrowserTab": {
             "6e0bc8f3a8": "เปิดในเบราว์เซอร์",
-            "5d6e89891f": "ทำสำเนาแท็บ"
+            "5d6e89891f": "ทำสำเนาแท็บ",
+            "911542656f": "ปักหมุดแท็บ",
+            "c5aaee8c39": "เลิกปักหมุดแท็บ"
           },
           "EditorFileTab": {
             "3da7445c84": "เปลี่ยนชื่อไฟล์ {{value0}}"
@@ -6222,50 +6343,113 @@
             "52ce4f4605": "คัดลอกพาธแบบสัมพัทธ์",
             "5b85754786": "คัดลอกพาธ",
             "bfd5797ef4": "เปิดตัวอย่าง Markdown",
-            "68cc610e7f": "เปลี่ยนชื่อ"
+            "ba1369dd24": "ปิดแท็บตัวแก้ไขทั้งหมด",
+            "68cc610e7f": "เปลี่ยนชื่อ",
+            "fdd29eb669": "ปักหมุดแท็บ",
+            "8e9d603a09": "เลิกปักหมุดแท็บ"
           },
           "QuickLaunchButton": {
+            "348a04c1ad": "การตั้งค่า agent…",
+            "ec2adf093e": "เปิด {{value0}} ใน terminal ใหม่",
+            "e518f544b1": "ไม่พบ agent",
             "8dea9b5cdf": "ไม่มี agent ที่เปิดใช้งาน",
+            "terminalListNeedsServerUpdate": "อัปเดต Orca บนเซิร์ฟเวอร์นี้เพื่อแสดงรายการ agent ใน terminal",
+            "terminalListFailed": "แสดงรายการ agent ใน terminal สำหรับ workspace นี้ไม่ได้",
+            "terminalListWslStopped": "WSL distro นี้หยุดอยู่ เปิด terminal เพื่อเริ่ม distro และแสดงรายการ agent",
+            "agentListWslStopped": "WSL distro นี้หยุดอยู่ agent จะแสดงเมื่อ distro ทำงาน",
+            "hostChecking": "กำลังตรวจสอบ host นี้…",
             "chatNotInstalled": "ยังไม่ได้ติดตั้ง",
-            "startChat": "เริ่มแชตกับ {{value0}}"
+            "chatInstallRequired": "ต้องติดตั้ง",
+            "chatNotOverSsh": "ไม่มีแชตผ่าน SSH",
+            "chatNotInWsl": "ไม่มีแชตใน WSL",
+            "chatNotInSubfolder": "ไม่มีแชตในโฟลเดอร์ย่อย",
+            "chatNotOnHost": "ไม่มีแชตบน host นี้",
+            "chatCheckFailed": "ตรวจสอบว่าใช้แชตได้หรือไม่ไม่สำเร็จ",
+            "chatUnavailableAfterSelection": "เริ่มแชต {{value0}} ไม่ได้",
+            "startChat": "เริ่มแชตกับ {{value0}}",
+            "cliTag": "(CLI)",
+            "agentsLoading": "กำลังโหลด agent",
+            "chatNotOnWindows": "ยังไม่มีแชตบน Windows",
+            "chatUpdateRequired": "อัปเดต CLI เพื่อใช้แชต"
+          },
+          "RecentTabSwitcher": {
+            "329638ff6f": "สลับแท็บ",
+            "07ad4cd0b7": "สลับแท็บ"
           },
           "SortableTab": {
-            "fdb2691425": "ยุบบานหน้าต่าง"
+            "ab19f603eb": "เปลี่ยนชื่อแท็บ {{value0}}",
+            "6df69d9388": "ปิดแท็บ {{value0}}",
+            "fdb2691425": "ยุบบานหน้าต่าง",
+            "95db5f2f7d": "ปิดแท็บ"
           },
           "SortableTabContextMenu": {
+            "35e8892fd0": "สีแท็บ",
+            "2f697b3c31": "เปลี่ยนชื่อเรื่อง",
+            "8d16f9cd30": "ปิดแท็บอื่น",
+            "7703990447": "เทา",
+            "845576bed1": "เขียวอมฟ้า",
             "be905e9b0a": "เขียว",
             "69682e2ce4": "เหลือง",
+            "a47629b3cf": "ส้ม",
             "620aec6729": "แดง",
             "03cf6dab1a": "ชมพู",
+            "c2d8b0991f": "ม่วง",
             "cb3eadefd2": "น้ำเงิน",
             "20baa43c05": "ไม่มี",
+            "60f958ec75": "ปักหมุดแท็บ",
+            "417722e9c2": "เลิกปักหมุดแท็บ",
             "splitTerminalRight": "แยก terminal ไปทางขวา",
             "splitTerminalDown": "แยก terminal ลงด้านล่าง"
           },
           "TabBar": {
+            "b1a132357f": "แท็บใหม่",
+            "4f327c8b3d": "เปิด Markdown...",
             "3d5d6c960d": "Markdown ใหม่",
+            "fd2b42aaa3": "อีมูเลเตอร์มือถือใหม่",
+            "b426bb2615": "ไปที่อีมูเลเตอร์มือถือ",
             "4833fb2cbe": "แท็บเบราว์เซอร์ใหม่",
+            "d364f3c8d4": "terminal ใหม่",
+            "7c1313d237": "terminal ใหม่:",
             "d1afac112b": "WSL",
             "efb33546ff": "Git Bash",
-            "2148f65e04": "PowerShell"
+            "1a8af49530": "CMD Prompt",
+            "2148f65e04": "PowerShell",
+            "7a9b4af2af": "เลื่อนแท็บไปทางซ้าย",
+            "232e075b07": "เลื่อนแท็บไปทางขวา"
           },
           "TabBarCreateEntry": {
+            "d62d63b807": "สร้างไฟล์",
             "25dc1cd653": "เปิดไฟล์",
+            "7cdf8ee0c8": "เปิด URL",
+            "b27864279e": "เปิด agent",
+            "8f0a1c4d92": "สลับไปที่แท็บ",
             "2c38630a01": "workspace ไม่มีอยู่แล้ว",
             "4f0d9a71c2": "แท็บไม่มีอยู่แล้ว",
             "d7d496a451": "หน้าเบราว์เซอร์ไม่มีอยู่แล้ว",
             "7726ce9970": "แท็บ emulator มือถือไม่มีอยู่แล้ว",
-            "openPage": "เปิดหน้า"
+            "chooseAction": "เลือกการดำเนินการ",
+            "searchProvider": "ค้นหา {{value0}}",
+            "openPage": "เปิดหน้า",
+            "omniboxPlaceholderWithHistory": "ค้นหาแท็บที่เปิด ประวัติ ไฟล์ URL agent…"
           },
           "TabBarQuickCommandsButton": {
+            "20bbd75896": "ไม่มีคำสั่ง",
             "196593b6a9": "นำ {{value0}} ออก",
             "15529ede69": "แก้ไข {{value0}}",
             "3220e2da27": "quick command นี้จะถูกนำออกจากรายการที่บันทึกไว้",
             "be8f0ff166": "ลบ",
+            "f3a8c2d1e7": "ค้นหาคำสั่งด่วน...",
+            "b4e7f9a2c1": "ไม่มีคำสั่งที่ตรงกัน",
             "8d525e5f15": "คัดลอกแล้ว",
             "53b17a4b1b": "คัดลอกไม่ได้",
             "a9a564b7e7": "คัดลอก {{value0}}",
-            "69a1441a21": "ไม่มีอะไรให้คัดลอก"
+            "69a1441a21": "ไม่มีอะไรให้คัดลอก",
+            "192a4616a5": "การดำเนินการของคำสั่งด่วน",
+            "b82e237a4b": "คำสั่งด่วนเพิ่มเติม",
+            "85482c57bc": "รันคำสั่งด่วน",
+            "b775303755": "รันคำสั่งด่วน: {{value0}}",
+            "37e1bb90ce": "รัน: {{value0}}",
+            "77ac113df0": "เริ่ม {{value0}}: {{value1}}"
           },
           "shell": {
             "icons": {
@@ -6277,7 +6461,9 @@
               "entry": {
                 "classifier": {
                   "097a982ee0": "กำลังโหลดไฟล์…",
-                  "queryTooLarge": "ข้อความค้นหายาวเกินไป"
+                  "90eb94dc48": "ป้อน URL แบบ http:// หรือ https://",
+                  "queryTooLarge": "ข้อความค้นหายาวเกินไป",
+                  "absolutePathRemoteBlocked": "พาธแบบสัมบูรณ์ต้องใช้ workspace ในเครื่อง"
                 }
               },
               "menu": {
@@ -6289,9 +6475,14 @@
                   "4f2a91e15b": "browser เบราว์เซอร์",
                   "6d0e6a4b7a": "new browser เบราว์เซอร์ใหม่",
                   "c87ad57785": "browser tab แท็บเบราว์เซอร์",
+                  "cce7ef1d2c": "เว็บ",
                   "5f17fb9d0c": "markdown",
+                  "44caaf7b36": "md",
                   "fb50e3d874": "new markdown markdown ใหม่",
                   "6d8b6b4117": "new file ไฟล์ใหม่",
+                  "b330f72434": "mark",
+                  "37ff3ddca1": "เปิด markdown",
+                  "164c394bab": "เปิดไฟล์",
                   "bbaf4f85a4": "mobile emulator emulator มือถือ",
                   "3784b83bd4": "emulator",
                   "a63847a742": "simulator",
@@ -6305,7 +6496,19 @@
           },
           "TabWorkspaceLayoutMenuSection": {
             "right": "ขวา",
-            "left": "เหลือ"
+            "left": "เหลือ",
+            "down": "ลง",
+            "up": "ขึ้น",
+            "moveToPaneColumn": "ย้ายแท็บไปยังบานหน้าต่างแยก"
+          },
+          "EditorFileTabCloseButton": {
+            "4655cf570e": "ปิดแท็บ"
+          },
+          "TerminalTabSplitMenuSection": {
+            "splitTerminal": "แยก terminal"
+          },
+          "TerminalTabLeadingIcon": {
+            "7ab2964bea": "agent ทำงานเสร็จที่ยังไม่ได้อ่าน"
           },
           "TabBarQuickCommandHostLoadStatus": {
             "82e294f3ca": "host ใช้ไม่ได้",
@@ -6313,6 +6516,27 @@
           },
           "nativeChatCliFork": {
             "cannotOpenInCli": "เปิดเซสชันนี้ใน CLI ไม่ได้"
+          },
+          "tabCreateEntry": {
+            "fileNotFound": "ไม่พบไฟล์: {{path}}",
+            "cannotOpenDirectory": "เปิดไดเรกทอรีไม่ได้: {{path}}",
+            "parentNotDirectory": "สร้างไฟล์ไม่ได้เพราะ {{path}} ไม่ใช่ไดเรกทอรี",
+            "fileNoLongerExists": "ไม่มีไฟล์นี้อยู่แล้ว: {{path}}",
+            "noActiveWorktree": "ไม่มี worktree ที่ใช้งานอยู่"
+          },
+          "tabCreateEntryPath": {
+            "filePathsCannotContainControlCharacters": "พาธไฟล์ต้องไม่มีอักขระควบคุม",
+            "enterAUrlOrFilePath": "ป้อน URL หรือพาธไฟล์",
+            "homeRelativePathsAreNotSupported": "ไม่รองรับพาธที่อ้างอิงจากโฮมที่นี่",
+            "enterAFilePathNotA": "ป้อนพาธไฟล์ ไม่ใช่พาธไดเรกทอรี",
+            "enterAnAbsoluteFilePath": "ป้อนพาธไฟล์แบบสัมบูรณ์",
+            "enterAnAbsolutePathForThis": "ป้อนพาธแบบสัมบูรณ์สำหรับคอมพิวเตอร์นี้",
+            "enterARelativeFilePath": "ป้อนพาธไฟล์แบบสัมพัทธ์",
+            "windowsDrivePathsAreNotSupported": "ไม่รองรับพาธไดรฟ์ Windows ที่นี่",
+            "uncPathsAreNotSupportedHere": "ไม่รองรับพาธ UNC ที่นี่",
+            "filePathsCannotContainEmptySegments": "พาธไฟล์ต้องไม่มีส่วนที่ว่างเปล่า",
+            "filePathsCannotContainDotSegments": "พาธไฟล์ต้องไม่มีส่วน . หรือ ..",
+            "filePathsCannotContainTildeSegments": "พาธไฟล์ต้องไม่มีส่วน ~"
           }
         }
       },
@@ -6354,6 +6578,7 @@
             "portsTooltip_other": "พอร์ต — พอร์ตของ workspace {{count}} พอร์ต"
           },
           "ResourceUsageStatusSegment": {
+            "92924a14e3": "ล้าง workspace",
             "298f4be7f2": "CPU",
             "2aa2de6cb9": "ชื่อ",
             "e7cf14ec78": "ไม่มีข้อมูลเซสชัน terminal รายการอาจไม่เป็นปัจจุบัน",
@@ -6755,6 +6980,9 @@
             "noUsageData": "ไม่มีข้อมูลการใช้งาน",
             "detailed": "แบบละเอียด",
             "compact": "แบบกะทัดรัด",
+            "detailedTooltip": "การใช้งานแบบเต็มพร้อมแถบ ป้ายชื่อ และเปอร์เซ็นต์",
+            "compactTooltip": "การใช้งานแบบย่อ: สรุปหนึ่งรายการต่อผู้ให้บริการ",
+            "footerDetailAria": "รายละเอียดการใช้งานที่ส่วนท้าย",
             "notChecked": "ยังไม่ได้ตรวจสอบ",
             "modelWeeklyLimit": "ขีดจำกัดรายสัปดาห์ของ {{model}}: {{usage}}",
             "resetsIn": "รีเซ็ตใน {{duration}}",
@@ -6763,7 +6991,8 @@
             "refreshing": "กำลังรีเฟรช…",
             "apiSpendTokens": "{{tokens}} tok",
             "apiKeyEstimate": "API key · ประมาณ",
-            "apiSpendToday": "วันนี้ {{value}}"
+            "apiSpendToday": "วันนี้ {{value}}",
+            "showingMachine": "แสดงการใช้งานจาก {{machine}}"
           },
           "RemoteServerUpdateStatusSegment": {
             "updating": "กำลังอัปเดต {{value0}}/{{value1}}",
@@ -6961,6 +7190,7 @@
           "UsageOptionsMenu": {
             "title": "ตัวเลือกการใช้งาน",
             "machine": "เครื่อง",
+            "currentWorkspace": "workspace ปัจจุบัน",
             "unreachable": "ติดต่อไม่ได้"
           }
         }
@@ -7276,13 +7506,16 @@
       "sparse": {
         "SparseCheckoutPresetSelect": {
           "c4ac80151d": "preset ใหม่",
+          "16223dde6a": "โหลด preset",
           "a683a4bc8e": "ลองโหลด preset อีกครั้ง"
         }
       },
       "source": {
         "control": {
           "SourceControlActionVariableChips": {
+            "1b77798d5f": "ตัวแปร",
             "6b921a0ac2": "ตัวอย่าง",
+            "4bf6d88039": "(ว่าง)",
             "7377483644": "workspace นี้"
           }
         }
@@ -9106,15 +9339,39 @@
       },
       "shared": {
         "MacFolderAccessFixDialog": {
+          "stepAllow": "อนุญาต Orca ใน Files and Folders",
           "openSystemSettings": "เปิดการตั้งค่าระบบ",
+          "stepRestart": "รีสตาร์ตบริการ terminal ของ Orca",
+          "restartConsequence": "terminal และ agent ที่เปิดอยู่จะรีสตาร์ต",
           "restarting": "กำลังรีสตาร์ต…",
-          "restart": "รีสตาร์ต"
+          "restart": "รีสตาร์ต",
+          "restartFailed": "รีสตาร์ตไม่สำเร็จ ลองอีกครั้งจาก การตั้งค่า → terminal → จัดการเซสชัน",
+          "title": "แก้ไขการเข้าถึง {{folder}}",
+          "lead": "macOS บล็อกบริการ terminal ของ Orca จากโฟลเดอร์นี้",
+          "stepAllowUnknown": "ยืนยันไม่ได้ ข้ามได้หากอนุญาตไว้แล้ว",
+          "stepAllowDenied": "Orca ได้รับอนุญาตแล้ว แต่ macOS ไม่ได้นำไปใช้กับบริการ terminal การรีเซ็ตจะขอสิทธิ์จาก macOS อีกครั้ง คลิกอนุญาตเมื่อมีข้อความถาม",
+          "stepReallow": "อนุญาต Orca สำหรับ {{folder}} อีกครั้ง",
+          "reset": "รีเซ็ตสิทธิ์",
+          "resetting": "กำลังรีเซ็ต…",
+          "resetFailed": "รีเซ็ตสิทธิ์ไม่ได้ ใช้ System Settings แทน",
+          "resetStillBlocked": "ยังถูกบล็อกหลังรีเซ็ต"
+        },
+        "macFolderAccessFolderName": {
+          "documents": "โฟลเดอร์ Documents",
+          "desktop": "โฟลเดอร์ Desktop",
+          "downloads": "โฟลเดอร์ Downloads",
+          "workspace": "โฟลเดอร์ workspace"
         }
       },
       "setup": {
         "guide": {
           "SetupGuideModal": {
-            "3598a3ca0c": "ตั้งค่าเวิร์กโฟลว์หลักที่ทำให้ Orca ใช้งานได้ดีกับงาน agent แบบขนาน"
+            "3598a3ca0c": "ตั้งค่าเวิร์กโฟลว์หลักที่ทำให้ Orca ใช้งานได้ดีกับงาน agent แบบขนาน",
+            "48a9e5ef2d": "เริ่มต้นใช้งาน",
+            "f3b5ffb2a6": "ซ่อนรายการตรวจสอบ"
+          },
+          "SetupGuideProgressRing": {
+            "dac3a4724a": "ขั้นตอนการตั้งค่าเสร็จแล้ว {{value0}} จาก {{value1}}"
           }
         }
       },
@@ -16227,14 +16484,26 @@
       "repo": {
         "NestedRepoChecklist": {
           "91b5bcadb6": "เลือกทั้งหมด",
-          "929734aea5": "ยกเลิกการเลือกทั้งหมด"
+          "929734aea5": "ยกเลิกการเลือกทั้งหมด",
+          "selectedOfTotal": "เลือกแล้ว {{selected}} จาก {{total}}"
         },
         "NestedRepoScanLimitNotice": {
+          "642a43c139": "ขีดจำกัดการสแกน repository ที่ซ้อนกัน",
+          "574eb5408b": "แสดงผลการสแกนบางส่วน",
+          "03e9beab7b": "หยุดสแกนก่อนเสร็จ",
+          "seconds_one": "{{count}} วินาที",
+          "seconds_other": "{{count}} วินาที",
+          "milliseconds": "{{count}} ms",
+          "folderLevels_one": "{{count}} ระดับโฟลเดอร์",
+          "folderLevels_other": "{{count}} ระดับโฟลเดอร์",
           "repositories_one": "{{count}} repository",
-          "repositories_other": "{{count}} repository"
+          "repositories_other": "{{count}} repository",
+          "limitText": "การสแกนจะหยุดหลัง {{depth}} หรือ {{repos}} สามารถหยุดสแกนก่อนและนำเข้า repository ที่พบแล้วได้",
+          "limitTextWithTimeout": "การสแกนจะหยุดหลัง {{depth}}, {{repos}} หรือ {{timeout}} สามารถหยุดสแกนก่อนและนำเข้า repository ที่พบแล้วได้"
         },
         "RepoCombobox": {
           "b3e15f4525": "เพิ่มโปรเจกต์",
+          "b4a235e886": "กำลังเพิ่มโปรเจกต์",
           "3639fd9da2": "SSH",
           "e7ed739236": "ไม่มีโปรเจกต์/โฟลเดอร์ที่ตรงกับการค้นหา",
           "a0c48f5f29": "ค้นหาโปรเจกต์/โฟลเดอร์...",
@@ -16242,16 +16511,38 @@
         },
         "repo": {
           "icon": {
+            "0ad395d475": "กล่อง",
+            "857977b901": "รูปทรง",
+            "b1b8d99fc4": "AI",
+            "137bdb1856": "เมตริก",
             "d202c659a3": "การออกแบบ",
+            "c4fd14299d": "บริษัท",
+            "4ab9433660": "งาน",
             "febfbe0cd5": "เครื่องมือ",
             "ecf63ec3ef": "การเปิดใช้",
+            "31826b712e": "API",
+            "70bef15d40": "เลเยอร์",
+            "b5fac337aa": "การประมวลผล",
+            "d37b4e2641": "เซิร์ฟเวอร์",
+            "3c5a593bc8": "เว็บ",
+            "477b28c948": "ฐานข้อมูล",
+            "787490e9bd": "แพ็กเกจ",
             "07012dc113": "agent",
             "3eba7387ab": "terminal",
             "65b437c381": "โค้ด",
             "bed2674f9d": "โฟลเดอร์"
           }
         },
+        "forkIndicator": {
+          "forkOf": "fork ของ {{repo}}"
+        },
         "ProjectPeek": {
+          "openRemote": "เปิด {{value0}} ในเบราว์เซอร์",
+          "folderProject": "โฟลเดอร์ · ไม่ใช่ git repo",
+          "noRemote": "git repo ในเครื่อง · ไม่มี remote",
+          "openUpstream": "เปิด {{value0}} ในเบราว์เซอร์",
+          "forkOf": "fork ของ {{value0}}",
+          "resetDone": "รีเซ็ตไอคอนและสีแล้ว",
           "undo": "เลิกทำ",
           "styleImage": "รูปภาพ",
           "openSettings": "เปิดการตั้งค่า",
@@ -16589,6 +16880,7 @@
           },
           "FloatingTerminalPanel": {
             "fc1042e92b": "ย่อหน้าต่าง",
+            "3215fc73e9": "terminal ใหม่",
             "adc281394d": "ปิด"
           },
           "FloatingTerminalWindowControls": {
@@ -17945,6 +18237,13 @@
               },
               "step": {
                 "copy": {
+                  "agent": {
+                    "sessions": {
+                      "split": {
+                        "action": "แยก terminal"
+                      }
+                    }
+                  },
                   "browser": {
                     "extensions": {
                       "intro": {
@@ -21291,6 +21590,16 @@
         "hoursMinutesSeconds": "{{hours}} ชม. {{minutes}} น. {{seconds}} วิ"
       }
     },
+    "tab": {
+      "bar": {
+        "BrowserTab": {
+          "closeOthers": "ปิดแท็บอื่น"
+        },
+        "EditorFileTabContextMenu": {
+          "closeOthers": "ปิดแท็บอื่น"
+        }
+      }
+    },
     "workspace": {
       "cleanup": {
         "browse": {
@@ -23304,6 +23613,9 @@
     },
     "progress": {
       "cancelling": "กำลังยกเลิก…"
+    },
+    "result": {
+      "review": "กลับไปที่โปรเจกต์"
     },
     "runtime": {
       "label": "runtime ของโปรเจกต์"
