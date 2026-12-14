@@ -385,6 +385,7 @@
     "import": {
       "completeTitle": "นำเข้าเสร็จแล้ว",
       "retry": "ลองอีกครั้ง",
+      "fromLabel": "จาก",
       "submit": "นำเข้า",
       "actionShort": "นำเข้า",
       "status": {
@@ -2533,6 +2534,7 @@
           "08fc23631d": "เบราว์เซอร์"
         },
         "editor": {
+          "f2e00db373": "ไม่พบไฟล์: {{value0}}",
           "checkRunDetailsLoadFailed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ"
         },
         "worktrees": {
@@ -2617,6 +2619,13 @@
       },
       "pluginCommandKeybindings": {
         "group": "plugin"
+      },
+      "feedback": {
+        "image": {
+          "attachments": {
+            "fallbackName": "รูปภาพที่แนบ"
+          }
+        }
       },
       "activateAiVaultStructuredSession": {
         "chatOpenDismiss": "ปิด",
@@ -3054,6 +3063,7 @@
         "addHost": "เพิ่ม host",
         "addSshHost": "เพิ่ม host SSH",
         "hostConnectionFailed": "เชื่อมต่อไม่สำเร็จ",
+        "reconnect": "เชื่อมต่อใหม่",
         "setupConfigSetupScript": "สคริปต์ setup",
         "branch": "branch",
         "branchAuto": "อัตโนมัติ",
@@ -3239,6 +3249,7 @@
         "9b40d7b018": "คัดลอก"
       },
       "NativeChatResumeOnRestartModal": {
+        "workspaceSelectedCount": "{{value0}} จาก {{value1}}",
         "collapseNode": "ยุบ {{value0}}"
       },
       "StarNagCard": {
@@ -3261,6 +3272,7 @@
         "42a9160321": "ยังไม่ได้มอบหมาย",
         "d2a876ca53": "ผู้รับผิดชอบ",
         "154b0fa623": "สถานะ",
+        "7d08e8be0f": "เริ่ม",
         "af9e877f30": "ไม่มี label",
         "ecbcc83140": "ชื่อโปรเจกต์",
         "b1eaa18ace": "issue",
@@ -3284,6 +3296,7 @@
         "cb98f0350c": "สร้างเมื่อ {{value0}}",
         "585dba2989": "เปิด workspace ที่แนบกับ issue นี้ไม่ได้",
         "534a9c6017": "เปิด workspace ที่แนบกับ pull request นี้ไม่ได้",
+        "b73717af92": "ถัดไป",
         "37d60046e3": "เปิดกล่อง merge ของ GitHub",
         "1a9ea003dc": "ปิด auto-merge ไม่สำเร็จ",
         "a3318684bc": "เปิด auto-merge ไม่สำเร็จ",
@@ -3339,6 +3352,11 @@
       },
       "Terminal": {
         "37da0d736f": "แท็บเบราว์เซอร์ใหม่"
+      },
+      "TerminalSearch": {
+        "7cb40c04eb": "รายการที่ตรงถัดไป",
+        "0f3066256e": "รายการที่ตรงก่อนหน้า",
+        "10e039b591": "ไม่มีผลลัพธ์"
       },
       "UpdateCard": {
         "3553a8672f": "รายละเอียด",
@@ -3690,6 +3708,7 @@
             "surfaces": {
               "8bbecb2510": "ไม่มี",
               "1748d3b9af": "label",
+              "3fb6473111": "เริ่ม",
               "9ddb58edbd": "สถานะ",
               "bb1405eff8": "เป้าหมายสำคัญ",
               "563501f191": "ความคืบหน้า",
@@ -3799,6 +3818,7 @@
               "925b8e0f6e": "ขั้นสูง",
               "0adba8fa0c": "agent",
               "ec8f081919": "การดำเนินการ",
+              "dc921c17ee": "prompt",
               "5b3f634a55": "เพิ่มคำสั่งด่วน",
               "command_label": "คำสั่ง"
             },
@@ -3841,7 +3861,8 @@
             "copyLink": "คัดลอกลิงก์",
             "copyFilePath": "คัดลอก path ไฟล์",
             "copied": "คัดลอกแล้ว",
-            "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ"
+            "copyLinkFailed": "คัดลอกลิงก์ไม่สำเร็จ",
+            "openInNewTab": "เปิดในแท็บใหม่"
           },
           "TerminalSessionStateSaveFailureDialog": {
             "ae20d0ffc2": "ปิด"
@@ -3866,6 +3887,7 @@
             "connectFailed": "เชื่อมต่อ SSH ไม่สำเร็จ"
           },
           "TerminalRemoteRuntimeReconnectBanner": {
+            "reconnectButton": "เชื่อมต่อใหม่",
             "signInButton": "ลงชื่อเข้าใช้"
           },
           "TerminalQuickCommandsSubmenu": {
@@ -3890,7 +3912,8 @@
             "68cc610e7f": "เปลี่ยนชื่อ"
           },
           "QuickLaunchButton": {
-            "chatNotInstalled": "ยังไม่ได้ติดตั้ง"
+            "chatNotInstalled": "ยังไม่ได้ติดตั้ง",
+            "startChat": "เริ่มแชตกับ {{value0}}"
           },
           "SortableTab": {
             "fdb2691425": "ยุบบานหน้าต่าง"
@@ -4804,7 +4827,8 @@
           "file_other": "{{count}} ไฟล์"
         },
         "description": {
-          "showLess": "แสดงน้อยลง"
+          "showLess": "แสดงน้อยลง",
+          "showMore": "แสดงเพิ่มเติม"
         },
         "install": {
           "agentsLabel": "agent",
@@ -12120,6 +12144,7 @@
             "agentRole": "agent",
             "systemRole": "ตามระบบ",
             "sessionRole": "เซสชัน",
+            "prompt": "prompt",
             "copyPrompt": "คัดลอก prompt",
             "copied": "คัดลอกแล้ว",
             "copy": "คัดลอก",
@@ -12378,6 +12403,7 @@
             "bd14e9c42a": "ยังไม่ได้กำหนดค่า"
           },
           "BrowserAnimatedVisual": {
+            "0ce7c24b4d": "กำลังทำงาน…",
             "6e4616d039": "Claude",
             "0a2bd01c02": "แท็บเบราว์เซอร์ใหม่"
           },
@@ -12524,6 +12550,7 @@
           "emulator": {
             "pane": {
               "toolbar": {
+                "868c0f2938": "กำลังทำงาน…",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ"
               }
             }
@@ -12585,6 +12612,9 @@
         "EditorPanelHeader": {
           "84cdc0794b": "เปลี่ยนชื่อ"
         },
+        "EditorPanelActionsMenu": {
+          "fileActions": "การดำเนินการกับไฟล์"
+        },
         "EditorPanelMarkdownActionsMenu": {
           "561251019a": "การดำเนินการอื่น"
         },
@@ -12606,8 +12636,12 @@
         "MarkdownPreview": {
           "d737791433": "เพิ่มบันทึกสำหรับ AI",
           "f37b98999e": "บันทึกนี้",
+          "b42c41bd0d": "รายการที่ตรงถัดไป",
+          "1febd97f5c": "รายการที่ตรงก่อนหน้า",
           "13f94d760c": "เพิ่มบันทึก",
-          "d652c87c91": "กำลังบันทึก…"
+          "d652c87c91": "กำลังบันทึก…",
+          "c5dc92cfe3": "ไม่มีผลลัพธ์",
+          "6c043947ae": "ไม่พบไฟล์: {{value0}}"
         },
         "MarkdownTableOfContentsPanel": {
           "a5daadd68b": "ขยายทั้งหมด",
@@ -12622,7 +12656,10 @@
           "noteAlreadySent": "ส่งบันทึกแล้ว"
         },
         "PdfFind": {
-          "d080ab37d6": "ไม่พบรายการที่ตรงกัน"
+          "eeba2547a1": "รายการที่ตรงถัดไป",
+          "30de726ad0": "รายการที่ตรงก่อนหน้า",
+          "d080ab37d6": "ไม่พบรายการที่ตรงกัน",
+          "db56fcd6d2": "{{value0}} จาก {{value1}}"
         },
         "PdfViewer": {
           "2b6eb1ccd6": "ซูมเข้า",
@@ -12633,6 +12670,7 @@
         },
         "RichMarkdownCodeBlock": {
           "232d9ed853": "คัดลอกแล้ว",
+          "d01f55be57": "shell",
           "983b9576b4": "Markdown",
           "8c4a3fa02d": "HTML",
           "706fd85738": "GraphQL",
@@ -12649,6 +12687,9 @@
           "f3ef92952b": "บันทึกนี้"
         },
         "RichMarkdownSearchBar": {
+          "f7bcecbe26": "รายการที่ตรงถัดไป",
+          "32ae8d7d57": "รายการที่ตรงก่อนหน้า",
+          "a86958d508": "ไม่มีผลลัพธ์",
           "fd97c7e585": "แทนที่"
         },
         "RichMarkdownSlashMenu": {
@@ -12678,6 +12719,13 @@
         },
         "rich": {
           "markdown": {
+            "editor": {
+              "click": {
+                "routing": {
+                  "2d5fb9335d": "ไม่พบไฟล์: {{value0}}"
+                }
+              }
+            },
             "slash": {
               "commands": {
                 "8a30cbaeca": "อีโมจิ",
@@ -12750,6 +12798,9 @@
         },
         "BinaryFileDefaultAppButton": {
           "open": "เปิดด้วยแอปเริ่มต้น"
+        },
+        "MarkdownImageCarousel": {
+          "unavailable": "ใช้รูปภาพไม่ได้"
         }
       },
       "diff": {
@@ -12811,6 +12862,11 @@
           },
           "contextual": {
             "tour": {
+              "overlay": {
+                "measurement": {
+                  "38b3155418": "ถัดไป"
+                }
+              },
               "step": {
                 "copy": {
                   "browser": {
@@ -12906,7 +12962,10 @@
       "browser": {
         "pane": {
           "BrowserFind": {
-            "7baca7b1b8": "ไม่พบรายการที่ตรงกัน"
+            "5c0c02ae76": "รายการที่ตรงถัดไป",
+            "ca7aebbd7f": "รายการที่ตรงก่อนหน้า",
+            "7baca7b1b8": "ไม่พบรายการที่ตรงกัน",
+            "fc63f336aa": "{{value0}} จาก {{value1}}"
           },
           "BrowserPane": {
             "ac39b9366b": "ส่ง",
@@ -12918,6 +12977,7 @@
             "40edfa75cb": "กลับ",
             "90d021f2ad": "เพิ่ม",
             "143204e423": "เปลี่ยน",
+            "b71dc3d930": "เชื่อมต่อใหม่",
             "2a4c4b8e1f": "คัดลอก",
             "undo": "เลิกทำ",
             "redo": "ทำซ้ำ",
@@ -12967,6 +13027,7 @@
         },
         "AutomationPromptDisclosure": {
           "showLess": "แสดงน้อยลง",
+          "showMore": "แสดงเพิ่มเติม",
           "copied": "คัดลอกแล้ว",
           "copyPrompt": "คัดลอก prompt"
         },
@@ -12983,6 +13044,7 @@
           "57b722cbba": "agent",
           "b28b140eaf": "workspace",
           "02d351877e": "โปรเจกต์",
+          "058c23cb3f": "prompt",
           "c4b19094c2": "กำหนดการ",
           "e46c1aa9ad": "สร้าง"
         },
@@ -13060,6 +13122,7 @@
           },
           "action": {
             "retry": "ลองอีกครั้ง",
+            "reconnect": "เชื่อมต่อใหม่",
             "updateServer": "อัปเดตเซิร์ฟเวอร์"
           }
         },
@@ -13097,6 +13160,9 @@
         "runNotFound": {
           "openThisAutomation": "เปิดระบบอัตโนมัติ"
         },
+        "runIdentity": {
+          "triggerScheduled": "ตั้งเวลาแล้ว"
+        },
         "runTable": {
           "result": "ผลลัพธ์"
         },
@@ -13122,6 +13188,7 @@
           "showSearch": "แสดงการค้นหา",
           "state": {
             "working": "กำลังทำงาน",
+            "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
             "permission": "ต้องดำเนินการ"
           },
           "filtersSection": "ตัวกรอง",
@@ -13363,6 +13430,7 @@
       },
       "AgentStateDot": {
         "working": "กำลังทำงาน",
+        "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
         "permission": "ต้องดำเนินการ"
       },
       "prCheckCounts": {
@@ -13425,6 +13493,7 @@
     },
     "ssh": {
       "sshConnectVerb": {
+        "reconnect": "เชื่อมต่อใหม่",
         "retry": "ลองอีกครั้ง",
         "connecting": "กำลังเชื่อมต่อ…"
       }
@@ -13499,6 +13568,7 @@
       "theme": {
         "looks": {
           "activeNow": "ตอนนี้",
+          "browsePlugins": "เรียกดู plugin",
           "moreThemes": "ธีมเพิ่มเติม",
           "themes": "ธีม"
         }
@@ -14042,104 +14112,668 @@
           "fetched": "ดึงข้อมูลแล้ว",
           "added": "เพิ่มแล้ว",
           "deleted": "ลบแล้ว",
-          "task": "งาน"
+          "renamed": "เปลี่ยนชื่อแล้ว",
+          "subagent": "subagent",
+          "triedRead": "พยายามอ่าน",
+          "triedEdit": "พยายามแก้ไข",
+          "triedSearch": "พยายามค้นหา",
+          "triedList": "พยายามแสดงรายการ",
+          "triedFetch": "พยายามดึงข้อมูล",
+          "triedSearchWeb": "พยายามค้นหาเว็บ",
+          "task": "งาน",
+          "scheduling": "กำลังตั้งเวลา",
+          "scheduled": "ตั้งเวลาแล้ว"
         },
+        "runBrowserOne": "ใช้เบราว์เซอร์แล้ว",
+        "runPlanOne": "อัปเดตแผนแล้ว",
         "runPair": "{{value0}} และ {{value1}}",
-        "runListSeparator": ","
+        "runList": "{{value0}} และ {{value1}}",
+        "runListSeparator": ",",
+        "runLiveBrowserOne": "กำลังใช้เบราว์เซอร์",
+        "runLivePlanOne": "กำลังอัปเดตแผน",
+        "showBrowserPageLabel": "แสดง {{value0}}",
+        "callCount_other": "เรียกเครื่องมือ {{count}} ครั้ง",
+        "runRead_other": "อ่าน {{count}} ไฟล์",
+        "runSearch_other": "ค้นหา {{count}} ครั้ง",
+        "runListFiles_other": "แสดงรายการ {{count}} ไดเรกทอรี",
+        "runCommand_other": "เรียกใช้ {{count}} คำสั่ง",
+        "runFileChange_other": "แก้ไข {{count}} ไฟล์",
+        "runWebSearch_other": "ค้นหาเว็บ {{count}} ครั้ง",
+        "runBrowser_other": "ใช้เบราว์เซอร์ {{count}} ครั้ง",
+        "runIntegration_other": "ใช้ {{count}} การเชื่อมต่อ",
+        "runAgent_other": "เรียกใช้ {{count}} agent",
+        "runPlan_other": "อัปเดตแผน {{count}} ครั้ง",
+        "runTool_other": "ใช้ {{count}} เครื่องมือ",
+        "runLiveRead_other": "กำลังอ่าน {{count}} ไฟล์",
+        "runLiveSearch_other": "กำลังค้นหา {{count}} ครั้ง",
+        "runLiveListFiles_other": "กำลังแสดงรายการ {{count}} ไดเรกทอรี",
+        "runLiveCommand_other": "กำลังเรียกใช้ {{count}} คำสั่ง",
+        "runLiveFileChange_other": "กำลังแก้ไข {{count}} ไฟล์",
+        "runLiveWebSearch_other": "กำลังค้นหาเว็บ {{count}} ครั้ง",
+        "runLiveBrowser_other": "กำลังใช้เบราว์เซอร์ {{count}} ครั้ง",
+        "runLiveIntegration_other": "กำลังใช้ {{count}} การเชื่อมต่อ",
+        "runLiveAgent_other": "กำลังเรียกใช้ {{count}} agent",
+        "runLivePlan_other": "กำลังอัปเดตแผน {{count}} ครั้ง",
+        "runLiveTool_other": "กำลังใช้ {{count}} เครื่องมือ",
+        "runRead_one": "อ่าน {{count}} ไฟล์",
+        "runSearch_one": "ค้นหา {{count}} ครั้ง",
+        "runListFiles_one": "แสดงรายการ {{count}} ไดเรกทอรี",
+        "runCommand_one": "เรียกใช้ {{count}} คำสั่ง",
+        "runFileChange_one": "แก้ไข {{count}} ไฟล์",
+        "runWebSearch_one": "ค้นหาเว็บ {{count}} ครั้ง",
+        "runIntegration_one": "ใช้ {{count}} การเชื่อมต่อ",
+        "runAgent_one": "เรียกใช้ {{count}} agent",
+        "runTool_one": "ใช้ {{count}} เครื่องมือ",
+        "runLiveRead_one": "กำลังอ่าน {{count}} ไฟล์",
+        "runLiveSearch_one": "กำลังค้นหา {{count}} ครั้ง",
+        "runLiveListFiles_one": "กำลังแสดงรายการ {{count}} ไดเรกทอรี",
+        "runLiveCommand_one": "กำลังเรียกใช้ {{count}} คำสั่ง",
+        "runLiveFileChange_one": "กำลังแก้ไข {{count}} ไฟล์",
+        "runLiveWebSearch_one": "กำลังค้นหาเว็บ {{count}} ครั้ง",
+        "runLiveIntegration_one": "กำลังใช้ {{count}} การเชื่อมต่อ",
+        "runLiveAgent_one": "กำลังเรียกใช้ {{count}} agent",
+        "runLiveTool_one": "กำลังใช้ {{count}} เครื่องมือ",
+        "callCount_one": "เรียกเครื่องมือ {{count}} ครั้ง",
+        "runBrowser_one": "ใช้เบราว์เซอร์ {{count}} ครั้ง",
+        "runPlan_one": "อัปเดตแผน {{count}} ครั้ง",
+        "runLiveBrowser_one": "กำลังใช้เบราว์เซอร์ {{count}} ครั้ง",
+        "runLivePlan_one": "กำลังอัปเดตแผน {{count}} ครั้ง",
+        "openCurrentFile": "{{action}} (เวอร์ชันปัจจุบัน)"
+      },
+      "providerFrame": {
+        "byteCount_one": "{{count}} ไบต์",
+        "byteCount_other": "{{count}} ไบต์"
       },
       "status": {
+        "responding": "agent กำลังตอบ",
+        "working": "กำลังทำงาน…",
         "stopping": "กำลังหยุด…",
-        "thinking": "การคิด"
+        "waitingFor": "กำลังรอ {{agent}}…",
+        "sendingTo": "กำลังส่งถึง {{agent}}…",
+        "queueAfterStop": "เข้าคิวข้อความให้ทำงานหลังหยุด",
+        "sendAfterStop": "ส่งข้อความให้ทำงานหลังหยุด",
+        "thinking": "การคิด",
+        "workingFor": "ทำงานมาแล้ว {{value0}}",
+        "workedFor": "ทำงาน {{value0}}",
+        "interruptedAfter": "ถูกขัดจังหวะหลัง {{value0}}",
+        "failedAfter": "ล้มเหลวหลัง {{value0}}",
+        "toggleDetails": "สลับรายละเอียดของรอบ",
+        "compacting": "กำลัง compact บริบท…",
+        "rateLimitedRetryingInAttempts": "ติดขีดจำกัดอัตรา · ลองใหม่ใน {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "rateLimitedRetryingIn": "ติดขีดจำกัดอัตรา · ลองใหม่ใน {{duration}}",
+        "rateLimitedRetryingAttempts": "ติดขีดจำกัดอัตรา · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}})",
+        "rateLimitedRetrying": "ติดขีดจำกัดอัตรา · กำลังลองใหม่",
+        "serverBusyRetryingInAttempts": "เซิร์ฟเวอร์ไม่ว่าง · ลองใหม่ใน {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "serverBusyRetryingIn": "เซิร์ฟเวอร์ไม่ว่าง · ลองใหม่ใน {{duration}}",
+        "serverBusyRetryingAttempts": "เซิร์ฟเวอร์ไม่ว่าง · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}})",
+        "serverBusyRetrying": "เซิร์ฟเวอร์ไม่ว่าง · กำลังลองใหม่",
+        "switchingAccounts": "{{agent}} ใช้ถึงขีดจำกัดการใช้งาน · กำลังสลับบัญชี…"
       },
       "backgroundTasks": {
+        "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
+        "stopTask": "หยุด {{value0}}",
+        "stopAll": "หยุดงานเบื้องหลัง",
+        "agent": "agent เบื้องหลัง",
+        "workflow": "workflow เบื้องหลัง",
+        "command": "คำสั่งเบื้องหลัง",
+        "monitor": "ตัวเฝ้าดูเบื้องหลัง",
+        "task": "งานเบื้องหลัง",
+        "outputFile": "ผลลัพธ์: {{value0}}",
+        "detailsUnavailable": "ไม่มีรายละเอียดงานสำหรับเซสชันนี้",
+        "countShellCommandOne": "คำสั่ง shell 1 รายการ",
         "stateWorking": "กำลังทำงาน",
         "stateMonitoring": "กำลังเฝ้าดู",
+        "stateUnverifiable": "ไม่ทราบสถานะ",
+        "reasonWaiting": "ต้องอนุมัติ",
         "groupAgents": "agent",
+        "groupShell": "shell",
+        "groupMonitors": "ตัวเฝ้าดู",
         "groupWorkflows": "เวิร์กโฟลว์",
         "groupTasks": "งาน",
         "countAgents_one": "agent {{count}} รายการ",
         "countAgents_other": "agent {{count}} รายการ",
+        "countShell_one": "{{count}} shell",
+        "countShell_other": "{{count}} shell",
+        "countMonitors_one": "{{count}} ตัวเฝ้าดู",
+        "countMonitors_other": "{{count}} ตัวเฝ้าดู",
+        "countWorkflows_one": "{{count}} workflow",
+        "countWorkflows_other": "{{count}} workflow",
+        "countTasks_one": "{{count}} งาน",
+        "countTasks_other": "{{count}} งาน",
+        "headerTotal_one": "{{count}} งานเบื้องหลัง",
+        "headerTotal_other": "{{count}} งานเบื้องหลัง",
+        "stateWorkingCount_one": "{{value0}} กำลังทำงาน",
+        "stateWorkingCount_other": "{{value0}} กำลังทำงาน",
+        "stateMonitoringCount_one": "{{value0}} กำลังเฝ้าดู",
+        "stateMonitoringCount_other": "{{value0}} กำลังเฝ้าดู",
+        "stateWaitingCount_one": "{{value0}} กำลังรอ",
+        "stateWaitingCount_other": "{{value0}} กำลังรอ",
+        "stateBlockedCount_one": "{{value0}} ถูกบล็อก",
+        "stateBlockedCount_other": "{{value0}} ถูกบล็อก",
+        "stateDoneCount_one": "{{value0}} เสร็จแล้ว",
+        "stateDoneCount_other": "{{value0}} เสร็จแล้ว",
+        "stateIdleCount_one": "{{value0}} หยุดแล้ว",
+        "stateIdleCount_other": "{{value0}} หยุดแล้ว",
+        "stateUnverifiableCount_one": "{{value0}} ไม่ทราบสถานะ",
+        "stateUnverifiableCount_other": "{{value0}} ไม่ทราบสถานะ",
+        "headerTotal": "{{value0}} งานเบื้องหลัง",
+        "stateBlockedCount": "{{value0}} ถูกบล็อก",
+        "stateDoneCount": "{{value0}} เสร็จแล้ว",
+        "stateIdleCount": "{{value0}} หยุดแล้ว",
+        "stateMonitoringCount": "{{value0}} กำลังเฝ้าดู",
+        "stateUnverifiableCount": "{{value0}} ไม่ทราบสถานะ",
+        "stateWaitingCount": "{{value0}} กำลังรอ",
+        "stateWorkingCount": "{{value0}} กำลังทำงาน",
         "openAgent": "เปิด {{value0}}"
       },
+      "jumpToLatest": "ไปที่ล่าสุด",
+      "newRowsAnnouncement": "มีข้อความใหม่เข้ามาระหว่างที่ไม่อยู่",
       "find": {
-        "label": "ค้นหาในแชต"
+        "label": "ค้นหาในแชต",
+        "noResults": "ไม่มีผลลัพธ์",
+        "incomplete": "ค้นหาในแชตไม่ครบ",
+        "previousMatch": "รายการที่ตรงก่อนหน้า",
+        "nextMatch": "รายการที่ตรงถัดไป"
       },
       "transcriptLabel": "การสนทนา",
-      "copyMessage": {
-        "copied": "คัดลอกแล้ว"
+      "toggle": {
+        "showTerminal": "แสดง terminal"
       },
-      "loadingEarlier": "กำลังโหลด…",
-      "loadEarlierRetry": "ลองอีกครั้ง",
-      "railEmptyMessage": "ข้อความ",
-      "railMatchCount": "{{count}} จาก {{total}}",
-      "question": {
-        "sending": "กำลังส่ง…",
-        "recommended": "แนะนำ",
-        "back": "กลับ"
+      "resumeInNewChat": {
+        "hostUpdateRequired": "อัปเดต Orca บน host นี้เพื่อทำต่อใน Chat UI",
+        "exitUnconfirmedFromTerminal": "{{agent}} ยังรันบทสนทนานี้อยู่ใน terminal นี้ ออกจาก {{agent}} ที่นี่ แล้วเปิดบทสนทนานี้จากประวัติเซสชัน",
+        "exitUnconfirmed": "{{agent}} กำลังรันบทสนทนานี้ใน terminal อื่น ออกจากที่นั่นหรือปิด terminal นั้น แล้วลองอีกครั้ง",
+        "notSavedYet": "{{agent}} ยังไม่ได้บันทึกบทสนทนานี้ ลองอีกครั้งหลังจากตอบแล้ว",
+        "terminalChanged": "terminal ที่รัน {{agent}} เปลี่ยนไปก่อนปิด Orca จึงเปิดค้างไว้ ลองอีกครั้ง",
+        "terminalExitUnproven": "Orca ปิด terminal ของ {{agent}} แล้วแต่ยืนยันไม่ได้ว่าหยุดแล้ว จึงไม่ได้เปิดแชต ตรวจการเชื่อมต่อ host แล้วเปิดบทสนทนาจากประวัติเซสชัน",
+        "resumeFailed": "{{agent}} ทำต่อในแชตไม่ได้ ตรวจ terminal นี้และการเชื่อมต่อ host แล้วลองอีกครั้ง"
       },
-      "approval": {
-        "escKey": "Esc",
-        "record": {
-          "showLess": "แสดงน้อยลง"
+      "state": {
+        "loading": {
+          "label": "กำลังโหลดแชต",
+          "title": "กำลังโหลดบทสนทนา…",
+          "subtitle": "กำลังอ่าน transcript ของ agent"
+        },
+        "error": {
+          "title": "โหลดบทสนทนาไม่ได้",
+          "subtitle": "อ่าน transcript ไม่ได้ สลับกลับไปที่ terminal เพื่อทำงานต่อ"
+        },
+        "pairHost": "จับคู่ host เพื่อดูประวัติแชตของ agent",
+        "notAgent": {
+          "title": "ไม่มีบทสนทนาที่นี่",
+          "subtitle": "terminal นี้ไม่ได้รัน coding agent ที่รู้จัก"
+        },
+        "empty": {
+          "title": "เริ่มแชตกับ {{value0}}",
+          "subtitle": "ขอให้ {{value0}} ตรวจโค้ด อธิบายผลลัพธ์ หรือแก้ไขบางอย่าง"
         }
       },
+      "stop": "หยุด agent",
+      "copyMessage": {
+        "copied": "คัดลอกแล้ว",
+        "copy": "คัดลอกข้อความ"
+      },
+      "scrollMessageToTop": "เลื่อนข้อความนี้ไปด้านบน",
+      "loadingEarlier": "กำลังโหลด…",
+      "loadEarlier": "โหลดข้อความก่อนหน้า",
+      "loadEarlierFailed": "โหลดข้อความก่อนหน้าไม่ได้",
+      "loadEarlierRetry": "ลองอีกครั้ง",
+      "loadingEarlierMessages": "กำลังโหลดข้อความก่อนหน้า…",
+      "railLabel": "ข้อความที่ส่ง",
+      "railImageMessage": "รูปภาพที่แนบ",
+      "railEmptyMessage": "ข้อความ",
+      "railFilterPlaceholder": "กรองข้อความที่ส่ง",
+      "railNoMatches": "ไม่มีข้อความที่ตรงกัน",
+      "railTickLabel": "ข้อความที่ {{index}} จาก {{count}}: {{text}}",
+      "railMatchCount": "{{count}} จาก {{total}}",
+      "question": {
+        "otherPlaceholder": "พิมพ์คำตอบ",
+        "send": "ส่ง",
+        "next": "ถัดไป",
+        "sending": "กำลังส่ง…",
+        "terminalRequired": "ตอบคำถาม OMP นี้ใน terminal",
+        "recommended": "แนะนำ",
+        "stepOf": "{{value0}} จาก {{value1}}",
+        "answered": "ตอบแล้ว",
+        "previous": "คำถามก่อนหน้า",
+        "nextQuestion": "คำถามถัดไป",
+        "back": "กลับ",
+        "skipAndSubmit": "ข้ามและส่ง",
+        "questionStepLabel": "{{value0}}, {{value1}} จาก {{value2}}",
+        "attach": "แนบไฟล์",
+        "tooManyAttachments": "คำตอบหนึ่งรายการแนบได้ไม่เกิน {{count}} ไฟล์",
+        "noAttachments": "คำถามนี้รับเฉพาะตัวเลือก จึงแนบไฟล์ไม่ได้",
+        "attachFolded": "เปิดคำถามเพื่อแนบไฟล์กับคำตอบ"
+      },
+      "ask": {
+        "awaiting": "รออินพุตจากผู้ใช้:",
+        "awaitingUnnamed": "รออินพุตจากผู้ใช้",
+        "asked": "ถามว่า:",
+        "questionCount_other": "{{count}} คำถาม",
+        "questionCount_one": "{{count}} คำถาม",
+        "questionCount": "{{value0}} คำถาม"
+      },
+      "approval": {
+        "cancelWordsLabel": "ยกเลิกบันทึก",
+        "escKey": "Esc",
+        "record": {
+          "showLess": "แสดงน้อยลง",
+          "showMore": "แสดงเพิ่มเติม",
+          "cancelled": "ยกเลิกคำขอสำหรับ <tool>{{tool}}</tool> แล้ว",
+          "youAllowed": "อนุญาต <tool>{{tool}}</tool> แล้ว",
+          "youAllowedForSession": "อนุญาต <tool>{{tool}}</tool> สำหรับเซสชันนี้แล้ว",
+          "youDenied": "ปฏิเสธ <tool>{{tool}}</tool> แล้ว",
+          "youAnswered": "ตอบ <tool>{{tool}}</tool> แล้ว: {{answer}}",
+          "coordinatorAllowedHere": "coordinator อนุญาต <tool>{{tool}}</tool>",
+          "coordinatorDeniedHere": "coordinator ปฏิเสธ <tool>{{tool}}</tool>",
+          "allowedUnnamed": "อนุญาต <tool>{{tool}}</tool>",
+          "deniedUnnamed": "ปฏิเสธ <tool>{{tool}}</tool>"
+        }
+      },
+      "launchPromptNotDelivered": "ส่งไม่ถึง — ตรวจ terminal",
       "subagents": {
         "state": {
           "working": "กำลังทำงาน",
+          "unverifiable": "ไม่ทราบสถานะ",
           "workingCount_one": "กำลังทำงาน {{count}}",
           "workingCount_other": "กำลังทำงาน {{count}}",
           "idleCount_one": "ว่าง {{count}}",
           "idleCount_other": "ว่าง {{count}}",
           "failedCount_one": "ล้มเหลว {{count}} รายการ",
           "failedCount_other": "ล้มเหลว {{count}} รายการ",
-          "failedCount": "{{value0}} ล้มเหลว"
+          "stoppedCount_one": "หยุดแล้ว {{count}} รายการ",
+          "stoppedCount_other": "หยุดแล้ว {{count}} รายการ",
+          "unverifiableCount_one": "ไม่ทราบสถานะ {{count}} รายการ",
+          "unverifiableCount_other": "ไม่ทราบสถานะ {{count}} รายการ",
+          "failedCount": "{{value0}} ล้มเหลว",
+          "idleCount": "{{value0}} ว่าง",
+          "stoppedCount": "{{value0}} หยุดแล้ว",
+          "unverifiableCount": "{{value0}} ไม่ทราบสถานะ",
+          "workingCount": "{{value0}} กำลังทำงาน"
         },
+        "summaryWithAlert": "{{verdict}} +{{alert}}",
+        "tokens": "{{value0}} token",
+        "unnamed": "subagent",
+        "started_one": "เริ่ม subagent {{count}} ตัว",
+        "started_other": "เริ่ม subagent {{count}} ตัว",
+        "ran_one": "เรียกใช้ subagent {{count}} ตัว",
+        "ran_other": "เรียกใช้ subagent {{count}} ตัว",
+        "mainAgent": "agent หลัก",
+        "path": "เส้นทาง subagent",
         "stateHeading": {
           "working": "กำลังทำงาน",
           "unverifiable": "ไม่มีสถานะ"
         },
+        "noSteps": "ยังไม่มีขั้นตอน",
+        "beforeClear": "subagent นี้ทำงานก่อนล้างแชต",
+        "stoppedBeforeReply": "หยุดก่อนตอบ",
+        "noReply": "จบโดยไม่มีคำตอบ",
+        "prompt": "prompt",
         "result": "ผลลัพธ์",
-        "needsYou": "รอการตอบกลับ"
+        "needsYou": "รอการตอบกลับ",
+        "agentNeedsYou": "{{name}} ต้องการการตอบกลับ",
+        "mainNeedsYou": "agent หลักต้องการการตอบกลับ",
+        "backTo": "กลับไปที่ {{value0}}",
+        "role": {
+          "generalPurpose": "ใช้งานทั่วไป"
+        }
+      },
+      "rewind": {
+        "unsupported": "แชตนี้ย้อนกลับไปยังข้อความก่อนหน้าไม่ได้",
+        "historyNotPaginated": "แชต Codex รุ่นเก่านี้ย้อนกลับไปยังข้อความก่อนหน้าไม่ได้ เริ่มแชตใหม่เพื่อใช้ ย้อนกลับมาที่นี่",
+        "busy": "ใช้ได้เมื่อแชตว่าง",
+        "staleEpoch": "บทสนทนาเปลี่ยนไป ตรวจทานข้อความล่าสุดแล้วลองอีกครั้ง",
+        "invalidTarget": "บทสนทนาย้อนกลับไปยังข้อความนี้ไม่ได้ ไม่มีอะไรเปลี่ยนแปลง",
+        "historyLimit": "บทสนทนานี้ยาวเกินกว่าจะย้อนกลับได้ ไม่มีอะไรเปลี่ยนแปลง",
+        "providerRefused": "agent ย้อนกลับไปยังข้อความนี้ไม่ได้",
+        "proofMismatch": "ประวัติของ agent ไม่ตรงกับแชตนี้ ตรวจบทสนทนาก่อนทำต่อ",
+        "outcomeUnknown": "Orca ยืนยันไม่ได้ว่าบทสนทนาย้อนกลับไปยังข้อความก่อนหน้าแล้วหรือไม่ จะตรวจก่อนส่งข้อความถัดไป",
+        "outcomeUnknownReturned": "Orca ยืนยันไม่ได้ว่าบทสนทนาย้อนกลับไปยังข้อความนี้แล้วหรือไม่ ข้อความกลับไปอยู่ในตัวเขียนแล้ว และ Orca จะตรวจบทสนทนาก่อนส่งข้อความถัดไป",
+        "timeout": "แชตไม่อัปเดตหลังย้อนกลับไปยังข้อความนี้ เปิดอีกครั้งเพื่อดูล่าสุด",
+        "refused": "Orca ย้อนกลับไปยังข้อความนี้ไม่ได้ ตรวจบทสนทนาก่อนทำต่อ",
+        "unavailable": "รอให้แชตเชื่อมต่อเสร็จ",
+        "pending": "รอให้บทสนทนาย้อนกลับไปยังข้อความก่อนหน้า",
+        "title": "ย้อนกลับมาที่นี่ไหม",
+        "confirmation": "ละทิ้งข้อความนี้และทุกอย่างหลังจากนั้นไหม ข้อความจะกลับไปที่ตัวเขียนเพื่อแก้ไขและส่งใหม่ได้ การเปลี่ยนแปลงไฟล์บนดิสก์จะยังอยู่",
+        "confirm": "ย้อนกลับ",
+        "action": "ย้อนกลับมาที่นี่",
+        "confirmationBase": "ละทิ้งข้อความนี้และทุกอย่างหลังจากนั้น ข้อความจะกลับไปที่ตัวเขียนเพื่อแก้ไขและส่งใหม่ได้",
+        "confirmWithFiles": "ย้อนกลับแชตและไฟล์",
+        "restoreFilesLabel": "ย้อนกลับไฟล์ใน workspace ด้วย",
+        "restoreFilesDescription": "เลิกทำการแก้ไขไฟล์ทั้งจาก agent และด้วยตนเองตั้งแต่รอบนี้",
+        "checkingSnapshot": "กำลังตรวจ snapshot ของไฟล์...",
+        "checkpointUnavailable": "snapshot ของไฟล์สำหรับข้อความนี้ไม่มีแล้ว ไม่มีอะไรเปลี่ยนแปลง",
+        "workspaceBusy": "มีแชตอื่นทำงานอยู่ใน workspace นี้ หยุดแชตนั้นก่อนเพื่อย้อนกลับไฟล์ หรือคงการเปลี่ยนแปลงไฟล์ไว้",
+        "gitIndexLocked": "Git ไม่ว่างใน workspace นี้ (.git/index.lock ถูกล็อกอยู่) รอให้การทำงาน Git อื่นเสร็จแล้วลองอีกครั้ง",
+        "fileRestoreFailed": "Orca กู้คืนไฟล์ใน workspace สำหรับข้อความนี้ไม่ได้ ไม่มีอะไรเปลี่ยนแปลง",
+        "unavailableNonGit": "โฟลเดอร์นี้ไม่ใช่ repository ของ Git",
+        "unavailableWorkspaceBusy": "มีแชตอื่นทำงานอยู่ใน workspace นี้ หยุดแชตนั้นก่อนเพื่อย้อนกลับไฟล์",
+        "unavailableCaptureFailed": "บันทึก snapshot ของไฟล์สำหรับข้อความนี้ไม่ได้",
+        "unavailableNoCheckpoint": "ไม่มี snapshot ของไฟล์ที่บันทึกไว้สำหรับข้อความนี้",
+        "unavailableExpired": "snapshot ของไฟล์สำหรับข้อความนี้ไม่มีแล้ว",
+        "filesRestoreFailedAfterRewind": "ย้อนกลับแชตแล้ว แต่กู้คืนไฟล์ใน workspace ไม่ได้ การเปลี่ยนแปลงไฟล์บนดิสก์ยังอยู่",
+        "filesRestorePartialAfterRewind": "ย้อนกลับแชตแล้ว แต่การกู้คืนและการย้อนไฟล์ใน workspace ไม่เสร็จสมบูรณ์ เก็บสำรองไฟล์ก่อนหน้าไว้บนดิสก์แล้ว"
+      },
+      "drop": {
+        "messageTitle": "วางเพื่อแนบกับข้อความนี้",
+        "title": "วางเพื่อแนบกับแชตนี้",
+        "subtitle": "ไฟล์จะถูกเพิ่มในข้อความเป็นพาธที่ agent อ่านได้"
+      },
+      "context": {
+        "unavailable": "ยังไม่ทราบการใช้บริบท จะแสดงหลัง agent ตอบครั้งถัดไป",
+        "summary": "บริบท: {{used}} / {{window}} token ({{percent}}%) ประมาณจากคำตอบล่าสุด",
+        "used": "บริบท: ใช้ไป {{used}} token ประมาณจากคำตอบล่าสุด",
+        "unreported": "ไม่มีข้อมูลการใช้บริบทสำหรับเซสชันนี้"
       },
       "agentMessage": {
+        "unnamedSender": "agent ตัวหนึ่ง",
+        "goToAgent": "ไปที่ agent",
+        "senderReplaced": "{{name}} ไม่ได้ทำงานใน terminal นั้นแล้ว ตอนนี้มี agent อื่นทำงานอยู่ที่นั่น เปิด terminal นั้นจากแถบด้านข้างหากต้องการ",
+        "senderAmbiguous": "Orca ระบุไม่ได้ว่า {{name}} ทำงานอยู่ใน terminal ใด เปิดจากแถบด้านข้าง",
+        "senderNotRunning": "{{name}} ไม่ได้ทำงานแล้ว เริ่ม agent ใหม่จากแถบด้านข้างเพื่อทำงานต่อ",
+        "unnamedSenderSubject": "agent ตัวหนึ่ง",
         "open": "เปิด {{name}}",
+        "foldedCount": "{{count}} ข้อความ",
+        "foldedCount_one": "{{count}} ข้อความ",
+        "foldedCount_other": "{{count}} ข้อความ",
+        "foldedSinglePreview": "{{subject}} และอีก {{more}} รายการ",
         "row": {
-          "started": "เริ่มเมื่อ"
+          "started": "เริ่มเมื่อ",
+          "forItems": "สำหรับ",
+          "reopened": "เปิดอีกครั้งแล้ว",
+          "followedUp": "ส่งข้อความติดตามผลถึง",
+          "handedOff": "ส่งต่อให้",
+          "task": "งานจาก",
+          "update": "อัปเดตจาก",
+          "message": "ข้อความจาก",
+          "notSentYet": "ยังไม่ได้ส่ง"
         },
         "kind": {
           "started": "เริ่มเมื่อ",
+          "reopened": "เปิดอีกครั้งแล้ว",
+          "followedUp": "ติดตามผล",
+          "handedOff": "ส่งต่อแล้ว",
           "task": "งาน"
         },
+        "unnamedRecipient": "agent ตัวหนึ่ง",
+        "recipientName": "{{name}}",
         "event": {
-          "message": "ข้อความ"
+          "followedUp": "ส่งข้อความติดตามผลแล้ว",
+          "message": "ข้อความ",
+          "handedOff": "ส่งต่อแล้ว"
         }
+      },
+      "goal": {
+        "placeholder": "อธิบายเป้าหมายและกำหนดผลลัพธ์ที่วัดได้เพื่อผลที่ดีที่สุด",
+        "clear": "ล้างเป้าหมาย",
+        "chip": "เป้าหมาย",
+        "exitMode": "ออกจากโหมดเป้าหมาย",
+        "sentAsGoal": "ส่งเป็นเป้าหมายแล้ว",
+        "collapse": "ซ่อนเป้าหมายทั้งหมด",
+        "expand": "แสดงเป้าหมายทั้งหมด",
+        "pause": "หยุดเป้าหมายชั่วคราว",
+        "resume": "ทำเป้าหมายต่อ",
+        "pursuing": "กำลังทำตามเป้าหมาย",
+        "set": "ตั้งเป้าหมายแล้ว",
+        "paused": "หยุดเป้าหมายชั่วคราวแล้ว",
+        "blocked": "เป้าหมายถูกบล็อก",
+        "limited": "เป้าหมายถูกจำกัด",
+        "attachmentsUnsupported": "นำไฟล์แนบออกก่อนตั้งเป้าหมาย",
+        "checks_one": "ตรวจ {{count}} ครั้ง",
+        "checks_other": "ตรวจ {{count}} ครั้ง",
+        "last-check": "การตรวจเป้าหมายล่าสุด"
+      },
+      "fileLinks": {
+        "notFound": "ไม่พบไฟล์: {{value0}}",
+        "unverifiable": "ตรวจ {{value0}} ไม่ได้: {{value1}}",
+        "unresolved": "หา {{value0}} ใน workspace นี้ไม่พบ",
+        "folderUnavailable": "คอมพิวเตอร์นี้เปิดโฟลเดอร์ {{value0}} ไม่ได้",
+        "orcaBrowserFailed": "เปิด {{value0}} ใน Orca Browser ไม่ได้"
+      },
+      "contextUsage": {
+        "label": "บริบท {{used}} จาก {{window}} token ใช้ไป {{percent}}%",
+        "percentLabel": "บริบทใช้ไป {{percent}}%",
+        "title": "บริบท",
+        "estimated": "ประมาณจากคำตอบล่าสุด",
+        "deferredNote": "โหลดเมื่อต้องการ ไม่นับรวมในยอดที่ใช้"
+      },
+      "contextMenu": {
+        "copyOrcaSessionId": "คัดลอก ID เซสชันของ Orca",
+        "orcaSessionIdCopied": "คัดลอก ID เซสชันของ Orca แล้ว",
+        "orcaSessionIdCopyFailed": "คัดลอก ID เซสชันของ Orca ไม่ได้",
+        "orcaSessionIdTooltip": "ID ของ Orca สำหรับแชตนี้ แยกจาก ID เซสชันของ agent CLI เอง agent ใช้ ID นี้อ้างถึงกันผ่าน Orca",
+        "noSessionContext": "ไม่มีบริบทของแชต"
       },
       "dismissDeliveryNotice": "ปิด",
       "editDeliveryNotice": "แก้ไข",
+      "addSelectionToChat": "เพิ่มในแชต",
+      "messageNotSent": "ข้อความไม่ได้ส่ง",
       "userMessage": {
+        "showFull": "แสดงข้อความทั้งหมด",
         "showLess": "แสดงน้อยลง"
+      },
+      "visualUnavailable": "แสดงภาพไม่ได้",
+      "visualImageNotFound": "ไม่พบรูปภาพ",
+      "visualImageNotAnImage": "ไม่ใช่ไฟล์รูปภาพ",
+      "visualImageTooLarge": "รูปภาพใหญ่เกินไป",
+      "visualImageUnavailable": "ใช้รูปภาพไม่ได้",
+      "visualShareImagesLeftOut": "รูปภาพบางรูปใส่ในสำเนาที่แชร์ไม่ได้และจะแสดงเป็นตัวยึดตำแหน่ง: {{names}}",
+      "visualLoading": "กำลังโหลดภาพ",
+      "visualOpenInNewTab": "เปิดในแท็บใหม่",
+      "promptSuggestion": {
+        "accept": "ใช้คำแนะนำ"
       },
       "queuedMessages": {
         "steer": "steer",
         "send": "ส่ง",
+        "sendAll": "ส่งทั้งหมด",
+        "steerHint": "ส่งตอนนี้ ขณะที่ agent ยังทำงานต่อ",
+        "interrupt": "ขัดจังหวะและส่ง",
+        "interruptHint": "หยุดรอบปัจจุบันของ agent และส่งข้อความนี้ทันที",
+        "sendHint": "ส่งข้อความนี้ทันที",
         "delete": "ลบ",
+        "moveChanged": "คิวเปลี่ยนไปก่อนย้าย ลองลากข้อความอีกครั้ง",
+        "reorderHint": "ลากเพื่อจัดลำดับใหม่ หรือใช้ปุ่มลูกศรขึ้นและลง",
+        "reorderMessage": "จัดลำดับข้อความใหม่",
+        "editMessage": "แก้ไขข้อความ",
+        "showFullMessage": "แสดงข้อความทั้งหมด",
         "showLess": "แสดงน้อยลง",
+        "listLabel": "ข้อความในคิว",
+        "alreadySent": "ข้อความนี้ส่งไปแล้ว",
+        "withdrawnHold": "หยุดก่อนส่ง",
+        "fromSender": "จาก",
+        "pausedSendFailedWaiting": "ส่งไม่ได้ — กด ส่ง เพื่อลองอีกครั้งเมื่อ agent ทำงานเสร็จ",
+        "editingMessage": "กำลังแก้ไขข้อความ",
+        "editChanged": "ข้อความนี้เปลี่ยนไประหว่างแก้ไข การแก้ไขอยู่ในกล่องแชต",
+        "editChangedPrompt": "ข้อความนี้เปลี่ยนไประหว่างแก้ไข การแก้ไขจะอยู่ในกล่องแชตหลังตอบ agent",
+        "editChangedNotSaved": "ข้อความนี้เปลี่ยนไประหว่างแก้ไข การแก้ไขไม่ได้บันทึก",
+        "editFailed": "แก้ไขข้อความนี้ไม่ได้",
+        "editGone": "ข้อความนี้ส่งหรือถูกนำออกไปแล้ว การแก้ไขอยู่ในกล่องแชต",
+        "editGonePrompt": "ข้อความนี้ส่งหรือถูกนำออกไปแล้ว การแก้ไขจะอยู่ในกล่องแชตหลังตอบ agent",
+        "imageCount_one": "{{count}} รูปภาพ",
+        "imageCount_other": "{{count}} รูปภาพ",
         "clearAll": "ล้างทั้งหมด",
+        "editReturned": "การแก้ไขอยู่ในกล่องแชต",
+        "commandsUnsupported": "บันทึกคำสั่งในข้อความที่เข้าคิวไม่ได้",
+        "imageCount": "{{count}} รูปภาพ",
+        "queuedCount_one": "เข้าคิว {{count}} รายการ",
+        "queuedCount_other": "เข้าคิว {{count}} รายการ",
+        "couldNotSend": "ส่งไม่ได้",
         "retry": "ลองอีกครั้ง",
         "showLessRows": "แสดงน้อยลง",
-        "moreRows": "+{{value0}} รายการ"
+        "moreRows": "+{{value0}} รายการ",
+        "tooLongToSave": "ยาวเกินกว่าจะบันทึก ย่อให้สั้นลง",
+        "tooLongToSaveQuoted": "ยาวเกินกว่าจะบันทึก ย่อให้สั้นลงหรือนำคำอ้างอิงออก",
+        "switchesTo": "สลับไปใช้ {{agent}}"
+      },
+      "thought": "คิดแล้ว",
+      "thoughtForDuration": "คิดนาน {{duration}}",
+      "explicitChatWsl": "แชตใช้ไม่ได้ใน WSL เปิด agent ใน terminal แทน",
+      "explicitChatWslAddHost": "แชตใช้ไม่ได้ในโฟลเดอร์ WSL ที่เปิดจาก Windows เพิ่ม distro เป็น host WSL (เพิ่มโปรเจกต์ → เพิ่ม host ระยะไกล → เพิ่ม WSL distro) เพื่อแชตที่นั่น หรือเปิด agent ใน terminal",
+      "explicitChatWslMoveToHost": "แชตใช้ไม่ได้ในโฟลเดอร์ WSL ที่เปิดจาก Windows รันโปรเจกต์บน host WSL เพื่อแชตที่นั่น หรือเปิด agent ใน terminal",
+      "explicitChatWslRunAsHost": "รัน {{distro}} เป็น host",
+      "explicitChatSsh": "แชตใช้ไม่ได้ผ่าน SSH เปิด agent ใน terminal แทน",
+      "explicitChatWorkspaceAccess": "Orca ไม่มีสิทธิ์เปิดโฟลเดอร์ workspace นี้ ตรวจสิทธิ์ของโฟลเดอร์แล้วลองอีกครั้ง",
+      "explicitChatUnavailable": "workspace นี้รันแชตไม่ได้ ตรวจการติดตั้ง agent หรือเปิดใน terminal",
+      "structuredSessionHostDeclined": "เปิด {{value0}} ใน terminal แล้ว",
+      "structuredSessionTerminalNotVisible": "Orca เปิด {{value0}} ใน terminal แล้ว แต่แสดงที่นี่ไม่ได้เมื่อเปิดเสร็จ ฉบับร่างแชตยังเก็บไว้",
+      "structuredSessionHostDeclinedDescription": "workspace นี้รันแชต {{value0}} ไม่ได้",
+      "structuredSessionHostUnreachable": "ติดต่อ {{value0}} ไม่ได้",
+      "structuredSessionHostUnreachableDescription": "Orca ไม่ได้เปิดแชต {{value0}} ตรวจการเชื่อมต่อกับเซิร์ฟเวอร์แล้วลองอีกครั้ง",
+      "hostOutage": {
+        "offline": "{{hostName}} ออฟไลน์",
+        "reconnecting": "{{hostName}} กำลังเชื่อมต่อใหม่…",
+        "reconnect": "เชื่อมต่อใหม่",
+        "stopped": "{{distro}} หยุดอยู่",
+        "start": "เริ่ม",
+        "connecting": "กำลังเชื่อมต่อ {{distro}}…",
+        "startFailed": "เริ่ม {{distro}} ไม่ได้ ตรวจที่ การตั้งค่า → Remote Orca Servers",
+        "unverifiable": "Orca ตรวจไม่ได้ว่า {{distro}} ทำงานอยู่หรือไม่",
+        "startToSend": "เริ่ม {{distro}} เพื่อส่ง",
+        "startDistro": "เริ่ม {{distro}}"
       },
       "interruptedContinue": {
-        "continue": "ดำเนินการต่อ"
+        "continue": "ดำเนินการต่อ",
+        "failed": "ทำแชตนี้ต่อไม่ได้ ลองอีกครั้ง หรือส่งข้อความ",
+        "explanation": "ทำต่อ และ agent จะตรวจก่อนว่าขั้นตอนล่าสุดเสร็จหรือไม่",
+        "usageLimitExplanation": "ขอให้ agent ทำต่อจากที่ค้างไว้ ใช้เมื่อขีดจำกัดรีเซ็ตแล้ว"
+      },
+      "signIn": {
+        "title": "ลงชื่อเข้าใช้ {{agent}} เพื่อเริ่มแชต"
+      },
+      "claudeSignIn": {
+        "signingIn": "กำลังลงชื่อเข้าใช้…"
       },
       "resumeCommand": {
+        "description": "เปิดประวัติเซสชันของ agent",
+        "argumentHint": "[search]",
+        "workspaceUnavailable": "workspace ของแชตนี้ยังไม่โหลด ลอง /resume อีกครั้งในอีกสักครู่",
+        "replaceTitle": "แทนที่แชตนี้ไหม",
+        "replaceDescription": "การทำ “{{title}}” ต่อที่นี่จะหยุดสิ่งที่ {{agent}} กำลังทำในแชตนี้",
         "replace": "แทนที่"
       },
       "hostPermission": {
-        "checkAgain": "ตรวจสอบอีกครั้ง"
+        "checkAgain": "ตรวจสอบอีกครั้ง",
+        "launchRefused": "Orca ไม่ได้เริ่มแชต {{value0}}",
+        "checking": "กำลังตรวจสิทธิ์แชตของ host นี้…",
+        "outdatedHost": "host นี้รัน Orca รุ่นเก่าที่ไม่สนใจสิทธิ์ของแชต {{value0}} จึงจะทำงานที่นี่โดยไม่ถาม อัปเดต Orca บน host นี้เพื่อใช้ {{value1}}",
+        "unverified": "Orca ยืนยันสิทธิ์ของ host สำหรับ {{value0}} ไม่ได้"
+      },
+      "imagePreview": {
+        "fileActions": "การดำเนินการกับไฟล์",
+        "linkActions": "การดำเนินการกับลิงก์"
+      },
+      "imageGallery": {
+        "scopeHelp": "รูปภาพใกล้ส่วนนี้ของแชตตอนที่เปิดตัวอย่าง ไม่รวมรูปภาพที่อยู่สูงหรือต่ำกว่านั้น ปิดแล้วเปิดใหม่เพื่ออัปเดต",
+        "description": "รูปภาพในมุมมองนี้: {{position}} จาก {{count}} {{help}}",
+        "stepAnnouncement": "รูปภาพ {{position}} จาก {{count}} ในมุมมองนี้: {{title}}",
+        "firstImage": "รูปภาพแรก",
+        "lastImage": "รูปภาพสุดท้าย",
+        "loading": "กำลังโหลดรูปภาพ…",
+        "loadFailed": "โหลด {{name}} ไม่ได้",
+        "closedImageChanged": "ปิดตัวอย่างแล้วเพราะรูปภาพเปลี่ยน เปิดภาพย่อเพื่อเก็บชุดปัจจุบัน",
+        "closedChatChanged": "ปิดตัวอย่างแล้วเพราะแชตเปลี่ยน เปิดภาพย่อเพื่อเก็บชุดปัจจุบัน",
+        "annotateUnavailable": "รูปภาพนี้ไม่อยู่บนหน้าจอแล้ว ปิดตัวอย่างแล้วเปิดใหม่เพื่อใส่คำอธิบายประกอบ"
+      },
+      "goalControl": {
+        "settingsRejected": "Codex ใช้โมเดลและ effort ที่เลือกไม่ได้ จึงไม่ได้ส่งการเปลี่ยนเป้าหมายนี้ ตรวจการเลือกแล้วลองอีกครั้ง",
+        "settingsUnconfirmed": "Codex ไม่ได้ยืนยันโมเดลและ effort ที่เลือก จึงไม่ได้ส่งการเปลี่ยนเป้าหมายนี้ ตรวจแชตแล้วลองอีกครั้ง",
+        "pauseUnconfirmed": "Codex หยุดทำงานแล้ว แต่ไม่ได้ยืนยันการหยุดเป้าหมายชั่วคราว ตรวจเป้าหมายก่อนทำต่อ",
+        "stopUnconfirmed": "Codex ยืนยันการหยุดไม่ได้ ตรวจแชตก่อนทำต่อ",
+        "noGoal": "Codex ไม่มีเป้าหมายให้เปลี่ยนในแชตนี้ ตั้งเป้าหมายด้วย /goal ตามด้วยวัตถุประสงค์"
       },
       "automationResult": {
-        "openRun": "เปิดการรัน"
+        "openRun": "เปิดการรัน",
+        "notRead": "{{name}} ยังไม่ได้อ่านรายการนี้ จะส่งไปพร้อมข้อความถัดไป",
+        "read": "{{name}} อ่านรายการนี้พร้อมข้อความถัดไปแล้ว",
+        "sentWithOne": "ส่งพร้อมผลจากระบบอัตโนมัติ 1 รายการ",
+        "sentWithMany": "ส่งพร้อมผลจากระบบอัตโนมัติ {{count}} รายการ",
+        "cleared": "มาถึงก่อนล้างแชต จะไม่ส่งถึง {{name}}"
+      },
+      "slashCommandDescriptions": {
+        "clearConversation": "ล้างบทสนทนา",
+        "clearHistory": "ล้างประวัติบทสนทนา",
+        "clearTerminal": "ล้าง terminal และเริ่มแชตใหม่",
+        "clearKeepSession": "ล้างบริบทโดยคงเซสชันไว้",
+        "help": "แสดงคำสั่งที่ใช้ได้",
+        "compactSummarize": "สรุปและ compact บทสนทนา",
+        "compactConversation": "compact บทสนทนา",
+        "compactContext": "compact บริบทของบทสนทนา",
+        "initClaude": "สร้าง CLAUDE.md",
+        "initAgents": "สร้างไฟล์ AGENTS.md",
+        "review": "review การเปลี่ยนแปลงปัจจุบัน",
+        "contextUsage": "แสดงการใช้บริบท",
+        "contextEstimated": "แสดงการใช้บริบทโดยประมาณ",
+        "modelAndEffort": "เลือกโมเดลและระดับการให้เหตุผล",
+        "modelTerminal": "เปิดตัวเลือกโมเดลใน terminal",
+        "model": "เลือกโมเดล",
+        "effort": "เลือกระดับการให้เหตุผล",
+        "ide": "รวมบริบทของ IDE",
+        "permissions": "เลือกสิ่งที่ Codex ได้รับอนุญาตให้ทำ",
+        "keymap": "กำหนดปุ่มลัดของ TUI ใหม่",
+        "vim": "สลับโหมด Vim",
+        "experimental": "สลับฟีเจอร์ทดลอง",
+        "approve": "อนุมัติการลองซ้ำของ auto-review หนึ่งครั้ง",
+        "memories": "กำหนดค่าการใช้หน่วยความจำ",
+        "skills": "จัดการและใช้ skill",
+        "import": "นำเข้าการตั้งค่าจาก Claude Code",
+        "hooks": "ดู hook ของวงจรชีวิต",
+        "renameThread": "เปลี่ยนชื่อเธรดปัจจุบัน",
+        "renameSession": "เปลี่ยนชื่อเซสชัน",
+        "newChat": "เริ่มแชตใหม่",
+        "newSession": "เริ่มเซสชันใหม่",
+        "archive": "เก็บถาวรเซสชันนี้และออก",
+        "delete": "ลบเซสชันนี้และออก",
+        "resumeSaved": "ทำแชตที่บันทึกไว้ต่อ",
+        "resumeSession": "ทำเซสชันต่อ หากไม่มีอาร์กิวเมนต์ให้เลือกใน terminal",
+        "forkChat": "fork แชตปัจจุบัน",
+        "forkMessage": "fork จากข้อความก่อนหน้าใน terminal",
+        "app": "ทำต่อใน Codex Desktop",
+        "planSwitch": "สลับไปโหมดวางแผน",
+        "planToggle": "สลับโหมดวางแผน",
+        "goal": "ตั้งหรือดูเป้าหมาย",
+        "agent": "สลับเธรด agent ที่ใช้งานอยู่",
+        "subagents": "สลับเธรด agent ที่ใช้งานอยู่",
+        "side": "เริ่มบทสนทนาข้างเคียง",
+        "copy": "คัดลอกคำตอบล่าสุดเป็น markdown",
+        "raw": "สลับโหมด scrollback ดิบ",
+        "diff": "แสดง diff ที่กำลังทำ",
+        "mention": "อ้างถึงไฟล์",
+        "status": "แสดงการกำหนดค่าและการใช้งานของเซสชัน",
+        "usageAccount": "ดูการใช้งานของบัญชี",
+        "usageProvider": "แสดงการใช้งานและขีดจำกัดของผู้ให้บริการ",
+        "title": "กำหนดค่าชื่อเรื่องของ terminal",
+        "statusline": "กำหนดค่าแถบสถานะ",
+        "theme": "เลือกธีมการไฮไลต์ไวยากรณ์",
+        "pets": "เลือกหรือซ่อนสัตว์เลี้ยงของ terminal",
+        "mcp": "แสดงรายการเครื่องมือ MCP ที่กำหนดค่าไว้",
+        "plugins": "เรียกดู plugin",
+        "logout": "ออกจากระบบ Codex",
+        "exit": "ออกจาก Codex",
+        "feedback": "ส่ง log ให้ผู้ดูแล",
+        "ps": "แสดงรายการ terminal เบื้องหลัง",
+        "stop": "หยุด terminal เบื้องหลังทั้งหมด",
+        "personality": "เลือกรูปแบบการสื่อสาร",
+        "switch": "เปิดตัวเลือกโมเดลชั่วคราวใน terminal",
+        "branch": "ย้อนกลับไปยังข้อความก่อนหน้าใน terminal",
+        "tree": "เรียกดูโครงสร้างเซสชันใน terminal",
+        "session": "แสดงข้อมูลและการควบคุมเซสชัน",
+        "fast": "สลับระดับบริการแบบ priority",
+        "tools": "แสดงเครื่องมือที่ agent มองเห็น",
+        "jobs": "แสดงงานเบื้องหลัง",
+        "git": "เปิดตัวดู Git ใน terminal",
+        "export": "ส่งออกเซสชันเป็น HTML",
+        "settings": "เปิดการตั้งค่าใน terminal",
+        "extensions": "เปิดแดชบอร์ดส่วนขยายใน terminal",
+        "hotkeys": "แสดงปุ่มลัดใน terminal",
+        "mcpManage": "จัดการเซิร์ฟเวอร์ MCP",
+        "agentsTerminal": "เลือก agent ใน terminal",
+        "sessionsTerminal": "สลับเซสชันใน terminal",
+        "skillsTerminal": "เรียกดู skill ใน terminal",
+        "mcpsTerminal": "จัดการเซิร์ฟเวอร์ MCP ใน terminal",
+        "connectTerminal": "เชื่อมต่อผู้ให้บริการใน terminal",
+        "statusTerminal": "ดูสถานะใน terminal",
+        "themesTerminal": "เลือกธีมใน terminal"
       },
       "transcript": {
         "imageFallback": "รูปภาพ"
@@ -14187,6 +14821,7 @@
         "title": "เซิร์ฟเวอร์ MCP",
         "loading": "กำลังโหลด…",
         "retry": "ลองอีกครั้ง",
+        "reconnect": "เชื่อมต่อใหม่",
         "summary": {
           "failed": "ล้มเหลว {{count}} รายการ"
         },
@@ -14202,6 +14837,7 @@
         "signIn": {
           "action": "ลงชื่อเข้าใช้"
         },
+        "manage": "จัดการเซิร์ฟเวอร์ MCP",
         "checking": "กำลังตรวจสอบ…"
       },
       "offerCard": {
@@ -14221,6 +14857,7 @@
         "summarySeparator": ","
       },
       "automationRun": {
+        "scheduled": "ตั้งเวลาแล้ว",
         "github": "GitHub",
         "linear": "Linear",
         "instructions": "คำสั่ง",
@@ -14250,7 +14887,8 @@
         "anotherComputer": "คอมพิวเตอร์เครื่องอื่น"
       },
       "eventRow": {
-        "showLess": "แสดงน้อยลง"
+        "showLess": "แสดงน้อยลง",
+        "showMore": "แสดงเพิ่มเติม"
       },
       "signInNotice": {
         "signIn": "ลงชื่อเข้าใช้"
@@ -14265,10 +14903,12 @@
         "dismiss": "ปิด",
         "stopping": "กำลังหยุด…",
         "clear": "ล้าง",
+        "showMore": "แสดงเพิ่มเติม",
         "showLess": "แสดงน้อยลง",
         "starting": "กำลังเริ่ม",
         "unavailableState": "ไม่มีสถานะ",
         "needsYou": "รอการตอบกลับ",
+        "agent": "subagent",
         "command": "คำสั่ง",
         "task": "งาน",
         "failedCount": "ล้มเหลว {{count}} รายการ",
@@ -14346,11 +14986,15 @@
     },
     "agentSessionContinuation": {
       "agent": "agent",
+      "context": "บริบท",
       "copyPrompt": "คัดลอก prompt"
     },
     "terminalPane": {
       "TerminalContextMenu": {
-        "copySessionId": "คัดลอก Session ID"
+        "copySessionId": "คัดลอก Session ID",
+        "copyOrcaSessionId": "คัดลอก ID เซสชันของ Orca",
+        "orcaSessionIdCopied": "คัดลอก ID เซสชันของ Orca แล้ว",
+        "orcaSessionIdCopyFailed": "คัดลอก ID เซสชันของ Orca ไม่ได้"
       }
     },
     "settings": {
@@ -15523,6 +16167,7 @@
     },
     "combinedSearch": {
       "files": "ไฟล์",
+      "noResults": "ไม่มีผลลัพธ์",
       "noMatches": "ไม่พบรายการที่ตรงกัน"
     }
   },
@@ -15698,6 +16343,7 @@
     },
     "activity": {
       "working": "กำลังทำงาน",
+      "monitoring": "กำลังเฝ้าดูงานเบื้องหลัง",
       "permission": "ต้องการสิทธิ์"
     }
   },
@@ -15755,6 +16401,7 @@
       "label": "runtime ของโปรเจกต์"
     },
     "orchestrator": {
+      "showTerminal": "แสดง terminal",
       "move": "ย้าย",
       "checkAgain": "ตรวจสอบอีกครั้ง",
       "removeHost": "นำ host ออก…"
@@ -15781,6 +16428,7 @@
       "ownerUnknown": "ไม่ทราบ",
       "workspace": "workspace",
       "binding": "แท็บ",
+      "idCopied": "คัดลอก ID เซสชันของ Orca แล้ว",
       "unassigned": "ยังไม่ได้มอบหมาย",
       "retry": "ลองอีกครั้ง",
       "agentRunning": "agent ทำงานอยู่",
@@ -16089,6 +16737,7 @@
     "new": {
       "agentClaude": "Claude Code",
       "hostUnreachable": "เข้าถึง {{host}} ไม่ได้",
+      "hostReconnect": "เชื่อมต่อใหม่",
       "hostReconnecting": "กำลังเชื่อมต่อใหม่…",
       "removeProject": "นำโปรเจกต์ออก",
       "noProjectsMatch": "ไม่พบโปรเจกต์ที่ตรงกัน",
@@ -16138,6 +16787,7 @@
     },
     "activity": {
       "title": "กิจกรรม",
+      "stopWorker": "หยุด {{value0}}",
       "agent": "agent",
       "progress": "ความคืบหน้า",
       "result": "ผลลัพธ์",
@@ -16173,7 +16823,8 @@
     "linear": {
       "account": {
         "title": "Linear",
-        "unlink": "เลิกลิงก์"
+        "unlink": "เลิกลิงก์",
+        "reconnect": "เชื่อมต่อใหม่"
       }
     },
     "github": {
@@ -16183,7 +16834,8 @@
       },
       "account": {
         "title": "GitHub",
-        "unlink": "เลิกลิงก์"
+        "unlink": "เลิกลิงก์",
+        "reconnect": "เชื่อมต่อใหม่"
       },
       "ghSignedOut": {
         "thisComputer": "คอมพิวเตอร์นี้"
@@ -16191,6 +16843,7 @@
     },
     "automations": {
       "title": "ระบบอัตโนมัติ",
+      "next": "ถัดไป",
       "deleting": "กำลังลบ…"
     },
     "connector": {
@@ -16215,6 +16868,7 @@
       "copied": "คัดลอกแล้ว"
     },
     "upNext": {
+      "start": "เริ่ม",
       "dismiss": "ปิด",
       "title": "คำแนะนำ"
     },
@@ -16222,8 +16876,10 @@
       "tryAgain": "ลองอีกครั้ง"
     },
     "groups": {
+      "loadEarlierMessages": "โหลดข้อความก่อนหน้า",
       "name": "ชื่อ",
       "saving": "กำลังบันทึก…",
+      "stopValue": "หยุด {{value0}}",
       "deleteConfirm": "ลบกลุ่ม",
       "deleteGroup": "ลบกลุ่ม",
       "create": "สร้าง",
@@ -16266,6 +16922,7 @@
     },
     "import": {
       "nudgeDismiss": "ไม่ต้องแสดงอีก",
+      "copyMessage": "คัดลอกข้อความ",
       "profile": "profile โปรไฟล์",
       "agent": "agent",
       "removePath": "นำ {{name}} ออก",
@@ -16284,9 +16941,11 @@
         "dismiss": "ปิด",
         "goneHeading": "ต้องตั้งค่า"
       },
+      "reconnect": "เชื่อมต่อใหม่",
       "remove": "นำออก",
       "filterAll": "ทั้งหมด",
       "checkAgain": "ตรวจสอบอีกครั้ง",
+      "showMore": "แสดงเพิ่มเติม",
       "addTool": "เพิ่ม",
       "checkLimit": "ตรวจสอบอีกครั้ง",
       "signIn": "ลงชื่อเข้าใช้",
@@ -16399,7 +17058,8 @@
       "onlyYou": "เฉพาะผู้ใช้นี้"
     },
     "page": {
-      "serverDownTitle": "เข้าถึง {{host}} ไม่ได้"
+      "serverDownTitle": "เข้าถึง {{host}} ไม่ได้",
+      "serverReconnect": "เชื่อมต่อใหม่"
     },
     "host": {
       "signIn": {
@@ -16490,6 +17150,7 @@
       "view": {
         "activity": "กิจกรรม",
         "showLess": "แสดงน้อยลง",
+        "showMore": "แสดงเพิ่มเติม",
         "next": "รายการถัดไป",
         "previous": "รายการก่อนหน้า"
       },
@@ -16498,8 +17159,10 @@
         "back": "กลับ"
       },
       "ask": {
+        "notSentYet": "ยังไม่ได้ส่ง",
         "recommended": "แนะนำ",
         "gotIt": "เข้าใจแล้ว",
+        "answered": "ตอบแล้ว",
         "change": "เปลี่ยน",
         "send": "ส่ง",
         "sending": "กำลังส่ง…"
@@ -16509,12 +17172,16 @@
       "clear": "ล้างการค้นหา",
       "noMatches": "ไม่พบรายการที่ตรงกัน"
     },
+    "usageLimit": {
+      "stoppedCount": "หยุดแล้ว {{count}} รายการ"
+    },
     "teamShare": {
       "thisComputer": "คอมพิวเตอร์นี้",
       "discard": "ละทิ้ง"
     },
     "sharingPage": {
-      "add": "เพิ่ม"
+      "add": "เพิ่ม",
+      "linkActions": "การดำเนินการกับลิงก์"
     },
     "people": {
       "shareButton": "แชร์",
@@ -16536,7 +17203,8 @@
         "thisComputer": "คอมพิวเตอร์นี้",
         "removeConfirm": "นำออก",
         "check": "ตรวจหา",
-        "retry": "ลองอีกครั้ง"
+        "retry": "ลองอีกครั้ง",
+        "reconnect": "เชื่อมต่อใหม่"
       }
     },
     "lark": {
