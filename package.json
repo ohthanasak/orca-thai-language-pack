@@ -1,6 +1,6 @@
 {
   "name": "orca-thai-language-pack",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "private": true,
   "description": "Thai (th) language pack for Orca, plus checkers that keep it in step with Orca's English catalog.",
   "license": "MIT",
