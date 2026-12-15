@@ -2,8 +2,8 @@
 
 ชุดภาษาไทยสำหรับ [Orca](https://github.com/stablyai/orca) ในรูปแบบ plugin ประเภท language pack (`execution: "data"`: มีแต่ไฟล์คำแปล ไม่มีโค้ดที่รัน)
 
-- ทดสอบกับ Orca **v1.4.309** (`6c21a7f`) ต้องใช้ Orca 1.4.246 ขึ้นไป
-- แปลข้อความที่แปลได้ครบ **100%** (25,203 / 25,203)
+- ทดสอบกับ Orca **v1.4.310** (`7c936cc`) ต้องใช้ Orca 1.4.246 ขึ้นไป
+- แปลข้อความที่แปลได้ครบ **100%** (25,501 / 25,501)
 - วันที่แสดงเป็น **พ.ศ.** (เช่น `14 ธ.ค. 2569`) เพราะ Orca จัดรูปแบบวันที่ด้วย `Intl` ตาม locale `th` ซึ่งใช้ปฏิทินพุทธเป็นค่าเริ่มต้น
 - ยังมีข้อความประมาณ **2,900 ข้อความที่เป็นภาษาอังกฤษ** เพราะ Orca ป้องกันไว้ไม่ให้ชุดภาษาแก้ (ข้อความด้านกฎหมาย ความปลอดภัย และการกระทำที่ลบข้อมูล) หรือเขียนตายตัวไว้ในซอร์สของ Orca รายการทั้งหมดอยู่ใน [reports/not-translatable.md](https://github.com/ohthanasak/orca-thai-language-pack/blob/tools/reports/not-translatable.md)
 
@@ -36,8 +36,8 @@ orca plugin dev load orca-thai-language-pack   # หรือ dev watch เพ�
 
 Thai (`th`) UI translation for [Orca](https://github.com/stablyai/orca), packaged as a data-only language-pack plugin.
 
-- Tested with Orca **v1.4.309**; requires Orca 1.4.246 or newer.
-- 100% of translatable strings are translated (25,203 / 25,203).
+- Tested with Orca **v1.4.310**; requires Orca 1.4.246 or newer.
+- 100% of translatable strings are translated (25,501 / 25,501).
 - Dates show in the Buddhist era (พ.ศ.), because Orca formats dates with `Intl` for the `th` locale.
 - About 2,900 strings stay in English: Orca protects them from language-pack overrides or hardcodes them in its source. See [reports/not-translatable.md](https://github.com/ohthanasak/orca-thai-language-pack/blob/tools/reports/not-translatable.md).
 
