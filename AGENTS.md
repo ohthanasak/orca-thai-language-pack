@@ -42,7 +42,3 @@ Manifest upkeep:
 
 - Update the "at Orca x.y.z" part of `description` in `orca-plugin.json` to the version you tested.
 - Raise `engines.orca` only when the pack needs a feature from a newer Orca.
-
-## Known follow-ups
-
-- The `publisher` field in `orca-plugin.json` is deprecated (the catalog derives the publisher from the repo owner; `engines.orca` is already `>=1.4.246`) and can be removed in a future release.
