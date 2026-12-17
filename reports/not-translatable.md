@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.311** (`5ab18171c12851e0b51cde5a23745be43c55a80e`), the version installed on the owner's machine. Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.312** (`9e391d93703592dabfb638e4a057bd48c2c52d3e`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 

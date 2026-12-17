@@ -4114,7 +4114,6 @@
       "projectHostSetupOptions": {
         "locationNotSet": "ยังไม่ได้กำหนดตำแหน่งโปรเจกต์",
         "hostLocalGitProject": "ไม่มี Git remote ที่ตรงกันสำหรับโปรเจกต์นี้",
-        "hostLocalFolderProject": "โปรเจกต์แบบโฟลเดอร์ลิงก์กับ host อื่นไม่ได้",
         "pendingNotSetUp": "host นี้ติดตามโปรเจกต์อยู่แต่ยังไม่ได้ตั้งค่า",
         "pendingSettingUp": "กำลังตั้งค่าโปรเจกต์",
         "pendingError": "การตั้งค่าโปรเจกต์ต้องได้รับการแก้ไข",
@@ -4428,7 +4427,7 @@
         "linearTitle": "Linear",
         "linearDescription": "วิธีการทำงานของ Linear ใน Orca รายการตรวจสอบการตั้งค่า skill ของ agent และ prompt ตัวอย่าง",
         "pluginsTitle": "plugin",
-        "pluginsDescription": "ติดตั้งและจัดการ plugin ของ Orca (Alpha)",
+        "pluginsDescription": "ติดตั้งและจัดการ plugin ของ Orca",
         "tasksDescription": "เชื่อมต่อผู้ให้บริการ ติดตั้ง skill Linear และเลือกสิ่งที่จะแสดงในงาน",
         "artifactsTitle": "artifact",
         "artifactsDescription": "แชร์ไฟล์ HTML และ Markdown กับทีมและจัดการลิงก์สาธารณะ",
@@ -5471,6 +5470,9 @@
         "closeAsCompleted": "ปิดเป็นเสร็จแล้ว",
         "closeAsNotPlanned": "ปิดเป็นไม่ได้วางแผนไว้",
         "closeAsDuplicate": "ปิดเป็นรายการซ้ำ",
+        "issueStateCompleted": "เสร็จสมบูรณ์",
+        "issueStateNotPlanned": "ไม่ได้วางแผนไว้",
+        "issueStateDuplicate": "ซ้ำ",
         "duplicateIssueMissing": "กรอกหมายเลข issue ใน repository นี้",
         "duplicateIssueNotInteger": "ใช้หมายเลข issue ที่เป็นจำนวนเต็ม",
         "duplicateIssueNotPositive": "ใช้หมายเลข issue ที่เป็นบวก",
@@ -5507,6 +5509,8 @@
         "linearModeHasWorktree": "มี workspace",
         "linearModeHasWorktreeTooltip": "ticket ของ Linear ที่ลิงก์กับ workspace ของ Orca",
         "linearEmptyHasWorktree": "ยังไม่มี ticket ของ Linear ที่ลิงก์กับ workspace ของ Orca เริ่มงานจาก issue ใน Linear เพื่อให้แสดงที่นี่",
+        "linearDueDate": "ครบกำหนด {{date}}",
+        "linearOverdue": "เลยกำหนด · {{date}}",
         "linearOpenAttachedWorkspace": "เปิด workspace ที่แนบกับ {{value0}}",
         "linearWorktreesColumn": "workspace",
         "jiraBoardEmptyColumn": "ไม่มี issue",
@@ -5924,7 +5928,6 @@
                 "c377a4f06a": "ค้นหา",
                 "c392c749a6": "REST API",
                 "bb227706a6": "REST",
-                "budget_scope_prefix": "ขอบเขตงบ",
                 "remainingOfLimitResetsIn": "เหลือ {{remaining}} จาก {{limit}} · รีเซ็ตใน {{reset}}"
               }
             }
@@ -6752,7 +6755,9 @@
                   "097a982ee0": "กำลังโหลดไฟล์…",
                   "90eb94dc48": "ป้อน URL แบบ http:// หรือ https://",
                   "queryTooLarge": "ข้อความค้นหายาวเกินไป",
-                  "absolutePathRemoteBlocked": "พาธแบบสัมบูรณ์ต้องใช้ workspace ในเครื่อง"
+                  "absolutePathRemoteBlocked": "พาธแบบสัมบูรณ์ต้องใช้ workspace ในเครื่อง",
+                  "checkingDomain": "กำลังตรวจสอบโดเมน...",
+                  "domainLookupFailed": "ยืนยันโดเมนไม่ได้ ป้อน URL ที่ขึ้นต้นด้วย http:// หรือ https://"
                 }
               },
               "menu": {
@@ -13689,8 +13694,6 @@
               "cards": {
                 "c90f2ef419": "ตรวจสอบอีกครั้ง",
                 "dd3529015d": "ยกเลิกการเชื่อมต่อ {{value0}}",
-                "8b2408a8e5": "เชื่อมต่อ Jira สำหรับ runtime นี้แล้ว ตรวจอีกครั้งหากรายการไซต์ที่เชื่อมต่อดูไม่เป็นปัจจุบัน",
-                "8c20e76308": "ไซต์ Jira ที่เชื่อมต่อแต่ละไซต์มี token หนึ่งรายการที่ runtime ที่ใช้งานจัดเก็บไว้",
                 "c24e56c532": "ทดสอบ",
                 "3e7c10d286": "กำลังทดสอบ...",
                 "a2c0015fb8": "ยืนยันแล้ว",
@@ -13698,16 +13701,11 @@
                 "60996beda6": "เพิ่มไซต์ Jira",
                 "7ca5ffffdb": "เรียกดู สร้าง และเริ่มงานจาก issue ของ Jira Cloud",
                 "a1093a06c7": "กำลังตรวจสอบการเข้าถึง Jira ก่อนแสดงการตั้งค่า",
-                "cef18762a2": "เพิ่มการเข้าถึงด้วย Personal API key จากการตั้งค่า Linear key แบบเข้าถึงเต็มจะเห็นทุกทีมที่เจ้าของ key เข้าถึงได้",
-                "6224fe9d34": "workspace ของ Linear ที่เชื่อมต่อแต่ละรายการมี key หนึ่งรายการที่ runtime ที่ใช้งานจัดเก็บไว้ key แบบเข้าถึงเต็มครอบคลุมทุกทีมที่เจ้าของ key เข้าถึงได้ ส่วน key แบบจำกัดเปลี่ยนได้ทุกเมื่อ",
                 "1a12e33fe5": "เพิ่มการเข้าถึง Linear",
                 "622c224082": "เพิ่มการเข้าถึง workspace",
                 "eae4a9f16b": "เพิ่มการเข้าถึง Linear เพื่อเรียกดูและลิงก์ issue",
                 "fe9231215b": "กำลังตรวจสอบการเข้าถึง Linear ก่อนแสดงการตั้งค่า",
                 "disconnect_all": "ตัดการเชื่อมต่อ",
-                "account_scope_prefix": "ขอบเขตบัญชี",
-                "2d60ec7921": "เชื่อมต่อไซต์ Jira Cloud ด้วย API token หรือ Jira ที่โฮสต์เองด้วย personal access token หรือชื่อผู้ใช้และรหัสผ่าน ข้อมูลรับรองจะส่งไปยัง runtime ระยะไกลที่เลือกและจัดเก็บที่นั่นด้วยการเข้ารหัสที่ runtime รองรับ",
-                "977e360b71": "เชื่อมต่อไซต์ Jira Cloud ด้วย API token หรือ Jira ที่โฮสต์เองด้วย personal access token หรือชื่อผู้ใช้และรหัสผ่าน ข้อมูลรับรองจัดเก็บในเครื่องและเข้ารหัสเมื่อที่จัดเก็บของ runtime ในเครื่องรองรับ",
                 "statusConnected": "เชื่อมต่อแล้ว",
                 "statusNotConnected": "ยังไม่ได้เชื่อมต่อ",
                 "linearTokenName": "API token ของ Linear",
@@ -13774,12 +13772,8 @@
         },
         "providerAccountScope": {
           "remoteServer": "เซิร์ฟเวอร์ระยะไกล: {{value0}}",
-          "remoteServerRateLimit": "โควตา API ของ {{value0}} ดึงจาก CLI บนเซิร์ฟเวอร์ระยะไกลนี้ เลือก host อื่นในเมนู Host ด้านบนของการตั้งค่าเพื่อดูโควตาของ host นั้น",
-          "localRateLimit": "โควตา API ของ {{value0}} ดึงจาก CLI บนไคลเอนต์เดสก์ท็อปนี้ เลือกเซิร์ฟเวอร์ในเมนู Host ด้านบนของการตั้งค่าเพื่อดูโควตาของเซิร์ฟเวอร์",
           "remoteServerCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของเซิร์ฟเวอร์ระยะไกลนี้ หากต้องการใช้ host อื่น ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล",
-          "localCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของไคลเอนต์เดสก์ท็อปนี้ หากต้องการใช้เซิร์ฟเวอร์ ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล",
-          "remoteServerIntegration": "บัญชีนี้บันทึกไว้บนเซิร์ฟเวอร์ระยะไกลนี้ และการเปลี่ยนแปลงที่นี่จะทำที่นั่น เลือก host อื่นในเมนู Host ด้านบนของการตั้งค่า",
-          "localIntegration": "บัญชีนี้บันทึกไว้บนไคลเอนต์เดสก์ท็อปนี้ เลือกเซิร์ฟเวอร์ในเมนู Host ด้านบนของการตั้งค่าเพื่อดูบัญชีของเซิร์ฟเวอร์"
+          "localCredentialsDefaultHost": "ข้อมูลรับรองและการตรวจบัญชีของผู้ให้บริการนี้เป็นของไคลเอนต์เดสก์ท็อปนี้ หากต้องการใช้เซิร์ฟเวอร์ ให้เปลี่ยน host เริ่มต้นใน การตั้งค่า > เซิร์ฟเวอร์ Orca ระยะไกล"
         },
         "settingOwnership": {
           "clientDefault": "ค่าเริ่มต้นของไคลเอนต์",
@@ -14056,10 +14050,8 @@
                   "installed": "ติดตั้งแล้ว",
                   "notInstalled": "ยังไม่ได้ติดตั้ง",
                   "recheck": "ตรวจสอบอีกครั้ง",
-                  "description": "ให้ agent อ่านและแก้งานใน Linear ได้ การตั้งค่าแบบแนะนำทีละขั้นทั้งหมด (เชื่อมต่อ + skill + การแสดงผล) อยู่ใน การตั้งค่า → Task Sources",
                   "copyFailed": "คัดลอกคำสั่งไม่สำเร็จ",
                   "copyCommand": "คัดลอกคำสั่ง",
-                  "installedDescription": "ติดตั้ง skill ของ agent แล้ว หากต้องการอัปเดต ให้เรียกใช้:",
                   "copiedCommand": "คัดลอกคำสั่งแล้ว"
                 }
               },
@@ -14298,7 +14290,7 @@
         "plugins": {
           "search": {
             "title": "plugin",
-            "description": "ติดตั้งและจัดการ plugin ของ Orca (Alpha)",
+            "description": "ติดตั้งและจัดการ plugin ของ Orca",
             "install": "install plugin ติดตั้ง plugin",
             "permissions": "plugin permissions สิทธิ์ของ plugin",
             "logs": "plugin logs log ของ plugin",
@@ -15285,7 +15277,9 @@
           "resultCount": "ตรงกัน {{value0}} plugin",
           "resultCountOne": "ตรงกัน 1 plugin",
           "allInstalledTitle": "ติดตั้ง plugin ในแค็ตตาล็อกครบแล้ว",
-          "showInstalled": "แสดง plugin ที่ติดตั้งแล้ว"
+          "showInstalled": "แสดง plugin ที่ติดตั้งแล้ว",
+          "results": "ผลลัพธ์",
+          "allPlugins": "plugin ทั้งหมด"
         },
         "PluginDetailPage": {
           "back": "plugin",
@@ -16426,7 +16420,14 @@
             "aiVaultSessionHistory": "agent",
             "folderWorkspaces": "worktree ที่แนบไว้",
             "parentPrChecks": "check ของ PR",
-            "creatingWorkspace": "ใช้ได้เมื่อ workspace พร้อม"
+            "creatingWorkspace": "ใช้ได้เมื่อ workspace พร้อม",
+            "explorer": "explorer",
+            "sourceControl": "source control",
+            "checks": "การตรวจสอบ",
+            "ports": "พอร์ต",
+            "vault": "AI Vault",
+            "workspaces": "workspace",
+            "prChecks": "check ของ PR"
           },
           "right": {
             "panel": {
@@ -17682,7 +17683,6 @@
                 "14e144f7a7": "งบ API ของ GitLab",
                 "0a891e8935": "REST API",
                 "953f7c6062": "GitLab host นี้ไม่ได้ส่ง header ของ rate limit กลับมา",
-                "budget_scope_prefix": "ขอบเขตงบ",
                 "resetUnknown": "ไม่ทราบ",
                 "remainingOfLimit": "เหลือ {{remaining}} จาก {{limit}} รีเซ็ตใน {{reset}}"
               }
@@ -19125,7 +19125,10 @@
           },
           "diffCommentZoneCard": {
             "noteAlreadySent": "ส่งบันทึกแล้ว"
-          }
+          },
+          "displacedFailedSubmit": "บันทึกความคิดเห็นที่บรรทัด {{line}} ไม่สำเร็จ",
+          "restoreDraft": "กู้คืน",
+          "discardDraft": "ละทิ้ง"
         }
       },
       "dictation": {
@@ -20707,10 +20710,6 @@
           "updates": "อัปเดต",
           "clearSearch": "ล้างการค้นหา",
           "notInstalled": "ยังไม่ได้ติดตั้ง"
-        },
-        "PluginListGroup": {
-          "showAll": "แสดงเพิ่มอีก {{value0}}",
-          "showAllTotal": "แสดง plugin ทั้งหมด {{value0}} รายการ"
         }
       },
       "terminalPane": {
@@ -20748,6 +20747,7 @@
       "BrowserPane": {
         "streamConnectionLost": "ขาดการเชื่อมต่อกับเซิร์ฟเวอร์ระยะไกล",
         "streamConnectionUnreachable": "เชื่อมต่อเซิร์ฟเวอร์ระยะไกลไม่ได้",
+        "streamBrowserConnectionLost": "ขาดการเชื่อมต่อกับเบราว์เซอร์ระยะไกล",
         "streamBrowserUnavailable": "ใช้เบราว์เซอร์ระยะไกลไม่ได้ ตรวจสอบการตั้งค่าบนเซิร์ฟเวอร์",
         "streamRestartFailed": "เริ่มสตรีมเบราว์เซอร์ระยะไกลใหม่ไม่สำเร็จ",
         "streamCapabilityUnsupported": "runtime ที่เลือกไม่รองรับการสตรีมเบราว์เซอร์ระยะไกล"
@@ -21128,13 +21128,24 @@
         "PluginCatalogHighlights": {
           "justNow": "เมื่อสักครู่",
           "added": "เพิ่ม {{value0}} แล้ว",
-          "featured": "แนะนำ",
-          "featuredDetail": "ติดตั้งมากที่สุด หนึ่งรายการต่อหมวดหมู่",
-          "newlyAdded": "เพิ่มใหม่",
-          "newlyAddedDetail": "จากทุกแค็ตตาล็อก"
+          "seeAll": "ดูทั้งหมด",
+          "popular": "ยอดนิยม",
+          "topThemes": "ธีมยอดนิยม",
+          "seeAllLabel": "ดูทั้งหมด: {{value0}}",
+          "popularDetail": "เครื่องมือที่มีคนติดตั้งมากที่สุด",
+          "topThemesDetail": "ธีมและไอคอน",
+          "newThisWeek": "ใหม่สัปดาห์นี้"
         },
         "PluginsPage": {
           "close": "ปิด plugin"
+        },
+        "PluginBrowseAll": {
+          "sortLabel": "เรียง plugin",
+          "sortPopular": "ติดตั้งมากที่สุด",
+          "sortNewest": "ใหม่สุด",
+          "sortName": "ชื่อ",
+          "showMore": "แสดงเพิ่ม · เหลืออีก {{value0}}",
+          "showEverything": "plugin ทั้งหมด"
         }
       },
       "task-page": {
@@ -21979,6 +21990,11 @@
         "retryUpload": "อัปโหลดอีกครั้ง",
         "uploadFailed": "อัปโหลดไม่สำเร็จ",
         "uploadStalled": "การอัปโหลดค้าง — ตรวจการเชื่อมต่อแล้วลองอีกครั้ง",
+        "uploadTooLarge": "{{name}} ใหญ่เกินไป (สูงสุด {{limit}})",
+        "uploadMissing": "ไม่พบ {{name}}",
+        "uploadUnreadable": "อ่าน {{name}} ไม่ได้",
+        "uploadOldHost": "{{host}} รับไฟล์ไม่ได้ อัปเดต Orca บน host นั้น",
+        "uploadMoreNotAttached": "ไม่ได้แนบไฟล์อีก {{count}} ไฟล์",
         "uploadingLabel": "กำลังอัปโหลด",
         "waitingForUpload": "กำลังรอให้อัปโหลดเสร็จ…",
         "pasteSaving": "กำลังบันทึกข้อความที่วาง…",
@@ -22625,8 +22641,6 @@
         "openRun": "เปิดการรัน",
         "notRead": "{{name}} ยังไม่ได้อ่านรายการนี้ จะส่งไปพร้อมข้อความถัดไป",
         "read": "{{name}} อ่านรายการนี้พร้อมข้อความถัดไปแล้ว",
-        "sentWithOne": "ส่งพร้อมผลจากระบบอัตโนมัติ 1 รายการ",
-        "sentWithMany": "ส่งพร้อมผลจากระบบอัตโนมัติ {{count}} รายการ",
         "cleared": "มาถึงก่อนล้างแชต จะไม่ส่งถึง {{name}}"
       },
       "slashCommandDescriptions": {
@@ -22925,9 +22939,7 @@
         "copyFailed": "คัดลอกไม่สำเร็จ",
         "copyIdentity": "คัดลอก {{value0}}",
         "detachedCommit": "commit {{head}} (ไม่ใช่ branch)",
-        "mainCheckout": "checkout หลัก",
-        "turnWorking": "รอให้รอบของแชตนี้เสร็จ",
-        "worktree": "worktree"
+        "turnWorking": "รอให้รอบของแชตนี้เสร็จ"
       },
       "creationChatNotOpened": "worktree พร้อมแล้ว แต่เปิดแชตไม่ได้ ลองอีกครั้งเพื่อเปิดพร้อมข้อความ",
       "fork": {
@@ -23011,12 +23023,12 @@
         "recover": "ตรวจการสร้าง"
       },
       "usage": {
-        "description": "แสดงการใช้งานของบัญชี Codex ของแชตนี้",
-        "loading": "กำลังโหลดการใช้งาน Codex…",
-        "failed": "โหลดการใช้งาน Codex ไม่ได้ ลองอีกครั้ง",
+        "description": "แสดงบัญชีและการใช้งานของแชตนี้",
+        "loading": "กำลังโหลดการใช้งาน {{provider}}…",
+        "failed": "โหลดการใช้งาน {{provider}} ไม่ได้",
         "codexVersion": "Codex เวอร์ชันนี้ไม่รายงานการใช้งาน อัปเดต Codex",
         "apiKeyAuth": "การใช้งาน Codex ใช้ไม่ได้กับ API key ลงชื่อเข้าใช้ Codex ด้วยบัญชี ChatGPT เพื่อดูการใช้งาน",
-        "title": "การใช้งาน Codex",
+        "title": "การใช้งาน {{provider}}",
         "account": "บัญชีที่แชตนี้ใช้",
         "retry": "ลองอีกครั้ง",
         "resetFailed": "รีเซ็ตขีดจำกัดของ Codex ไม่ได้ ลองอีกครั้ง",
@@ -23027,7 +23039,14 @@
           "nothingToReset": "ตอนนี้ไม่มีอะไรให้รีเซ็ต",
           "noCredit": "บัญชีนี้ไม่มีเครดิตรีเซ็ตของ Codex เหลือแล้ว",
           "alreadyRedeemed": "เครดิตรีเซ็ตนั้นถูกใช้ไปแล้ว"
-        }
+        },
+        "claudeAccount": "บัญชี Claude",
+        "googleAccount": "บัญชี Google ที่บันทึกไว้",
+        "customAuth": "API key หรือ endpoint แบบกำหนดเอง",
+        "geminiKey": "Gemini API key",
+        "signedOut": "ยังไม่ได้ลงชื่อเข้าใช้",
+        "unknown": "บัญชีไม่พร้อมใช้งาน",
+        "noQuota": "ไม่มีข้อมูลโควตาสำหรับบัญชีนี้"
       },
       "mcpApp": {
         "loading": "กำลังโหลดแอป {{server}}",
@@ -23540,7 +23559,7 @@
       },
       "needsYou": {
         "tag": "รอการตอบกลับ",
-        "open": "เปิด"
+        "answered": "ตอบแล้ว"
       },
       "botFold": {
         "count": "อัปเดต {{count}} รายการ",
@@ -24734,6 +24753,21 @@
         "agent": {
           "folderBody": "เปิดเมื่อสร้าง workspace นี้"
         }
+      },
+      "appRail": {
+        "activity": {
+          "title": "รู้ทันทีเมื่อ agent รอการตอบกลับ",
+          "body": "คำถาม งานที่รันเสร็จ และคำขอจากบอตจะรวมอยู่ในกล่องข้อความเดียว จุดสีน้ำเงินหมายถึงมีรายการรออยู่"
+        },
+        "pages": {
+          "title": "ทุกหน้าห่างแค่คลิกเดียว",
+          "body": "งาน ระบบอัตโนมัติ skill และหน้าอื่นอยู่บนแถบแอปแล้ว ใช้ ••• เพื่อเลือกว่าจะแสดงหน้าใด"
+        },
+        "hide": {
+          "title": "ต้องการพื้นที่เพิ่ม? ซ่อนแถบไว้ได้",
+          "body": "ใช้แท็บที่ขอบแถบเพื่อเปิด/ปิดการซ่อนอัตโนมัติ หลังจบทัวร์ ชี้ไปที่ขอบซ้ายของหน้าต่างเพื่อแสดงแถบที่ซ่อนอยู่",
+          "action": "เสร็จแล้ว"
+        }
       }
     },
     "tabGroup": {
@@ -24854,13 +24888,11 @@
     "integrations": {
       "linear": {
         "disconnectFailed": "ยกเลิกการเชื่อมต่อ Linear ไม่ได้",
-        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Linear จากที่นี่",
-        "hostUnreachable": "อ่านการเข้าถึง Linear จาก {{host}} ไม่ได้ จะไม่แสดงข้อมูลจากคอมพิวเตอร์นี้แทน"
+        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Linear จากที่นี่"
       },
       "jira": {
         "disconnectFailed": "ยกเลิกการเชื่อมต่อ Jira ไม่ได้",
-        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Jira จากที่นี่",
-        "hostUnreachable": "อ่านการเข้าถึง Jira จาก {{host}} ไม่ได้ จะไม่แสดงข้อมูลจากคอมพิวเตอร์นี้แทน"
+        "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนการเข้าถึง Jira จากที่นี่"
       },
       "bitbucket": {
         "updateHostToChange": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนข้อมูลรับรอง Bitbucket จากที่นี่",
@@ -26036,7 +26068,6 @@
       "switched": "สลับไปที่ {{account}} แล้ว",
       "switchedDescription": "แชตใหม่จะใช้บัญชีนี้ทันที แชตที่กำลังทำงานจะสลับเมื่อส่งข้อความถัดไป",
       "switchFailedToast": "อัปเดตบัญชี Antigravity ไม่สำเร็จ",
-      "authMethod": "ลงชื่อเข้าใช้ด้วย",
       "personal": "บัญชี Google",
       "enterprise": "Gemini Enterprise",
       "gcpProject": "โปรเจกต์ Google Cloud",
@@ -26091,8 +26122,6 @@
       "description": "แชตและ agy ใน terminal ใช้บัญชี Google ของ agy ร่วมกัน แชตลงชื่อเข้าใช้ด้วย Gemini API key หรือ gcloud แทนได้",
       "descriptionWindows": "แชตและ agy ใน terminal ใช้บัญชี Google ของ agy ร่วมกัน การสลับมีผลกับข้อมูลรับรอง agy เริ่มต้นของ host แชตลงชื่อเข้าใช้ด้วย Gemini API key หรือ gcloud แทนได้",
       "signInGoogle": "ลงชื่อเข้าใช้ด้วย Google",
-      "addAccount": "เพิ่มบัญชี",
-      "addAccountInApp": "ลงชื่อเข้าใช้บัญชี Google อื่น ทั้งสองบัญชีจะบันทึกไว้ที่นี่เพื่อสลับไปมาได้",
       "chatCancelSignIn": "ยกเลิกการลงชื่อเข้าใช้",
       "chatCopied": "คัดลอกแล้ว",
       "chatCopySignInLink": "คัดลอกลิงก์ลงชื่อเข้าใช้",
@@ -26145,7 +26174,6 @@
       "terminalAccountFallbackDescription": "ใช้ {{selected}} ไม่ได้: {{reason}}",
       "errors": {
         "accountsLoadFailed": "โหลดบัญชี Antigravity ไม่ได้",
-        "incompleteAuthConfig": "การตั้งค่าบัญชี Antigravity ยังไม่ครบ เลือกประเภทบัญชีแล้วป้อนโปรเจกต์ Google Cloud และตำแหน่งสำหรับ Gemini Enterprise",
         "missingGcpFields": "ป้อนโปรเจกต์ Google Cloud และตำแหน่ง"
       },
       "addWsl": "ลงชื่อเข้าใช้ด้วย agy ใน terminal ของ WSL เพื่อเพิ่มบัญชี",
@@ -26153,7 +26181,14 @@
       "addAdc": "host นี้ใช้ gcloud ยกเลิกการตั้งค่า AGY_ADC_AUTH เพื่อเพิ่มบัญชี Google",
       "addInstall": "ติดตั้ง agy CLI บน host นี้เพื่อเพิ่มบัญชี",
       "addExpired": "ลงชื่อเข้าใช้บัญชีที่หมดอายุอีกครั้งก่อน",
-      "addCheck": "กำลังตรวจสอบว่าลงชื่อเข้าใช้ Antigravity ได้หรือไม่…"
+      "addCheck": "กำลังตรวจสอบว่าลงชื่อเข้าใช้ Antigravity ได้หรือไม่…",
+      "replaceKeyMenu": "แทนที่ key…",
+      "editSettingsMenu": "แก้ไขการตั้งค่า…",
+      "useGoogleInstead": "ใช้บัญชี Google แทน",
+      "chatsUseKey": "แชตใหม่ใช้ key นี้",
+      "chatsUseLogin": "แชตใหม่ใช้การลงชื่อเข้าใช้นี้",
+      "terminalUses": "agy ใน terminal ใช้บัญชีนี้",
+      "chatsUseActive": "แชตใหม่ใช้บัญชีที่ใช้งานอยู่"
     },
     "claude": {
       "added": "เพิ่มบัญชีแล้ว เลือกบัญชีนี้เพื่อใช้กับ Claude ตัวถัดไปที่เริ่ม",
@@ -28181,6 +28216,14 @@
       "missingOnServer": "อุปกรณ์ที่บันทึกไว้ไม่อยู่บน {{host}} แล้ว เลือกอุปกรณ์อื่น",
       "firstUseOnServer": "เลือกอุปกรณ์แรก Orca จะจำตัวเลือกที่สำเร็จไว้บน {{host}}"
     },
+    "clipboard": {
+      "label": "คัดลอกจาก Android มายังคอมพิวเตอร์นี้",
+      "description": "ข้อความที่คัดลอกบนอุปกรณ์ Android ที่เปิดใน Orca จะไปอยู่ในคลิปบอร์ดของคอมพิวเตอร์นี้ Android จะแสดงการแจ้งเตือนคลิปบอร์ดทุกครั้งที่คัดลอก การเปิดตัวเลือกนี้มีผลกับอุปกรณ์ที่เปิดหลังจากนั้น",
+      "searchDescription": "นำข้อความที่คัดลอกบนอุปกรณ์ Android มาไว้ในคลิปบอร์ดของคอมพิวเตอร์นี้",
+      "keywordClipboard": "clipboard คลิปบอร์ด",
+      "keywordCopy": "copy คัดลอก",
+      "keywordAndroid": "android"
+    },
     "errors": {
       "disabled": "อีมูเลเตอร์มือถือถูกปิดใช้ในการตั้งค่า",
       "notAvailable": "อีมูเลเตอร์มือถือใช้ไม่ได้",
@@ -28417,6 +28460,7 @@
       "purposeLabel": "ตัวตน",
       "purposePlaceholder": "เป็นใครและทำอะไร",
       "upload": "อัปโหลด",
+      "usePicture": "ใช้",
       "pasteHint": "วางรูปภาพด้วย {{shortcut}}",
       "changePicture": "เปลี่ยนรูปภาพ",
       "validation": {
@@ -28526,7 +28570,8 @@
       "mentionLine": "กล่าวถึง <code>@{{name}}</code> ใน channel หรือ DM",
       "connect": {
         "linked": "ลิงก์ Slack แล้ว"
-      }
+      },
+      "setupTitle": "ตั้งค่า Slack"
     },
     "whoCanAsk": {
       "searching": "กำลังค้นหา…",
@@ -28638,7 +28683,8 @@
       "needYou_other": "{{count}} รายการรอการตอบกลับ",
       "addAnotherServer": "เพิ่มเซิร์ฟเวอร์อื่น",
       "telegram": "แชตกับ bot จากกลุ่ม หัวข้อฟอรัม และข้อความส่วนตัวของ Telegram",
-      "lark": "แชตกับ bot จากกลุ่มและข้อความส่วนตัวของ Feishu หรือ Lark"
+      "lark": "แชตกับ bot จากกลุ่มและข้อความส่วนตัวของ Feishu หรือ Lark",
+      "title": "ตัวเชื่อมต่อ"
     },
     "files": {
       "tab": "ไฟล์"
@@ -30929,8 +30975,6 @@
         "otherLabel": "คำตอบอื่น",
         "otherToBox": "Shift+Enter ตอบในช่องความคิดเห็นเพื่อแนบไฟล์",
         "sendOther": "ส่งคำตอบ",
-        "navigateTip": "เลื่อนไปมา",
-        "gotIt": "เข้าใจแล้ว",
         "answered": "ตอบแล้ว",
         "answeredCount": "ตอบแล้ว {{count}} จาก {{total}}",
         "answeredSkippedCount": "ตอบแล้ว {{count}} ข้าม {{skipped}}",
@@ -31211,7 +31255,8 @@
       "shareButton": "แชร์",
       "viewing": "กำลังดู workspace ของ {{name}}",
       "back": "กลับ",
-      "backTip": "กลับ (Esc)"
+      "backTip": "กลับ (Esc)",
+      "title": "คน"
     },
     "offline": "ออฟไลน์",
     "windowMenu": {
@@ -31331,7 +31376,8 @@
         "noMatchDetail": "บุคคลที่ {{name}} เคยพบใน Telegram จะแสดงที่นี่ ขอให้บุคคลนั้นส่งข้อความในกลุ่มที่อยู่ร่วมกันหรือข้อความส่วนตัวก่อน",
         "outsiders": "คนอื่นจะได้รับคำตอบอย่างสุภาพให้ติดต่อเจ้าของ",
         "notYet": "เชื่อมต่อ Telegram ใหม่เพื่อเพิ่มบุคคล"
-      }
+      },
+      "setupTitle": "ตั้งค่า Telegram"
     },
     "lark": {
       "service": {
@@ -31389,15 +31435,9 @@
       "description": "แชตผ่าน iMessage บน Mac"
     },
     "homeAgentSwitch": {
-      "continuesOn": "แชตหลักนี้จะทำต่อบน {model} โดยใช้บัญชี {{agent}} ของคอมพิวเตอร์เครื่องนี้",
-      "changes": "สิ่งที่เปลี่ยน",
-      "default": "กลายเป็นค่าเริ่มต้นของบอตสำหรับระบบอัตโนมัติ เธรด Slack ใหม่ การสำรวจ การดูแลความจำ และแชตข้างเคียงใหม่",
-      "staysSame": "สิ่งที่คงเดิม",
-      "kept": "บทสนทนานี้ ความจำ skill เครื่องมือ และรายการ",
-      "others": "แชตและเธรด Slack อื่นยังใช้ agent เดิม",
       "title": "สลับ {{name}} ไปใช้ {{agent}} หรือไม่",
       "action": "สลับไปใช้ {{agent}}",
-      "continuesOnRemote": "แชตหลักนี้จะทำต่อบน {model} โดยใช้บัญชี {{agent}} ของคอมพิวเตอร์ของบอต"
+      "body": "แชตนี้ แชตใหม่ และระบบอัตโนมัติจะใช้ {{agent}} แชตอื่นและเธรด Slack จะไม่เปลี่ยน"
     },
     "chatAgentSwitch": {
       "thisChatOnly": "เฉพาะแชตนี้",
@@ -31822,7 +31862,33 @@
     "activityNew": "กิจกรรมใหม่",
     "autoHide": "ซ่อนแถบอัตโนมัติ",
     "keepOpen": "เปิดแถบค้างไว้",
-    "hide": "ซ่อนแถบ"
+    "hide": "ซ่อนแถบ",
+    "intro": {
+      "notNow": "ไว้ทีหลัง",
+      "eyebrow": "ใหม่ใน Orca",
+      "title": "พบกับแถบแอป",
+      "body": "ทุกหน้าห่างแค่คลิกเดียว พร้อมกล่องกิจกรรมที่แจ้งทันทีเมื่อ agent รอการตอบกลับ",
+      "preview": "ลองดูตัวอย่าง",
+      "heroActivity": "กิจกรรม",
+      "heroNeedYou": "2 รายการรอการตอบกลับ",
+      "heroRow1Title": "Claude รอการตอบกลับ",
+      "heroRow1Detail": "อนุมัติแผน migration หรือไม่",
+      "heroRow2Title": "บอต release",
+      "heroRow2Detail": "เลือกผู้ review ให้ PR",
+      "heroRow3Title": "Codex เสร็จแล้ว",
+      "heroRow3Detail": "ผ่านการทดสอบครบทั้ง 42 รายการ",
+      "previewRegion": "ตัวอย่างแถบแอป",
+      "previewTitle": "กำลังดูตัวอย่างแถบแอป",
+      "previewBody": "เก็บไว้เพื่อบันทึกตัวเลือกของแถบแอป",
+      "goBack": "ย้อนกลับ",
+      "keep": "เก็บไว้",
+      "keepFailed": "บันทึกแถบแอปไม่ได้ ลองอีกครั้ง",
+      "keptTitle": "เปิดแถบแอปและศูนย์กิจกรรมแล้ว",
+      "keptDescription": "เปลี่ยนหรือปิดได้ทุกเมื่อใน การตั้งค่า › ทดลอง",
+      "openSettings": "เปิดการตั้งค่า",
+      "declinedTitle": "แถบแอปยังปิดอยู่",
+      "declinedDescription": "เปิดแถบแอปได้ทุกเมื่อใน การตั้งค่า › ทดลอง"
+    }
   },
   "chats": {
     "delete": {
@@ -32193,5 +32259,9 @@
       "hostAsleep": "{{host}} หลับอยู่ การส่งต่อเหล่านี้จะทำงานอีกครั้งเมื่อปลุก: เปิด terminal บน host นั้นเพื่อปลุก",
       "hostNeedsUpdate": "{{host}} ต้องอัปเดตบน {{machine}} ก่อนการส่งต่อเหล่านี้จะทำงาน"
     }
+  },
+  "rightSidebar": {
+    "loadingNamedPanel": "กำลังโหลด {{panel}}…",
+    "loadingPanel": "กำลังโหลดแผง…"
   }
 }
