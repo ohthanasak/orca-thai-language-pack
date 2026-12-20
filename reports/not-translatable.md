@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.313** (`be7fd3666532d39bb58b0dc59d0b5c0dd1e39e1e`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.315** (`6aa3a2aeef65267dc1e9a6dd6f259c98294621da`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2415 |
-| Not in catalog (hardcoded in Orca source, heuristic scan) | 503 |
-| **Total** | **2918** |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2626 |
+| Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
+| **Total** | **3129** |
 
 ## Owner's examples: why they were English
 
@@ -26,30 +26,30 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2415 keys)
+## 1. Protected copy (2626 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
 | key group | keys |
 | --- | --- |
-| `auto.components.settings` | 265 |
+| `auto.components.settings` | 382 |
 | `bots.slack` | 134 |
-| `auto.components.sidebar` | 123 |
-| `components.settings` | 104 |
-| `components.native-chat` | 96 |
+| `auto.components.sidebar` | 126 |
+| `components.native-chat` | 107 |
+| `components.settings` | 105 |
+| `bots.access` | 87 |
 | `bots.google` | 85 |
-| `bots.access` | 77 |
-| `bots.lark` | 74 |
+| `bots.lark` | 84 |
 | `bots.imessage` | 72 |
 | `auto.components.editor` | 68 |
 | `settings.browser` | 67 |
-| `bots.share` | 63 |
+| `bots.share` | 66 |
 | `bots.github` | 62 |
-| `bots.discord` | 49 |
-| `worktree.delete` | 44 |
+| `bots.discord` | 50 |
+| `worktree.delete` | 48 |
 | `settings.deleteAccount` | 43 |
 | `components.workspace` | 41 |
-| `bots.linear` | 40 |
+| `bots.linear` | 39 |
 | `bots.telegram` | 37 |
 | `bots.teamShare` | 36 |
 | `browser.loadFailure` | 35 |
@@ -67,11 +67,13 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `updates.installBlock` | 18 |
 | `plugins.actionConfirmation` | 18 |
 | `perfNotices.orcaChatHistory` | 17 |
+| `components.shared` | 16 |
 | `terminal.codexSharedServerBanner` | 16 |
 | `auto.components.TaskPageJiraSavedFilters` | 15 |
 | `components.newWorkspace` | 15 |
 | `terminal.severedDaemonBanner` | 14 |
 | `profileState.section` | 13 |
+| `browserExtensions.install` | 12 |
 | `auto.components.automations` | 11 |
 | `profileState.repairChoice` | 11 |
 | `settings.agents` | 10 |
@@ -79,22 +81,21 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `runtimeRpc.startupFailure` | 10 |
 | `accounts.managedData` | 10 |
 | `profileState.copyChoice` | 10 |
+| `bots.new` | 10 |
 | `auto.components.terminal` | 9 |
 | `sourceControl.discard` | 9 |
 | `wslMove.orchestrator` | 9 |
 | `bots.connectorBrowser` | 9 |
 | `updates.teamRequired` | 8 |
-| `bots.new` | 8 |
 | `auto.components.agent-workspace-trust-decision` | 7 |
-| `components.terminal` | 7 |
 | `worktree.nestedRemoval` | 7 |
-| `browserExtensions.install` | 7 |
 | `orcaProfiles.managedPolicy` | 7 |
 | `auto.components.status` | 6 |
-| `auto.components.OrcaSignInProgress` | 6 |
+| `components.terminal` | 6 |
 | `worktree.setupTrust` | 6 |
 | `profileState.startupRecovery` | 6 |
 | `bots.connect` | 6 |
+| `auto.components.OrcaSignInProgress` | 5 |
 | `auto.components.plugins` | 5 |
 | `auto.main.ipc` | 5 |
 | `components.managed-runtime` | 5 |
@@ -113,7 +114,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `browser.extensions` | 3 |
 | `auto.store.slices` | 3 |
 | `auto.components.workspace` | 3 |
-| `components.shared` | 3 |
+| `terminal.close` | 3 |
 | `fileExplorer.trashFailed` | 3 |
 | `jira.savedFilters` | 3 |
 | `resourceManager.pty` | 3 |
@@ -157,6 +158,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `rendererRecovery.launchFailedGenericDetail` | 1 |
 | `common.cancel` | 1 |
 | `common.delete` | 1 |
+| `accounts.directory` | 1 |
 | `workspaceDeletion.preferenceSaveFailed` | 1 |
 | `workspaceDeletion.alwaysForceDelete` | 1 |
 | `workspaceDeletion.alwaysForceDeleteDescription` | 1 |
@@ -173,8 +175,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `workspaceDeletion.copyCommitId` | 1 |
 | `updates.releaseNotReady` | 1 |
 | `updates.emergencyRequired` | 1 |
-| `resourceManager.resources` | 1 |
-| `resourceManager.ptys` | 1 |
+| `jira.filters` | 1 |
 | `resourceManager.killTeammateTerminal` | 1 |
 | `quitAndStopAllSessions.confirm` | 1 |
 | `quitAndStopAllSessions.cancel` | 1 |
@@ -217,6 +218,37 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `installedBundleReplaced.title` | 1 |
 | `installedBundleReplaced.message` | 1 |
 | `perfNotices.dontShowAgain` | 1 |
+| `hostCopy.antigravitySigningInSelectLater` | 1 |
+| `hostCopy.antigravityIdentifyUnreachable` | 1 |
+| `hostCopy.antigravityKeychainUnanswered` | 1 |
+| `hostCopy.antigravityKeychainDenied` | 1 |
+| `hostCopy.antigravityMultipleSignInRequests` | 1 |
+| `hostCopy.orcaAccountCertificateFailed` | 1 |
+| `hostCopy.orcaAccountOrgPolicyInvalid` | 1 |
+| `hostCopy.orcaAccountOrgNotApproved` | 1 |
+| `hostCopy.googleSignInNetwork` | 1 |
+| `hostCopy.googleSignInInvalidClient` | 1 |
+| `hostCopy.googleSignInInvalidGrant` | 1 |
+| `hostCopy.googleSignInRefused` | 1 |
+| `hostCopy.googleSignInNoAccount` | 1 |
+| `hostCopy.googleSignInNoRefreshToken` | 1 |
+| `hostCopy.googleSignInSaveFailed` | 1 |
+| `hostCopy.googleSignInExpired` | 1 |
+| `hostCopy.googleSignInCancelled` | 1 |
+| `hostCopy.googleSignInPortUnavailable` | 1 |
+| `hostCopy.googleSignInFailed` | 1 |
+| `hostCopy.googleSignInNotStarted` | 1 |
+| `hostCopy.desktopClientSteps` | 1 |
+| `hostCopy.googleClientFileTooLarge` | 1 |
+| `hostCopy.googleClientFileNotJson` | 1 |
+| `hostCopy.googleClientFileNotClient` | 1 |
+| `hostCopy.googleClientFileServiceAccount` | 1 |
+| `hostCopy.googleClientFileSavedSignIn` | 1 |
+| `hostCopy.googleClientFileWebClient` | 1 |
+| `hostCopy.googleClientFileNotOAuth` | 1 |
+| `hostCopy.googleClientFileNoSecret` | 1 |
+| `hostCopy.googleClientFileDamaged` | 1 |
+| `hostCopy.googleReadinessUnreachable` | 1 |
 
 ## 2. Not in catalog: hardcoded in Orca source (503)
 
