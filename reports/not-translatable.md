@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.316** (`2c4d6387ff75d332e5c5189f6b1e575cd877dfef`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.317** (`5a2408883302b8630fb6552c7cfda6ee25221fda`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2628 |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2629 |
 | Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
-| **Total** | **3131** |
+| **Total** | **3132** |
 
 ## Owner's examples: why they were English
 
@@ -26,7 +26,7 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2628 keys)
+## 1. Protected copy (2629 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
@@ -92,6 +92,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `worktree.nestedRemoval` | 7 |
 | `orcaProfiles.managedPolicy` | 7 |
 | `auto.components.status` | 6 |
+| `components.sidebar` | 6 |
 | `worktree.setupTrust` | 6 |
 | `profileState.startupRecovery` | 6 |
 | `bots.connect` | 6 |
@@ -99,7 +100,6 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `auto.components.plugins` | 5 |
 | `auto.main.ipc` | 5 |
 | `components.managed-runtime` | 5 |
-| `components.sidebar` | 5 |
 | `gpuFallback.recoveredLaunch` | 5 |
 | `gpuFallback.restartPrompt` | 5 |
 | `profileState.writeFailure` | 5 |

@@ -1183,7 +1183,8 @@
         "gitBlameToggleDescription": "ดูว่าใครแก้ไขบรรทัดปัจจุบันล่าสุดและเมื่อใด คลิกเพื่อเปิด commit",
         "antigravityToggleDescription": "การใช้งานแพ็กเกจของ workspace ที่ใช้งานอยู่",
         "deepseekToggleDescription": "ยอดเงิน API แบบเติมล่วงหน้า",
-        "copilotToggleDescription": "เครดิต AI ที่เหลือในบัญชี Copilot CLI"
+        "copilotToggleDescription": "เครดิต AI ที่เหลือในบัญชี Copilot CLI",
+        "mistralVibeToggleDescription": "งบรายเดือนจาก Vibe CLI"
       },
       "menuBarIcon": {
         "description": "เข้าถึง Orca และดูกิจกรรมจากแถบเมนูของ macOS",
@@ -3016,7 +3017,8 @@
           "downloadTitle": "กำลังดาวน์โหลด runtime Bun AOT",
           "disableDesc": "Orca จะสลับกลับไปใช้ runtime ตัวช่วย Electron มาตรฐานเมื่อรีสตาร์ต",
           "readyDesc": "รีสตาร์ต Orca เพื่อเปิดตัวช่วยเบื้องหลังด้วย runtime Bun AOT ที่คอมไพล์แล้ว",
-          "downloadDesc": "กำลังดึงไบนารีตัวช่วย Bun AOT แบบเนทีฟสำหรับเครื่องนี้ ยกเลิกได้ทุกเมื่อเพื่อใช้ runtime มาตรฐานต่อ"
+          "downloadDesc": "กำลังดึงไบนารีตัวช่วย Bun AOT แบบเนทีฟสำหรับเครื่องนี้ ยกเลิกได้ทุกเมื่อเพื่อใช้ runtime มาตรฐานต่อ",
+          "pausedTitle": "runtime Bun AOT หยุดชั่วคราว"
         },
         "verifying": "กำลังตรวจสอบ checksum…",
         "stalled": "การดาวน์โหลดหยุดชะงัก — ไม่ได้รับข้อมูลเป็นเวลา {{seconds}} วินาที",
@@ -3033,7 +3035,11 @@
           "memory": "memory หน่วยความจำ",
           "performance": "performance ประสิทธิภาพ",
           "startup": "startup การเริ่มต้น"
-        }
+        },
+        "bundledCopy": "รันตัวช่วยเบื้องหลังด้วย runtime Bun AOT แบบเนทีฟที่มาพร้อม Orca เพื่อให้เริ่มเร็วขึ้นและใช้หน่วยความจำน้อยลง รีสตาร์ตเพื่อใช้การเปลี่ยนแปลง ปิดเพื่อกลับไปใช้ Electron",
+        "killSwitched": "หยุดชั่วคราวตามนโยบายความปลอดภัยจากระยะไกล Orca จะใช้ runtime Electron มาตรฐาน",
+        "disabledAfterFailure": "หยุดชั่วคราวโดยอัตโนมัติสำหรับเวอร์ชันนี้ เพราะตัวช่วยเริ่มทำงานไม่สำเร็จ เปิดสวิตช์เพื่อลองอีกครั้ง",
+        "stayOnStandard": "ใช้ runtime มาตรฐานต่อ"
       },
       "slackQuestionCards": {
         "title": "การ์ดคำถามใน Slack สำหรับบอต",
@@ -4767,7 +4773,6 @@
         "ba8e329d92": "ยกเลิกเครื่องหมายดูแล้ว",
         "3f79ffc8b7": "เปิดรายละเอียด PR เพื่อดูผู้ review ปัจจุบัน",
         "5c1c973855": "นำผู้ review ออก",
-        "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
         "timeline": {
           "someone": "บางคน",
           "activity": "กิจกรรม",
@@ -4876,7 +4881,6 @@
         "3a051b8ade": "work item",
         "32f8bef818": "ไม่มีผลลัพธ์ log",
         "4168eb2c51": "แก้ไข",
-        "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
         "gitlabActionFailed": "การดำเนินการของ GitLab ล้มเหลว",
         "approvalsRemainingOfRequired_one": "เหลือการอนุมัติ {{count}} จาก {{required}} ที่ต้องมี",
         "approvalsRemainingOfRequired_other": "เหลือการอนุมัติ {{count}} จาก {{required}} ที่ต้องมี",
@@ -4907,8 +4911,7 @@
         "fa132c8aed": "เพิ่มความคิดเห็นไม่สำเร็จ",
         "ea21952aa3": "อัปเดต issue ของ Jira ไม่สำเร็จ",
         "666cfdd835": "ไม่ทราบ",
-        "ef21405c6d": "issue ของ Jira",
-        "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย"
+        "ef21405c6d": "issue ของ Jira"
       },
       "Landing": {
         "f9eaa9e12d": "เพิ่มโปรเจกต์",
@@ -5030,7 +5033,6 @@
         "39883467f4": "issue ของ Linear",
         "fda549766e": "{{value0}} เพื่อแสดงความคิดเห็น",
         "d71cd3003e": "+ ผู้รับผิดชอบ",
-        "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
         "openAttachedWorkspace": "เปิด workspace ที่แนบกับ issue",
         "openWorkspace": "เปิด workspace",
         "moreWorkspaceActions": "การดำเนินการอื่นของ workspace สำหรับ issue",
@@ -5252,7 +5254,6 @@
         "19628e058d": "เพิ่มความคิดเห็น review ไม่สำเร็จ",
         "56ec6eafb7": "เปิดรายละเอียด PR เพื่อดูผู้ review ปัจจุบัน",
         "7f964a365a": "นำผู้ review ออก",
-        "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
         "checkActionRequiredHint": "ต้องดำเนินการเองบน GitHub (เช่น อนุมัติการรัน) เพื่อปลดบล็อกการ merge",
         "6b1d5ee3e4": "การตรวจสอบนี้ไม่มีรายละเอียดในบรรทัด",
         "e04c027d98": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
@@ -5922,8 +5923,7 @@
                 "c3e829b4d9": "บันทึก",
                 "463d030ae4": "ลบ",
                 "8564f58542": "แก้ไข",
-                "5f104bf855": "ยังไม่มีความคิดเห็น",
-                "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย"
+                "5f104bf855": "ยังไม่มีความคิดเห็น"
               },
               "LabelsEditor": {
                 "34dd57d6c8": "กำลังโหลด…",
@@ -7144,7 +7144,8 @@
             "claudeUseMultiKindTooltip_one": "ใช้ 1 จาก {{count}} สิทธิ์รีเซ็ต",
             "claudeUseMultiKindTooltip_other": "ใช้ 1 จาก {{count}} สิทธิ์รีเซ็ต",
             "claudeLimitResetsAvailable_one": "มีสิทธิ์รีเซ็ต {{count}} ครั้ง",
-            "claudeLimitResetsAvailable_other": "มีสิทธิ์รีเซ็ต {{count}} ครั้ง"
+            "claudeLimitResetsAvailable_other": "มีสิทธิ์รีเซ็ต {{count}} ครั้ง",
+            "mistralVibeUsageMenu": "การใช้งาน Mistral Vibe"
           },
           "StatusBarUsageEmptyCta": {
             "828c764a79": "เชื่อมต่อบัญชี",
@@ -7378,7 +7379,13 @@
             },
             "rateLimitResetsAvailable_one": "มีสิทธิ์รีเซ็ต {{count}} ครั้ง",
             "rateLimitResetsAvailable_other": "มีสิทธิ์รีเซ็ต {{count}} ครั้ง",
-            "remoteOwnerManagedByDesktop": "บัญชีของ {{server}} จัดการโดยเดสก์ท็อปของ host นั้น"
+            "remoteOwnerManagedByDesktop": "บัญชีของ {{server}} จัดการโดยเดสก์ท็อปของ host นั้น",
+            "mistralVibe": {
+              "refresh": {
+                "label": "เรียกใช้ Vibe เพื่อรีเฟรช",
+                "message": "เรียกใช้ vibe ใน terminal บนคอมพิวเตอร์ที่รัน Orca แล้วรอให้เริ่มทำงาน จากนั้นลองดึงการใช้งานอีกครั้ง"
+              }
+            }
           },
           "SshTargetStatusRow": {
             "sshHost": "host SSH"
@@ -12261,7 +12268,11 @@
                 "github": "github",
                 "aic": "ai credits"
               }
-            }
+            },
+            "mistralVibeUsage": "การใช้งาน Mistral Vibe",
+            "mistralVibeUsageDescription": "แสดงงบรายเดือนของ Mistral Vibe ในแถบสถานะ",
+            "mistral": "mistral",
+            "vibe": "vibe"
           }
         },
         "auto": {
@@ -19214,7 +19225,6 @@
             "2b3ce6d394": "ยกเลิก",
             "e05063cfc1": "บรรทัด {{value0}}",
             "c845170b3b": "บรรทัด {{value0}}-{{value1}}",
-            "commentTooLarge": "ความคิดเห็นใหญ่เกินกว่าจะส่งได้อย่างปลอดภัย",
             "f6c449191e": "เพิ่มบันทึกสำหรับ AI",
             "5fa4bfebaa": "เพิ่มบันทึก",
             "5e9b3d0c2e": "กำลังเพิ่ม…"
@@ -22347,7 +22357,8 @@
         "notSavedYet": "{{agent}} ยังไม่ได้บันทึกบทสนทนานี้ ลองอีกครั้งหลังจากตอบแล้ว",
         "terminalChanged": "terminal ที่รัน {{agent}} เปลี่ยนไปก่อนปิด Orca จึงเปิดค้างไว้ ลองอีกครั้ง",
         "terminalExitUnproven": "Orca ปิด terminal ของ {{agent}} แล้วแต่ยืนยันไม่ได้ว่าหยุดแล้ว จึงไม่ได้เปิดแชต ตรวจการเชื่อมต่อ host แล้วเปิดบทสนทนาจากประวัติเซสชัน",
-        "resumeFailed": "{{agent}} ทำต่อในแชตไม่ได้ ตรวจ terminal นี้และการเชื่อมต่อ host แล้วลองอีกครั้ง"
+        "resumeFailed": "{{agent}} ทำต่อในแชตไม่ได้ ตรวจ terminal นี้และการเชื่อมต่อ host แล้วลองอีกครั้ง",
+        "workerTaskOpen": "terminal นี้ยังมีงานของ worker ที่เปิดอยู่ ลองอีกครั้งหลังจากงานนั้นสิ้นสุด"
       },
       "state": {
         "loading": {
@@ -23915,6 +23926,9 @@
           "hostUnreachable": "Orca ยืนยันไม่ได้ว่า host ของแชตนี้บันทึกชื่อได้ ลองอีกครั้งเมื่อเชื่อมต่อแล้ว",
           "windowOnly": "เปลี่ยนชื่อเฉพาะในหน้าต่างนี้",
           "windowOnlyUnavailable": "host นี้บันทึกชื่อแชตไม่ได้ หรือเวอร์ชัน Orca เข้ากันไม่ได้ หน้าต่างและอุปกรณ์อื่นจึงยังใช้ชื่อเดิม"
+        },
+        "chatTab": {
+          "newChat": "แชตใหม่"
         }
       }
     },
@@ -23955,7 +23969,8 @@
           "botWorkActiveBlocker": "บอตกำลังทำงาน",
           "botWorkspaceSharedBlocker": "บอตต้องใช้อยู่",
           "botStorageUnverifiedBlocker": "ยังยืนยันสถานะบอตไม่ได้",
-          "openPrBlocker": "pull request ที่เปิดอยู่"
+          "openPrBlocker": "pull request ที่เปิดอยู่",
+          "wslStoppedBlocker": "WSL distro ใช้ไม่ได้"
         },
         "review": {
           "title": "ตรวจทาน workspace",
@@ -23980,7 +23995,8 @@
           "mainCheckout": "ลบ checkout หลักของโปรเจกต์ไม่ได้",
           "uncommittedFiles_one": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
           "uncommittedFiles_other": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
-          "couldntCheck": "ตรวจหาการเปลี่ยนแปลงไม่ได้"
+          "couldntCheck": "ตรวจหาการเปลี่ยนแปลงไม่ได้",
+          "wslStopped": "ตรวจสถานะ Git ไม่ได้ขณะที่ WSL distro ใช้ไม่ได้"
         },
         "selectAll": {
           "all": "เลือกทั้งหมด {{count}} รายการ"
@@ -24419,7 +24435,9 @@
             "save": "บันทึก"
           },
           "saveFailed": "บันทึกการเกลาด้วย AI ไม่ได้",
-          "noAgent": "ไม่มี agent ที่รันการเกลาด้วย AI ได้ เลือกด้านล่าง",
+          "noAgent": "เลือก agent ที่ใช้ได้ด้านล่าง",
+          "defaultUnavailable": "agent เริ่มต้นใช้ไม่ได้ ตัวเลือกเดิมไม่เปลี่ยนแปลง",
+          "missingCommand": "ป้อนคำสั่งที่กำหนดเองหรือเลือก agent อื่น",
           "title": "ล้างข้อมูล",
           "label": "การเกลาด้วย AI",
           "description": "ส่งข้อความ ไม่ใช่เสียง ไปยัง {{agent}} เพื่อแก้เครื่องหมายวรรคตอน ตัวเลข และคำแก้ที่พูด",
@@ -25416,6 +25434,9 @@
     },
     "pull": {
       "pending": "กำลัง pull…"
+    },
+    "summaryOnly": {
+      "viewOnProvider": "ดู check และความคิดเห็นโดยละเอียดได้ที่ {{provider}}"
     }
   },
   "newWorkspace": {
@@ -25429,7 +25450,8 @@
       "selected_other": "{{count}} จาก {{total}}",
       "selected_one": "{{count}} จาก {{total}}",
       "selected": "{{count}} จาก {{total}}"
-    }
+    },
+    "memberOnOtherFilesystem": "“{{member}}” อยู่บน {{memberPlace}} แต่โฟลเดอร์ของ workspace นี้อยู่บน {{rootPlace}} ซึ่ง checkout ของ repo นั้นจะใช้งานไม่ได้ เลือกโฟลเดอร์ workspace บน {{memberPlace}} ในการตั้งค่าของโปรเจกต์นี้ หรือไม่รวม “{{member}}” แล้วลองอีกครั้ง"
   },
   "sourceControl": {
     "sectionAgentStarted": "เริ่มใน {{value0}}",
@@ -25609,6 +25631,8 @@
       },
       "enableSourceControlAi": "เปิด Source Control AI ใน การตั้งค่า -> Git",
       "chooseBaseBranch": "เลือก branch ฐานก่อนสร้าง",
+      "savedDraftRepo": "บันทึกฉบับร่างก่อนหน้าสำหรับ repository นี้แล้ว",
+      "savedDraftGlobal": "บันทึกฉบับร่างก่อนหน้าเป็นค่าเริ่มต้นส่วนกลางแล้ว",
       "savedCommitRecipeRepo": "บันทึกสูตรข้อความ commit สำหรับ repository นี้แล้ว",
       "savedCommitRecipeGlobal": "บันทึกสูตรข้อความ commit เป็นค่าเริ่มต้นส่วนกลางแล้ว",
       "savedReviewRecipeRepo": "บันทึกสูตร hosted review สำหรับ repository นี้แล้ว",
@@ -26580,6 +26604,27 @@
       "unsupportedSignIn": "การใช้งานจะแสดงเฉพาะการลงชื่อเข้าใช้ด้วย Google",
       "oldAgy": "อัปเดต agy เพื่ออ่านการใช้งานของบัญชีนี้",
       "notReadInactive": "อัปเดตเมื่อบัญชีนี้ใช้งานอยู่"
+    },
+    "mistralVibe": {
+      "title": "Mistral Vibe",
+      "description": "แสดงงบ Vibe Code รายเดือนโดยใช้การลงชื่อเข้าใช้เดียวกับ vibe CLI",
+      "docs": "เอกสาร Vibe CLI",
+      "loading": "กำลังโหลด…",
+      "signedIn": "ลงชื่อเข้าใช้แล้ว",
+      "disabled": "การติดตามการใช้งานปิดอยู่ เปิดใช้ Mistral Vibe และรายการในแถบสถานะเพื่อดูการใช้งาน",
+      "notSignedIn": "ยังไม่ได้ลงชื่อเข้าใช้ Mistral Vibe",
+      "signInHint": "เรียกใช้ vibe แล้วลงชื่อเข้าใช้ หรือตั้งค่า MISTRAL_API_KEY บน host จากนั้นรีเฟรชการใช้งาน",
+      "refresh": "รีเฟรชการใช้งาน",
+      "monthlyTitle": "งบรายเดือนที่ใช้ไป",
+      "resets": "รีเซ็ต {{when}}",
+      "searchTitle": "การใช้งาน Mistral Vibe",
+      "searchDescription": "งบ Vibe Code รายเดือนจากการลงชื่อเข้าใช้ vibe CLI หรือ MISTRAL_API_KEY",
+      "source": {
+        "env": "API key จาก MISTRAL_API_KEY",
+        "dotenv": "API key จากไฟล์ .env ของ Vibe",
+        "keyring": "API key ที่ Vibe บันทึกไว้ใน keyring ของระบบ",
+        "oidc": "ลงชื่อเข้าใช้ Vibe ผ่านเบราว์เซอร์"
+      }
     }
   },
   "fileSearch": {
@@ -27391,6 +27436,10 @@
       "remove": "นำออกจาก Orca…",
       "refusal": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca",
       "driveRefusal": "โปรเจกต์บนไดรฟ์ Windows ที่เปิดผ่าน {{distro}} ออฟไลน์อยู่ เปิดที่ path ไดรฟ์ Windows ของโปรเจกต์ หรือนำออกจาก Orca",
+      "driveProjectRefusal": "workspace นี้อยู่ใน {{distro}} ซึ่ง Orca ไม่เปิดจาก Windows อีกแล้ว นำออกจาก Orca (ไฟล์ยังอยู่ใน {{distro}}) หรือเปิดจาก terminal ของ WSL",
+      "hostRefusal": "Orca บนคอมพิวเตอร์ host เปิด workspace นี้ไม่ได้ขณะที่ {{distro}} ออฟไลน์อยู่บนเครื่องนั้น นำออกจาก Orca บนคอมพิวเตอร์เครื่องนั้น",
+      "workspaceTitle": "ออฟไลน์: อยู่ใน {{distro}}",
+      "workspaceWhy": "Orca ไม่เปิดโฟลเดอร์ใน WSL จาก Windows อีกแล้ว นำออกจาก Orca (ไฟล์ยังอยู่ใน WSL) หรือเปิดจาก terminal ของ WSL",
       "folderRestartWhy": "host WSL ปิดอยู่ รีสตาร์ต Orca เพื่อเปิด workspace แบบโฟลเดอร์เหล่านี้จาก Windows อีกครั้ง หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
       "restartWhy": "host WSL ปิดอยู่ รีสตาร์ต Orca เพื่อเปิดโปรเจกต์นี้จาก Windows อีกครั้ง หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
       "folderWsl1": "{{distro}} ใช้ WSL 1 ซึ่งรัน host ของ Orca ไม่ได้ แปลงด้วย {{command}} แล้วย้าย workspace แบบโฟลเดอร์เหล่านี้ไปยัง host ของมัน หรือนำออกจาก Orca",
@@ -27821,7 +27870,8 @@
     },
     "offline": {
       "wslWorktrees": "WSL Git สร้าง workspace เหล่านี้ไว้นอกไดรฟ์ Windows จึงใช้กับ Git for Windows ไม่ได้: {{paths}} นำโปรเจกต์นี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
-      "projectSplit": "โปรเจกต์นี้มี repository ที่ไม่ได้อยู่บนไดรฟ์ Windows ด้วย Orca จึงเปิดที่ {{drivePath}} ไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "projectSplit": "โปรเจกต์นี้มี repository อื่นที่ Orca เปิดที่ {{drivePath}} พร้อมกันไม่ได้ นำโปรเจกต์ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "projectSplitNamed": "Orca เปิดโปรเจกต์นี้ทั้งหมดที่ {{drivePath}} ไม่ได้ เพราะมี {{paths}} อยู่ด้วย ซึ่ง Orca ไม่เปิดผ่าน {{distro}} นำรายการเหล่านี้ออกจาก Orca ก่อนเพื่อเปิดส่วนที่เหลือที่ {{drivePath}} หรือนำโปรเจกต์นี้ออก ไฟล์อยู่ที่เดิม",
       "mixed": "บางโฟลเดอร์ของโปรเจกต์นี้อยู่ใน WSL ไม่ได้อยู่บนไดรฟ์ Windows Orca จึงเปิดที่ {{drivePath}} ไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
       "notDriveMount": "ใน {{distro}} โฟลเดอร์นี้ไม่ได้ mount จาก {{drivePath}} Orca จึงเปิดที่นั่นไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม"
     },
@@ -31212,7 +31262,6 @@
         "links": "ลิงก์",
         "showLess": "แสดงน้อยลง",
         "showMore": "แสดงเพิ่มเติม",
-        "subWhere": "รายการ {{number}} · {{chat}}",
         "showEarlier": "แสดงก่อนหน้า",
         "next": "รายการถัดไป",
         "previous": "รายการก่อนหน้า",
@@ -31288,7 +31337,12 @@
         "pick": "ผู้รับผิดชอบ: {{name}}",
         "paused": "หยุดชั่วคราว"
       },
-      "commentTextLimit": "ความคิดเห็นรับได้สูงสุด {{max}} ตัวอักษร ย่อให้สั้นลงแล้วลองอีกครั้ง"
+      "commentTextLimit": "ความคิดเห็นรับได้สูงสุด {{max}} ตัวอักษร ย่อให้สั้นลงแล้วลองอีกครั้ง",
+      "search": {
+        "label": "ค้นหารายการ",
+        "placeholder": "ค้นหารายการ…",
+        "noMatches": "ไม่มีรายการที่ตรงกับ “{{query}}”"
+      }
     },
     "search": {
       "open": "ค้นหาบอต",
@@ -32627,6 +32681,8 @@
     "folderLinkUpdateRequired": "อัปเดต Orca บน host นี้เพื่อลิงก์โปรเจกต์แบบโฟลเดอร์"
   },
   "forms": {
+    "commentLeadingWhitespace": "นำช่องว่างหรือบรรทัดว่างส่วนเกินที่ต้นความคิดเห็นออก",
+    "positiveInteger": "ป้อนจำนวนเต็มที่มากกว่าศูนย์",
     "required": "ต้องกรอกช่องนี้",
     "port": "ป้อนพอร์ตตั้งแต่ 1 ถึง 65535"
   },
@@ -32675,5 +32731,9 @@
     "agentIcon": "ไอคอน agent",
     "timestamp": "เวลากิจกรรมล่าสุด",
     "status": "ตัวบอกสถานะ"
+  },
+  "repoBaseRefPicker": {
+    "wslDistroStopped": "WSL distro '{{distro}}' ไม่ได้ทำงาน",
+    "startAndRetry": "เริ่มและลองอีกครั้ง"
   }
 }
