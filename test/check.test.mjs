@@ -171,3 +171,26 @@ test('required glossary forms accept /regex/ entries (split Thai verb นำ X �
   assert.deepEqual(glossaryFindings('Remove filter', 'นำตัวกรองออก', g), [])
   assert.equal(glossaryFindings('Remove filter', 'ลบตัวกรอง', g).length, 2)
 })
+
+test('latin-bot: Latin "bot" in Thai text fails, except placeholders, handles, URLs and allow-listed keys', () => {
+  const enBots = {
+    bots: { create: 'Create bot', mention: 'From {{bot}}', father: 'Message <code>@BotFather</code>', product: 'Orca Bots' },
+    featureTips: { botsTeammate: { product: 'Orca Bots' } },
+    settings: { search: { bots: 'bots' } }
+  }
+  const result = runCheck({
+    en: enBots,
+    pack: {
+      bots: { create: 'สร้าง bot', mention: 'จาก {{bot}}', father: 'ส่งข้อความถึง <code>@BotFather</code>', product: 'Orca Bots' },
+      featureTips: { botsTeammate: { product: 'Orca Bots' } },
+      settings: { search: { bots: 'bots บอต' } }
+    },
+    glossary
+  })
+  assert.deepEqual(
+    rules(result.errors).filter((r) => r.startsWith('style:latin-bot')),
+    ['style:latin-bot bots.create', 'style:latin-bot bots.product']
+  )
+  const clean = runCheck({ en: enBots, pack: { bots: { create: 'สร้างบอต' } }, glossary })
+  assert.deepEqual(rules(clean.errors).filter((r) => r.startsWith('style:latin-bot')), [])
+})

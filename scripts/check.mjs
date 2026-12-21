@@ -39,6 +39,9 @@ function compileStyle(style = []) {
     ...rule,
     re: new RegExp(rule.pattern, rule.flags ?? 'u'),
     unlessRe: rule.unlessEnglish ? new RegExp(rule.unlessEnglish, 'u') : null,
+    // Keys where the rule is switched off on purpose: exact paths and/or one path regex.
+    allowPaths: new Set(rule.allowPaths ?? []),
+    allowPathRe: rule.allowPathPattern ? new RegExp(rule.allowPathPattern, 'u') : null,
     level: rule.level ?? 'warn'
   }))
 }
@@ -53,8 +56,8 @@ function hasForm(haystack, form) {
   return includesFold(haystack, form)
 }
 
-/** Glossary and style findings for one translated string. */
-export function glossaryFindings(english, translation, glossary) {
+/** Glossary and style findings for one translated string; `path` lets style rules skip allow-listed keys. */
+export function glossaryFindings(english, translation, glossary, path = '') {
   const findings = []
   const en = stripPlaceholders(english)
   const th = stripPlaceholders(translation)
@@ -75,6 +78,7 @@ export function glossaryFindings(english, translation, glossary) {
     }
   }
   for (const rule of glossary.style) {
+    if (path && (rule.allowPaths?.has(path) || rule.allowPathRe?.test(path))) continue
     if (rule.re.test(translation) && !(rule.unlessRe?.test(english))) {
       findings.push({ level: rule.level, rule: `style:${rule.id}`, message: rule.message })
     }
@@ -153,7 +157,7 @@ export function runCheck({ en, pack, protectedCopy = { keys: [], prefixes: [] },
       if (extra.length > 0) parts.push(`extra ${extra.join(' ')}`)
       add('error', path, 'placeholders', `${parts.join('; ')} (English: ${JSON.stringify(english)})`)
     }
-    for (const finding of glossaryFindings(english, value, compiled)) {
+    for (const finding of glossaryFindings(english, value, compiled, path)) {
       add(finding.level, path, finding.rule, finding.message)
     }
   }

@@ -55,6 +55,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | SSH / SSH host               | SSH / SSH host                          |                                                                      |
 | terminal / shell             | terminal / shell                        |                                                                      |
 | chat                         | แชต                                     | Royal Institute spelling, not `แชท`.                                 |
+| bot / bots                   | บอต                                     | Never Latin `bot` in Thai text: `สร้างบอต`, `บอตของ {{host}}`. Latin stays only in search keywords, product names (`Orca Bots`, `OpenBot`), handles (`@BotFather`), URLs and `{{bot}}` placeholders. (check: `style:latin-bot` error) |
 | session                      | เซสชัน                                  | Never `เซสชั่น`.                                                      |
 | tab                          | แท็บ                                    | The keyboard key stays `Tab`.                                        |
 | pane / panel                 | บานหน้าต่าง / แผง                        | Keep the two distinct. Split pane: `แยกบานหน้าต่าง`. Never `พาเนล`. |

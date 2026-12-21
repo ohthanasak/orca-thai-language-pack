@@ -574,6 +574,15 @@
       "flags": "u",
       "pattern": "(?<![A-Za-z])(Worktree|Workspace|Branch|Commit|Repository|Repo|Rebase|Stash|Diff|Agent|Terminal|Plugin|Skill|Prompt|Token|Hook|Issue|Review|Checkout|Label)s?(?![A-Za-z])",
       "message": "keep English terms lowercase (worktree ใหม่, not Worktree ใหม่)"
+    },
+    {
+      "id": "latin-bot",
+      "level": "error",
+      "flags": "iu",
+      "pattern": "(?<![\\w@/.{-])bots?(?![\\w}])",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "allowPaths": ["featureTips.botsTeammate.product"],
+      "message": "write \"bot\" in Thai as บอต (Latin bot is kept only in search keywords, product names, handles, URLs and {{placeholders}})"
     }
   ],
   "keepEnglish": {
@@ -808,7 +817,7 @@
       "worker",
       "subagent",
       "secret",
-      "bot",
+      
       "KB",
       "MB",
       "GB",

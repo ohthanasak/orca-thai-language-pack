@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.315** (`6aa3a2aeef65267dc1e9a6dd6f259c98294621da`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.316** (`2c4d6387ff75d332e5c5189f6b1e575cd877dfef`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2626 |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2628 |
 | Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
-| **Total** | **3129** |
+| **Total** | **3131** |
 
 ## Owner's examples: why they were English
 
@@ -26,7 +26,7 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2626 keys)
+## 1. Protected copy (2628 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
@@ -41,7 +41,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.google` | 85 |
 | `bots.lark` | 84 |
 | `bots.imessage` | 72 |
-| `auto.components.editor` | 68 |
+| `auto.components.editor` | 69 |
 | `settings.browser` | 67 |
 | `bots.share` | 66 |
 | `bots.github` | 62 |
@@ -88,10 +88,10 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.connectorBrowser` | 9 |
 | `updates.teamRequired` | 8 |
 | `auto.components.agent-workspace-trust-decision` | 7 |
+| `components.terminal` | 7 |
 | `worktree.nestedRemoval` | 7 |
 | `orcaProfiles.managedPolicy` | 7 |
 | `auto.components.status` | 6 |
-| `components.terminal` | 6 |
 | `worktree.setupTrust` | 6 |
 | `profileState.startupRecovery` | 6 |
 | `bots.connect` | 6 |
@@ -114,7 +114,6 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `browser.extensions` | 3 |
 | `auto.store.slices` | 3 |
 | `auto.components.workspace` | 3 |
-| `terminal.close` | 3 |
 | `fileExplorer.trashFailed` | 3 |
 | `jira.savedFilters` | 3 |
 | `resourceManager.pty` | 3 |
@@ -125,6 +124,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `auto.lib.agent` | 2 |
 | `auto.components.ui` | 2 |
 | `components.notes` | 2 |
+| `terminal.close` | 2 |
 | `worktree.archiveTrust` | 2 |
 | `browserExtensions.uninstall` | 2 |
 | `browserExtensions.unsupported` | 2 |
@@ -133,6 +133,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.tools` | 2 |
 | `perfNotices.hiddenTabs` | 2 |
 | `browser.guestRecovery` | 1 |
+| `browser.grabToast` | 1 |
 | `settings.project` | 1 |
 | `auto.store.pluginInstallLink` | 1 |
 | `auto.components.browser` | 1 |
