@@ -400,6 +400,9 @@
       "botRemoved": "ลบบอตแล้ว",
       "botUnavailable": "โหลดบอตไม่ได้",
       "workspaceRemoved": "นำ workspace ต้นทางออกแล้ว"
+    },
+    "threadsSplit": {
+      "resize": "ปรับขนาดเธรด"
     }
   },
   "app": {
@@ -775,7 +778,6 @@
       "noScreenshot": "ไม่มีภาพหน้าจอ",
       "hoverReadFailed": "อ่านองค์ประกอบที่วางเมาส์อยู่ไม่ได้",
       "noHover": "ไม่ได้วางเมาส์บนองค์ประกอบใด",
-      "copyFailed": "คัดลอกไม่ได้",
       "copiedElements_one": "คัดลอกแล้ว 1 องค์ประกอบ",
       "copiedElements_other": "คัดลอกแล้ว {{count}} องค์ประกอบ",
       "cutElements_one": "ตัดแล้ว 1 องค์ประกอบ",
@@ -817,7 +819,8 @@
     "import": {
       "unavailableInWeb": "นำเข้าข้อมูลเบราว์เซอร์ใน web client ไม่ได้",
       "menuItem": "นำเข้าข้อมูลเบราว์เซอร์…",
-      "fileImported": "นำเข้า cookie {{count}} รายการจากไฟล์แล้ว",
+      "fileImported_one": "นำเข้า cookie {{count}} รายการจากไฟล์แล้ว",
+      "fileImported_other": "นำเข้า cookie {{count}} รายการจากไฟล์แล้ว",
       "category": {
         "passwords": "รหัสผ่านที่บันทึกไว้",
         "cookies": "cookie",
@@ -1081,7 +1084,8 @@
         "antigravityApiKey": "Antigravity ตั้งชื่อแชตจากข้อความแรก โดยเรียกเก็บเงินกับ Gemini API key",
         "antigravityAgentPlatform": "Antigravity ตั้งชื่อแชตจากข้อความแรก โดยเรียกเก็บเงินกับโปรเจกต์ Google Cloud",
         "antigravityGoogle": "Antigravity ตั้งชื่อแชตจากข้อความแรกโดยใช้โควตา Antigravity ของบัญชี Google",
-        "followsThisComputer": "{{host}} ใช้การตั้งค่าของคอมพิวเตอร์เครื่องนี้ เลือกคอมพิวเตอร์เครื่องนี้ในเมนู host เพื่อแก้ไข"
+        "followsThisComputer": "{{host}} ใช้การตั้งค่าของคอมพิวเตอร์เครื่องนี้ เลือกคอมพิวเตอร์เครื่องนี้ในเมนู host เพื่อแก้ไข",
+        "antigravityRemoteHost": "Antigravity ตั้งชื่อแชตจากข้อความแรกโดยใช้บัญชี Antigravity ของ {{host}}"
       },
       "providers": {
         "title": "ผู้ให้บริการ",
@@ -1726,8 +1730,7 @@
         "automation": "การลบระบบอัตโนมัติ",
         "title": "การยืนยัน",
         "running": "การปิดแชตหรือ terminal ที่กำลังทำงาน",
-        "chat": "การลบแชต",
-        "forcePush": "การ force push branch"
+        "chat": "การลบแชต"
       },
       "pages": {
         "folder": "โฟลเดอร์ workspace",
@@ -1772,8 +1775,7 @@
           "orcaUpdates": "การอัปเดต Orca",
           "aboutTitle": "เกี่ยวกับ",
           "nest": "nest ซ้อน",
-          "nonOrca": "non-Orca ไม่ใช่ Orca",
-          "force_push": "force push บังคับ push"
+          "nonOrca": "non-Orca ไม่ใช่ Orca"
         }
       },
       "cli": {
@@ -2835,7 +2837,9 @@
         "notSetUp": "ยังไม่ได้ตั้งค่า",
         "manage": "จัดการ",
         "setUp": "ตั้งค่า",
-        "cloudSandboxesConnect": "cloud sandbox:"
+        "cloudSandboxesConnect": "cloud sandbox:",
+        "saveFailed": "บันทึกการตั้งค่าผู้ให้บริการไม่ได้ ลองอีกครั้ง",
+        "disconnectFailed": "ตัดการเชื่อมต่อผู้ให้บริการไม่ได้ ลองอีกครั้ง"
       },
       "env": {
         "keyPlaceholder": "ENV_NAME",
@@ -3041,6 +3045,10 @@
           "bots": "bots บอต",
           "items": "items รายการ"
         }
+      },
+      "threadsView": {
+        "title": "มุมมองเธรด",
+        "description": "แสดงบทสนทนาของ agent จากทุก workspace ในแถบด้านข้าง"
       }
     },
     "recoverServer": {
@@ -3774,7 +3782,7 @@
             "a7150a17bc": "มนุษย์",
             "27ce73211c": "ทั้งหมด",
             "empty": {
-              "bot": "ไม่มีความคิดเห็นจาก bot",
+              "bot": "ไม่มีความคิดเห็นจากบอต",
               "human": "ไม่มีความคิดเห็นจากมนุษย์",
               "all": "ยังไม่มีความคิดเห็น"
             }
@@ -3783,7 +3791,7 @@
         "bot": {
           "author": {
             "overrides": {
-              "6d5d52b53f": "ถึงขีดจำกัดการกำหนดผู้เขียนที่เป็น bot แล้ว"
+              "6d5d52b53f": "ถึงขีดจำกัดการกำหนดผู้เขียนที่เป็นบอตแล้ว"
             }
           }
         }
@@ -9911,7 +9919,7 @@
           "24560fe830": "เปิด DevTools",
           "4cab0fa42d": "ไปที่แท็บ Network แล้วเปิด Preserve log",
           "bee4e63e1c": "โหลดหน้าใหม่",
-          "87f814af6f": "กรองด้วย remains แล้วเลือกคำขอ coding_plan/remains",
+          "87f814af6f": "กรองด้วย remains แล้วเลือกคำขอ coding_plan/remains หรือ token_plan/remains_percent",
           "435df0ee51": "ใต้ Request Headers ให้คัดลอกค่า Cookie",
           "7492fb3bba": "วางที่นี่แล้วคลิกบันทึก",
           "9fec52de4b": "วิธีคัดลอก cookie",
@@ -9932,7 +9940,7 @@
           "7c5d8a4e1b": "ไม่ได้บันทึก API key ของ MiniMax",
           "4d2c7b9e83": "บันทึก API key ของ MiniMax แล้ว",
           "f8a4b9d210": "endpoint ของ MiniMax",
-          "0b3a9f6c2e": "เลือกภูมิภาค ทั้งต่างประเทศ (platform.minimax.io) และจีน (platform.minimaxi.com) รองรับ cookie หรือ API key",
+          "0b3a9f6c2e": "เลือกภูมิภาค ทั้งต่างประเทศ (platform.minimax.io) และจีนรองรับ cookie หรือ API key",
           "83b6a1f7c4": "API key ของ MiniMax",
           "4f2c8a7e1b": "วาง API key ของ MiniMax",
           "a7b1e3c5d2": "ลืม key",
@@ -9940,7 +9948,7 @@
           "credentialsNotSet": "ยังไม่ได้ตั้งค่าข้อมูลรับรอง",
           "selectedEndpointStorage": "จัดเก็บในเครื่องและส่งไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน",
           "endpointOverseas": "ต่างประเทศ (platform.minimax.io)",
-          "endpointChina": "จีน (platform.minimaxi.com)",
+          "endpointChina": "จีน (platform.minimax.cn / minimaxi.com)",
           "openSelectedConsole": "เปิด {{url}} ในเบราว์เซอร์แล้วลงชื่อเข้าใช้",
           "cookieSelectedEndpoint": "จัดเก็บในเครื่องและส่งไปยัง endpoint ของ MiniMax ที่เลือกเพื่อรีเฟรชการใช้งาน",
           "copySelectedConsoleCookie": "เปิดคอนโซลที่เลือก ลงชื่อเข้าใช้ แล้วคัดลอก header Cookie ของคำขอจาก DevTools (Network → คำขอ remains ใดก็ได้ → Cookie)",
@@ -10736,7 +10744,6 @@
           "pairingQrError": "แสดงรหัสจับคู่นี้เป็น QR code ไม่ได้ ให้คัดลอกไปวางใน Orca Mobile แทน",
           "pairingCodeReady": "รหัสจับคู่พร้อมแล้ว",
           "copyPairingCode": "คัดลอกรหัสจับคู่",
-          "diagnosticsCopied": "คัดลอกข้อมูลวินิจฉัยแล้ว",
           "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไม่สำเร็จ",
           "5e2c7a1f84": "คงขนาดโทรศัพท์ไว้เพื่อไม่ให้จัดบรรทัดใหม่ หรือคืนขนาดเดสก์ท็อป ใช้ Restore หรือ Restore all บนแบนเนอร์เพื่อปรับขนาดภายหลัง",
           "codeRefreshesAutomatically": "รหัสจะรีเฟรชอัตโนมัติ รหัสที่คัดลอกแล้วใช้ได้นานสูงสุด 10 นาที",
@@ -14339,7 +14346,11 @@
           "middleClickAriaLabel": "คลิกกลาง",
           "actionsLabelV2": "แสดงการดำเนินการ",
           "openLinkLabel": "เปิดลิงก์",
-          "defaultBehaviorLabel": "ใช้ลักษณะการทำงานเริ่มต้น"
+          "defaultBehaviorLabel": "ใช้ลักษณะการทำงานเริ่มต้น",
+          "requireCmdClickForFilesLabel": "ต้อง ⌘-คลิก สำหรับไฟล์",
+          "requireCtrlClickForFilesLabel": "ต้อง Ctrl-คลิก สำหรับไฟล์",
+          "plainClickNoneWebLinkHintMac": "ลิงก์เว็บใน terminal ต้อง ⌘-คลิก ด้วย ส่วนลิงก์เว็บในแชตยังเปิดได้ด้วยการคลิกธรรมดา",
+          "plainClickNoneWebLinkHintNonMac": "ลิงก์เว็บใน terminal ต้อง Ctrl-คลิก ด้วย ส่วนลิงก์เว็บในแชตยังเปิดได้ด้วยการคลิกธรรมดา"
         },
         "PluginDevelopmentSection": {
           "pathRequired": "ป้อน path โฟลเดอร์ plugin",
@@ -15992,7 +16003,6 @@
             "c03d7c952f": "ฝั่งเขาเพิ่ม",
             "5b176fa431": "ลบทั้งสองฝั่ง",
             "31f6d46278": "ยังไม่ได้แก้",
-            "2c417432b7": "แก้ในเครื่องแล้ว",
             "f3a8b2c1d0e5": "กรอกชื่อ {{value0}}",
             "e2b7a1c0d9f4": "สร้าง {{value0}} ไม่สำเร็จ",
             "hugeRepoIgnorePrompt": "repository นี้มีการเปลี่ยนแปลงที่ใช้งานอยู่มากเกินไป เพิ่ม \"{{value0}}\" ใน .gitignore ไหม",
@@ -16278,8 +16288,8 @@
                 "f5cf324efa": "ตัวเลือกการแสดงความคิดเห็น",
                 "5e6e5a13fa": "มุมมอง",
                 "actionRequiredHint": "ต้องดำเนินการเองบน GitHub (เช่น อนุมัติการรัน) เพื่อปลดบล็อกการ merge",
-                "b3195cba33": "ยกเลิกการทำเครื่องหมายผู้เขียนว่าเป็น bot",
-                "f588b46a6c": "ทำเครื่องหมายผู้เขียนว่าเป็น bot",
+                "b3195cba33": "ยกเลิกการทำเครื่องหมายผู้เขียนว่าเป็นบอต",
+                "f588b46a6c": "ทำเครื่องหมายผู้เขียนว่าเป็นบอต",
                 "e45324fbed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
                 "commitsBehind_one": "ตามหลัง {{count}} commit",
                 "commitsBehind_other": "ตามหลัง {{count}} commit",
@@ -17610,7 +17620,6 @@
           "4c8bd11c1a": "สร้างรหัสจับคู่ไม่สำเร็จ",
           "4e1eb5d55c": "เพิกถอนอุปกรณ์ไม่สำเร็จ",
           "255372e6e8": "เพิกถอนอุปกรณ์แล้ว",
-          "diagnosticsCopied": "คัดลอกข้อมูลวินิจฉัยแล้ว",
           "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไม่สำเร็จ"
         },
         "MobilePageToolbar": {
@@ -18334,7 +18343,6 @@
                 "agent": {
                   "setup": {
                     "state": {
-                      "35dea1ae12": "การควบคุมโดย agent พร้อมแล้ว",
                       "skillNotInstalled": "ยังไม่ได้ติดตั้ง skill ของ Orca CLI",
                       "c94ff11e91": "ตรวจสอบสถานะการตั้งค่าอีกครั้งไม่ได้"
                     }
@@ -19049,7 +19057,6 @@
           "copy": "คัดลอก annotation"
         },
         "CheckRunCopyButton": {
-          "copied": "คัดลอกแล้ว",
           "empty": "ไม่มีอะไรให้คัดลอก"
         },
         "HtmlDocPreview": {
@@ -19658,9 +19665,10 @@
             "3ccd29d771": "สลับไปที่โปรไฟล์ {{value0}} แล้ว",
             "569bce8eb1": "สร้าง",
             "bf648471c5": "กำลังสร้าง…",
-            "53bbe3dab4": "นำเข้า cookie {{value0}} รายการจากไฟล์แล้ว",
-            "c5f0e4d3b2a1": "นำเข้า cookie {{value0}} รายการจาก {{value1}} ({{value2}}) แล้ว",
-            "d6a1f5e4c3b2": "นำเข้า cookie {{value0}} รายการจาก {{value1}} แล้ว",
+            "c5f0e4d3b2a1_one": "นำเข้า cookie {{value0}} รายการจาก {{value1}} ({{value2}}) แล้ว",
+            "c5f0e4d3b2a1_other": "นำเข้า cookie {{value0}} รายการจาก {{value1}} ({{value2}}) แล้ว",
+            "d6a1f5e4c3b2_one": "นำเข้า cookie {{value0}} รายการจาก {{value1}} แล้ว",
+            "d6a1f5e4c3b2_other": "นำเข้า cookie {{value0}} รายการจาก {{value1}} แล้ว",
             "zoom": "ซูม",
             "zoomOut": "ซูมออก",
             "zoomIn": "ซูมเข้า",
@@ -20269,7 +20277,7 @@
         "runViewState": {
           "viewRun": "ดูการรัน",
           "runOpen": "การรันเปิดอยู่",
-          "handledInTurn": "ตอบในการสนทนาของ bot แล้ว",
+          "handledInTurn": "ตอบในการสนทนาของบอตแล้ว",
           "terminalOnPairedServer": "terminal ของการรันอยู่บนเซิร์ฟเวอร์ที่จับคู่",
           "terminalUnavailable": "terminal ของการรันไม่พร้อมใช้งาน",
           "openWorkspace": "เปิด workspace",
@@ -21646,8 +21654,8 @@
         "runtimeNotInstalled": "ไม่ได้ติดตั้ง {{agent}} บนคอมพิวเตอร์ที่รันแชตนี้ ติดตั้งจากแชตใน Orca เวอร์ชันปัจจุบัน",
         "autoPermissionUnavailable": "{{agent}} ไม่มี Approve for me บนคอมพิวเตอร์หรือบัญชีนี้ เลือกสิทธิ์อื่น แล้วลองส่งข้อความอีกครั้ง",
         "fullAccessAsRoot": "{{agent}} จะไม่ใช้ Full access ขณะรันเป็น root เลือกสิทธิ์อื่นสำหรับ {{agent}} ใน การตั้งค่า → agent ของคอมพิวเตอร์ที่รันแชตนี้ แล้วเริ่มแชตใหม่",
-        "botToolsNeedStatusHooks": "bot ของ {{agent}} ต้องใช้ hook สถานะ agent เพราะเป็นวิธีที่เครื่องมือของ bot ทำงานในนามของ bot เปิดใช้สำหรับ {{agent}} ใน การตั้งค่า → agent แล้วเริ่มแชตใหม่",
-        "botToolsGatewayOutdated": "gateway ของ {{agent}} ยังรัน plugin ของ Orca รุ่นเก่า เครื่องมือของ bot นี้จึงทำงานในนามของ bot ไม่ได้ เรียกใช้ `hermes gateway stop` แล้วเริ่มแชตใหม่",
+        "botToolsNeedStatusHooks": "บอตของ {{agent}} ต้องใช้ hook สถานะ agent เพราะเป็นวิธีที่เครื่องมือของบอตทำงานในนามของบอต เปิดใช้สำหรับ {{agent}} ใน การตั้งค่า → agent แล้วเริ่มแชตใหม่",
+        "botToolsGatewayOutdated": "gateway ของ {{agent}} ยังรัน plugin ของ Orca รุ่นเก่า เครื่องมือของบอตนี้จึงทำงานในนามของบอตไม่ได้ เรียกใช้ `hermes gateway stop` แล้วเริ่มแชตใหม่",
         "launchPreparationFailed": "Orca เตรียม {{agent}} ให้เริ่มบนคอมพิวเตอร์ที่รันแชตนี้ไม่ได้",
         "conversationOpenElsewhere": "หน้าต่าง terminal หรือแชตอื่นของ Codex เปิดบทสนทนานี้อยู่ ปิดที่นั่นแล้วลองอีกครั้ง",
         "conversationOpenInTerminal": "{{agent}} กำลังรันบทสนทนานี้ใน terminal อื่น ออกจาก {{agent}} ที่นั่นหรือปิด terminal นั้นเพื่อทำต่อที่นี่",
@@ -21951,8 +21959,8 @@
         "placeholder": "ถามอะไรก็ได้ @ เพื่ออ้างถึงไฟล์ / สำหรับคำสั่ง",
         "loadingFiles": "กำลังโหลดไฟล์…",
         "noFiles": "ไม่มีไฟล์ที่ตรงกัน",
-        "noBots": "ไม่มี bot",
-        "noBotsMatch": "ไม่มี bot ที่ตรงกับ \"{{query}}\"",
+        "noBots": "ไม่มีบอต",
+        "noBotsMatch": "ไม่มีบอตที่ตรงกับ \"{{query}}\"",
         "botCount_one": "บอต {{count}} ตัว",
         "botCount_other": "บอต {{count}} ตัว",
         "fileCount_one": "{{count}} ไฟล์",
@@ -22065,7 +22073,7 @@
         "skillPillLabel": "skill: {{name}}",
         "filePillLabel": "ไฟล์: {{name}}",
         "agentPillLabel": "agent: {{name}}",
-        "backToBots": "กลับไปที่ bot",
+        "backToBots": "กลับไปที่บอต",
         "botChats": "แชต",
         "botChatsCount": "แชตของ {{name}}, {{chatCount}}",
         "changeChat": "เปลี่ยนแชต",
@@ -22098,7 +22106,7 @@
         "waitingForUpload": "กำลังรอให้อัปโหลดเสร็จ…",
         "pasteSaving": "กำลังบันทึกข้อความที่วาง…",
         "mentionUnavailable": "ส่งไปยังแชตนี้ไม่ได้",
-        "mentionChecking": "กำลังตรวจแชตของ bot…",
+        "mentionChecking": "กำลังตรวจแชตของบอต…",
         "clearingHold": "กำลังล้างแชตนี้…",
         "sendingPreviousMessage": "กำลังส่งข้อความก่อนหน้า…",
         "sendTemporarilyBlocked": "ตอนนี้ส่งไม่ได้ — รอให้การกระทำปัจจุบันเสร็จ",
@@ -22240,6 +22248,18 @@
         "serverBusyRetryingIn": "เซิร์ฟเวอร์ไม่ว่าง · ลองใหม่ใน {{duration}}",
         "serverBusyRetryingAttempts": "เซิร์ฟเวอร์ไม่ว่าง · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}})",
         "serverBusyRetrying": "เซิร์ฟเวอร์ไม่ว่าง · กำลังลองใหม่",
+        "connectionProblemRetryingInAttempts": "การเชื่อมต่อมีปัญหา · จะลองใหม่ใน {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "connectionProblemRetryingIn": "การเชื่อมต่อมีปัญหา · จะลองใหม่ใน {{duration}}",
+        "connectionProblemRetryingAttempts": "การเชื่อมต่อมีปัญหา · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}})",
+        "connectionProblemRetrying": "การเชื่อมต่อมีปัญหา · กำลังลองใหม่",
+        "temporaryErrorRetryingInAttempts": "ข้อผิดพลาดชั่วคราว · จะลองใหม่ใน {{duration}} ({{attempt}}/{{maxAttempts}})",
+        "temporaryErrorRetryingIn": "ข้อผิดพลาดชั่วคราว · จะลองใหม่ใน {{duration}}",
+        "temporaryErrorRetryingAttempts": "ข้อผิดพลาดชั่วคราว · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}})",
+        "temporaryErrorRetrying": "ข้อผิดพลาดชั่วคราว · กำลังลองใหม่",
+        "temporaryErrorWithHttpStatusRetryingInAttempts": "ข้อผิดพลาดชั่วคราว · จะลองใหม่ใน {{duration}} ({{attempt}}/{{maxAttempts}}) (HTTP {{httpStatus}})",
+        "temporaryErrorWithHttpStatusRetryingIn": "ข้อผิดพลาดชั่วคราว · จะลองใหม่ใน {{duration}} (HTTP {{httpStatus}})",
+        "temporaryErrorWithHttpStatusRetryingAttempts": "ข้อผิดพลาดชั่วคราว · กำลังลองใหม่ ({{attempt}}/{{maxAttempts}}) (HTTP {{httpStatus}})",
+        "temporaryErrorWithHttpStatusRetrying": "ข้อผิดพลาดชั่วคราว · กำลังลองใหม่ (HTTP {{httpStatus}})",
         "switchingAccounts": "{{agent}} ใช้ถึงขีดจำกัดการใช้งาน · กำลังสลับบัญชี…"
       },
       "backgroundTasks": {
@@ -22993,7 +23013,7 @@
         "memory": "ความจำถูกแก้ไขนอกแชตนี้"
       },
       "botCreated": {
-        "unnamed": "สร้าง bot แล้ว",
+        "unnamed": "สร้างบอตแล้ว",
         "again": "{{name}} เริ่มตั้งค่าอีกครั้ง"
       },
       "connectorOffer": {
@@ -23074,7 +23094,7 @@
         "asked": "ถาม",
         "handedTo": "ส่งต่อให้",
         "paused": "{{bot}} หยุดชั่วคราวอยู่",
-        "botsOff": "bot ปิดอยู่",
+        "botsOff": "บอตปิดอยู่",
         "couldNotTake": "{{bot}} รับงานนี้ไม่ได้"
       },
       "textAttachmentPreview": {
@@ -23147,10 +23167,10 @@
         "open": "เปิด",
         "stayed": "ยังอยู่ใน {{app}}: {{things}} ไม่มีอะไรใน {{app}} เปลี่ยนแปลง",
         "unchanged": "ไม่มีอะไรใน {{app}} เปลี่ยนแปลง",
-        "paused": "หยุดระบบอัตโนมัติชั่วคราวไว้เพื่อไม่ให้ทำงานซ้ำ เปิดใช้เมื่อปิด bot เดิมใน {{app}} แล้ว"
+        "paused": "หยุดระบบอัตโนมัติชั่วคราวไว้เพื่อไม่ให้ทำงานซ้ำ เปิดใช้เมื่อปิดบอตเดิมใน {{app}} แล้ว"
       },
       "botCreateOffer": {
-        "heading": "bot ใหม่",
+        "heading": "บอตใหม่",
         "takesOverOne": "รับช่วง 1 workspace",
         "takesOverMany": "รับช่วง {{count}} workspace",
         "created": "สร้างแล้ว",
@@ -23165,12 +23185,12 @@
         "reports": "รายงาน",
         "takesOver": "รับช่วง",
         "template": "เทมเพลต",
-        "nameTaken": "มี bot ชื่อ {{name}} อยู่แล้ว",
+        "nameTaken": "มีบอตชื่อ {{name}} อยู่แล้ว",
         "open": "เปิด",
         "openBot": "เปิด {{name}}",
         "edit": "แก้ไข",
         "rename": "เปลี่ยนชื่อ",
-        "create": "สร้าง bot",
+        "create": "สร้างบอต",
         "originTemplate": "จาก {{template}} เสนอโดย {{bot}}",
         "origin": "เสนอโดย {{bot}}",
         "createdAskedOne": "สร้างแล้ว · ขอให้รับช่วง 1 workspace",
@@ -23317,8 +23337,8 @@
       "offerCard": {
         "notNow": "ไว้ทีหลัง",
         "dismiss": "ปิด",
-        "notSent": "ส่งรายการนั้นให้ bot ไม่ได้ ลองอีกครั้ง",
-        "maybeSent": "ยืนยันไม่ได้ว่า bot ได้รับรายการนี้ แต่อาจได้รับแล้ว"
+        "notSent": "ส่งรายการนั้นให้บอตไม่ได้ ลองอีกครั้ง",
+        "maybeSent": "ยืนยันไม่ได้ว่าบอตได้รับรายการนี้ แต่อาจได้รับแล้ว"
       },
       "tidyUp": {
         "tidiedMemory": "จัดระเบียบความจำแล้ว",
@@ -23378,12 +23398,12 @@
         "someoneWrote": "มีผู้เขียน",
         "personWrote": "{{name}} เขียน",
         "callerSent": "ผู้เรียกส่ง",
-        "external": "เนื้อหาภายนอก · ส่งให้ bot เป็นข้อมูล ไม่ใช่คำสั่ง",
-        "shortened": "ย่อเหลือ 4,096 อักขระตามที่ส่งให้ bot",
+        "external": "เนื้อหาภายนอก · ส่งให้บอตเป็นข้อมูล ไม่ใช่คำสั่ง",
+        "shortened": "ย่อเหลือ 4,096 อักขระตามที่ส่งให้บอต",
         "memberAccess": "{{name}} อยู่ในรายชื่อ ผู้ที่ถามได้ ตอนที่รัน",
         "someMemberAccess": "มีผู้อยู่ในรายชื่อ ผู้ที่ถามได้ ส่งรายการนี้ตอนที่รัน",
         "otherAccess": "ไม่อยู่ในรายชื่อ ผู้ที่ถามได้ หรือไม่ทราบสิทธิ์",
-        "ownerAccess": "จากเจ้าของ bot",
+        "ownerAccess": "จากเจ้าของบอต",
         "sampleCall": "ตัวอย่างการเรียก",
         "firstCall": "การเรียกครั้งแรก",
         "webhookCall": "การเรียก webhook",
@@ -23580,8 +23600,8 @@
         "thisServer": "เซิร์ฟเวอร์นี้",
         "title": "{{from}} ต้องการส่งข้อความถึง {{to}} บนคอมพิวเตอร์นี้",
         "notNow": "ไว้ทีหลัง",
-        "serverTitle": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม",
-        "serverTitlePills": "ให้ agent บน <server>{{server}}</server> ส่งข้อความถึง bot ที่นี่ไหม"
+        "serverTitle": "ให้ agent บน {{server}} ส่งข้อความถึงบอตที่นี่ไหม",
+        "serverTitlePills": "ให้ agent บน <server>{{server}}</server> ส่งข้อความถึงบอตที่นี่ไหม"
       },
       "clientAsk": {
         "declined": "ปฏิเสธแล้ว",
@@ -23932,9 +23952,9 @@
           "ignoredFilesBlocker": "ไฟล์ในเครื่องที่ถูก ignore",
           "ignoredFilesNamed": "ไฟล์ที่ถูก ignore: {{value0}}",
           "ignoredFilesUnchecked": "ตรวจไฟล์ที่ถูก ignore ไม่ครบ",
-          "botWorkActiveBlocker": "bot กำลังทำงาน",
-          "botWorkspaceSharedBlocker": "bot ต้องใช้อยู่",
-          "botStorageUnverifiedBlocker": "ยังยืนยันสถานะ bot ไม่ได้",
+          "botWorkActiveBlocker": "บอตกำลังทำงาน",
+          "botWorkspaceSharedBlocker": "บอตต้องใช้อยู่",
+          "botStorageUnverifiedBlocker": "ยังยืนยันสถานะบอตไม่ได้",
           "openPrBlocker": "pull request ที่เปิดอยู่"
         },
         "review": {
@@ -24161,7 +24181,7 @@
         "shellEnvSearchProxy": "proxy พร็อกซี",
         "linkPreviewsToggleLabel": "สลับตัวอย่างลิงก์",
         "linkPreviewsTitle": "ตัวอย่างลิงก์",
-        "linkPreviewsCopy": "ชี้เมาส์เพื่อดูตัวอย่างลิงก์ ไซต์จะเห็นคำขอของ Orca",
+        "linkPreviewsCopy": "ชี้เมาส์ที่ลิงก์เว็บในแชตหรือ terminal เพื่อดูตัวอย่าง ไซต์จะเห็นคำขอของ Orca",
         "linkPreviewsSearchUnfurl": "unfurl ตัวอย่างลิงก์",
         "linkPreviewsSearchHover": "hover card การ์ดเมื่อชี้เมาส์",
         "composerSpellcheckTitle": "ตรวจตัวสะกดและแก้คำอัตโนมัติ",
@@ -24456,7 +24476,8 @@
         "keywordApprove": "approve อนุมัติ",
         "keywordApproval": "approval การอนุมัติ",
         "keywordTrust": "trust ความน่าเชื่อถือ",
-        "keywordRevoke": "revoke เพิกถอน"
+        "keywordRevoke": "revoke เพิกถอน",
+        "orcaYamlPartiallyApproved": "อนุมัติบางส่วนแล้ว"
       },
       "workspaceCleanup": {
         "title": "การล้าง workspace",
@@ -24499,7 +24520,7 @@
         "protection": {
           "title": "การป้องกัน",
           "alwaysKeptLabel": "เก็บไว้เสมอ",
-          "alwaysKeptList": "workspace ที่ปักหมุด agent หรือ terminal ที่ทำงานอยู่ การเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก การเปลี่ยนแปลงที่ยังไม่ commit และ commit ที่ยังไม่ push (workspace ของ bot บน branch ที่มีชื่อจะเก็บ branch ไว้)"
+          "alwaysKeptList": "workspace ที่ปักหมุด agent หรือ terminal ที่ทำงานอยู่ การเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก การเปลี่ยนแปลงที่ยังไม่ commit และ commit ที่ยังไม่ push (workspace ของบอตบน branch ที่มีชื่อจะเก็บ branch ไว้)"
         },
         "activity": {
           "loadFailed": "โหลดกิจกรรมไม่ได้: {{error}}",
@@ -24535,7 +24556,7 @@
           "automationRun": "การรันระบบอัตโนมัติ",
           "orchestrationWorker": "worker ของ orchestration",
           "mergedNumber": "{{label}} · #{{number}}",
-          "botWorkspace": "workspace ของ bot"
+          "botWorkspace": "workspace ของบอต"
         },
         "keep": {
           "pinned": "ปักหมุดแล้ว",
@@ -24559,9 +24580,9 @@
           "projectOff": "ปิดการล้างสำหรับโปรเจกต์นี้",
           "rulesOff": "ไม่มีกฎที่เปิด",
           "withDetail": "{{cause}} · {{detail}}",
-          "botWorkActive": "งานของ bot ยังทำอยู่",
-          "botWorkspaceShared": "bot ยังต้องใช้",
-          "botStorageUnverified": "ตรวจสถานะ bot ไม่ได้",
+          "botWorkActive": "งานของบอตยังทำอยู่",
+          "botWorkspaceShared": "บอตยังต้องใช้",
+          "botStorageUnverified": "ตรวจสถานะบอตไม่ได้",
           "openPr": "pull request ยังเปิดอยู่"
         },
         "trigger": {
@@ -24595,7 +24616,7 @@
           "automationRuns": "workspace ของระบบอัตโนมัติ",
           "orchestrationWorkers": "worker ของ orchestration",
           "off": "ปิด",
-          "botWorkspaces": "workspace ของ bot ที่เสร็จแล้ว"
+          "botWorkspaces": "workspace ของบอตที่เสร็จแล้ว"
         },
         "chatHistory": {
           "title": "ประวัติแชต"
@@ -24658,7 +24679,7 @@
       },
       "orcaAccount": {
         "server": {
-          "sectionDescription": "บัญชี Orca ที่ {{host}} ใช้ทำงาน สำหรับ Slack, GitHub, Linear และ webhook ของ bot",
+          "sectionDescription": "บัญชี Orca ที่ {{host}} ใช้ทำงาน สำหรับ Slack, GitHub, Linear และ webhook ของบอต",
           "unread": "อ่านบัญชี Orca ของ {{host}} ไม่ได้ อัปเดตหรือเชื่อมต่อ {{host}} อีกครั้ง",
           "signInThere": "เรียกใช้ `orca auth login` บน {{host}} เพื่อลงชื่อเข้าใช้",
           "wslConnecting": "กำลังเชื่อมต่อ {{host}}…",
@@ -25281,20 +25302,20 @@
     "botsTeammate": {
       "title": "เพื่อนร่วมทีม AI",
       "itemsTitle": "งานทั้งหมดในรายการเดียว",
-      "groupTitle": "bot ทำงานร่วมกัน",
+      "groupTitle": "บอตทำงานร่วมกัน",
       "pageAnnounce": "หน้า {{number}} จาก {{count}}: {{title}}",
       "product": "Orca Bots",
       "groupName": "ทีมเปิดตัว",
-      "releaseBot": "bot สำหรับ release",
-      "reviewBot": "bot สำหรับ review",
+      "releaseBot": "บอตสำหรับ release",
+      "reviewBot": "บอตสำหรับ review",
       "groupAsk": "เปิดใช้หน้าการตั้งค่าใหม่",
       "groupBuilding": "กำลังสร้าง",
       "groupReview": "ปุ่มบันทึกทับส่วนท้ายบนหน้าจอขนาดเล็ก",
-      "docsBot": "bot สำหรับเอกสาร",
+      "docsBot": "บอตสำหรับเอกสาร",
       "groupDocs": "อัปเดตเอกสารการตั้งค่าแล้ว",
       "groupAnswer": "แก้การทับซ้อนแล้ว พร้อมให้ดู:",
       "groupPr": "#1302 หน้าการตั้งค่าใหม่",
-      "groupComposer": "ส่งข้อความถึง {{group}} ใช้ @ เพื่อกล่าวถึง bot",
+      "groupComposer": "ส่งข้อความถึง {{group}} ใช้ @ เพื่อกล่าวถึงบอต",
       "items": "รายการ",
       "inProgress": "กำลังดำเนินการ",
       "needsYou": "รอการตอบกลับ",
@@ -25315,7 +25336,7 @@
       "itemsReply": "รับทราบ จะติดตามแต่ละงานเป็นรายการ",
       "askAnything": "ถามอะไรก็ได้",
       "closed": "ปิดแล้ว",
-      "description": "ถามในเธรด bot จะทำงาน ให้มีการตรวจทาน และส่ง pull request กลับมา",
+      "description": "ถามในเธรด บอตจะทำงาน ให้มีการตรวจทาน และส่ง pull request กลับมา",
       "alwaysOnLead": "ทำงานตลอดเวลา",
       "alwaysOn": "รับงานไปทำแม้ไม่ได้อยู่",
       "teamLead": "เป็นส่วนหนึ่งของทีม",
@@ -25324,15 +25345,15 @@
       "learnsLead": "เรียนรู้ไปเรื่อย ๆ",
       "learns": "จำสิ่งที่สอนไว้",
       "agents": "ทำงานร่วมกับ agent ที่ใช้อยู่",
-      "itemsDescription": "ขอหลายอย่างพร้อมกันได้ bot จะติดตามแต่ละอย่างเป็นรายการจนเสร็จ",
-      "itemsListLead": "รายการงานเดียวของ bot",
+      "itemsDescription": "ขอหลายอย่างพร้อมกันได้ บอตจะติดตามแต่ละอย่างเป็นรายการจนเสร็จ",
+      "itemsListLead": "รายการงานเดียวของบอต",
       "itemsList": "ทุกงานที่มอบหมาย",
       "itemsMovesLead": "เดินงานต่อเอง",
       "itemsMoves": "กำลังดำเนินการ แล้วจึงปิด",
       "itemsAsksLead": "ถามผู้ใช้ในรายการ",
-      "itemsAsks": "ตอบที่นั่นแล้ว bot จะทำต่อ",
-      "groupDescription": "ใส่ bot หลายตัวไว้ในแชตกลุ่มเดียวและให้เป้าหมายเดียว bot จะแบ่งงานกันและกลับมาพร้อมคำตอบเดียว",
-      "groupChatLead": "ใส่ bot ไว้ในแชตเดียว",
+      "itemsAsks": "ตอบที่นั่นแล้ว บอตจะทำต่อ",
+      "groupDescription": "ใส่บอตหลายตัวไว้ในแชตกลุ่มเดียวและให้เป้าหมายเดียว บอตจะแบ่งงานกันและกลับมาพร้อมคำตอบเดียว",
+      "groupChatLead": "ใส่บอตไว้ในแชตเดียว",
       "groupChat": "กล่าวถึงตัวเดียวหรือทั้งหมด",
       "groupHandLead": "ส่งงานต่อกันเอง",
       "groupHand": "แต่ละตัวรับส่วนของตัวเองไป",
@@ -25366,7 +25387,7 @@
       "question": "ให้ทุกคนออกจากระบบครั้งเดียว หรือคงเซสชันปัจจุบันไว้",
       "answer": "คงเซสชันปัจจุบันไว้",
       "itemSafari": "แก้บั๊กการลงชื่อเข้าใช้บน Safari",
-      "cta": "สร้าง bot"
+      "cta": "สร้างบอต"
     }
   },
   "quickOpen": {
@@ -25757,11 +25778,6 @@
       "failedTitle": "ข้อมูลลับที่จำเป็น {{count}} รายการแปลงค่าไม่สำเร็จ",
       "attentionTitle": "ข้อมูลลับที่จำเป็น {{count}} รายการต้องตรวจดู",
       "configure": "กำหนดค่า"
-    },
-    "forcePushConfirm": {
-      "title": "force push",
-      "description": "การดำเนินการนี้อาจเขียนทับ commit ของคนอื่นบน {{upstream}}",
-      "descriptionRemote": "การดำเนินการนี้อาจเขียนทับ commit ของคนอื่นบน remote"
     }
   },
   "agentsSidebarIntro": {
@@ -26613,7 +26629,9 @@
     },
     "archiveTrust": {
       "inspectionFailed": "โหลด orca.yaml เพื่ออนุมัติไม่ได้",
-      "inspectionFailedDescription": "ตรวจว่าเข้าถึง host ของ repository ได้และ orca.yaml ถูกต้อง แล้วลองอีกครั้ง"
+      "inspectionFailedDescription": "ตรวจว่าเข้าถึง host ของ repository ได้และ orca.yaml ถูกต้อง แล้วลองอีกครั้ง",
+      "saveFailed": "บันทึกการอนุมัติ orca.yaml ไม่ได้",
+      "saveFailedDescription": "ตรวจว่าเข้าถึง host ของ repository ได้ แล้วลองอีกครั้ง"
     },
     "archiveWarning": {
       "failedExited": "สคริปต์ archive ล้มเหลว (exit {{exitCode}}) ก่อนการลบ",
@@ -27361,21 +27379,30 @@
     },
     "offline": {
       "title": "ออฟไลน์: เปิดจาก Windows ใน {{distro}}",
+      "driveTitle": "ออฟไลน์: เปิดผ่าน {{distro}}",
       "why": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกแล้ว ย้ายโปรเจกต์นี้ไปที่ host {{distro}} เพื่อใช้ต่อ หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
+      "driveWhy": "Orca ไม่เปิดโปรเจกต์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว เปิดโปรเจกต์นี้ที่ {{drivePath}} เพื่อใช้ต่อ หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
       "folderWhy": "Orca ไม่เปิดโฟลเดอร์ WSL จาก Windows อีกแล้ว ย้าย workspace แบบโฟลเดอร์เหล่านี้ไปที่ host {{distro}} เพื่อใช้ต่อ หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
+      "folderDriveWhy": "Orca ไม่เปิดโฟลเดอร์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว เปิด workspace แบบโฟลเดอร์เหล่านี้ที่ {{drivePath}} เพื่อใช้ต่อ หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
       "wsl1": "{{distro}} ใช้ WSL 1 ซึ่งรัน Orca host ไม่ได้ แปลงด้วย {{command}} แล้วย้ายโปรเจกต์นี้ไปที่ host หรือนำออกจาก Orca",
       "copyCommand": "คัดลอก {{command}}",
       "move": "ย้ายไปที่ host {{distro}}…",
+      "openOnDrive": "เปิดที่ {{drivePath}}…",
       "remove": "นำออกจาก Orca…",
       "refusal": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca",
-      "folderTurnOnWhy": "Orca ไม่เปิดโฟลเดอร์ WSL จาก Windows อีกต่อไป เปิด host WSL แล้วย้าย workspace แบบโฟลเดอร์เหล่านี้ไปยัง host {{distro}} เพื่อใช้งานต่อ หรือนำออกจาก Orca ไฟล์จะยังอยู่ที่เดิม",
-      "turnOnWhy": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกต่อไป เปิด host WSL แล้วย้ายโปรเจกต์นี้ไปยัง host {{distro}} เพื่อใช้งานต่อ หรือนำออกจาก Orca ไฟล์จะยังอยู่ที่เดิม",
+      "driveRefusal": "โปรเจกต์บนไดรฟ์ Windows ที่เปิดผ่าน {{distro}} ออฟไลน์อยู่ เปิดที่ path ไดรฟ์ Windows ของโปรเจกต์ หรือนำออกจาก Orca",
+      "folderRestartWhy": "host WSL ปิดอยู่ รีสตาร์ต Orca เพื่อเปิด workspace แบบโฟลเดอร์เหล่านี้จาก Windows อีกครั้ง หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
+      "restartWhy": "host WSL ปิดอยู่ รีสตาร์ต Orca เพื่อเปิดโปรเจกต์นี้จาก Windows อีกครั้ง หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
       "folderWsl1": "{{distro}} ใช้ WSL 1 ซึ่งรัน host ของ Orca ไม่ได้ แปลงด้วย {{command}} แล้วย้าย workspace แบบโฟลเดอร์เหล่านี้ไปยัง host ของมัน หรือนำออกจาก Orca",
       "folderPausedWhy": "Orca ไม่เปิดโฟลเดอร์ WSL จาก Windows อีกต่อไป และพักการย้ายไปยัง host WSL ไว้ชั่วคราว นำ workspace แบบโฟลเดอร์เหล่านี้ออกจาก Orca ได้ ไฟล์จะยังอยู่ที่เดิม",
-      "pausedWhy": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกต่อไป และพักการย้ายไปยัง host WSL ไว้ชั่วคราว นำโปรเจกต์นี้ออกจาก Orca ได้ ไฟล์จะยังอยู่ที่เดิม"
-    },
-    "undo": {
-      "spawnFenced": "โปรเจกต์นี้กำลังย้ายกลับมาที่คอมพิวเตอร์นี้ terminal จะเริ่มที่นี่"
+      "folderDrivePausedWhy": "Orca ไม่เปิดโฟลเดอร์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และพักการเปิดที่ path ไดรฟ์ไว้ชั่วคราว นำ workspace แบบโฟลเดอร์เหล่านี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "pausedWhy": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกต่อไป และพักการย้ายไปยัง host WSL ไว้ชั่วคราว นำโปรเจกต์นี้ออกจาก Orca ได้ ไฟล์จะยังอยู่ที่เดิม",
+      "drivePausedWhy": "Orca ไม่เปิดโปรเจกต์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และพักการเปิดที่ path ไดรฟ์ไว้ชั่วคราว นำโปรเจกต์นี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "wayBack": "หากต้องการเปิดโปรเจกต์ WSL จาก Windows ไปก่อน ให้ปิด host WSL ในการตั้งค่า แล้วรีสตาร์ต Orca",
+      "restart": "รีสตาร์ต Orca",
+      "openSettings": "เปิดการตั้งค่า host WSL",
+      "driveNoPathWhy": "Orca ไม่เปิดโปรเจกต์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และโปรเจกต์นี้ไม่มี path ไดรฟ์ Windows ที่ Orca เปิดได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "folderDriveNoPathWhy": "Orca ไม่เปิดโฟลเดอร์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และโฟลเดอร์เหล่านี้ไม่มี path ไดรฟ์ Windows ที่ Orca เปิดได้ นำ workspace แบบโฟลเดอร์เหล่านี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม"
     }
   },
   "onboarding": {
@@ -27708,6 +27735,7 @@
   "wslDriveProject": {
     "label": "git",
     "converted": "Orca รัน Git บน Windows สำหรับโปรเจกต์นี้ terminal และ agent ยังทำงานใน {{distro}}",
+    "convertedWslWorktrees": "Git for Windows อ่าน workspace เหล่านี้ที่ WSL Git ลิงก์ไว้ไม่ได้: {{paths}} เลือก ซ่อมแซม เพื่อชี้ไปยัง path ของ Windows: workspace ที่อยู่บนไดรฟ์เดียวกับโปรเจกต์จะยังใช้กับ git ใน terminal WSL ได้ ส่วนที่อยู่บนไดรฟ์อื่นจะใช้ได้กับ Git for Windows เท่านั้น การล้าง worktree ของ WSL Git เองอาจ prune workspace เหล่านี้ภายหลัง หรือนำออกทีละรายการด้วย git worktree remove ใน terminal WSL",
     "checkFailed": "Orca ตรวจโปรเจกต์นี้ไม่ได้",
     "convertFailed": "Orca สลับ Git ไม่ได้",
     "description": "โปรเจกต์นี้อยู่บนไดรฟ์ Windows ซึ่ง Git ใน WSL ทำงานช้าและมองไม่เห็นการเปลี่ยนแปลงที่ทำใน Windows ให้ใช้ Git for Windows แทน terminal และ agent ยังอยู่ใน {{distro}}",
@@ -27788,8 +27816,21 @@
       "notConvertible": "โปรเจกต์นี้ไม่ได้อยู่บนไดรฟ์ Windows ในคอมพิวเตอร์นี้",
       "differingState": "Orca บันทึกรายละเอียดของโฟลเดอร์นี้ไว้ต่างกันทั้งภายใต้พาธ WSL และ {{drivePath}} จึงไม่มีการเปลี่ยนแปลง",
       "projectSplit": "โปรเจกต์นี้มี repository ที่ไม่ได้แปลงด้วย จึงไม่มีการเปลี่ยนแปลง",
-      "wslWorktrees": "git ของ WSL สร้าง workspace เหล่านี้ และ Git for Windows อ่านไม่ได้: {{paths}} นำออก หรือเปิดโปรเจกต์นี้ผ่าน WSL ต่อไป"
-    }
+      "wslWorktrees": "git ของ WSL สร้าง workspace เหล่านี้ และ Git for Windows อ่านไม่ได้: {{paths}} นำออก หรือเปิดโปรเจกต์นี้ผ่าน WSL ต่อไป",
+      "mountsUnreadable": "Orca อ่านไดรฟ์ที่ {{distro}} mount ไว้ไม่ได้ จึงไม่มีการเปลี่ยนแปลง ลองอีกครั้ง"
+    },
+    "offline": {
+      "wslWorktrees": "WSL Git สร้าง workspace เหล่านี้ไว้นอกไดรฟ์ Windows จึงใช้กับ Git for Windows ไม่ได้: {{paths}} นำโปรเจกต์นี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "projectSplit": "โปรเจกต์นี้มี repository ที่ไม่ได้อยู่บนไดรฟ์ Windows ด้วย Orca จึงเปิดที่ {{drivePath}} ไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "mixed": "บางโฟลเดอร์ของโปรเจกต์นี้อยู่ใน WSL ไม่ได้อยู่บนไดรฟ์ Windows Orca จึงเปิดที่ {{drivePath}} ไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "notDriveMount": "ใน {{distro}} โฟลเดอร์นี้ไม่ได้ mount จาก {{drivePath}} Orca จึงเปิดที่นั่นไม่ได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม"
+    },
+    "worktreeLinks": "WSL Git สร้าง workspace เหล่านี้: {{paths}} การแปลงจะชี้ไปยัง path ของ Windows ทำให้ git ใน terminal WSL ใช้ไม่ได้ เช่นเดียวกับ workspace ที่ Git for Windows สร้าง และอาจ prune ทิ้ง",
+    "worktrees": {
+      "unreadable": "Orca อ่านโฟลเดอร์ workspace เหล่านี้ไม่ได้: {{paths}} ตรวจว่าไดรฟ์พร้อมใช้งาน แล้วลองอีกครั้ง",
+      "otherRepo": "โฟลเดอร์ workspace เหล่านี้เป็นของ repository อื่นแล้ว: {{paths}} แก้ไขหรือนำออกด้วย git ใน terminal WSL แล้วลองอีกครั้ง"
+    },
+    "reviewWorktreeLinks": "Orca จะหยุด terminal ของโปรเจกต์นี้ชั่วคราว รีสตาร์ต แล้วเปิดอีกครั้งที่ {{drivePath}} แท็บ terminal พร้อมประวัติ แชต และการตั้งค่าจะย้ายมาด้วย"
   },
   "runtime": {
     "health": {
@@ -28036,15 +28077,13 @@
     "fewerModels": "โมเดลน้อยลง",
     "moreModelsWithCount": "โมเดลเพิ่มเติม ({{total}})",
     "select": "เลือก agent",
-    "promptPlaceholder": "เพิ่ม prompt (ไม่บังคับ): / สำหรับ skill, @ สำหรับไฟล์",
-    "promptPlaceholderFilesOnly": "เพิ่ม prompt (ไม่บังคับ): @ สำหรับไฟล์",
+    "launchPromptPlaceholder": "ให้ {{agent}} ทำอะไร / สำหรับ skill, @ สำหรับไฟล์",
+    "launchPromptPlaceholderFilesOnly": "ให้ {{agent}} ทำอะไร @ สำหรับไฟล์",
     "agentNotInstalled": "ไม่ได้ติดตั้ง {{agent}} บนเครื่องนี้",
     "agentNotInstalledOnHost": "ไม่ได้ติดตั้ง {{agent}} บน host นี้",
     "installAgent": "ติดตั้ง {{agent}}",
     "chatTag": "(แชต)",
     "agents": "agent",
-    "openAsChat": "เปิดเป็นแชต",
-    "openAsTerminal": "เปิดเป็น terminal",
     "openIn": "เปิดใน",
     "surfaceChat": "แชต",
     "surfaceTerminal": "terminal"
@@ -28084,6 +28123,7 @@
       "watchTimedOut": "Orca หยุดติดตามการรันนี้หลังผ่านไป 6 ชั่วโมงโดยไม่มีสัญญาณว่าเสร็จ",
       "wslDistroStopped": "WSL distro {{distro}} หยุดอยู่ การรันตามกำหนดเวลานี้จึงไม่ได้เริ่ม distro เริ่ม distro หรือใช้ รันตอนนี้ การรันครั้งต่อไปจะทำงานเมื่อ distro ทำงานอยู่",
       "wslBridgeOffline": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca",
+      "wslBridgeOfflineDrive": "โปรเจกต์บนไดรฟ์ Windows ที่เปิดผ่าน {{distro}} ออฟไลน์อยู่ เปิดที่ path ไดรฟ์ Windows ของโปรเจกต์ หรือนำออกจาก Orca",
       "projectSetupState": {
         "notSetUp": "โปรเจกต์ไม่ได้ตั้งค่าบน host ของระบบอัตโนมัติที่เลือก",
         "settingUp": "โปรเจกต์ยังกำลังตั้งค่าบน host ของระบบอัตโนมัติที่เลือก",
@@ -28611,14 +28651,14 @@
     "row": {
       "deleteTitle": "ลบ {{name}} ไหม",
       "deleteDescription": "โฟลเดอร์ยังอยู่ที่ {{path}} พร้อม soul และความจำ",
-      "deleteConfirm": "ลบ bot",
+      "deleteConfirm": "ลบบอต",
       "rename": "เปลี่ยนชื่อ",
-      "resume": "ทำงาน bot ต่อ",
-      "pause": "หยุด bot ชั่วคราว",
+      "resume": "ทำงานบอตต่อ",
+      "pause": "หยุดบอตชั่วคราว",
       "copyPath": "คัดลอกพาธ",
       "markRead": "ทำเครื่องหมายว่าอ่านแล้ว",
       "markUnread": "ทำเครื่องหมายว่ายังไม่อ่าน",
-      "delete": "ลบ bot",
+      "delete": "ลบบอต",
       "paused": "หยุดชั่วคราว",
       "reading": "กำลังอ่านข้อความ",
       "replying": "กำลังตอบกลับ",
@@ -28628,7 +28668,7 @@
       "waitingFor": "กำลังรอ {{label}}",
       "waitingForUntil": "กำลังรอ {{label}} · จนถึง {{time}}",
       "waitingCount": "กำลังรอ {{count}} เหตุการณ์",
-      "settings": "การตั้งค่า bot…",
+      "settings": "การตั้งค่าบอต…",
       "share": "แชร์…",
       "disconnected": "ตัดการเชื่อมต่อแล้ว",
       "connecting": "กำลังเชื่อมต่อ…",
@@ -28639,17 +28679,17 @@
       "agentClaude": "Claude Code",
       "hostUnreachable": "เข้าถึง {{host}} ไม่ได้",
       "hostUpdate": "อัปเดต Orca บน {{host}}",
-      "hostNoBots": "Orca บน {{host}} ยังรัน bot ไม่ได้",
-      "defaultHostAsleep": "host เริ่มต้น {{host}} หลับอยู่ เลือกเพื่อปลุกและสร้าง bot ที่นั่น",
-      "defaultHostNoBots": "Orca บน host เริ่มต้น {{host}} ยังรัน bot ไม่ได้",
-      "defaultHostNotConnected": "host เริ่มต้น {{host}} ไม่ได้เชื่อมต่อ เชื่อมต่อเพื่อสร้าง bot ที่นั่น",
+      "hostNoBots": "Orca บน {{host}} ยังรันบอตไม่ได้",
+      "defaultHostAsleep": "host เริ่มต้น {{host}} หลับอยู่ เลือกเพื่อปลุกและสร้างบอตที่นั่น",
+      "defaultHostNoBots": "Orca บน host เริ่มต้น {{host}} ยังรันบอตไม่ได้",
+      "defaultHostNotConnected": "host เริ่มต้น {{host}} ไม่ได้เชื่อมต่อ เชื่อมต่อเพื่อสร้างบอตที่นั่น",
       "hostNeedsServer": "ต้องใช้เซิร์ฟเวอร์ Orca",
-      "hostNeedsServerHint": "ตั้งค่าเซิร์ฟเวอร์ Orca บน {{host}} ที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล เพื่อรัน bot",
+      "hostNeedsServerHint": "ตั้งค่าเซิร์ฟเวอร์ Orca บน {{host}} ที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล เพื่อรันบอต",
       "hostAs": "ในชื่อ {{account}}",
       "hostReconnect": "เชื่อมต่อใหม่",
       "hostReconnecting": "กำลังเชื่อมต่อใหม่…",
       "hostUpdateAction": "อัปเดต",
-      "namePlaceholder": "ตั้งชื่อ bot",
+      "namePlaceholder": "ตั้งชื่อบอต",
       "linkProject": "ลิงก์กับโปรเจกต์",
       "removeProject": "นำโปรเจกต์ออก",
       "searchProjects": "ค้นหาโปรเจกต์…",
@@ -28687,7 +28727,7 @@
       "colorGraphite": "แกรไฟต์",
       "colorInk": "หมึก",
       "computer": "host",
-      "computerAccountHint": "ตำแหน่งที่ bot ทำงาน ลงชื่อเข้าใช้ Orca เป็น {{account}}",
+      "computerAccountHint": "ตำแหน่งที่บอตทำงาน ลงชื่อเข้าใช้ Orca เป็น {{account}}",
       "agent": "agent",
       "cancel": "ยกเลิก",
       "openFailed": "สร้าง {{name}} แล้ว แต่ยังเปิดไม่ได้",
@@ -28695,7 +28735,7 @@
       "does": "ทำ",
       "reports": "รายงาน",
       "takesOver": "รับช่วง",
-      "agentsKeepRunning": "agent ของ bot ยังทำงานต่อ",
+      "agentsKeepRunning": "agent ของบอตยังทำงานต่อ",
       "purposeLabel": "ตัวตน",
       "purposePlaceholder": "เป็นใครและทำอะไร",
       "upload": "อัปโหลด",
@@ -28703,7 +28743,7 @@
       "pasteHint": "วางรูปภาพด้วย {{shortcut}}",
       "changePicture": "เปลี่ยนรูปภาพ",
       "validation": {
-        "botsUnavailable": "ใช้ bot ไม่ได้",
+        "botsUnavailable": "ใช้บอตไม่ได้",
         "computerOffline": "ออฟไลน์",
         "findingAgents": "กำลังหา agent…",
         "identityTooLong": "ยาวเกินไป",
@@ -28770,23 +28810,23 @@
       "scrollLeft": "เลื่อนซ้าย · ซ่อน {{amount}}",
       "scrollRight": "เลื่อนขวา · ซ่อน {{amount}}",
       "title": "บอต",
-      "newBot": "bot ใหม่",
+      "newBot": "บอตใหม่",
       "emptyCardTitle": "เพื่อนร่วมทีม AI",
       "emptySkip": "ข้าม",
-      "expand": "ขยาย bot",
-      "collapse": "ยุบ bot",
-      "summary": "{{action}}, bot {{total}} ตัว, ต้องการการตอบกลับ {{attention}}, ยังไม่อ่าน {{unread}}, กำลังทำงาน {{working}}",
-      "new": "bot หรือกลุ่มใหม่",
-      "expandAll": "ขยาย bot ทั้งหมด",
-      "collapseAll": "ยุบ bot ทั้งหมด",
+      "expand": "ขยายบอต",
+      "collapse": "ยุบบอต",
+      "summary": "{{action}}, บอต {{total}} ตัว, ต้องการการตอบกลับ {{attention}}, ยังไม่อ่าน {{unread}}, กำลังทำงาน {{working}}",
+      "new": "บอตหรือกลุ่มใหม่",
+      "expandAll": "ขยายบอตทั้งหมด",
+      "collapseAll": "ยุบบอตทั้งหมด",
       "emptyCardDetail": "มอบหมายงานหรือตั้งเวลางาน",
       "skipHint": "ปิดใช้บอตบนคอมพิวเตอร์เครื่องนี้"
     },
     "errors": {
-      "nameTaken": "มี bot อื่นใช้ชื่อนั้นแล้ว",
+      "nameTaken": "มีบอตอื่นใช้ชื่อนั้นแล้ว",
       "purposeTooLongForHost": "Orca บน {{host}} รับคำอธิบายจุดประสงค์ได้ไม่เกิน 200 อักขระ ย่อให้สั้นลง หรืออัปเดต Orca บน {{host}}",
       "avatarHomeUnreadable": "อ่านรูปภาพที่บันทึกไว้ไม่ได้ เลือกอีกครั้ง",
-      "folderNotOwned": "ยืนยันโฟลเดอร์ของ bot นี้ไม่ได้",
+      "folderNotOwned": "ยืนยันโฟลเดอร์ของบอตนี้ไม่ได้",
       "avatarInvalid": "ใช้รูปภาพนั้นไม่ได้ เลือกรูปภาพ PNG หรือ JPG",
       "avatarTooBusy": "รูปภาพนั้นมีรายละเอียดมากเกินกว่าจะส่ง ลองรูปที่เรียบกว่า",
       "unsavedDrafts": "โฟลเดอร์มีการเปลี่ยนแปลงในตัวแก้ไขที่ยังไม่บันทึก บันทึกหรือปิดก่อน แล้วลบอีกครั้ง"
@@ -28845,7 +28885,7 @@
       "addFailed": "เพิ่ม {{names}} ไม่ได้",
       "removeFailed": "นำคนที่เพิ่มออกไม่ได้",
       "keptOnlyMe": "นำ {{names}} ออกแล้ว",
-      "fullBot": "ไม่ได้เพิ่มใคร: {{names}} จะทำให้เกิน {{count}} คนที่ bot มีได้",
+      "fullBot": "ไม่ได้เพิ่มใคร: {{names}} จะทำให้เกิน {{count}} คนที่บอตมีได้",
       "fullWorkspace": "ไม่ได้เพิ่มใคร: {{names}} จะทำให้เกิน {{count}} คนที่ workspace นี้มีได้",
       "hostAccount": "บัญชีของ {{host}}",
       "caption": "ผู้ที่ถามได้",
@@ -28855,14 +28895,14 @@
     },
     "deepLink": {
       "missing": "บทสนทนานั้นไม่ได้เปิดอยู่บนคอมพิวเตอร์นี้",
-      "unreachable": "ติดต่อ {{hosts}} ไม่ได้ bot อาจอยู่ที่นั่น เปิดลิงก์อีกครั้งเมื่อกลับมาออนไลน์",
-      "pick": "มีคอมพิวเตอร์มากกว่าหนึ่งเครื่องที่มี bot สำหรับลิงก์นี้: {{hosts}} เปิดจากแถบด้านข้าง",
-      "updateNeeded": "อัปเดต Orca บน {{hosts}} เพื่อเปิด bot นี้ที่นี่",
+      "unreachable": "ติดต่อ {{hosts}} ไม่ได้ บอตอาจอยู่ที่นั่น เปิดลิงก์อีกครั้งเมื่อกลับมาออนไลน์",
+      "pick": "มีคอมพิวเตอร์มากกว่าหนึ่งเครื่องที่มีบอตสำหรับลิงก์นี้: {{hosts}} เปิดจากแถบด้านข้าง",
+      "updateNeeded": "อัปเดต Orca บน {{hosts}} เพื่อเปิดบอตนี้ที่นี่",
       "itemMissing": "รายการนั้นไม่อยู่บนคอมพิวเตอร์นี้",
       "itemNotOwner": "งานนี้ติดตามอยู่ใน Orca ของเจ้าของ มีเพียงเจ้าของ agent ที่เปิดได้"
     },
     "chatOpen": {
-      "homeDidNotLoad": "โหลดหน้าหลักของ bot ไม่ได้"
+      "homeDidNotLoad": "โหลดหน้าหลักของบอตไม่ได้"
     },
     "activity": {
       "title": "กิจกรรม",
@@ -28890,8 +28930,8 @@
       "showFewer": "แสดงน้อยลง",
       "moreAgents_one": "agent อีก {{count}} ตัว",
       "moreAgents_other": "agent อีก {{count}} ตัว",
-      "hideBotWorkspaces": "ซ่อน workspace ของ bot",
-      "hideBotWorkspacesAria": "แสดง workspace ที่ bot สร้างหรือรับช่วงไว้ใต้ bot เท่านั้น ไม่แสดงในโปรเจกต์",
+      "hideBotWorkspaces": "ซ่อน workspace ของบอต",
+      "hideBotWorkspacesAria": "แสดง workspace ที่บอตสร้างหรือรับช่วงไว้ใต้บอตเท่านั้น ไม่แสดงในโปรเจกต์",
       "madeBy": "สร้างโดย {{name}}",
       "botHeader": "บอต",
       "moveToProject": "ย้ายไปยังโปรเจกต์",
@@ -28908,14 +28948,14 @@
       "manage": "จัดการ",
       "manageNamed": "จัดการ {{name}}",
       "clearSearch": "ล้างการค้นหา",
-      "slack": "แชตกับ bot จาก channel และข้อความส่วนตัวของ Slack",
-      "discord": "แชตกับ bot จาก channel เธรด และข้อความส่วนตัวของ Discord",
-      "linear": "มอบ issue ให้ bot ด้วยการ @กล่าวถึงหรือมอบหมาย และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน Linear",
-      "github": "มอบงานให้ bot ด้วยการ @กล่าวถึง และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน GitHub",
-      "webhooks": "ให้เครื่องมือหรือสคริปต์ใดก็ได้เริ่ม bot ด้วยคำขอเว็บ ตั้งค่าในแชต",
+      "slack": "แชตกับบอตจาก channel และข้อความส่วนตัวของ Slack",
+      "discord": "แชตกับบอตจาก channel เธรด และข้อความส่วนตัวของ Discord",
+      "linear": "มอบ issue ให้บอตด้วยการ @กล่าวถึงหรือมอบหมาย และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน Linear",
+      "github": "มอบงานให้บอตด้วยการ @กล่าวถึง และเริ่มระบบอัตโนมัติจากเหตุการณ์ใน GitHub",
+      "webhooks": "ให้เครื่องมือหรือสคริปต์ใดก็ได้เริ่มบอตด้วยคำขอเว็บ ตั้งค่าในแชต",
       "addBack": "เพิ่มกลับ",
       "addBackNamed": "เพิ่ม {{name}} กลับ",
-      "google": "ให้ bot ทำงานใน Gmail, Calendar และ Drive และเริ่มระบบอัตโนมัติเมื่อมีอีเมลใหม่",
+      "google": "ให้บอตทำงานใน Gmail, Calendar และ Drive และเริ่มระบบอัตโนมัติเมื่อมีอีเมลใหม่",
       "addOrg": "เพิ่ม org",
       "addWorkspace": "เพิ่ม workspace",
       "finishInBrowser": "ทำให้เสร็จในเบราว์เซอร์",
@@ -28925,8 +28965,8 @@
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
       "needYou_other": "{{count}} รายการรอการตอบกลับ",
       "addAnotherServer": "เพิ่มเซิร์ฟเวอร์อื่น",
-      "telegram": "แชตกับ bot จากกลุ่ม หัวข้อฟอรัม และข้อความส่วนตัวของ Telegram",
-      "lark": "แชตกับ bot จากกลุ่มและข้อความส่วนตัวของ Feishu หรือ Lark",
+      "telegram": "แชตกับบอตจากกลุ่ม หัวข้อฟอรัม และข้อความส่วนตัวของ Telegram",
+      "lark": "แชตกับบอตจากกลุ่มและข้อความส่วนตัวของ Feishu หรือ Lark",
       "title": "ตัวเชื่อมต่อ"
     },
     "files": {
@@ -28937,15 +28977,15 @@
       "resume": "ทำต่อ"
     },
     "chat": {
-      "emptySubtitle": "ถาม {{name}} ได้ทุกเรื่อง bot จะจำสิ่งสำคัญข้ามแชต",
+      "emptySubtitle": "ถาม {{name}} ได้ทุกเรื่อง บอตจะจำสิ่งสำคัญข้ามแชต",
       "nothingToReport": "ไม่มีอะไรให้รายงาน",
       "mentionPaused": "หยุดชั่วคราว",
       "mentionPlaceholder": "ถามอะไรก็ได้, @ หรือ /",
-      "mentionLabel": "bot ที่กล่าวถึง: {{name}}",
-      "mentionMissing": "bot นี้ไม่มีอยู่แล้ว ข้อความนี้จะไม่ถึง",
+      "mentionLabel": "บอตที่กล่าวถึง: {{name}}",
+      "mentionMissing": "บอตนี้ไม่มีอยู่แล้ว ข้อความนี้จะไม่ถึง",
       "mentionStateTitle": "{{name}}: {{why}}",
-      "mentionLabelMissing": "bot ที่กล่าวถึง: {{name}} ไม่มีอยู่แล้ว",
-      "mentionLabelPaused": "bot ที่กล่าวถึง: {{name}} หยุดชั่วคราว",
+      "mentionLabelMissing": "บอตที่กล่าวถึง: {{name}} ไม่มีอยู่แล้ว",
+      "mentionLabelPaused": "บอตที่กล่าวถึง: {{name}} หยุดชั่วคราว",
       "mentionChatClosed": "แชต \"{{chat}}\" ของ {{name}} ปิดแล้ว จึงรับข้อความไม่ได้",
       "mentionChatElsewhere": "แชต \"{{chat}}\" ของ {{name}} ทำงานบนคอมพิวเตอร์อื่นแล้ว จึงรับข้อความจากแชตนี้ไม่ได้",
       "mentionChatNotItsChat": "แชตนั้นไม่ใช่ของ {{name}}",
@@ -28958,9 +28998,9 @@
       "mentionChatsUnreadable": "ตรวจแชตของ {{name}} ไม่ได้",
       "mentionChatUnavailable": "ใช้แชตไม่ได้",
       "mentionChatUnverifiable": "Orca ยืนยันไม่ได้ว่าแชตนี้รับข้อความได้",
-      "mentionLabelChatUnavailable": "bot ที่กล่าวถึง: {{name}} ใช้แชตไม่ได้",
+      "mentionLabelChatUnavailable": "บอตที่กล่าวถึง: {{name}} ใช้แชตไม่ได้",
       "mentionOwnChats": "แชตอื่น",
-      "mentionLabelChat": "bot ที่กล่าวถึง: {{name}} แชต"
+      "mentionLabelChat": "บอตที่กล่าวถึง: {{name}} แชต"
     },
     "newChatWithAgent": "แชตใหม่กับ {{name}} · {{agent}}",
     "agentSwitch": {
@@ -29016,15 +29056,15 @@
         "noMatchDetail": "เพิ่มสมาชิกและแขกใน Linear ของ {{workspace}} ได้ คนอื่นจะได้รับคำตอบสาธารณะให้ขอสิทธิ์จากเจ้าของ"
       },
       "account": {
-        "defaultBot": "bot เริ่มต้นสำหรับคำขอของฉัน",
-        "askEachTime": "ถามว่าจะใช้ bot ใด",
-        "otherComputer": "bot บนคอมพิวเตอร์อื่น",
+        "defaultBot": "บอตเริ่มต้นสำหรับคำขอของฉัน",
+        "askEachTime": "ถามว่าจะใช้บอตใด",
+        "otherComputer": "บอตบนคอมพิวเตอร์อื่น",
         "title": "Linear",
         "description": "บัญชี Linear ในแต่ละ workspace เพื่อให้ Linear รู้ว่าคำขอใดเป็นของเจ้าของบัญชี",
         "linkedAs": "ลิงก์เป็น {{name}} แล้ว",
         "unlink": "เลิกลิงก์",
-        "linkHelp": "หากต้องการลิงก์บัญชี Linear หรือย้ายมาที่นี่จากบัญชี Orca อื่น ให้เชื่อมต่อ Linear จากตัวเชื่อมต่อของ bot",
-        "descriptionOnHost": "ผู้ใช้ Linear ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ {{host}} ยังคงการลงชื่อเข้าใช้ไว้",
+        "linkHelp": "หากต้องการลิงก์บัญชี Linear หรือย้ายมาที่นี่จากบัญชี Orca อื่น ให้เชื่อมต่อ Linear จากตัวเชื่อมต่อของบอต",
+        "descriptionOnHost": "ผู้ใช้ Linear ที่บอตของ {{host}} ทำงานในนามและเป็นเจ้าของ {{host}} ยังคงการลงชื่อเข้าใช้ไว้",
         "reconnect": "เชื่อมต่อใหม่",
         "linkFromApp": "ลิงก์ Linear จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}"
       },
@@ -29045,17 +29085,17 @@
         "refresh": "รีเฟรช"
       },
       "account": {
-        "defaultBot": "bot เริ่มต้นสำหรับคำขอของฉัน",
-        "askEachTime": "ถามว่าจะใช้ bot ใด",
-        "otherComputer": "bot บนคอมพิวเตอร์อื่น",
+        "defaultBot": "บอตเริ่มต้นสำหรับคำขอของฉัน",
+        "askEachTime": "ถามว่าจะใช้บอตใด",
+        "otherComputer": "บอตบนคอมพิวเตอร์อื่น",
         "title": "GitHub",
-        "description": "บัญชี GitHub เพื่อให้ bot รู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
+        "description": "บัญชี GitHub เพื่อให้บอตรู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
         "linked": "ลิงก์กับบัญชี Orca นี้แล้ว",
         "unlink": "เลิกลิงก์",
-        "unlinked": "เพิ่ม GitHub จากตัวเชื่อมต่อของ bot เพื่อลิงก์บัญชี",
-        "descriptionOnHost": "ผู้ใช้ GitHub ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ",
-        "descriptionPlural": "บัญชี GitHub เพื่อให้ bot รู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
-        "descriptionOnHostPlural": "ผู้ใช้ GitHub ที่ bot ของ {{host}} ทำงานในนามและเป็นเจ้าของ",
+        "unlinked": "เพิ่ม GitHub จากตัวเชื่อมต่อของบอตเพื่อลิงก์บัญชี",
+        "descriptionOnHost": "ผู้ใช้ GitHub ที่บอตของ {{host}} ทำงานในนามและเป็นเจ้าของ",
+        "descriptionPlural": "บัญชี GitHub เพื่อให้บอตรู้ว่าความคิดเห็นใดเป็นของเจ้าของบัญชี",
+        "descriptionOnHostPlural": "ผู้ใช้ GitHub ที่บอตของ {{host}} ทำงานในนามและเป็นเจ้าของ",
         "linkedAs": "ลิงก์เป็น {{login}} แล้ว",
         "reconnect": "เชื่อมต่อใหม่",
         "linkFromApp": "ลิงก์ GitHub จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}",
@@ -29145,16 +29185,16 @@
     },
     "accessRequest": {
       "toast": "{{person}} ขอสิทธิ์เข้าถึง {{name}}",
-      "toastMany": "มี {{count}} คนขอสิทธิ์เข้าถึง bot",
+      "toastMany": "มี {{count}} คนขอสิทธิ์เข้าถึงบอต",
       "review": "ตรวจทาน",
       "reviewButton": "ตรวจทาน…",
       "heading": "กำลังขอสิทธิ์เข้าถึง",
       "decline": "ปฏิเสธ",
       "full": "นำใครบางคนออกก่อนเพิ่ม {{person}}",
-      "notOwner": "คำขอนี้สำหรับบัญชี Orca อื่น ลงชื่อเข้าใช้เป็นเจ้าของ bot เพื่อตรวจทาน",
-      "expired": "คำขอนี้ถูกเปิดแล้วหรือหมดอายุแล้ว เปิดการตั้งค่าของ bot เพื่อดูสิ่งที่รออยู่",
+      "notOwner": "คำขอนี้สำหรับบัญชี Orca อื่น ลงชื่อเข้าใช้เป็นเจ้าของบอตเพื่อตรวจทาน",
+      "expired": "คำขอนี้ถูกเปิดแล้วหรือหมดอายุแล้ว เปิดการตั้งค่าของบอตเพื่อดูสิ่งที่รออยู่",
       "failed": "เปิดคำขอนี้ไม่ได้ ตรวจการเชื่อมต่อแล้วลองอีกครั้ง",
-      "notHere": "คำขอนี้สำหรับ bot บนคอมพิวเตอร์อื่น เปิดลิงก์บนคอมพิวเตอร์ที่รัน bot นั้น",
+      "notHere": "คำขอนี้สำหรับบอตบนคอมพิวเตอร์อื่น เปิดลิงก์บนคอมพิวเตอร์ที่รันบอตนั้น",
       "decideFailed": "บันทึกคำตอบไม่ได้ ลองอีกครั้ง"
     },
     "connect": {
@@ -29338,9 +29378,9 @@
         "title": "webhook",
         "starts": "webhook · เริ่ม “{{automation}}”"
       },
-      "theBot": "bot",
-      "fallbackNamed": "webhook “{{automation}}” ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์: การตั้งค่า › bot › {{bot}} › webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอ {{bot}} ที่นี่",
-      "fallback": "webhook นี้ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์ ในการตั้งค่าของ bot ที่ webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอ bot ที่นี่",
+      "theBot": "บอต",
+      "fallbackNamed": "webhook “{{automation}}” ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์: การตั้งค่า › บอต › {{bot}} › webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอ {{bot}} ที่นี่",
+      "fallback": "webhook นี้ใช้งานอยู่ คัดลอก URL ได้จาก Orca บนคอมพิวเตอร์ ในการตั้งค่าของบอตที่ webhook หากต้องการหยุดชั่วคราวหรือลบ ให้ขอบอตที่นี่",
       "copiedNoClear": "ล้างคลิปบอร์ดเมื่อใช้เสร็จ เบราว์เซอร์นี้รับประกันไม่ได้ว่าจะล้างให้",
       "pausedSignedOut": "{{hooks}} · หยุดชั่วคราวขณะออกจากระบบ",
       "copied": "คัดลอกแล้ว"
@@ -29354,7 +29394,7 @@
       "hostOffline": "คอมพิวเตอร์ของ {{bot}} ออฟไลน์",
       "title": "คำแนะนำ",
       "lookNowRunning": "กำลังสำรวจอยู่แล้ว",
-      "lookNowPaused": "เปิด bot เพื่อสำรวจ",
+      "lookNowPaused": "เปิดบอตเพื่อสำรวจ",
       "lookNowFailed": "เริ่มการสำรวจไม่ได้ ลองอีกครั้ง",
       "startFailed": "คำแนะนำนั้นไม่อยู่ในรายการแล้ว",
       "newSuggestions_one": "คำแนะนำใหม่ {{count}} รายการ · คลิกเพื่อดู",
@@ -29365,11 +29405,11 @@
     },
     "firstScreen": {
       "namesMore": "{{names}} และอีก {{count}} รายการ",
-      "stepCreate": "สร้าง bot",
+      "stepCreate": "สร้างบอต",
       "stepReply": "ข้อความแรก",
       "notSignedInOnHost": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน {{host}}",
-      "notSignedInOnBotComputer": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บนคอมพิวเตอร์ที่รัน bot นี้",
-      "notSignedInOnWindows": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน Windows หากลงชื่อเข้าใช้ภายใน WSL ให้สร้าง bot บน host WSL แทน",
+      "notSignedInOnBotComputer": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บนคอมพิวเตอร์ที่รันบอตนี้",
+      "notSignedInOnWindows": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บน Windows หากลงชื่อเข้าใช้ภายใน WSL ให้สร้างบอตบน host WSL แทน",
       "notSignedInHere": "{{agent}} ยังไม่ได้ลงชื่อเข้าใช้บนคอมพิวเตอร์นี้",
       "projectsReading": "โปรเจกต์: กำลังดูสิ่งที่มีใน Orca…",
       "projectsDone": "ดูโปรเจกต์แล้ว",
@@ -29398,7 +29438,7 @@
       "retryFailed": "ลองอีกครั้งไม่ได้ ลองใหม่ในอีกสักครู่",
       "failed": "ตั้งค่าไม่เสร็จ",
       "tryAgain": "ลองอีกครั้ง",
-      "subtitle": "bot ใหม่ · ใช้ {{agent}}",
+      "subtitle": "บอตใหม่ · ใช้ {{agent}}",
       "reading": "กำลังทำความรู้จักการตั้งค่า…",
       "read": "กำลังทำความรู้จักการตั้งค่า",
       "copied": "คัดลอกแล้ว",
@@ -29426,7 +29466,7 @@
     "groups": {
       "needsYou": "· ต้องการการตอบกลับ",
       "stopCouldNotBeConfirmed": "ยืนยันการหยุดไม่ได้",
-      "useEachBotSNativeSessionForCommands": "ใช้เซสชันของ bot แต่ละตัวสำหรับคำสั่ง",
+      "useEachBotSNativeSessionForCommands": "ใช้เซสชันของบอตแต่ละตัวสำหรับคำสั่ง",
       "attachmentsHostTooOld": "{{host}} ต้องอัปเดตเพื่อแนบไฟล์ในแชตกลุ่ม",
       "attachmentsHostUnreachable": "เชื่อมต่อ {{host}} ไม่ได้ ตรวจสอบว่าออนไลน์และเชื่อมต่ออยู่ แล้วลองอีกครั้ง",
       "loadEarlierMessages": "โหลดข้อความก่อนหน้า",
@@ -29436,19 +29476,19 @@
       "name": "ชื่อ",
       "cancel": "ยกเลิก",
       "saving": "กำลังบันทึก…",
-      "allBots": "bot ทั้งหมด",
+      "allBots": "บอตทั้งหมด",
       "onlyWhenMentioned": "เฉพาะเมื่อถูกกล่าวถึง",
       "stopValue": "หยุด {{value0}}",
       "replyToValue": "ตอบกลับ {{value0}}",
       "manageMembersMenu": "จัดการสมาชิก…",
       "removingDefault": "การนำ {{name}} ออกจะเปลี่ยน การตอบกลับ เป็น เฉพาะเมื่อถูกกล่าวถึง",
-      "unavailableBot": "bot ที่ใช้ไม่ได้",
-      "allBotsCount": "bot ทั้งหมด · {{count}}",
+      "unavailableBot": "บอตที่ใช้ไม่ได้",
+      "allBotsCount": "บอตทั้งหมด · {{count}}",
       "mentionedCount": "กล่าวถึง {{count}} ตัว",
       "correctMention": "แก้การกล่าวถึง",
       "memberRemoved": "นำสมาชิกออกแล้ว",
-      "composerPlaceholder": "ส่งข้อความถึงกลุ่ม @ เพื่อกล่าวถึง bot",
-      "startAConversationWithThisGroupMentionBots": "เริ่มบทสนทนากับกลุ่มนี้ กล่าวถึง bot ด้วย @ชื่อ หรือ @everyone",
+      "composerPlaceholder": "ส่งข้อความถึงกลุ่ม @ เพื่อกล่าวถึงบอต",
+      "startAConversationWithThisGroupMentionBots": "เริ่มบทสนทนากับกลุ่มนี้ กล่าวถึงบอตด้วย @ชื่อ หรือ @everyone",
       "repliesValue": "การตอบกลับ: {{value0}}",
       "repliesPrefix": "การตอบกลับ:",
       "whoAnswers": "ผู้ตอบโดยค่าเริ่มต้น",
@@ -29459,24 +29499,24 @@
       "handoffsPaused": "หยุดชั่วคราวหลังส่งต่อ {{count}} ครั้ง ตอบกลับเพื่อทำต่อ",
       "peerReplyRead": "{{reader}} อ่านคำตอบของ {{peer}} แล้ว",
       "deleteTitle": "ลบ {{name}} ไหม",
-      "deleteDescription": "bot ในกลุ่มจะไม่ถูกลบ",
+      "deleteDescription": "บอตในกลุ่มจะไม่ถูกลบ",
       "deleteConfirm": "ลบกลุ่ม",
       "deleteGroupMenu": "ลบกลุ่ม…",
       "deleteGroup": "ลบกลุ่ม",
       "create": "สร้าง",
-      "dialogDescription": "bot ในกลุ่มใช้ห้องเดียวกัน",
+      "dialogDescription": "บอตในกลุ่มใช้ห้องเดียวกัน",
       "members": "สมาชิก",
       "you": "ผู้ใช้",
       "namePlaceholder": "ตั้งชื่อกลุ่ม",
       "useSuggestion": "ใช้ “{{name}}”",
       "picked": "เลือก {{count}} ตัว",
-      "filter": "กรอง bot",
-      "pickTwo": "เลือก bot 2 ตัวขึ้นไป",
-      "sameComputer": "bot ในกลุ่มต้องอยู่บนคอมพิวเตอร์เดียวกัน",
-      "pairedComputersOnly": "กลุ่มเพิ่ม bot ได้เฉพาะจากคอมพิวเตอร์ที่จับคู่",
+      "filter": "กรองบอต",
+      "pickTwo": "เลือกบอต 2 ตัวขึ้นไป",
+      "sameComputer": "บอตในกลุ่มต้องอยู่บนคอมพิวเตอร์เดียวกัน",
+      "pairedComputersOnly": "กลุ่มเพิ่มบอตได้เฉพาะจากคอมพิวเตอร์ที่จับคู่",
       "relayedWslUnsupported": "บอตบน host WSL ของคอมพิวเตอร์อื่นอยู่ในกลุ่มได้เฉพาะกับบอตบน host เดียวกันเท่านั้น",
-      "needsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
-      "pickLocalBot": "เลือก bot บนคอมพิวเตอร์นี้",
+      "needsLocalBot": "กลุ่มนี้ต้องมีบอตอย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
+      "pickLocalBot": "เลือกบอตบนคอมพิวเตอร์นี้",
       "thisComputer": "คอมพิวเตอร์เครื่องนี้",
       "remoteNeedsChat": "เปิดแชตกับ {{name}} หนึ่งครั้ง แล้วเพิ่มเข้ากลุ่ม",
       "remoteReplied": "ตอบกลับบน {{computer}}",
@@ -29497,7 +29537,7 @@
       "suggestMore": "{{a}}, {{b}} และอีก {{count}} ตัว",
       "save": "บันทึก",
       "tabKey": "แท็บ",
-      "pickOne": "เลือก bot",
+      "pickOne": "เลือกบอต",
       "newThread": "เธรดใหม่ใน {{name}}",
       "newThreadHint": "เริ่มใหม่",
       "newThreadTab": "เธรดใหม่",
@@ -29512,7 +29552,7 @@
         "filterEverywhere": "ทุกที่",
         "allClearInGroup": "ไม่มีอะไรใน {{group}} ที่ต้องการการตอบกลับ",
         "showEverywhere": "แสดงทุกที่",
-        "sourceBotSettings": "การตั้งค่า bot"
+        "sourceBotSettings": "การตั้งค่าบอต"
       },
       "panel": {
         "membersMore": "สมาชิก: {{names}} และอีก {{count}} ตัว",
@@ -29520,7 +29560,7 @@
         "settings": "การตั้งค่ากลุ่ม…",
         "members": "สมาชิก",
         "membersCount": "สมาชิก {{count}}",
-        "noMembers": "ไม่มี bot ในกลุ่มนี้"
+        "noMembers": "ไม่มีบอตในกลุ่มนี้"
       },
       "deliveryUnconfirmed": "ยังไม่ยืนยันการส่ง",
       "starting": "กำลังเริ่ม…",
@@ -29528,7 +29568,7 @@
       "continuedInNextMessage": "ต่อในข้อความถัดไป",
       "renameThreadNeedsHostUpdate": "อัปเดต Orca บน {{host}} เพื่อเปลี่ยนชื่อเธรด",
       "claimWindowFailed": "เพิ่มกลุ่มนี้ไปยังหน้าต่างนี้ไม่ได้",
-      "needsTwo": "สร้างบอตอย่างน้อยสองตัวเพื่อเริ่มกลุ่ม"
+      "needsTwoBots": "กลุ่มต้องมีบอตอย่างน้อยสองตัว"
     },
     "google": {
       "file": {
@@ -29537,24 +29577,24 @@
       "appAdded": "เพิ่มแอป Google ของทีมแล้ว",
       "disconnect": {
         "title": "ยกเลิกการเชื่อมต่อ {{email}} ไหม",
-        "revokeNote": "bot จะหยุดใช้บัญชีนี้ที่นี่ และ Google จะยกเลิกสิทธิ์ของ Orca ทุกที่ที่เคยอนุญาต",
-        "removeNote": "bot จะหยุดใช้บัญชีนี้ที่นี่ การตั้งค่า bot ยังอยู่ จึงเปิดอีกครั้งได้ด้วย เชื่อมต่อ Google",
+        "revokeNote": "บอตจะหยุดใช้บัญชีนี้ที่นี่ และ Google จะยกเลิกสิทธิ์ของ Orca ทุกที่ที่เคยอนุญาต",
+        "removeNote": "บอตจะหยุดใช้บัญชีนี้ที่นี่ การตั้งค่าบอตยังอยู่ จึงเปิดอีกครั้งได้ด้วย เชื่อมต่อ Google",
         "confirm": "ตัดการเชื่อมต่อ",
         "remove": "นำออกจากคอมพิวเตอร์นี้",
         "revoke": "นำออกและเพิกถอนที่ Google",
         "promotes": "{{email}} จะเป็นค่าเริ่มต้น",
-        "removeOneNote": "bot จะหยุดใช้บัญชีนี้ที่นี่"
+        "removeOneNote": "บอตจะหยุดใช้บัญชีนี้ที่นี่"
       },
       "thisComputer": "คอมพิวเตอร์นี้",
-      "description": "ให้ bot ใช้ Gmail, Calendar และ Drive ในนามของเจ้าของบัญชี การลงชื่อเข้าใช้ Google จะอยู่บน {{host}}",
+      "description": "ให้บอตใช้ Gmail, Calendar และ Drive ในนามของเจ้าของบัญชี การลงชื่อเข้าใช้ Google จะอยู่บน {{host}}",
       "updateServer": "อัปเดตเซิร์ฟเวอร์นี้เพื่อเชื่อมต่อ Google",
       "retry": "ลองอีกครั้ง",
       "onFor": "เปิดสำหรับ {{bots}}",
-      "turnOnForBot": "เปิด Google ให้ bot จากตัวเชื่อมต่อของ bot",
+      "turnOnForBot": "เปิด Google ให้บอตจากตัวเชื่อมต่อของบอต",
       "add": {
         "title": "เพิ่มบริการ Google",
-        "allOn": "bot ใช้บริการได้ครบทุกบริการแล้ว",
-        "note": "ลงชื่อเข้าใช้อีกครั้งเพื่อให้ bot ใช้ได้ {{have}} จะยังทำงานระหว่างนั้น",
+        "allOn": "บอตใช้บริการได้ครบทุกบริการแล้ว",
+        "note": "ลงชื่อเข้าใช้อีกครั้งเพื่อให้บอตใช้ได้ {{have}} จะยังทำงานระหว่างนั้น",
         "turnOn": "หากตั้งค่าแอป Google ของทีมไว้ ให้เปิดบริการใหม่สำหรับทีม",
         "openGoogle": "เปิด Google",
         "signIn": "ลงชื่อเข้าใช้อีกครั้ง สิ่งที่ยังปิดอยู่สำหรับทีมจะมีปุ่ม เปิด",
@@ -29575,7 +29615,7 @@
         "selfNote": "แอป Google ของตัวเอง",
         "continue": "ดำเนินการต่อ"
       },
-      "connectDescription": "ให้ bot เข้าถึง Gmail, Calendar และ Drive การลงชื่อเข้าใช้จะอยู่บน {{host}}",
+      "connectDescription": "ให้บอตเข้าถึง Gmail, Calendar และ Drive การลงชื่อเข้าใช้จะอยู่บน {{host}}",
       "links": {
         "homePage": "หน้าหลักของแอปพลิเคชัน",
         "privacyPolicy": "ลิงก์นโยบายความเป็นส่วนตัวของแอปพลิเคชัน",
@@ -29585,7 +29625,7 @@
       },
       "setUp": "ตั้งค่า Google",
       "setUpOpens": "เปิดแชตของ {{bot}}",
-      "createBotToSetUp": "bot ใหม่",
+      "createBotToSetUp": "บอตใหม่",
       "defaultBadge": "ค่าเริ่มต้น",
       "setDefault": "ตั้งเป็นค่าเริ่มต้น",
       "accountActions": "การดำเนินการของ {{email}}",
@@ -29727,35 +29767,35 @@
       "importSetupFile": "นำเข้าไฟล์การตั้งค่า"
     },
     "import": {
-      "nudgeOne": "พบ bot ใน {{app}}",
-      "nudgeMany": "พบ bot {{count}} ตัวใน {{app}}",
+      "nudgeOne": "พบบอตใน {{app}}",
+      "nudgeMany": "พบบอต {{count}} ตัวใน {{app}}",
       "nudgeActionOne": "ย้ายมา",
       "nudgeActionMany": "ย้ายมาหนึ่งตัว",
       "nudgeDismiss": "ไม่ต้องแสดงอีก",
       "updateDraft": "ย้ายสิ่งที่ใหม่จาก {{name}} ใน {{app}} มา",
       "title": "นำเข้าจากแอปอื่น",
-      "description": "bot ใหม่จะอ่าน bot เดิมแล้วตั้งค่าตัวเอง",
-      "exportDescription": "ขอให้ bot เดิมทำสำเนาของตัวเอง แล้วให้สำเนานั้นกับ bot ใหม่",
-      "importedBefore": "{{bot}} มาจาก bot นี้",
+      "description": "บอตใหม่จะอ่านบอตเดิมแล้วตั้งค่าตัวเอง",
+      "exportDescription": "ขอให้บอตเดิมทำสำเนาของตัวเอง แล้วให้สำเนานั้นกับบอตใหม่",
+      "importedBefore": "{{bot}} มาจากบอตนี้",
       "update": "อัปเดต {{bot}}",
       "copyMessage": "คัดลอกข้อความ",
       "copyFailed": "คัดลอกข้อความไม่สำเร็จ",
       "dropHint": "วางที่นี่ หรือ",
       "chooseFolder": "เลือกโฟลเดอร์…",
-      "replyPlaceholder": "วางคำตอบของ bot หากมี",
+      "replyPlaceholder": "วางคำตอบของบอตหากมี",
       "importedAs": "เคยนำเข้าเป็น {{bot}}",
       "defaultProfile": "โปรไฟล์เริ่มต้น",
       "profile": "profile โปรไฟล์",
       "agent": "agent",
-      "noneFoundNote": "ไม่พบ bot ใน OpenClaw (~/.openclaw), Hermes (~/.hermes) หรือ OpenBot",
+      "noneFoundNote": "ไม่พบบอตใน OpenClaw (~/.openclaw), Hermes (~/.hermes) หรือ OpenBot",
       "menu": "นำเข้าจากแอปอื่น…",
-      "exportNotOnServer": "โฟลเดอร์ส่งออกบนคอมพิวเตอร์นี้ยังไปที่ {{host}} ไม่ได้ คัดลอกโฟลเดอร์ไปที่ {{host}} หรือสร้าง bot ที่นี่",
-      "nameAnother": "ตั้งชื่อ bot ใหม่",
+      "exportNotOnServer": "โฟลเดอร์ส่งออกบนคอมพิวเตอร์นี้ยังไปที่ {{host}} ไม่ได้ คัดลอกโฟลเดอร์ไปที่ {{host}} หรือสร้างบอตที่นี่",
+      "nameAnother": "ตั้งชื่อบอตใหม่",
       "removePath": "นำ {{name}} ออก",
-      "sendStep": "ส่งข้อความนี้ถึง bot เดิม",
+      "sendStep": "ส่งข้อความนี้ถึงบอตเดิม",
       "copied": "คัดลอกแล้ว",
-      "addStep": "เพิ่มโฟลเดอร์ที่ bot สร้าง",
-      "replyLabel": "คำตอบของ bot",
+      "addStep": "เพิ่มโฟลเดอร์ที่บอตสร้าง",
+      "replyLabel": "คำตอบของบอต",
       "rowDetail": "{{app}} {{kind}}",
       "titleFrom": "นำเข้าจาก {{source}}",
       "import": "นำเข้า",
@@ -29778,10 +29818,10 @@
         "rejectedLine": "Composio ไม่รับ key ที่บันทึกไว้แล้ว วาง key ใหม่",
         "line": "Composio key · ลงท้ายด้วย {{hint}}",
         "lineNoHint": "key ของ Composio",
-        "purpose": "key ของโปรเจกต์ Composio ให้ bot ใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บนคอมพิวเตอร์นี้ bot ไม่เห็น key",
+        "purpose": "key ของโปรเจกต์ Composio ให้บอตใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บนคอมพิวเตอร์นี้ บอตไม่เห็น key",
         "getKey": "รับ key",
         "change": "เปลี่ยน",
-        "purposeOnHost": "key ของโปรเจกต์ Composio ให้ bot บน {{host}} ใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บน {{host}} bot ไม่เห็น key",
+        "purposeOnHost": "key ของโปรเจกต์ Composio ให้บอตบน {{host}} ใช้แอปที่เชื่อมต่อไว้ที่นั่น key จะอยู่บน {{host}} บอตไม่เห็น key",
         "changeKey": "เปลี่ยน key"
       },
       "card": {
@@ -29804,7 +29844,7 @@
         "connectKeyNote": "เปิด Composio เพื่อกรอก API key ของ {{app}} Composio เก็บไว้ ไม่ใช่ Orca",
         "goneHeading": "ต้องตั้งค่า",
         "goneTitle": "ตอนนี้ {{bot}} ใช้ {{app}} ไม่ได้",
-        "goneDetail": "ตั้งค่าอีกครั้งจากเครื่องมือของ bot"
+        "goneDetail": "ตั้งค่าอีกครั้งจากเครื่องมือของบอต"
       },
       "connecting": "กำลังรอให้ลงชื่อเข้าใช้ในเบราว์เซอร์ให้เสร็จ",
       "openAgain": "เปิดอีกครั้ง",
@@ -29842,12 +29882,12 @@
         "byHand": "ตั้งค่าเอง",
         "done": "✓ ตั้งค่าแล้ว",
         "chosenByHand": "กำลังทำใน Composio",
-        "oneAddressNote": "Orca จะเปิด {{trigger}} สำหรับการลงชื่อเข้าใช้นี้ เหตุการณ์ของโปรเจกต์ Composio จะมาที่ Orca ที่ที่อยู่เดียว และส่งต่อไปยัง bot ที่เกี่ยวข้อง"
+        "oneAddressNote": "Orca จะเปิด {{trigger}} สำหรับการลงชื่อเข้าใช้นี้ เหตุการณ์ของโปรเจกต์ Composio จะมาที่ Orca ที่ที่อยู่เดียว และส่งต่อไปยังบอตที่เกี่ยวข้อง"
       },
       "removeKey": {
         "title": "นำ key ของ Composio ออกไหม",
-        "description": "bot จะเสียแอปของ Composio การลงชื่อเข้าใช้แอปยังอยู่ที่ Composio",
-        "alsoEvents": "ปิดเหตุการณ์ของ Composio ด้วย (trigger ของ bot ทุกตัวและที่อยู่รับเหตุการณ์ของโปรเจกต์)"
+        "description": "บอตจะเสียแอปของ Composio การลงชื่อเข้าใช้แอปยังอยู่ที่ Composio",
+        "alsoEvents": "ปิดเหตุการณ์ของ Composio ด้วย (trigger ของบอตทุกตัวและที่อยู่รับเหตุการณ์ของโปรเจกต์)"
       },
       "setUpSteps": {
         "developerApp": "สร้างแอปนักพัฒนาบนเว็บไซต์นักพัฒนาของ {{app}} หน้า {{app}} ของ Composio อธิบายวิธีไว้",
@@ -29897,8 +29937,8 @@
     },
     "templates": {
       "browse": "เรียกดูเทมเพลต",
-      "title": "เทมเพลต bot",
-      "blank": "bot เปล่า",
+      "title": "เทมเพลตบอต",
+      "blank": "บอตเปล่า",
       "close": "ปิด",
       "comesWith": "มาพร้อม",
       "comesWithHelp": "เกี่ยวกับกำหนดเวลาและการตั้งค่าของเทมเพลต",
@@ -29916,8 +29956,8 @@
       "useNamed": "ใช้ {{name}}",
       "use": "ใช้",
       "noMatch": "ไม่มีเทมเพลตที่ตรงกับ “{{query}}”",
-      "noMatchLine": "เริ่ม bot เปล่าแล้วบอกจุดประสงค์ในแชตแรก",
-      "blankFor": "bot เปล่าสำหรับ “{{query}}”",
+      "noMatchLine": "เริ่มบอตเปล่าแล้วบอกจุดประสงค์ในแชตแรก",
+      "blankFor": "บอตเปล่าสำหรับ “{{query}}”",
       "clearSearch": "ล้างการค้นหา",
       "closeTooltip": "ปิด · Esc",
       "fromLink": "จากลิงก์",
@@ -29934,7 +29974,7 @@
         "ops": "ปฏิบัติการ",
         "personal": "ผู้ช่วยส่วนตัว"
       },
-      "paletteLine": "เทมเพลต bot",
+      "paletteLine": "เทมเพลตบอต",
       "pr-review": {
         "name": "review pull request",
         "line": "review pull request ที่ถูกขอให้ review และแสดงรายการการเปลี่ยนแปลงที่เสี่ยง",
@@ -29954,7 +29994,7 @@
       "bug-investigation": {
         "name": "ตรวจสอบบั๊ก",
         "line": "จำลองบั๊กที่รายงานและหาจุดเริ่มต้น",
-        "firstChat": "ให้รายงานบั๊กหรือลิงก์ issue แล้ว bot จะเริ่ม agent ใน workspace ใหม่ที่จดวิธีจำลองบั๊ก แล้วรายงานสาเหตุ จะเขียนการแก้ไขหลังได้รับความเห็นชอบเท่านั้น",
+        "firstChat": "ให้รายงานบั๊กหรือลิงก์ issue แล้วบอตจะเริ่ม agent ใน workspace ใหม่ที่จดวิธีจำลองบั๊ก แล้วรายงานสาเหตุ จะเขียนการแก้ไขหลังได้รับความเห็นชอบเท่านั้น",
         "watches": "รายงานบั๊กที่ส่งให้ และ issue ใน Linear ที่ได้รับมอบหมาย",
         "does": "จำลองบั๊กใน workspace ใหม่ หาจุดเริ่มต้น และเสนอการแก้ไข",
         "reports": "ที่นี่ เมื่อจำลองบั๊กได้และพบสาเหตุ",
@@ -30061,7 +30101,7 @@
         "does": "ร่างบันทึกประจำรุ่นสำหรับผู้ใช้เป็นสามกลุ่ม: ใหม่ แก้ไข เปลี่ยนแปลง",
         "reports": "ที่นี่ เมื่อขอ",
         "example1": "ร่างสำหรับ 1.5: ใหม่ 4 แก้ไข 9 เปลี่ยนแปลง 2",
-        "example2": "การเปลี่ยนแปลงใหญ่ที่สุด: bot แชร์ skill ได้"
+        "example2": "การเปลี่ยนแปลงใหญ่ที่สุด: บอตแชร์ skill ได้"
       },
       "ci-failures": {
         "name": "CI ที่ล้มเหลว",
@@ -30070,7 +30110,7 @@
         "watches": "การรัน check ใน repo ที่เลือก",
         "does": "แยก check ที่ไม่เสถียรออกจากความล้มเหลวจริง อธิบายความล้มเหลวแต่ละรายการ และเก็บรายการ check ที่ไม่เสถียร",
         "reports": "ที่นี่ ทุกวันจันทร์ 9:00 น. และเมื่อ check ล้มเหลว",
-        "needsSetup": "GitHub ยังกรองความล้มเหลวตาม branch ไม่ได้ bot จึงดูทุกความล้มเหลวใน repo และข้ามรายการที่ไม่เกี่ยวข้อง แต่ละรายการใช้หนึ่งรอบ",
+        "needsSetup": "GitHub ยังกรองความล้มเหลวตาม branch ไม่ได้ บอตจึงดูทุกความล้มเหลวใน repo และข้ามรายการที่ไม่เกี่ยวข้อง แต่ละรายการใช้หนึ่งรอบ",
         "example1": "#4130 typecheck: export ที่เปลี่ยนชื่อ ตกหล่นจุดเรียกสองจุด แก้ได้ใน commit เดียว",
         "example2": "ไม่เสถียรที่สุดในสัปดาห์นี้: เทสต์ terminal-resize ล้มเหลว 4 จาก 30 ครั้ง",
         "schedules": {
@@ -30111,7 +30151,7 @@
         "does": "แสดงคำถามที่ยังไม่มีคำตอบพร้อมลิงก์ และระบุว่ารายการใดมี issue ใน Linear แล้ว",
         "reports": "ที่นี่ ทุก 2 ชั่วโมงในวันธรรมดา",
         "example1": "คำถามใหม่ 3 รายการใน #help ตั้งแต่ 11:00 น. เก่าที่สุด: SSH ระยะไกลหลุดบ่อย 2 ชั่วโมง",
-        "example2": "“ส่งออก bot ได้ไหม” มี SUP-212 แล้ว",
+        "example2": "“ส่งออกบอตได้ไหม” มี SUP-212 แล้ว",
         "schedules": {
           "unanswered": {
             "when": "วันธรรมดา ทุก 2 ชั่วโมงตั้งแต่ 9:00 ถึง 17:00",
@@ -30127,7 +30167,7 @@
         "does": "จัดกลุ่มความคิดเห็นเป็นธีมพร้อมคำพูดอ้างอิงและจำนวน และลิงก์ issue ใน Linear ที่มีอยู่",
         "reports": "ที่นี่ ทุกวันจันทร์ 9:00",
         "example1": "ธีมอันดับหนึ่ง: การวางใน terminal บน Windows 7 คน ลิงก์กับ ORC-640",
-        "example2": "ใหม่สัปดาห์นี้: 3 คนขอส่งออก bot",
+        "example2": "ใหม่สัปดาห์นี้: 3 คนขอส่งออกบอต",
         "schedules": {
           "weekly-themes": {
             "when": "ทุกวันจันทร์ 9:00",
@@ -30202,11 +30242,11 @@
       "spec-drafts": {
         "name": "ร่างสเปก",
         "line": "เปลี่ยนการสนทนาเป็นสเปกสั้นๆ ที่แชร์ได้",
-        "firstChat": "ให้เธรด Slack หรือเอกสาร แล้ว bot จะร่างสเปกหนึ่งหน้าและถามเรื่องที่ยังค้างอยู่",
+        "firstChat": "ให้เธรด Slack หรือเอกสาร แล้วบอตจะร่างสเปกหนึ่งหน้าและถามเรื่องที่ยังค้างอยู่",
         "watches": "เธรด Slack และเอกสารที่ส่งให้",
         "does": "ร่างสเปกหนึ่งหน้า: ปัญหา การตัดสินใจ ขอบเขต คำถามที่ยังเปิดอยู่",
         "reports": "ที่นี่ เมื่อขอ",
-        "example1": "ร่าง: “Bot sharing v2” การตัดสินใจ 3 ข้อ คำถามที่ยังเปิดอยู่ 2 ข้อ",
+        "example1": "ร่าง: “การแชร์บอต v2” การตัดสินใจ 3 ข้อ คำถามที่ยังเปิดอยู่ 2 ข้อ",
         "example2": "บันทึกเป็นเอกสารใน Drive แล้ว"
       },
       "backlog-cleanup": {
@@ -30328,33 +30368,33 @@
       }
     },
     "options": {
-      "title": "ตัวเลือก bot",
-      "activeFilters_one": "ตัวเลือก bot (ใช้ตัวกรอง {{count}} รายการ)",
-      "activeFilters_other": "ตัวเลือก bot (ใช้ตัวกรอง {{count}} รายการ)",
+      "title": "ตัวเลือกบอต",
+      "activeFilters_one": "ตัวเลือกบอต (ใช้ตัวกรอง {{count}} รายการ)",
+      "activeFilters_other": "ตัวเลือกบอต (ใช้ตัวกรอง {{count}} รายการ)",
       "sortBy": "เรียงตาม",
       "sortManual": "กำหนดเอง",
       "sortSmart": "กิจกรรม agent",
       "sortRecent": "ล่าสุด",
       "sortName": "ชื่อ",
-      "sortManualDescription": "ลาก bot เพื่อจัดเรียง bot ใหม่จะอยู่ด้านบน",
-      "sortSmartDescription": "bot ที่ต้องการการตอบกลับก่อน แล้วเรียงตามกิจกรรมล่าสุด",
-      "hidePaused": "ซ่อน bot ที่หยุดชั่วคราว",
+      "sortManualDescription": "ลากบอตเพื่อจัดเรียง บอตใหม่จะอยู่ด้านบน",
+      "sortSmartDescription": "บอตที่ต้องการการตอบกลับก่อน แล้วเรียงตามกิจกรรมล่าสุด",
+      "hidePaused": "ซ่อนบอตที่หยุดชั่วคราว",
       "hidePoppedOut": "ซ่อนบอตที่แยกไปหน้าต่างอื่น",
       "hideShared": "ซ่อน agent ที่แชร์",
-      "hideSleepingBots": "ซ่อน bot ที่หลับอยู่",
-      "hideSleepingBotsAria": "ซ่อน bot ที่ไม่มีอะไรทำงาน ไม่ได้รอการตอบกลับ และไม่มีรายการยังไม่อ่าน",
+      "hideSleepingBots": "ซ่อนบอตที่หลับอยู่",
+      "hideSleepingBotsAria": "ซ่อนบอตที่ไม่มีอะไรทำงาน ไม่ได้รอการตอบกลับ และไม่มีรายการยังไม่อ่าน",
       "hideSleepingWorkers": "ซ่อน worker ที่หลับอยู่",
-      "hideSleepingWorkersAria": "ซ่อน workspace ของ worker ของ bot ที่ไม่มีอะไรทำงาน",
-      "noneMatch": "ไม่มี bot ที่ตรงกับตัวกรองเหล่านี้"
+      "hideSleepingWorkersAria": "ซ่อน workspace ของ worker ของบอตที่ไม่มีอะไรทำงาน",
+      "noneMatch": "ไม่มีบอตที่ตรงกับตัวกรองเหล่านี้"
     },
     "share": {
-      "shareBot": "แชร์ bot…",
+      "shareBot": "แชร์บอต…",
       "shareCopy": "ส่งสำเนา…",
       "none": "ไม่มี",
       "noPurpose": "ยังไม่มีจุดประสงค์",
       "updatedAt": "อัปเดตเมื่อ {{date}}",
       "upToDate": "เป็นเวอร์ชันล่าสุดแล้ว",
-      "changedSince": "bot เปลี่ยนไปตั้งแต่",
+      "changedSince": "บอตเปลี่ยนไปตั้งแต่",
       "copied": "คัดลอกแล้ว",
       "linkStatusUnavailable": "ตรวจลิงก์แชร์ไม่ได้",
       "linkNoLongerAvailable": "ลิงก์แชร์นี้ใช้ไม่ได้แล้ว",
@@ -30400,14 +30440,14 @@
       "moreActions": "การดำเนินการอื่นสำหรับ {{name}}",
       "openLink": "เปิดลิงก์ของ {{name}}",
       "loadingLinks": "กำลังโหลดลิงก์ที่แชร์…",
-      "noLinks": "ไม่มีลิงก์ bot แชร์ bot ได้จากการตั้งค่าของ bot",
+      "noLinks": "ไม่มีลิงก์บอต แชร์บอตได้จากการตั้งค่าของบอต",
       "receive": {
         "fromLinkMenu": "จากลิงก์…",
         "fromLink": "จากลิงก์",
         "pasteDescription": "วางลิงก์ที่มีคนแชร์มา",
         "link": "ลิงก์",
         "continue": "ดำเนินการต่อ",
-        "have": "มี bot นี้อยู่แล้ว",
+        "have": "มีบอตนี้อยู่แล้ว",
         "haveDetail": "{{name}} · สร้างเมื่อ {{date}}",
         "open": "เปิด",
         "stopped": "ลิงก์นี้ใช้ไม่ได้แล้ว",
@@ -30447,15 +30487,15 @@
         "allCaption": "แอปทั้งหมดของ Composio",
         "withComposio": "ผ่าน Composio",
         "accountTitle": "เชื่อมต่อบัญชี Composio",
-        "accountThenApp": "ทำครั้งเดียวสำหรับ bot ทุกตัว จากนั้นลงชื่อเข้าใช้ {{app}} ในหน้าของ Composio",
-        "accountThenCatalog": "ทำครั้งเดียวสำหรับ bot ทุกตัว จากนั้นเลือกจากแอปทั้งหมดของ Composio",
-        "keyStored": "เก็บไว้บนคอมพิวเตอร์นี้ bot ไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+        "accountThenApp": "ทำครั้งเดียวสำหรับบอตทุกตัว จากนั้นลงชื่อเข้าใช้ {{app}} ในหน้าของ Composio",
+        "accountThenCatalog": "ทำครั้งเดียวสำหรับบอตทุกตัว จากนั้นเลือกจากแอปทั้งหมดของ Composio",
+        "keyStored": "เก็บไว้บนคอมพิวเตอร์นี้ บอตไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
         "addKey": "เพิ่ม key และทำต่อ",
-        "keyStoredOnHost": "เก็บไว้บน {{host}} bot ไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
+        "keyStoredOnHost": "เก็บไว้บน {{host}} บอตไม่เห็น Composio เก็บการลงชื่อเข้าใช้แอปไว้",
         "signsIn": "ลงชื่อเข้าใช้ผ่านบัญชี Composio",
         "changeKeyTitle": "เปลี่ยน key ของ Composio",
-        "replacesKeyEnding": "แทนที่ key ที่ลงท้ายด้วย {{hint}} สำหรับ bot ทุกตัว",
-        "replacesKey": "แทนที่ key ที่บันทึกไว้สำหรับ bot ทุกตัว",
+        "replacesKeyEnding": "แทนที่ key ที่ลงท้ายด้วย {{hint}} สำหรับบอตทุกตัว",
+        "replacesKey": "แทนที่ key ที่บันทึกไว้สำหรับบอตทุกตัว",
         "newKeyNeeds": "key ใหม่ต้องมี <permission/>",
         "replaceKey": "แทนที่ key และทำต่อ"
       },
@@ -30620,7 +30660,7 @@
       "contextInstructions": "คำสั่ง",
       "contextMcp": "เซิร์ฟเวอร์ MCP ของโปรเจกต์",
       "contextEnabled": "เปิดใช้อยู่",
-      "manageInBotSettings": "จัดการในการตั้งค่า bot",
+      "manageInBotSettings": "จัดการในการตั้งค่าบอต",
       "openProjectSettings": "เปิดการตั้งค่าโปรเจกต์",
       "needYou_one": "{{count}} รายการรอการตอบกลับ",
       "needYou_other": "{{count}} รายการรอการตอบกลับ",
@@ -30658,7 +30698,7 @@
       "whereItRuns": "{{need}} · เปิดในที่ที่ทำงานอยู่",
       "pairedAsk": "{{from}} ต้องการส่งข้อความถึง {{name}}",
       "pairedAskThisServer": "เซิร์ฟเวอร์นี้",
-      "pairedServerAccess": "ให้ agent บน {{server}} ส่งข้อความถึง bot ที่นี่ไหม"
+      "pairedServerAccess": "ให้ agent บน {{server}} ส่งข้อความถึงบอตที่นี่ไหม"
     },
     "upcoming": {
       "empty": "ขอให้ {{name}} ในแชตรันบางอย่างตามกำหนดเวลาหรือเมื่อมีบางอย่างเกิดขึ้น",
@@ -30716,12 +30756,12 @@
       "movedSince": "{{reason}} {{name}} อยู่ในตำแหน่งที่ย้ายไว้",
       "leftMoved": "{{reason}} ตอนนี้ {{name}} อยู่ใต้ {{bot}} ย้ายกลับได้จากเมนูของรายการนั้น",
       "newBotOrigin": "จาก {{name}} จะรับ workspace ไปดูแลเมื่อสร้าง",
-      "title": "ส่ง {{name}} ให้ bot",
+      "title": "ส่ง {{name}} ให้บอต",
       "noAgents": "ไม่มี agent ที่ทำงานอยู่",
-      "oneAgent": "agent ของรายการนี้ยังทำงานต่อและทำงานให้ bot",
-      "agents": "agent {{n}} ตัวของรายการนี้ยังทำงานต่อและทำงานให้ bot",
-      "newBot": "bot ใหม่…",
-      "newBotNote": "ตั้งค่า bot สำหรับ workspace นี้",
+      "oneAgent": "agent ของรายการนี้ยังทำงานต่อและทำงานให้บอต",
+      "agents": "agent {{n}} ตัวของรายการนี้ยังทำงานต่อและทำงานให้บอต",
+      "newBot": "บอตใหม่…",
+      "newBotNote": "ตั้งค่าบอตสำหรับ workspace นี้",
       "pick": "บอต",
       "hasIt": "ดูแลอยู่ตอนนี้",
       "goal": "ควรทำอะไรกับสิ่งนี้",
@@ -30730,28 +30770,28 @@
       "moveNote": "ตอนนี้ {{owner}} ดูแล workspace นี้ การส่งต่อจะย้าย workspace และ agent ของ workspace ไปให้ {{bot}}",
       "moveTo": "ย้ายไปที่ {{bot}}",
       "handOver": "ส่งต่อ",
-      "menu": "ส่งให้ bot…"
+      "menu": "ส่งให้บอต…"
     },
     "palette": {
       "section": "บอต",
       "upNext_one": "คำแนะนำใหม่ {{count}} รายการ",
       "upNext_other": "คำแนะนำใหม่ {{count}} รายการ",
-      "description": "ค้นหา bot แชต terminal workspace งาน การตั้งค่า และการดำเนินการ",
-      "scopedPlaceholder": "ค้นหา bot...",
-      "scopedLabel": "ค้นหา bot",
-      "scopeHint": "พิมพ์ @ เพื่อแสดงเฉพาะ bot",
+      "description": "ค้นหาบอต แชต terminal workspace งาน การตั้งค่า และการดำเนินการ",
+      "scopedPlaceholder": "ค้นหาบอต...",
+      "scopedLabel": "ค้นหาบอต",
+      "scopeHint": "พิมพ์ @ เพื่อแสดงเฉพาะบอต",
       "chip": "บอต",
-      "chipLabel": "bot, แสดงทั้งหมด",
+      "chipLabel": "บอต, แสดงทั้งหมด",
       "searchEverything": "ค้นหา \"{{text}}\" ในทุกอย่าง",
-      "noMatch": "ไม่มี bot ที่ตรงกับ \"{{text}}\"",
-      "noBotsYet": "ยังไม่มี bot",
-      "filtersPaused": "ตัวกรองใช้กับ workspace ไม่ใช่ bot",
+      "noMatch": "ไม่มีบอตที่ตรงกับ \"{{text}}\"",
+      "noBotsYet": "ยังไม่มีบอต",
+      "filtersPaused": "ตัวกรองใช้กับ workspace ไม่ใช่บอต",
       "showEverything": "แสดงทั้งหมด",
       "footerBots": "บอต",
       "matchesPurpose": "ตรงกับจุดประสงค์",
-      "scopedStatus_one": "แสดงเฉพาะ bot พบ {{count}} รายการ",
-      "scopedStatus_other": "แสดงเฉพาะ bot พบ {{count}} รายการ",
-      "sidebarSearchLabel": "ค้นหา bot, workspace และแท็บเบราว์เซอร์"
+      "scopedStatus_one": "แสดงเฉพาะบอต พบ {{count}} รายการ",
+      "scopedStatus_other": "แสดงเฉพาะบอต พบ {{count}} รายการ",
+      "sidebarSearchLabel": "ค้นหาบอต, workspace และแท็บเบราว์เซอร์"
     },
     "settingsPage": {
       "paused": "หยุดชั่วคราว",
@@ -30782,7 +30822,7 @@
         "notRouted": "หน้าของ {{service}} ต้องเปิดในเบราว์เซอร์ของ Orca สำหรับ {{host}} เชื่อมต่อ {{host}} ใหม่ แล้วเริ่มอีกครั้ง"
       },
       "pageUnrouted": "ติดต่อ {{host}} เพื่อเปิดหน้านี้ในเบราว์เซอร์ของเครื่องนั้นไม่ได้ เชื่อมต่อ {{host}} ใหม่ แล้วลองอีกครั้ง",
-      "createBotToConnect": "สร้าง bot บน {{host}} เพื่อเชื่อมต่อสิ่งนี้",
+      "createBotToConnect": "สร้างบอตบน {{host}} เพื่อเชื่อมต่อสิ่งนี้",
       "botWorkspaceUnavailable": "ตอนนี้ workspace ของ agent นี้ไม่พร้อมใช้งานที่นี่ จึงเปิดหน้านี้ในนั้นไม่ได้",
       "signIn": {
         "copyLink": "คัดลอกลิงก์",
@@ -30800,7 +30840,7 @@
         "openBrowserFailed": "เปิดเบราว์เซอร์ไม่ได้ ลองอีกครั้ง"
       },
       "notice": {
-        "notReachingHost": "Slack, Linear และ GitHub ติดต่อ bot บน {{host}} ไม่ได้",
+        "notReachingHost": "Slack, Linear และ GitHub ติดต่อบอตบน {{host}} ไม่ได้",
         "notReaching": "Slack, Linear และ GitHub ติดต่อ {{name}} ไม่ได้",
         "updateNeeded": "อัปเดต Orca บน {{host}} เพื่อตั้งค่าตัวเชื่อมต่อของ {{name}} จากที่นี่",
         "unreachable": "{{host}} ติดต่อ Orca Cloud ไม่ได้",
@@ -30850,7 +30890,7 @@
       "older": "แสดงรายการเก่ากว่า {{count}} รายการ",
       "moreMatches_one": "ตรงกันอีก {{count}} รายการ พิมพ์ชื่อให้ยาวขึ้นเพื่อจำกัดผลลัพธ์",
       "moreMatches_other": "ตรงกันอีก {{count}} รายการ พิมพ์ชื่อให้ยาวขึ้นเพื่อจำกัดผลลัพธ์",
-      "searchFailed": "ค้นหาแชตของ bot นี้ไม่ได้",
+      "searchFailed": "ค้นหาแชตของบอตนี้ไม่ได้",
       "searchRetry": "ลองอีกครั้ง",
       "showMoreWorkers_one": "แสดง worker อีก {{count}} ตัว",
       "showMoreWorkers_other": "แสดง worker อีก {{count}} ตัว",
@@ -30858,7 +30898,7 @@
       "showMoreCount": "แสดงเพิ่มอีก {{count}}",
       "workers": "worker",
       "loading": "กำลังโหลดแชต…",
-      "readFailed": "อ่านแชตของ bot นี้ไม่ได้",
+      "readFailed": "อ่านแชตของบอตนี้ไม่ได้",
       "delete": "ลบแชต",
       "open": "เปิด",
       "actions": "การดำเนินการของแชต",
@@ -30901,17 +30941,17 @@
       "discord": "Discord เชื่อมต่อผ่าน Orca Cloud ลงชื่อเข้าใช้ Orca เพื่อทำต่อ"
     },
     "tabs": {
-      "homeDetail": "แชตหลัก: แชตหลักของ bot ความจำ ระบบอัตโนมัติ และคำขอจากผู้อื่นจะมาที่นี่",
-      "sideDetail": "แชตข้างเคียง: หัวข้อแยกกับ bot นี้",
+      "homeDetail": "แชตหลัก: แชตหลักของบอต ความจำ ระบบอัตโนมัติ และคำขอจากผู้อื่นจะมาที่นี่",
+      "sideDetail": "แชตข้างเคียง: หัวข้อแยกกับบอตนี้",
       "teammateHomeDetail": "แชตหลัก: แชตหลักกับ agent นี้ คำขอและคำตอบของ agent จะมาที่นี่",
       "personHomeDetail": "หน้าหลักของ {{name}}: แชตหลักกับ agent นี้",
       "homeBanner": "เปิดหน้าของ {{name}}",
       "homeTitle": "แชตหลัก"
     },
     "settingsView": {
-      "computerOnHostFoot": "ตัวเชื่อมต่อ เครื่องมือ และไฟล์อยู่บน {{host}} การตั้งค่าสำหรับ bot ทุกตัวของ {{host}} อยู่ที่ การตั้งค่า › bot",
+      "computerOnHostFoot": "ตัวเชื่อมต่อ เครื่องมือ และไฟล์อยู่บน {{host}} การตั้งค่าสำหรับบอตทุกตัวของ {{host}} อยู่ที่ การตั้งค่า › บอต",
       "computerFoot": "ตัวเชื่อมต่อ เครื่องมือ และไฟล์อยู่บนคอมพิวเตอร์นี้",
-      "pairedServer": "เซิร์ฟเวอร์ที่จับคู่ · รันแชต เครื่องมือ และระบบอัตโนมัติของ bot นี้",
+      "pairedServer": "เซิร์ฟเวอร์ที่จับคู่ · รันแชต เครื่องมือ และระบบอัตโนมัติของบอตนี้",
       "orcaAccount": "บัญชี Orca",
       "folder": "โฟลเดอร์",
       "copyPath": "คัดลอกพาธ",
@@ -30920,16 +30960,16 @@
       "soulAndMemory": "soul และความจำ",
       "access": "สิทธิ์เข้าถึง",
       "whoCanAsk": "ผู้ที่ถามได้",
-      "name": "ชื่อ bot",
+      "name": "ชื่อบอต",
       "rename": "เปลี่ยนชื่อ {{name}}",
       "agent": "agent และโมเดล",
       "computer": "คอมพิวเตอร์",
-      "deleteBot": "ลบ bot…",
+      "deleteBot": "ลบบอต…",
       "openAsFile": "เปิดเป็นไฟล์",
       "backToSettings": "กลับไปที่การตั้งค่า",
       "backToItems": "กลับไปที่แชตหลัก",
-      "backToBots": "กลับไปที่ bot",
-      "crumb": "การตั้งค่า bot",
+      "backToBots": "กลับไปที่บอต",
+      "crumb": "การตั้งค่าบอต",
       "sharing": "การแชร์",
       "reading": "กำลังอ่าน {{file}}…",
       "soulLeaveDescription": "เก็บการแก้ไข หรือใช้ไฟล์ตามที่เป็นอยู่ตอนนี้ก่อนออก",
@@ -30960,7 +31000,7 @@
       "sharingOn": "เปิด",
       "project": "โปรเจกต์",
       "standaloneBot": "ไม่มี (แยกเดี่ยว)",
-      "secretGrantDetail": "อนุญาตให้ bot นี้ใช้ secret ของโปรเจกต์นี้ระหว่างการรันที่เจ้าของอนุมัติ"
+      "secretGrantDetail": "อนุญาตให้บอตนี้ใช้ secret ของโปรเจกต์นี้ระหว่างการรันที่เจ้าของอนุมัติ"
     },
     "items": {
       "activity": {
@@ -31099,7 +31139,7 @@
       "link": {
         "fileIsFolder": "{{path}} เป็นโฟลเดอร์",
         "fileOpenFailed": "เปิด {{file}} ไม่ได้",
-        "fileOutside": "{{path}} ไม่ได้อยู่ในโฟลเดอร์ของ bot นี้",
+        "fileOutside": "{{path}} ไม่ได้อยู่ในโฟลเดอร์ของบอตนี้",
         "issue": "issue #{{number}}",
         "notRead": "ยังไม่ได้อ่าน",
         "pr": "PR #{{number}}",
@@ -31153,7 +31193,7 @@
         "cancelAll": "ยกเลิกทั้งหมด",
         "confirm_one": "ยกเลิกรายการที่ค้าง {{count}} รายการไหม",
         "confirm_other": "ยกเลิกรายการที่ค้าง {{count}} รายการไหม",
-        "confirmWhy": "เหตุผลที่ส่งให้ bot: “{{reason}}” จะไม่มีอะไรถูกลบ",
+        "confirmWhy": "เหตุผลที่ส่งให้บอต: “{{reason}}” จะไม่มีอะไรถูกลบ",
         "reason": "ไม่มีกิจกรรมเป็นเวลา {{count}} วัน"
       },
       "status": {
@@ -31251,13 +31291,13 @@
       "commentTextLimit": "ความคิดเห็นรับได้สูงสุด {{max}} ตัวอักษร ย่อให้สั้นลงแล้วลองอีกครั้ง"
     },
     "search": {
-      "open": "ค้นหา bot",
-      "label": "ค้นหา bot",
+      "open": "ค้นหาบอต",
+      "label": "ค้นหาบอต",
       "clear": "ล้างการค้นหา",
       "noMatches": "ไม่พบรายการที่ตรงกัน",
       "pausedMatches_one": "ตรงกัน {{count}} รายการที่หยุดชั่วคราว",
       "pausedMatches_other": "ตรงกัน {{count}} รายการที่หยุดชั่วคราว",
-      "showPaused": "แสดง bot ที่หยุดชั่วคราว",
+      "showPaused": "แสดงบอตที่หยุดชั่วคราว",
       "matchCount_one": "ตรงกัน {{count}} รายการ",
       "matchCount_other": "ตรงกัน {{count}} รายการ",
       "announcement": "{{matches}} {{paused}}"
@@ -31317,29 +31357,29 @@
       "tidyUpTooManyFiled": "การจัดระเบียบครั้งล่าสุดจัดเก็บเกิน {{max}} บรรทัดพร้อมกัน จึงไม่มีอะไรเปลี่ยน",
       "tidyUpChanged": "MEMORY.md เปลี่ยนระหว่างการจัดระเบียบครั้งล่าสุด จึงไม่มีอะไรเปลี่ยน",
       "tidyUpNotApplied": "บันทึกการเปลี่ยนแปลงของการจัดระเบียบครั้งล่าสุดไม่ได้ จึงไม่มีอะไรเปลี่ยน",
-      "toolGone": "bot นี้ไม่มีเครื่องมือนั้นแล้ว",
+      "toolGone": "บอตนี้ไม่มีเครื่องมือนั้นแล้ว",
       "toolDetailsInvalid": "รายละเอียดเครื่องมือไม่ถูกต้อง ตรวจสอบชื่อ URL หรือไฟล์ปฏิบัติการ และค่าต่างๆ",
       "toolDestinationChanged": "ปลายทางของข้อมูลรับรองเปลี่ยนไป กรอกค่าที่บันทึกไว้ใหม่หรือนำแถวออก",
       "toolSavedValueGone": "ค่าที่บันทึกไว้นั้นไม่มีแล้ว กรอกใหม่หรือนำแถวออก",
       "toolValueMissing": "กรอกค่าของแต่ละแถว หรือนำแถวออก",
-      "toolCredentialsUnreadable": "อ่านข้อมูลรับรองเครื่องมือที่ bot บันทึกไว้ไม่ได้ กรอกค่าของเครื่องมือใหม่",
+      "toolCredentialsUnreadable": "อ่านข้อมูลรับรองเครื่องมือที่บอตบันทึกไว้ไม่ได้ กรอกค่าของเครื่องมือใหม่",
       "toolSignInManaged": "Orca ลงชื่อเข้าใช้เครื่องมือนี้ให้ ให้ลงชื่อเข้าใช้หรือออกจากระบบแทน",
-      "toolCredentialsRaced": "ข้อมูลรับรองเครื่องมือของ bot เปลี่ยนใน Orca อื่น ลองอีกครั้ง",
+      "toolCredentialsRaced": "ข้อมูลรับรองเครื่องมือของบอตเปลี่ยนใน Orca อื่น ลองอีกครั้ง",
       "toolSourceManaged": "Orca จัดการเครื่องมือนี้ เปลี่ยนในที่ที่ตั้งค่าไว้",
-      "toolValuesUnmoved": "ยังมีเครื่องมือที่เก็บค่าที่บันทึกไว้ เปิดเครื่องมือของ bot อีกครั้งเพื่อย้ายค่า",
+      "toolValuesUnmoved": "ยังมีเครื่องมือที่เก็บค่าที่บันทึกไว้ เปิดเครื่องมือของบอตอีกครั้งเพื่อย้ายค่า",
       "googleAccountsChanged": "บัญชี Google เปลี่ยนไปตั้งแต่เปิดไว้ ตรวจสอบแล้วบันทึกอีกครั้ง",
       "toolCodexCheckFailed": "Codex ตรวจสอบหรือเชื่อมต่อเครื่องมือไม่ได้ ตรวจสอบการตั้งค่าแล้วลองอีกครั้ง",
       "toolCodexNoThread": "Codex ไม่ได้เริ่มเธรดสำหรับตรวจสอบเครื่องมือ",
       "toolSignInFolderFailed": "เตรียมโฟลเดอร์ลงชื่อเข้าใช้ไม่ได้: {{detail}}",
       "toolClaudePrepareFailed": "เตรียม {{name}} ใน Claude Code ไม่ได้ ตรวจสอบการกำหนดค่าเครื่องมือ",
-      "toolNameTaken": "bot นี้มีเครื่องมือชื่อ {{name}} อยู่แล้ว",
-      "toolNameTakenByAgent": "{{agent}} มีเครื่องมือชื่อ {{name}} อยู่แล้ว ซึ่ง bot นี้ได้รับด้วย เลือกชื่ออื่นด้วย --name",
-      "toolNameTakenByCodexStdio": "Codex มีเครื่องมือชื่อ {{name}} อยู่แล้ว เปลี่ยนชื่อเครื่องมือ {{name}} ของ bot นี้",
+      "toolNameTaken": "บอตนี้มีเครื่องมือชื่อ {{name}} อยู่แล้ว",
+      "toolNameTakenByAgent": "{{agent}} มีเครื่องมือชื่อ {{name}} อยู่แล้ว ซึ่งบอตนี้ได้รับด้วย เลือกชื่ออื่นด้วย --name",
+      "toolNameTakenByCodexStdio": "Codex มีเครื่องมือชื่อ {{name}} อยู่แล้ว เปลี่ยนชื่อเครื่องมือ {{name}} ของบอตนี้",
       "toolNotUpdated": "ไม่ได้อัปเดตเครื่องมือ",
       "toolSignInAddressIncomplete": "วางที่อยู่ทั้งหมดของหน้าที่การลงชื่อเข้าใช้จบลง",
       "toolSignInAddressWrong": "นั่นไม่ใช่ที่อยู่ที่การลงชื่อเข้าใช้นี้จบลง เริ่มใหม่ด้วย เชื่อมต่อ ลงชื่อเข้าใช้ แล้ววางที่อยู่ที่เบราว์เซอร์แสดง",
       "toolSignInEnded": "การลงชื่อเข้าใช้จบลงหรือหมดเวลาแล้ว เริ่มใหม่ด้วย เชื่อมต่อ",
-      "toolNotFound": "bot นี้ไม่มีเครื่องมือชื่อ {{name}}",
+      "toolNotFound": "บอตนี้ไม่มีเครื่องมือชื่อ {{name}}",
       "toolNeedsNoSignIn": "{{name}} ใช้ค่าที่บันทึกไว้และไม่ต้องลงชื่อเข้าใช้",
       "toolSignInAgentUnsupported": "Orca ลงชื่อเข้าใช้ {{name}} ให้เฉพาะ Claude Code และ Codex เพิ่มด้วยค่าสำหรับลงชื่อเข้าใช้แทน",
       "toolCodexNoSignInPage": "Codex ไม่ได้ให้หน้าลงชื่อเข้าใช้สำหรับ {{name}}",
@@ -31347,20 +31387,20 @@
       "toolClaudeNoSignInPage": "Claude ไม่ได้เปิดหน้าลงชื่อเข้าใช้สำหรับ {{name}}",
       "groupMessageIdReused": "ตัวระบุข้อความนี้ถูกใช้ไปแล้ว",
       "groupChangedBeforeSend": "กลุ่มเปลี่ยนไป ตรวจทานสมาชิกปัจจุบันก่อนส่ง",
-      "groupEmptyBeforeSend": "bot ทุกตัวออกจากกลุ่มนี้แล้ว เพิ่ม bot ก่อนส่ง",
+      "groupEmptyBeforeSend": "บอตทุกตัวออกจากกลุ่มนี้แล้ว เพิ่มบอตก่อนส่ง",
       "groupRequestUnverifiable": "ยืนยันคำขอกลุ่มเดิมที่อยู่ในคิวไม่ได้",
       "groupTurnInactive": "คำขอกลุ่มหรือสมาชิกนี้ไม่ได้ใช้งานแล้ว",
-      "groupBotUnavailable": "bot นี้หยุดชั่วคราวหรือไม่พร้อมใช้งาน ไม่ได้แทนที่ด้วย bot อื่น",
-      "groupBotTwice": "เลือก bot แต่ละตัวได้ครั้งเดียว",
-      "groupBotGone": "bot ที่เลือกไว้ไม่พร้อมใช้งานแล้ว",
-      "groupLocalOnly": "ขณะนี้กลุ่มรองรับเฉพาะ bot บนโฮสต์ที่รันในเครื่องนี้",
+      "groupBotUnavailable": "บอตนี้หยุดชั่วคราวหรือไม่พร้อมใช้งาน ไม่ได้แทนที่ด้วยบอตอื่น",
+      "groupBotTwice": "เลือกบอตแต่ละตัวได้ครั้งเดียว",
+      "groupBotGone": "บอตที่เลือกไว้ไม่พร้อมใช้งานแล้ว",
+      "groupLocalOnly": "ขณะนี้กลุ่มรองรับเฉพาะบอตบนโฮสต์ที่รันในเครื่องนี้",
       "groupChanged": "กลุ่มเปลี่ยนไป เปิดกล่องโต้ตอบนี้อีกครั้งแล้วลองใหม่",
       "groupReplierGone": "เลือกสมาชิกปัจจุบันใน การตอบกลับในห้อง",
-      "groupEmptyBeforeThread": "bot ทุกตัวออกจากกลุ่มนี้แล้ว เพิ่ม bot ก่อนเริ่มเธรด",
-      "groupNeedsLocalBot": "กลุ่มนี้ต้องมี bot อย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
+      "groupEmptyBeforeThread": "บอตทุกตัวออกจากกลุ่มนี้แล้ว เพิ่มบอตก่อนเริ่มเธรด",
+      "groupNeedsLocalBot": "กลุ่มนี้ต้องมีบอตอย่างน้อยหนึ่งตัวบนคอมพิวเตอร์นี้",
       "groupNameTaken": "{{name}} อยู่ในกลุ่มนี้แล้ว สมาชิกต้องมีชื่อต่างกันเพื่อให้การกล่าวถึงไม่กำกวม",
-      "groupPostFromHost": "หากต้องการโพสต์ในกลุ่มที่มี bot บนคอมพิวเตอร์อื่น ให้ใช้ {{host}}",
-      "groupPeerTooOld": "อัปเดต Orca บน {{host}} เพื่อเพิ่ม bot ของเครื่องนั้นในกลุ่ม",
+      "groupPostFromHost": "หากต้องการโพสต์ในกลุ่มที่มีบอตบนคอมพิวเตอร์อื่น ให้ใช้ {{host}}",
+      "groupPeerTooOld": "อัปเดต Orca บน {{host}} เพื่อเพิ่มบอตของเครื่องนั้นในกลุ่ม",
       "groupRelayedWslHost": "บอตบน host WSL ของคอมพิวเตอร์อื่นอยู่ในกลุ่มได้เฉพาะกับบอตบน host เดียวกันเท่านั้น",
       "attachmentUnreadable": "อ่าน {{name}} ไม่ได้",
       "attachmentTooLarge": "{{name}} มีขนาดเกิน {{maxMb}} MB",
@@ -31379,8 +31419,8 @@
       "groupImageNotStored": "ข้อความกลุ่มรับได้เฉพาะรูปภาพที่วางหรือแนบไว้",
       "groupAttachmentsUnavailable": "ตอนนี้คอมพิวเตอร์นี้รับไฟล์แนบไม่ได้ ลองส่งอีกครั้งในอีกสักครู่",
       "groupAttachFailed": "แนบไฟล์ไม่ได้ ลองส่งอีกครั้งในอีกสักครู่",
-      "groupMentionAmbiguous": "แก้การกล่าวถึง bot ที่กำกวมก่อนส่ง",
-      "groupMentionUnavailable": "แก้การกล่าวถึง bot ที่ไม่พร้อมใช้งานหรือกำกวมก่อนส่ง",
+      "groupMentionAmbiguous": "แก้การกล่าวถึงบอตที่กำกวมก่อนส่ง",
+      "groupMentionUnavailable": "แก้การกล่าวถึงบอตที่ไม่พร้อมใช้งานหรือกำกวมก่อนส่ง",
       "groupReplierNotMember": "เลือกสมาชิกปัจจุบันของห้องใน การตอบกลับในห้อง",
       "groupMailNeverStarted": "อีเมลนี้ไม่เคยเริ่มรอบการทำงาน",
       "groupRemoteUnreachable": "ติดต่อ {{host}} ไม่ได้ {{detail}}",
@@ -31430,7 +31470,7 @@
       "couldNotFinish": "{{bot}} ทำไม่เสร็จ",
       "turnEnded": "\"{{automation}}\" จบก่อนทำเสร็จ",
       "notDelivered": "\"{{automation}}\" ส่งผลลัพธ์ไม่ได้",
-      "folderMissing": "\"{{automation}}\" เริ่มไม่ได้เพราะไม่มีโฟลเดอร์ของ bot",
+      "folderMissing": "\"{{automation}}\" เริ่มไม่ได้เพราะไม่มีโฟลเดอร์ของบอต",
       "sessionRefused": "\"{{automation}}\" เริ่มไม่ได้",
       "askedYou": "{{bot}} มีคำถาม",
       "accessAsked": "{{person}} ขอใช้ {{bot}}",
@@ -31455,7 +31495,7 @@
       "signInFailure": {
         "unsupported": "ยังไม่รองรับแอปนี้",
         "unavailable": "ติดต่อแอปนี้ไม่ได้ ตรวจสอบที่อยู่แล้วลองอีกครั้ง",
-        "noTool": "bot นี้ไม่มีเครื่องมือนั้นแล้ว",
+        "noTool": "บอตนี้ไม่มีเครื่องมือนั้นแล้ว",
         "desktopOnly": "ลงชื่อเข้าใช้จาก Orca บน {{host}}",
         "denied": "ไม่ได้รับอนุญาตให้เข้าถึง",
         "expired": "การลงชื่อเข้าใช้หมดอายุแล้ว ลองอีกครั้ง",
@@ -31549,7 +31589,7 @@
       "whoCanAsk": {
         "deletedRole": "role ที่ถูกลบ",
         "roleTag": "role ของ Discord",
-        "roleNote": "ทุกคนที่มี {{roles}} ใน {{server}} ถาม {{name}} และใช้เครื่องมือของ bot ได้ การอนุมัติยังต้องมาจาก {{owner}}",
+        "roleNote": "ทุกคนที่มี {{roles}} ใน {{server}} ถาม {{name}} และใช้เครื่องมือของบอตได้ การอนุมัติยังต้องมาจาก {{owner}}",
         "addOneRole": "เพิ่ม 1 role",
         "addSelected": "เพิ่ม {{count}}",
         "searchIn": "ค้นหา role หรือบุคคลของ Discord ใน {{server}}",
@@ -31572,7 +31612,7 @@
         "dmAndFallback": "ข้อความส่วนตัวและค่าสำรอง",
         "linkedAs": "ลิงก์เป็น @{{username}}",
         "globalDefaultLabel": "ค่าเริ่มต้นสำหรับข้อความส่วนตัวและค่าสำรอง",
-        "noBotsInServer": "ไม่มี bot ในเซิร์ฟเวอร์นี้",
+        "noBotsInServer": "ไม่มีบอตในเซิร์ฟเวอร์นี้",
         "yourDefaultHere": "ค่าเริ่มต้นในเซิร์ฟเวอร์นี้",
         "serverDefaultLabel": "ค่าเริ่มต้นใน {{server}}",
         "linkFromApp": "ลิงก์ Discord จาก Orca บนคอมพิวเตอร์ที่จับคู่กับ {{host}}",
@@ -31589,8 +31629,8 @@
         "removeTitle": "นำ {{handle}} ออกไหม",
         "removeNote": "การนำออกจะหยุดงานใหม่จาก Telegram และล้าง token ออกจาก {{host}} แต่จะไม่ลบ {{handle}} ใน Telegram",
         "removeConfirm": "นำออก",
-        "removeFailed": "นำ bot ของ Telegram ออกไม่ได้",
-        "howToAsk": "ส่งข้อความส่วนตัวถึง <code>{{handle}}</code> หรือกล่าวถึงในกลุ่มหรือหัวข้อฟอรัม ตอบกลับข้อความของ bot เพื่อคุยต่อ",
+        "removeFailed": "นำบอตของ Telegram ออกไม่ได้",
+        "howToAsk": "ส่งข้อความส่วนตัวถึง <code>{{handle}}</code> หรือกล่าวถึงในกลุ่มหรือหัวข้อฟอรัม ตอบกลับข้อความของบอตเพื่อคุยต่อ",
         "check": "ตรวจหา",
         "privacyStrip": "ความเป็นส่วนตัวของกลุ่มเปิดอยู่ สำหรับกลุ่ม ให้ปิดใน <code>@BotFather</code> (<code>/setprivacy</code>) หรือตั้ง {{name}} เป็นผู้ดูแลกลุ่ม",
         "retry": "ลองอีกครั้ง",
@@ -31610,7 +31650,7 @@
         "waitingForPairCode": "กำลังรอรหัสจับคู่",
         "diagnosticsCopyFailed": "คัดลอกข้อมูลวินิจฉัยไปยังคลิปบอร์ดไม่ได้",
         "setUpAgain": "ตั้งค่าอีกครั้ง",
-        "credentialsUnreadableDetail": "อ่านข้อมูลรับรอง Telegram ที่บันทึกไว้บน {{host}} ไม่ได้ อาจถูกบันทึกโดย Orca อีกชุดหนึ่ง การตั้งค่าอีกครั้งจะแทนที่ bot ของ Telegram ที่บันทึกไว้สำหรับ agent ทั้งหมดที่นี่",
+        "credentialsUnreadableDetail": "อ่านข้อมูลรับรอง Telegram ที่บันทึกไว้บน {{host}} ไม่ได้ อาจถูกบันทึกโดย Orca อีกชุดหนึ่ง การตั้งค่าอีกครั้งจะแทนที่บอตของ Telegram ที่บันทึกไว้สำหรับ agent ทั้งหมดที่นี่",
         "hostStartFailedDetail": "เริ่ม Telegram บน {{host}} ไม่ได้ ตรวจสอบสิทธิ์ของไฟล์หรือเริ่ม Orca ใหม่"
       },
       "whoCanAsk": {
@@ -31725,13 +31765,15 @@
       "add": "เพิ่มบอตหรือแชตกลุ่ม",
       "delete": "ลบโฟลเดอร์",
       "keep": "ลบ “{{name}}” หรือไม่ บอตและแชตกลุ่มจะกลับไปอยู่ระดับบนสุด บทสนทนาทั้งหมดยังอยู่",
+      "destination": "ย้ายไปไว้ใน",
       "moveInto": "ย้ายรายการที่เลือกไปไว้ใน “{{name}}”",
       "moveCount": "ย้ายรายการที่เลือกไปยังโฟลเดอร์ใหม่ ({{count}})",
-      "explain": "โฟลเดอร์ใช้จัดระเบียบแถบด้านข้างบนอุปกรณ์นี้เท่านั้น",
+      "explain": "เก็บบอตและแชตกลุ่มที่เกี่ยวข้องไว้ด้วยกันในแถบด้านข้าง",
       "name": "ชื่อโฟลเดอร์",
       "conflict": "ชื่อนี้ถูกใช้แล้ว",
       "stale": "ใช้การเปลี่ยนแปลงไม่ได้ เปิดโฟลเดอร์ใหม่แล้วลองอีกครั้ง",
       "moveSelected": "ย้าย ({{count}})",
+      "moveEmpty": "ย้าย",
       "create": "สร้างโฟลเดอร์",
       "noColor": "ไม่มีสี",
       "missing": "ไม่มีโฟลเดอร์ปลายทางแล้ว",
@@ -31744,13 +31786,16 @@
       "formats": "PNG, JPEG หรือ WebP ขนาดไม่เกิน 10 MB",
       "local": "คอมพิวเตอร์เครื่องนี้",
       "find": "ค้นหาบอตและแชตกลุ่ม",
-      "noMatches": "ไม่พบรายการที่ตรงกัน",
       "noMore": "ไม่มีบอตหรือแชตกลุ่มอื่นให้เพิ่ม",
       "move": "ย้ายไปยังโฟลเดอร์",
       "up": "ย้ายขึ้น",
       "down": "ย้ายลง",
       "one": "1 รายการรอการตอบกลับ",
       "many": "{{count}} รายการรอการตอบกลับ",
+      "size_one": "บอต {{count}} ตัว",
+      "items_one": "{{count}} รายการ",
+      "items_other": "{{count}} รายการ",
+      "size_other": "บอต {{count}} ตัว",
       "options": "ตัวเลือกสำหรับ {{name}}",
       "newChat": "แชตกลุ่มใหม่",
       "createMenu": "บอต แชตกลุ่ม หรือโฟลเดอร์ใหม่",
@@ -32143,7 +32188,8 @@
     "updateFailedFallback": "อัปเดตไม่สำเร็จ",
     "machinesCount": "{{count}} เครื่อง",
     "retryFailedCount": "ลองรายการที่ล้มเหลวอีกครั้ง ({{count}})",
-    "updateAllCount": "อัปเดตทั้งหมด ({{count}})"
+    "updateAllCount": "อัปเดตทั้งหมด ({{count}})",
+    "updateAvailable": "มีอัปเดต"
   },
   "backgroundWorkerPaused": {
     "title": "งานเบื้องหลังบางส่วนหยุดชั่วคราวหลังจากขัดข้องซ้ำหลายครั้ง",
@@ -32583,5 +32629,51 @@
   "forms": {
     "required": "ต้องกรอกช่องนี้",
     "port": "ป้อนพอร์ตตั้งแต่ 1 ถึง 65535"
+  },
+  "threads": {
+    "untitled": "เธรดใหม่",
+    "error": "เริ่มเธรดไม่ได้",
+    "reopenError": "เปิดเธรดอีกครั้งไม่ได้",
+    "new": "เธรดใหม่",
+    "title": "เธรด",
+    "expand": "ขยายเธรด",
+    "collapse": "ยุบเธรด",
+    "reopen": "เปิดเธรดอีกครั้ง",
+    "markDone": "ทำเครื่องหมายว่าเสร็จแล้ว",
+    "delete": "ลบเธรด",
+    "deleteTitle": "ลบเธรด “{{title}}” หรือไม่",
+    "deleteClosed": "การดำเนินการนี้จะนำเธรดออกจากแถบด้านข้าง เซสชันที่บันทึกไว้และไฟล์ใน workspace จะยังอยู่",
+    "deleteOpen": "การดำเนินการนี้จะปิดบานหน้าต่าง หยุด agent ที่ทำงานอยู่ และนำเธรดออกจากแถบด้านข้าง เซสชันที่บันทึกไว้และไฟล์ใน workspace จะยังอยู่",
+    "changed": "เธรดมีการเปลี่ยนแปลง ลองอีกครั้ง",
+    "stopUnconfirmed": "ยืนยันไม่ได้ว่า agent หยุดแล้ว ลอง ลบเธรด อีกครั้ง",
+    "closeError": "ปิดเธรดไม่ได้",
+    "deleteError": "ลบเธรดไม่ได้",
+    "doneError": "บันทึกสถานะเธรดไม่ได้",
+    "closed": "ปิดแล้ว",
+    "open": "เปิดอยู่",
+    "done": "เสร็จแล้ว",
+    "location": "เธรดใหม่ใน…",
+    "search": "ค้นหา workspace…",
+    "noMatch": "ไม่มี workspace ที่ตรงกัน",
+    "home": "โฮม",
+    "currentLabel": "ปัจจุบัน",
+    "noResume": "agent ใน terminal นี้ไม่ได้ให้บทสนทนาที่ทำต่อได้",
+    "findOlder": "ค้นหาประวัติเซสชันทั้งหมดหรือไม่",
+    "findOlderDescription": "ไม่พบเธรดนี้ในผลลัพธ์ล่าสุด การค้นหาทุกเซสชันบน host ของเธรดอาจใช้เวลาสักพัก",
+    "findAll": "ค้นหาทุกเซสชัน",
+    "missing": "บทสนทนานี้ไม่มีในประวัติเซสชัน",
+    "unavailable": "workspace นั้นใช้งานไม่ได้ เลือก workspace อื่น",
+    "loading": "รอให้การตั้งค่าโหลดเสร็จแล้วลองอีกครั้ง",
+    "host": "ใช้โฮมบน host นี้ไม่ได้ เริ่มใน workspace ที่เปิดอยู่แทน",
+    "homeError": "เปิดโฮมไม่ได้",
+    "noAgent": "เลือก agent เริ่มต้นที่ใช้ได้ในการตั้งค่าเพื่อเริ่มเธรด",
+    "moved": "host ของ workspace เปลี่ยนไป ลองอีกครั้ง",
+    "display": "การแสดงเธรด",
+    "projectBadge": "ป้ายโปรเจกต์",
+    "workspaceName": "ชื่อ workspace",
+    "projectName": "ชื่อโปรเจกต์",
+    "agentIcon": "ไอคอน agent",
+    "timestamp": "เวลากิจกรรมล่าสุด",
+    "status": "ตัวบอกสถานะ"
   }
 }
