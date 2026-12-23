@@ -2,9 +2,9 @@
   "manifestVersion": 2,
   "id": "thai-language-pack",
   "name": "Thai Language Pack (ภาษาไทย)",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "license": "MIT",
-  "description": "Thai (th) UI translation for Orca: 100% of translatable strings at Orca 1.4.317. Dates show in the Buddhist calendar (พ.ศ.).",
+  "description": "Thai (th) UI translation for Orca: 100% of translatable strings at Orca 1.4.319. Dates show in the Buddhist calendar (พ.ศ.).",
   "repository": "https://github.com/ohthanasak/orca-thai-language-pack",
   "homepage": "https://github.com/ohthanasak/orca-thai-language-pack",
   "cover": {
