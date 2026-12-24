@@ -34,7 +34,10 @@ Never copy `source/`, `scripts/`, `test/`, `reports/`, `parked/`, `package.json`
    ```
 
    `README.md` differs on purpose: `main` has a short "Maintainers" section, `tools` has the full command table. Do not copy it with `git checkout tools -- README.md`; port user-facing changes by hand.
-4. **Size check.** The tree must stay well under ~3 MB (v0.1.1 at ~5 MB was held for size review; v0.1.2 at 2.73 MB passed):
+4. **Size check.** Our own guideline is a tree of about 3 MB; going slightly over is fine, but note the size in the release report. The limits that matter:
+
+   - Orca enforces 5 MiB (5,242,880 bytes) per language pack file and 50 MiB for the whole plugin. Stop before pushing if `locales/th.json` gets near 5 MiB.
+   - The catalog has a separate size review that can hold a release as `under-review` until it is cleared. It has no published threshold, and staying under 3 MB does not rule a hold out: v0.1.0 (8.04 MB), v0.1.1 (5.09 MB) and v0.1.2 (2.73 MB) were all held on 2026-12-14, and v0.1.2 was listed about half an hour later.
 
    ```sh
    git ls-files -z | xargs -0 du -cb | tail -1

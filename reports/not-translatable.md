@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.319** (`1039097d43420466f3316995617c5ae525066317`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.322** (`c5ec58c36a9a914e56abd73b93273a5717efbe80`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2629 |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2657 |
 | Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
-| **Total** | **3132** |
+| **Total** | **3160** |
 
 ## Owner's examples: why they were English
 
@@ -26,23 +26,23 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2629 keys)
+## 1. Protected copy (2657 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
 | key group | keys |
 | --- | --- |
 | `auto.components.settings` | 382 |
-| `bots.slack` | 134 |
+| `bots.slack` | 145 |
 | `auto.components.sidebar` | 126 |
-| `components.native-chat` | 107 |
+| `components.native-chat` | 116 |
 | `components.settings` | 105 |
 | `bots.access` | 87 |
 | `bots.google` | 85 |
 | `bots.lark` | 84 |
 | `bots.imessage` | 72 |
 | `auto.components.editor` | 69 |
-| `settings.browser` | 67 |
+| `settings.browser` | 68 |
 | `bots.share` | 66 |
 | `bots.github` | 62 |
 | `bots.discord` | 50 |
@@ -53,10 +53,10 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.telegram` | 37 |
 | `bots.teamShare` | 36 |
 | `browser.loadFailure` | 35 |
-| `settings.terminal` | 31 |
+| `settings.terminal` | 34 |
+| `settings.mcpServers` | 31 |
+| `settings.bots` | 30 |
 | `auto.components.UpdateCard` | 30 |
-| `settings.bots` | 29 |
-| `settings.mcpServers` | 29 |
 | `auto.components.skills` | 29 |
 | `browser.notices` | 26 |
 | `auto.components.browserPane` | 24 |
@@ -207,6 +207,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.automations` | 1 |
 | `bots.connector` | 1 |
 | `bots.googleSetup` | 1 |
+| `bots.needs` | 1 |
 | `bots.toolApp` | 1 |
 | `bots.host` | 1 |
 | `bots.settingsView` | 1 |

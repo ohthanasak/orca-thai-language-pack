@@ -581,7 +581,11 @@
       "flags": "iu",
       "pattern": "(?<![\\w@/.{-])bots?(?![\\w}])",
       "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
-      "allowPaths": ["featureTips.botsTeammate.product"],
+      "allowPaths": [
+        "featureTips.botsTeammate.product",
+        "bots.lark.whoCanAsk.hearAppsFeishu",
+        "bots.lark.whoCanAsk.hearAppsLark"
+      ],
       "message": "write \"bot\" in Thai as บอต (Latin bot is kept only in search keywords, product names, handles, URLs and {{placeholders}})"
     }
   ],
