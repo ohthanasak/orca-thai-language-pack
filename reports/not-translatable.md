@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.322** (`c5ec58c36a9a914e56abd73b93273a5717efbe80`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.323** (`d0ea8932dcc60124d16507afa9c7b3b31a541d27`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2657 |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2666 |
 | Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
-| **Total** | **3160** |
+| **Total** | **3169** |
 
 ## Owner's examples: why they were English
 
@@ -26,29 +26,29 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2657 keys)
+## 1. Protected copy (2666 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
 | key group | keys |
 | --- | --- |
-| `auto.components.settings` | 382 |
-| `bots.slack` | 145 |
+| `auto.components.settings` | 383 |
+| `bots.slack` | 146 |
 | `auto.components.sidebar` | 126 |
 | `components.native-chat` | 116 |
 | `components.settings` | 105 |
 | `bots.access` | 87 |
 | `bots.google` | 85 |
-| `bots.lark` | 84 |
+| `bots.lark` | 85 |
 | `bots.imessage` | 72 |
 | `auto.components.editor` | 69 |
 | `settings.browser` | 68 |
 | `bots.share` | 66 |
 | `bots.github` | 62 |
-| `bots.discord` | 50 |
+| `bots.discord` | 51 |
 | `worktree.delete` | 48 |
 | `settings.deleteAccount` | 43 |
-| `components.workspace` | 41 |
+| `components.workspace` | 42 |
 | `bots.linear` | 39 |
 | `bots.telegram` | 37 |
 | `bots.teamShare` | 36 |
@@ -106,6 +106,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `shell.uncConfirm` | 5 |
 | `auto.components.NewWorkspaceComposerCard` | 4 |
 | `updates.installOnQuit` | 4 |
+| `resourceManager.pty` | 4 |
 | `browserExtensions.permissions` | 4 |
 | `profileState.recoveryNotApplied` | 4 |
 | `plugins.frameOpenExternal` | 4 |
@@ -116,9 +117,9 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `auto.components.workspace` | 3 |
 | `fileExplorer.trashFailed` | 3 |
 | `jira.savedFilters` | 3 |
-| `resourceManager.pty` | 3 |
 | `bots.apps` | 3 |
 | `plugins.catalog` | 3 |
+| `sidebar.workspaceDelete` | 2 |
 | `settings.accounts` | 2 |
 | `auto.store.pluginAutoUpdates` | 2 |
 | `auto.lib.agent` | 2 |
@@ -134,6 +135,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `perfNotices.hiddenTabs` | 2 |
 | `browser.guestRecovery` | 1 |
 | `browser.grabToast` | 1 |
+| `settings.about` | 1 |
 | `settings.project` | 1 |
 | `auto.store.pluginInstallLink` | 1 |
 | `auto.components.browser` | 1 |
