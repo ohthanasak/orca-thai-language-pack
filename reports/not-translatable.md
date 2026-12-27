@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.323** (`d0ea8932dcc60124d16507afa9c7b3b31a541d27`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.324** (`d785a30f152398afcc3be6f59f7c3c41b3a38d4c`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -34,7 +34,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | --- | --- |
 | `auto.components.settings` | 383 |
 | `bots.slack` | 146 |
-| `auto.components.sidebar` | 126 |
+| `auto.components.sidebar` | 125 |
 | `components.native-chat` | 116 |
 | `components.settings` | 105 |
 | `bots.access` | 87 |
@@ -74,7 +74,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `terminal.severedDaemonBanner` | 14 |
 | `profileState.section` | 13 |
 | `browserExtensions.install` | 12 |
-| `auto.components.automations` | 11 |
+| `auto.components.terminal` | 11 |
 | `profileState.repairChoice` | 11 |
 | `settings.agents` | 10 |
 | `auto.components.Terminal` | 10 |
@@ -82,11 +82,11 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `accounts.managedData` | 10 |
 | `profileState.copyChoice` | 10 |
 | `bots.new` | 10 |
-| `auto.components.terminal` | 9 |
 | `sourceControl.discard` | 9 |
 | `wslMove.orchestrator` | 9 |
 | `bots.connectorBrowser` | 9 |
 | `updates.teamRequired` | 8 |
+| `auto.components.automations` | 7 |
 | `auto.components.agent-workspace-trust-decision` | 7 |
 | `components.terminal` | 7 |
 | `worktree.nestedRemoval` | 7 |
@@ -161,6 +161,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `rendererRecovery.launchFailedGenericDetail` | 1 |
 | `common.cancel` | 1 |
 | `common.delete` | 1 |
+| `common.deleteNamed` | 1 |
 | `accounts.directory` | 1 |
 | `workspaceDeletion.preferenceSaveFailed` | 1 |
 | `workspaceDeletion.alwaysForceDelete` | 1 |
@@ -179,6 +180,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `updates.releaseNotReady` | 1 |
 | `updates.emergencyRequired` | 1 |
 | `jira.filters` | 1 |
+| `wslMove.leftOut` | 1 |
 | `resourceManager.killTeammateTerminal` | 1 |
 | `quitAndStopAllSessions.confirm` | 1 |
 | `quitAndStopAllSessions.cancel` | 1 |
@@ -215,6 +217,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `bots.settingsView` | 1 |
 | `bots.setup` | 1 |
 | `plugins.blockedByTeam` | 1 |
+| `installedBundleReplaced.reopen` | 1 |
 | `installedBundleReplaced.detailWithVersions` | 1 |
 | `installedBundleReplaced.detail` | 1 |
 | `installedBundleReplaced.restart` | 1 |
