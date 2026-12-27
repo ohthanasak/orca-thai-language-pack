@@ -510,12 +510,12 @@
       "hostPaneTitle": "แสดงบนอุปกรณ์อื่น",
       "hostPaneOfflineDescription": "หน้านี้ยังคงอยู่ในรายการเพื่อให้ปิดจากที่นี่ได้ และจะกลับมาเมื่ออุปกรณ์เชื่อมต่อใหม่",
       "hostPaneDescription": "หน้านี้แสดงผลบนเดสก์ท็อปที่จับคู่ไว้ซึ่งเปิดหน้านี้",
-      "hostRowClose": "ปิดหน้าที่โฮสต์ไว้",
-      "hostRowCloseFailed": "ปิดหน้านี้ไม่ได้ อุปกรณ์ที่โฮสต์อยู่อาจไม่ว่าง ลองอีกครั้ง",
-      "hostRowOfflineNamed": "ออฟไลน์ — เคยโฮสต์บน {{device}}",
-      "hostRowOffline": "ออฟไลน์ — อุปกรณ์ที่โฮสต์อยู่ปิดไปแล้ว",
-      "hostRowNamed": "โฮสต์บน {{device}}",
-      "hostRow": "โฮสต์บนอุปกรณ์อื่น",
+      "hostRowClose": "ปิดหน้าเว็บที่ host ไว้",
+      "hostRowCloseFailed": "ปิดหน้านี้ไม่ได้ อุปกรณ์ที่ host หน้านี้อยู่อาจไม่ว่าง ลองอีกครั้ง",
+      "hostRowOfflineNamed": "ออฟไลน์ — เคย host บน {{device}}",
+      "hostRowOffline": "ออฟไลน์ — อุปกรณ์ที่ host หน้านี้อยู่ปิดไปแล้ว",
+      "hostRowNamed": "host อยู่บน {{device}}",
+      "hostRow": "host อยู่บนอุปกรณ์อื่น",
       "teammatePaneTitle": "เปิดบนคอมพิวเตอร์ของ {{name}}",
       "teammatePaneDescription": "แท็บเบราว์เซอร์ของ {{name}} แสดงบนคอมพิวเตอร์ของเขาเอง"
     },
@@ -2009,7 +2009,7 @@
       "agent": "agent",
       "agentModelDescription": "ใช้กับแชตของบอตและระบบอัตโนมัติ แชตหลักและกลุ่มที่มีอยู่จะอัปเดตเมื่อส่งข้อความถัดไป",
       "permissions": "สิทธิ์",
-      "permissionsDescription": "ใช้กับแชตใหม่และ Home Chat ที่มีอยู่",
+      "permissionsDescription": "ใช้กับแชตใหม่และแชตหลักที่มีอยู่",
       "active": "ใช้งานอยู่",
       "memoryFact": "หน่วยความจำ",
       "cancel": "ยกเลิก",
@@ -2889,7 +2889,7 @@
         "retryLoad": "ลองอีกครั้ง"
       },
       "azureDevOps": {
-        "selfHostedBaseUrlHint": "สำหรับ Azure DevOps Server ที่โฮสต์เอง ให้ตั้งค่า ORCA_AZURE_DEVOPS_API_BASE_URL ด้วย"
+        "selfHostedBaseUrlHint": "สำหรับ Azure DevOps Server ที่ host เอง ให้ตั้งค่า ORCA_AZURE_DEVOPS_API_BASE_URL ด้วย"
       }
     },
     "deleteAccount": {
@@ -3496,7 +3496,7 @@
           "checkRunDetailsLoadFailed": "โหลดรายละเอียดการตรวจสอบไม่สำเร็จ",
           "checkRunDetailsRepoUnavailable": "ไม่มีรายละเอียด repository สำหรับ check นี้",
           "gitOperationTarget": {
-            "unresolvedHost": "ไม่ทราบโฮสต์ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง"
+            "unresolvedHost": "ไม่ทราบ host ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง"
           }
         },
         "github": {
@@ -3771,9 +3771,9 @@
         "extraTextOrQuotes": "นำเครื่องหมายคำพูดหรือข้อความส่วนเกินรอบลิงก์ orca://pair?... ออก",
         "whitespaceInCode": "รหัสจับคู่นี้มีช่องว่างหรือการขึ้นบรรทัดใหม่ คัดลอกเป็นบรรทัดเดียวที่ไม่ขาดตอน",
         "incompleteCode": "รหัสจับคู่นี้ดูเหมือนไม่ครบหรือถูกตัด คัดลอกลิงก์ทั้งหมดแล้วลองอีกครั้ง",
-        "expiredLink": "ลิงก์เข้าถึงนี้หมดอายุแล้ว สร้างลิงก์ใหม่บนโฮสต์อีกเครื่อง",
+        "expiredLink": "ลิงก์เข้าถึงนี้หมดอายุแล้ว สร้างลิงก์ใหม่บน host อีกเครื่อง",
         "unsupportedVersion": "ลิงก์เข้าถึงนี้ใช้เวอร์ชันที่ไม่รองรับ อัปเดต Orca บนทั้งสองอุปกรณ์แล้วสร้างลิงก์ใหม่",
-        "incompatiblePayload": "ลิงก์เข้าถึงนี้ไม่ถูกต้องหรือใช้กับ Orca เวอร์ชันนี้ไม่ได้ สร้างลิงก์ใหม่บนโฮสต์อีกเครื่อง",
+        "incompatiblePayload": "ลิงก์เข้าถึงนี้ไม่ถูกต้องหรือใช้กับ Orca เวอร์ชันนี้ไม่ได้ สร้างลิงก์ใหม่บน host อีกเครื่อง",
         "mobileOnly": "ลิงก์นี้ให้สิทธิ์เข้าถึงเฉพาะมือถือ สร้างลิงก์สำหรับไคลเอนต์ Orca อื่น",
         "invalidDestination": "ลิงก์เข้าถึงนี้มีปลายทางที่ไม่ถูกต้อง",
         "unsupportedDestination": "ลิงก์เข้าถึงนี้มีปลายทางที่ไม่รองรับ",
@@ -3783,7 +3783,7 @@
         "vpn": "ที่อยู่ VPN",
         "lan": "ที่อยู่ LAN ส่วนตัว",
         "public": "ที่อยู่สาธารณะ",
-        "custom": "ชื่อโฮสต์ที่กำหนดเอง"
+        "custom": "ชื่อ host ที่กำหนดเอง"
       },
       "ensure": {
         "simulator": {
@@ -3801,8 +3801,8 @@
               "03c1d61f83": "เปิด workspace ที่ผูกกับ check เหล่านี้ไม่ได้",
               "dfb4dd7c00": "ไม่พบ workspace ที่ผูกกับ check เหล่านี้",
               "9f00d7df0c": "prompt สำหรับแก้ check ว่างเปล่า อัปเดตการตั้งค่า AI ของ source control",
-              "2ebf794906": "ไม่พบ AI agent ที่เปิดใช้งานบนโฮสต์ workspace นี้",
-              "4c7f783a7a": "agent สำหรับ check ที่บันทึกไว้ใช้ไม่ได้บนโฮสต์ workspace นี้"
+              "2ebf794906": "ไม่พบ AI agent ที่เปิดใช้งานบน host ของ workspace นี้",
+              "4c7f783a7a": "agent สำหรับ check ที่บันทึกไว้ใช้ไม่ได้บน host ของ workspace นี้"
             }
           }
         }
@@ -3934,7 +3934,7 @@
               "plan": {
                 "3f0ea9aa0d": "สร้างคำสั่งเปิด agent ไม่ได้",
                 "46f1a2c9bd": "ช่องป้อนคำสั่งว่างเปล่า",
-                "8eb541cc83": "ไม่พบ agent ที่เลือกบนโฮสต์ workspace นี้",
+                "8eb541cc83": "ไม่พบ agent ที่เลือกบน host ของ workspace นี้",
                 "b96e091fc9": "agent ที่เลือกถูกปิดไว้ในการตั้งค่า",
                 "a7ac8717c7": "เลือก agent ก่อนเริ่ม"
               }
@@ -4154,7 +4154,7 @@
         }
       },
       "activateAiVaultStructuredSession": {
-        "gone": "แชตนี้ไม่ได้อยู่บนโฮสต์นี้แล้ว จึงเปิดอีกครั้งที่นี่ไม่ได้",
+        "gone": "แชตนี้ไม่ได้อยู่บน host นี้แล้ว จึงเปิดอีกครั้งที่นี่ไม่ได้",
         "hostCannotOpen": "แชตนี้เปิดอีกครั้งไม่ได้จนกว่าจะอัปเดต Orca",
         "notLocatedNamed": "Orca ไม่พบว่า {{agent}} กำลังทำงานอยู่ที่ใด จึงเปิดไม่ได้",
         "notLocated": "Orca ไม่พบว่า agent นี้กำลังทำงานอยู่ที่ใด จึงเปิดไม่ได้",
@@ -4192,11 +4192,11 @@
         "tooLarge": "ข้อความใหญ่เกินกว่าจะคัดลอกได้"
       },
       "dropFailureReason": {
-        "tooLarge": "ใหญ่เกินกว่าจะอัปโหลดไปยังโฮสต์นี้",
-        "noSpace": "พื้นที่ดิสก์ของโฮสต์เต็ม",
+        "tooLarge": "ใหญ่เกินกว่าจะอัปโหลดไปยัง host นี้",
+        "noSpace": "พื้นที่ดิสก์ของ host เต็ม",
         "changed": "ไฟล์เปลี่ยนไประหว่างอัปโหลด ลองอีกครั้ง",
-        "hostUnreachable": "การเชื่อมต่อกับโฮสต์เปลี่ยนไปหรือหลุด ลองอีกครั้ง",
-        "disconnected": "โฮสต์ตัดการเชื่อมต่อแล้ว",
+        "hostUnreachable": "การเชื่อมต่อกับ host เปลี่ยนไปหรือหลุด ลองอีกครั้ง",
+        "disconnected": "host ตัดการเชื่อมต่อแล้ว",
         "unknownOne": "อัปโหลดไฟล์นี้ไม่ได้",
         "unknownMany": "อัปโหลดไฟล์เหล่านี้ไม่ได้"
       },
@@ -4338,7 +4338,7 @@
         "relayedWslHostUnreachable": "{{machine}} เชื่อมต่อ host WSL นี้ไม่ได้ในขณะนี้ หากหยุดทำงานอยู่ ให้เริ่มใน Orca บน {{machine}} แล้วลองอีกครั้ง"
       },
       "fileOwnerRuntimeTarget": {
-        "unresolved": "ยืนยันไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
+        "unresolved": "ยืนยันไม่ได้ว่า host ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
       },
       "nativeChatCliFork": {
         "sourceChanged": "แชตต้นทางเปลี่ยนไปก่อนการเตรียม",
@@ -4631,7 +4631,7 @@
         "85f4fd7710": "แหล่งที่มาของงาน",
         "ab4b21b58e": "การตั้งชื่อ branch, ref ฐาน และ Git AI Author",
         "09607cb0fe": "Git และ source control",
-        "33a5e1d597": "เชื่อมต่อ GitHub, GitLab, Linear และบริการโฮสต์ซอร์สโค้ด",
+        "33a5e1d597": "เชื่อมต่อ GitHub, GitLab, Linear และบริการ hosting ซอร์สโค้ด",
         "2b043783ef": "การผสานรวม",
         "2cd4ea75da": "ค่าเริ่มต้นของ workspace การตั้งค่าแอป และการดูแลรักษา",
         "13241992bd": "ทั่วไป",
@@ -4692,7 +4692,7 @@
       },
       "useMacTccAttributionSeveredNotice": {
         "title": "สิทธิ์ของ macOS อาจไปไม่ถึง terminal ของ Orca",
-        "description": "terminal ของ Orca ที่กำลังทำงานโฮสต์โดย daemon ที่เริ่มจากการติดตั้ง Orca ครั้งก่อน macOS อาจไม่ใช้สิทธิ์ Accessibility, Automation หรือสิทธิ์ไฟล์ที่ได้รับการป้องกันของ Orca กับ terminal เหล่านั้น รีสตาร์ต daemon จาก จัดการเซสชัน เพื่อกู้คืนการเข้าถึง การดำเนินการนี้จะปิด terminal ของ Orca ที่กำลังทำงานทั้งหมด",
+        "description": "terminal ของ Orca ที่กำลังทำงานอยู่ภายใต้ daemon ที่เริ่มจากการติดตั้ง Orca ครั้งก่อน macOS อาจไม่ใช้สิทธิ์ Accessibility, Automation หรือสิทธิ์ไฟล์ที่ได้รับการป้องกันของ Orca กับ terminal เหล่านั้น รีสตาร์ต daemon จาก จัดการเซสชัน เพื่อกู้คืนการเข้าถึง การดำเนินการนี้จะปิด terminal ของ Orca ที่กำลังทำงานทั้งหมด",
         "openManageSessions": "เปิดจัดการเซสชัน",
         "dismiss": "ปิด",
         "folderAccessTitle": "terminal อ่าน {{folder}} ไม่ได้",
@@ -6464,7 +6464,7 @@
               "resize_hint": "ลากมุมเพื่อปรับขนาด",
               "length_over_limit": "ยาวเกินกว่าจะบันทึก",
               "length_count": "{{value0}} / {{value1}} ตัวอักษร",
-              "prompt_over_host_limit": "ยาวเกินไปสำหรับโฮสต์นี้ อัปเดต Orca บนโฮสต์เพื่อบันทึก prompt ที่ยาวขึ้น",
+              "prompt_over_host_limit": "ยาวเกินไปสำหรับ host นี้ อัปเดต Orca บน host เพื่อบันทึก prompt ที่ยาวขึ้น",
               "size_count": "{{value0}} / {{value1}}"
             },
             "TerminalQuickCommandDialogFooter": {
@@ -6541,15 +6541,15 @@
             "5c8ce20be6": "หากยังเกิดขึ้นอีก โปรด",
             "cc6d997c65": "เริ่ม daemon ของ terminal ใหม่จากที่นี่เพื่อล้างสถานะ daemon ที่ค้าง",
             "ownerUnknown": "Orca ยืนยันเจ้าของ terminal นี้ไม่ได้",
-            "42b283ecfc": "Orca เชื่อมต่อ terminal นี้ใหม่อย่างปลอดภัยไม่ได้ เพราะโฮสต์ยืนยันเซสชันที่บันทึกไว้ไม่ได้ Orca ไม่ได้เปลี่ยนเซสชันที่บันทึกไว้ คลิก ลองใหม่ เพื่อลองเชื่อมต่อตอนนี้ หากยังเชื่อมต่อไม่ได้ ให้เปิด terminal ใหม่",
+            "42b283ecfc": "Orca เชื่อมต่อ terminal นี้ใหม่อย่างปลอดภัยไม่ได้ เพราะ host ยืนยันเซสชันที่บันทึกไว้ไม่ได้ Orca ไม่ได้เปลี่ยนเซสชันที่บันทึกไว้ คลิก ลองใหม่ เพื่อลองเชื่อมต่อตอนนี้ หากยังเชื่อมต่อไม่ได้ ให้เปิด terminal ใหม่",
             "e16012e31e": "daemon ของ terminal ที่เป็นเจ้าของเซสชันนี้ปิดไปแล้ว จึงกู้คืนเซสชันและประวัติการเลื่อนไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
-            "sessionUnavailable": "Orca เชื่อมต่อกลับเข้าเซสชัน terminal ของบานหน้าต่างนี้บนโฮสต์ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
-            "ownerHostMismatch": "เซสชันที่บันทึกไว้ของ terminal นี้เป็นของการเชื่อมต่อโฮสต์อื่น Orca จึงเชื่อมต่อกลับที่นี่ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
+            "sessionUnavailable": "Orca เชื่อมต่อกลับเข้าเซสชัน terminal ของบานหน้าต่างนี้บน host ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
+            "ownerHostMismatch": "เซสชันที่บันทึกไว้ของ terminal นี้เป็นของการเชื่อมต่อ host อื่น Orca จึงเชื่อมต่อกลับที่นี่ไม่ได้ เปิด terminal ใหม่เพื่อทำต่อ",
             "sourceRestoring": "กำลังเชื่อมต่อ terminal นี้ใหม่ — กำลังกู้คืนผลลัพธ์ เซสชันยังทำงานอยู่",
             "remoteTerminalClosed": "terminal ระยะไกลถูกปิดแล้ว",
             "ptyAllocationLimit": "ระบบจัดสรรอุปกรณ์ pty เพิ่มไม่ได้ ปิด terminal ที่ไม่ได้ใช้ใน Orca หรือโปรแกรมอื่น แล้วลองอีกครั้ง",
             "terminalProcessLimit": "ระบบเริ่มโปรเซส terminal เพิ่มไม่ได้ ปิด terminal ที่ไม่ได้ใช้หรือออกจากโปรเซสที่ไม่ได้ใช้ แล้วลองอีกครั้ง",
-            "hostTerminalCap": "โฮสต์รัน terminal ครบจำนวนที่ Orca อนุญาตแล้ว ปิด terminal ที่ไม่ต้องการแล้วลองอีกครั้ง",
+            "hostTerminalCap": "host รัน terminal ครบจำนวนที่ Orca อนุญาตแล้ว ปิด terminal ที่ไม่ต้องการแล้วลองอีกครั้ง",
             "title": "ปัญหาของ terminal",
             "errorTitle": "ข้อผิดพลาดของ terminal",
             "copyErrorDetails": "คัดลอกรายละเอียดข้อผิดพลาด",
@@ -6595,7 +6595,7 @@
             "downloadOpenWithDefaultApp": "ดาวน์โหลดและเปิดด้วยแอปเริ่มต้น",
             "download": "ดาวน์โหลด…",
             "downloadAlreadyLocal": "'{{value0}}' อยู่บนคอมพิวเตอร์นี้แล้ว",
-            "downloadFolderUnsupported": "ดาวน์โหลดโฟลเดอร์ '{{value0}}' จากโฮสต์นี้ไม่ได้",
+            "downloadFolderUnsupported": "ดาวน์โหลดโฟลเดอร์ '{{value0}}' จาก host นี้ไม่ได้",
             "downloadOpenFailed": "ดาวน์โหลด '{{value0}}' ไม่สำเร็จ",
             "openLinkInThisGroupRefused": "เปิดลิงก์ในกลุ่มนี้ไม่ได้",
             "openInThisGroupRefused": "เปิด {{value0}} ในกลุ่มนี้ไม่ได้",
@@ -6676,7 +6676,7 @@
                 "ce8248b835": "ไม่มีพาธของ worktree",
                 "internalTooManyPaths": "รายการที่ลากมาวางมีพาธมากเกินกว่าจะวางใน terminal ได้อย่างปลอดภัย",
                 "internalPathsTooLarge": "รายการพาธที่ลากมาวางใหญ่เกินกว่าจะวางใน terminal ได้อย่างปลอดภัย",
-                "internalHostMismatch": "ลากไฟล์จากโฮสต์เดียวกับ terminal นี้มาวาง",
+                "internalHostMismatch": "ลากไฟล์จาก host เดียวกับ terminal นี้มาวาง",
                 "writeTimeout": "ยกเลิกการวางไฟล์: terminal ไม่รับพาธก่อนหมดเวลาความปลอดภัย",
                 "writeRejected": "ยกเลิกการวางไฟล์: terminal รับพาธไม่ได้",
                 "skippedSymlinks_one": "ข้าม symlink {{count}} รายการ",
@@ -6721,23 +6721,23 @@
           "TerminalSshReconnectOverlay": {
             "authFailed": "การยืนยันตัวตนกับ {{value0}} ล้มเหลว เชื่อมต่ออีกครั้งเพื่อทำเซสชัน terminal นี้ต่อ",
             "reconnectFailed": "การเชื่อมต่อ SSH กับ {{value0}} ล้มเหลว เชื่อมต่ออีกครั้งเพื่อทำเซสชัน terminal นี้ต่อ",
-            "connecting": "กำลังเชื่อมต่อกับ {{value0}} terminal นี้จะทำงานต่อเมื่อโฮสต์พร้อมใช้งาน",
+            "connecting": "กำลังเชื่อมต่อกับ {{value0}} terminal นี้จะทำงานต่อเมื่อ host พร้อมใช้งาน",
             "connected": "เชื่อมต่อ SSH แล้ว",
             "disconnected": "terminal นี้กำลังรอ {{value0}} เชื่อมต่อเพื่อทำเซสชัน SSH นี้ต่อ",
             "connectFailed": "เชื่อมต่อ SSH ไม่สำเร็จ",
             "title": "ต้องเชื่อมต่อ SSH",
-            "removedTitle": "นำโฮสต์ SSH ออกแล้ว",
-            "removedBody": "โฮสต์ SSH ของ workspace นี้ถูกนำออกแล้ว จึงเชื่อมต่อไม่ได้อีก นำ workspace ออกเพื่อล้าง — ไฟล์ระยะไกลจะไม่ถูกแตะต้อง",
+            "removedTitle": "นำ SSH host ออกแล้ว",
+            "removedBody": "SSH host ของ workspace นี้ถูกนำออกแล้ว จึงเชื่อมต่อไม่ได้อีก นำ workspace ออกเพื่อล้าง — ไฟล์ระยะไกลจะไม่ถูกแตะต้อง",
             "removeWorkspaceButton": "นำ workspace ออก"
           },
           "TerminalRemoteRuntimeReconnectBanner": {
-            "pairingRefusedTitle": "โฮสต์นี้ไม่ยอมรับคอมพิวเตอร์นี้แล้ว",
-            "pairingRefusedBody": "Orca จับคู่กับโฮสต์ผ่าน SSH อีกครั้งไม่ได้ ไม่มีอะไรบนโฮสต์ถูกหยุด เชื่อมต่อใหม่เพื่อลองอีกครั้ง",
+            "pairingRefusedTitle": "host นี้ไม่ยอมรับคอมพิวเตอร์นี้แล้ว",
+            "pairingRefusedBody": "Orca จับคู่กับ host ผ่าน SSH อีกครั้งไม่ได้ ไม่มีอะไรบน host ถูกหยุด เชื่อมต่อใหม่เพื่อลองอีกครั้ง",
             "disconnectedTitle": "runtime ระยะไกลหลุดการเชื่อมต่อ",
             "disconnectedBody": "หยุดการลองใหม่อัตโนมัติแล้ว เชื่อมต่อใหม่เพื่อทำเซสชัน terminal นี้ต่อ",
             "reconnectButton": "เชื่อมต่อใหม่",
             "signInTitle": "กำลังรอการลงชื่อเข้าใช้ SSH",
-            "signInBody": "terminal นี้จะทำงานต่อเองเมื่อลงชื่อเข้าใช้โฮสต์แล้ว",
+            "signInBody": "terminal นี้จะทำงานต่อเองเมื่อลงชื่อเข้าใช้ host แล้ว",
             "signInButton": "ลงชื่อเข้าใช้",
             "serverRestartingTitle": "{{server}} กำลังเริ่มใหม่",
             "serverRestartingBody": "Orca จะเชื่อมต่อใหม่เมื่อเซิร์ฟเวอร์กลับมา และ terminal จะทำงานต่อเมื่อนั้น",
@@ -6755,13 +6755,13 @@
             "connectionLostTitle": "กำลังเชื่อมต่อใหม่กับ {{server}}",
             "connectionLostBody": "การเชื่อมต่อกับเซิร์ฟเวอร์หลุด Orca กำลังลองใหม่โดยอัตโนมัติ และ terminal จะทำงานต่อเมื่อกลับมา",
             "reattachingBody": "Orca กำลังเชื่อมต่อ terminal นี้กลับไปยัง {{server}} โดยอัตโนมัติ",
-            "serverReplacedTitle": "โฮสต์นี้รันเซิร์ฟเวอร์ Orca ตัวอื่น",
-            "serverReplacedBody": "Orca เชื่อมต่อกับโฮสต์ด้วยผู้ใช้ SSH คนอื่น หรือเซิร์ฟเวอร์ถูกติดตั้งใหม่ การเชื่อมต่อใหม่จึงกู้คืน terminal นี้ไม่ได้ ลืมเซิร์ฟเวอร์นี้ในการตั้งค่า แล้วเชื่อมต่อโฮสต์ SSH เพื่อจับคู่กับเซิร์ฟเวอร์ปัจจุบัน",
+            "serverReplacedTitle": "host นี้รันเซิร์ฟเวอร์ Orca ตัวอื่น",
+            "serverReplacedBody": "Orca เชื่อมต่อกับ host ด้วยผู้ใช้ SSH คนอื่น หรือเซิร์ฟเวอร์ถูกติดตั้งใหม่ การเชื่อมต่อใหม่จึงกู้คืน terminal นี้ไม่ได้ ลืมเซิร์ฟเวอร์นี้ในการตั้งค่า แล้วเชื่อมต่อ SSH host เพื่อจับคู่กับเซิร์ฟเวอร์ปัจจุบัน",
             "serverReplacedButton": "เปิดการตั้งค่าเซิร์ฟเวอร์"
           },
           "TerminalQuickCommandsSubmenu": {
             "3ccc7981bb": "host ใช้ไม่ได้",
-            "54f29b7c0d": "กำลังโหลดโฮสต์…"
+            "54f29b7c0d": "กำลังโหลด host…"
           },
           "TerminalRestoringPlaceholder": {
             "restoring": "กำลังกู้คืน terminal…"
@@ -6779,10 +6779,10 @@
             "workspaceGone": "{{agent}} เริ่มไม่ได้เพราะ workspace ไม่พร้อมใช้งานแล้ว"
           },
           "TerminalSleepingPaneOverlay": {
-            "pausedDetail": "หยุดการกู้คืนอัตโนมัติชั่วคราวเพราะโฮสต์หยุดโดยไม่คาดคิด เซสชันถูกบันทึกไว้แล้ว",
-            "liveCapDetail": "มี agent ทำงานบนโฮสต์นี้มากพอแล้ว เซสชันถูกบันทึกไว้แล้ว",
-            "pressureDetail": "โฮสต์มีภาระงานสูง เซสชันถูกบันทึกไว้แล้ว",
-            "deadlineDetail": "โฮสต์กำลังกู้คืน terminal อื่นอยู่ เซสชันถูกบันทึกไว้แล้ว",
+            "pausedDetail": "หยุดการกู้คืนอัตโนมัติชั่วคราวเพราะ host หยุดโดยไม่คาดคิด เซสชันถูกบันทึกไว้แล้ว",
+            "liveCapDetail": "มี agent ทำงานบน host นี้มากพอแล้ว เซสชันถูกบันทึกไว้แล้ว",
+            "pressureDetail": "host มีภาระงานสูง เซสชันถูกบันทึกไว้แล้ว",
+            "deadlineDetail": "host กำลังกู้คืน terminal อื่นอยู่ เซสชันถูกบันทึกไว้แล้ว",
             "resume": "ทำต่อ",
             "resumeAutomaticRestores": "ทำการกู้คืนอัตโนมัติต่อ"
           },
@@ -6794,7 +6794,7 @@
             "fitHere": "ปรับให้พอดีที่นี่"
           },
           "legacyRelayBridge": {
-            "unreachable": "terminal นี้ยังทำงานบนโฮสต์ภายใต้ Orca เวอร์ชันเก่า กำลังเชื่อมต่อใหม่…"
+            "unreachable": "terminal นี้ยังทำงานบน host ภายใต้ Orca เวอร์ชันเก่า กำลังเชื่อมต่อใหม่…"
           },
           "linkOpenHints": {
             "fileMac": "⌘+คลิกเพื่อเปิด หรือ ⇧⌘+คลิกเพื่อใช้แอปเริ่มต้น",
@@ -7058,7 +7058,7 @@
           },
           "TabBarQuickCommandHostLoadStatus": {
             "82e294f3ca": "host ใช้ไม่ได้",
-            "7c129b08ff": "กำลังโหลดโฮสต์…"
+            "7c129b08ff": "กำลังโหลด host…"
           },
           "nativeChatCliFork": {
             "cannotOpenInCli": "เปิดเซสชันนี้ใน CLI ไม่ได้",
@@ -7986,7 +7986,7 @@
             "utils": {
               "19f4b4dc75": "github.com/stablyai/orca",
               "d864fc5f98": "เอาต์พุต",
-              "5d66fdd7c2": "input การป้อนข้อมูล",
+              "5d66fdd7c2": "อินพุต",
               "7080aeaebb": "การให้เหตุผล",
               "4ee864629a": "input ที่ cache ไว้",
               "33d38e2177": "ผลลัพธ์",
@@ -8170,7 +8170,7 @@
           "updatedSkipped": "{{value0}} · ข้าม {{value1}}",
           "noUpdates": "ไม่มีอัปเดต",
           "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์เพื่ออัปเดต skill ของ Orca",
-          "connectHost": "เชื่อมต่อกับโฮสต์ SSH นี้เพื่อตรวจสอบ skill ของ Orca",
+          "connectHost": "เชื่อมต่อกับ SSH host นี้เพื่อตรวจสอบ skill ของ Orca",
           "upToDate_other": "skill {{count}} รายการเป็นปัจจุบันแล้ว",
           "update_other": "มีอัปเดต {{count}} รายการ",
           "current_other": "skill {{count}} รายการเป็นปัจจุบันแล้ว",
@@ -8194,7 +8194,7 @@
           "checking": "กำลังตรวจสอบ…",
           "checkFailed": "ตรวจหาไม่สำเร็จ",
           "updateServer": "อัปเดต Orca บนเซิร์ฟเวอร์",
-          "connectHost": "เชื่อมต่อโฮสต์ SSH"
+          "connectHost": "เชื่อมต่อ SSH host"
         },
         "SkillShareDialog": {
           "reconnect": "เชื่อมต่อบัญชี Orca ใหม่ก่อนแชร์",
@@ -8248,7 +8248,7 @@
           "5845cfe543": "เลือก worktree หรือโฟลเดอร์",
           "0e5b43a9e3": "workspace",
           "0c10a406fb": "WSL ·",
-          "e5b0d15e64": "ระบบปฏิบัติการของโฮสต์",
+          "e5b0d15e64": "ระบบปฏิบัติการของ host",
           "cb47652227": "สภาพแวดล้อมที่รัน",
           "a4dfd33095": "workspace เดียว",
           "c779621aa0": "skill ส่วนกลาง",
@@ -9808,7 +9808,7 @@
           "running": "กำลังทำงาน",
           "stopped": "หยุดทำงาน",
           "title": "เพิ่ม distro WSL",
-          "descriptionMoveFromSidebar": "git ไฟล์ และ terminal ทำงานบน Linux โดยตรง โปรเจกต์ WSL ที่มีอยู่จะยังอยู่บน Windows จนกว่าจะเลือก Move to … host ในเมนูโปรเจกต์",
+          "descriptionMoveFromSidebar": "git ไฟล์ และ terminal ทำงานบน Linux โดยตรง โปรเจกต์ WSL ที่มีอยู่จะยังอยู่บน Windows จนกว่าจะเลือก ย้ายไปที่ host … ในเมนูโปรเจกต์",
           "descriptionAutoMove": "git ไฟล์ และ terminal ทำงานบน Linux โดยตรง โปรเจกต์ WSL จะย้ายมาที่นี่เมื่อ terminal ของโปรเจกต์ว่าง",
           "distro": "distro",
           "loading": "กำลังค้นหา distro WSL…",
@@ -11436,7 +11436,7 @@
           "b79b5b31e9": "shell, renderer, เซสชัน และลักษณะการทำงานของ terminal",
           "3de4bbb841": "terminal",
           "cfa34f4465": "การตั้งชื่อ branch, ref ฐาน และ Git AI Author",
-          "b07041697f": "เชื่อมต่อ GitHub, GitLab, Linear และบริการโฮสต์ซอร์สโค้ด",
+          "b07041697f": "เชื่อมต่อ GitHub, GitLab, Linear และบริการ hosting ซอร์สโค้ด",
           "c9ca101a3b": "การผสานรวม",
           "7807c11c4d": "ทั่วไป",
           "6855b0f77d": "ตั้งค่าเวิร์กโฟลว์หลักที่ทำให้ Orca ใช้งานได้ดีกับงาน agent แบบขนาน",
@@ -11700,13 +11700,13 @@
           "openIntegrations": "การผสานรวม",
           "connectInIntegrations": "เปิดการผสานรวม",
           "connectJiraTitle": "เชื่อมต่อ Jira",
-          "connectJiraDescription": "เพิ่มไซต์ Jira Cloud หรืออินสแตนซ์ที่โฮสต์เอง ด้วย API token หรือ PAT",
+          "connectJiraDescription": "เพิ่มไซต์ Jira Cloud หรืออินสแตนซ์ที่ host เอง ด้วย API token หรือ PAT",
           "manageJira": "จัดการ key",
           "addJira": "เพิ่มการเข้าถึง Jira",
           "githubDescription": "เรียกดู issue ของ GitHub และเริ่ม workspace จาก issue",
           "gitlabDescription": "เรียกดู issue ของ GitLab และเริ่ม workspace จาก issue",
           "linearDescription": "เชื่อมต่อ Linear ติดตั้ง skill ของ agent และแสดงในงาน",
-          "jiraDescription": "เชื่อมต่อ Jira Cloud หรือ Jira ที่โฮสต์เอง และแสดงในงาน",
+          "jiraDescription": "เชื่อมต่อ Jira Cloud หรือ Jira ที่ host เอง และแสดงในงาน",
           "setupTitle": "ตั้งค่าการจัดการงาน",
           "setupDescription": "เชื่อมต่อผู้ให้บริการและแสดงอย่างน้อยหนึ่งรายในงาน ติดตั้ง skill Linear เพื่อให้ agent อ่านและอัปเดตตั๋วได้",
           "incompleteBannerTitle": "ผู้ให้บริการที่แสดงอยู่บางรายยังต้องตั้งค่า",
@@ -13985,7 +13985,7 @@
                   "52f75876be": "pull request และสถานะ commit ของ repository ที่ตรวจพบ",
                   "0b5242f8a2": "{{value0}} · pull request และสถานะ commit",
                   "40f678df73": "ตั้งค่าข้อมูลรับรอง Azure DevOps แล้วแต่ยืนยันตัวตนไม่ได้ ตรวจสอบ token, URL ฐานของ API และสิทธิ์ของ repository แล้วรีสตาร์ต Orca หากเปลี่ยนตัวแปรสภาพแวดล้อม",
-                  "7bd345e3f6": "สำหรับ Azure DevOps Server ที่โฮสต์เอง หรือเมื่อ Orca หา URL ฐานของ API จาก git remote ไม่ได้",
+                  "7bd345e3f6": "สำหรับ Azure DevOps Server ที่ host เอง หรือเมื่อ Orca หา URL ฐานของ API จาก git remote ไม่ได้",
                   "186a6689df": "ORCA_AZURE_DEVOPS_API_BASE_URL",
                   "b8a10b07c1": ". ตั้งค่า",
                   "fbfd237f5e": "ORCA_AZURE_DEVOPS_ACCESS_TOKEN",
@@ -15819,7 +15819,7 @@
             "a0181a8d76": "เริ่ม AI agent สำหรับการขัดแย้งแล้ว",
             "058039787c": "ยกเลิก",
             "2ab7fd4b6d": "บันทึก",
-            "dda5924a40": "check ต้องมี branch ของ Git และบริบท review บนโฮสต์",
+            "dda5924a40": "check ต้องมี branch ของ Git และบริบทของ hosted review",
             "976cefd02f": "ใช้ check ไม่ได้",
             "b5dd73a105": "เลือก workspace เพื่อดู check",
             "a4ef4e0832": "ไม่ได้เลือก workspace",
@@ -15857,12 +15857,12 @@
               "pending": "กำลัง force push…",
               "branch": "force push"
             },
-            "430f1a62d4": "แก้เธรดที่เลือกบนโฮสต์ไม่ได้",
+            "430f1a62d4": "แก้เธรดที่เลือกบน host ไม่ได้",
             "updateReactionFailed": "อัปเดต reaction ไม่สำเร็จ",
             "gitlabMoreActions": "การดำเนินการ MR เพิ่มเติม",
             "gitlabLinkAnother": "ลิงก์ MR อื่น",
             "reviewUpdatedAt": "{{review}} อัปเดตเมื่อ {{time}}",
-            "5c1e8f0a7d": "ตรวจทาน prompt ก่อนเริ่ม agent หลังส่ง prompt แล้ว Orca จะแก้เธรดที่เลือกบนโฮสต์",
+            "5c1e8f0a7d": "ตรวจทาน prompt ก่อนเริ่ม agent หลังส่ง prompt แล้ว Orca จะแก้เธรดที่เลือกบน host",
             "3b7d0e95c2": "เริ่ม agent แล้ว เธรดที่แก้แล้ว: {{value0}} ไม่สำเร็จ: {{value1}}{{value2}}",
             "9e41c7a6d8": "เริ่ม agent แล้ว เธรดที่แก้แล้ว: {{value0}}",
             "6f2a8d13b4": "เริ่ม agent แล้ว",
@@ -15963,7 +15963,7 @@
             "4eb801ce93": "dev-server",
             "8dfed0a15c": "label (ไม่บังคับ)",
             "17bea6e391": "localhost",
-            "a3721a50b0": "โฮสต์ระยะไกล",
+            "a3721a50b0": "host ระยะไกล",
             "d57545ff92": "เหมือนฝั่งระยะไกล",
             "b950b1948b": "พอร์ตในเครื่อง",
             "9e5a4118b0": "พอร์ตระยะไกล",
@@ -16021,7 +16021,7 @@
             "740aca88ab": "สแกนพอร์ตของ workspace ไม่สำเร็จ",
             "5be4f7f727": "เมนูพอร์ต {{value0}}",
             "1004af16ab": "คัดลอก {{value0}}",
-            "153d3a8026": "ไม่ทราบโฮสต์ของ workspace",
+            "153d3a8026": "ไม่ทราบ host ของ workspace",
             "unknownProcess": "โปรเซสที่ไม่รู้จัก",
             "containerOrForwardedService": "คอนเทนเนอร์หรือบริการที่ส่งต่อ",
             "unassigned": "ยังไม่ได้มอบหมาย",
@@ -16329,9 +16329,9 @@
             "38b899cc02": "ทุก repository",
             "808cfe0a3b": "repository นี้",
             "994cddd1f7": "ไม่บันทึก",
-            "agentNotEnabledOrDetected": "{{agent}} ไม่ได้เปิดใช้งานหรือตรวจไม่พบบนโฮสต์ของ workspace นี้",
+            "agentNotEnabledOrDetected": "{{agent}} ไม่ได้เปิดใช้งานหรือตรวจไม่พบบน host ของ workspace นี้",
             "workspaceConnectionUnresolved": "หาการเชื่อมต่อของ workspace ไม่ได้",
-            "noEnabledAgentsDetected": "ไม่พบ agent ที่เปิดใช้งานบนโฮสต์ของ workspace นี้",
+            "noEnabledAgentsDetected": "ไม่พบ agent ที่เปิดใช้งานบน host ของ workspace นี้",
             "startAgent": "เริ่ม agent"
           },
           "SourceControlAgentActionDialogForm": {
@@ -16433,7 +16433,7 @@
                 "066fedd446": "job ที่ล้มเหลว",
                 "ae8a04ef17": "ไม่มีรายละเอียดไฟล์ที่ขัดแย้ง",
                 "73d0675356": "กำลังรีเฟรชรายละเอียดการขัดแย้ง…",
-                "f5bc5c4cf1": "ผู้ให้บริการโฮสต์รายงานการขัดแย้ง แต่ Git ในเครื่องจำลองไม่ได้ รีเฟรช review หรือ push branch เพื่อคำนวณความพร้อม merge ใหม่",
+                "f5bc5c4cf1": "ผู้ให้บริการ hosting รายงานการขัดแย้ง แต่ Git ในเครื่องจำลองไม่ได้ รีเฟรช review หรือ push branch เพื่อคำนวณความพร้อม merge ใหม่",
                 "5bc9bda2af": "รันจาก worktree นี้",
                 "e87fb3d929": "คัดลอกคำสั่งรีเฟรชความพร้อม merge",
                 "1e53e45072": "คัดลอกแล้ว",
@@ -16560,8 +16560,8 @@
                 },
                 "skipped": {
                   "disconnected": {
-                    "title": "โฮสต์หลุดการเชื่อมต่อ",
-                    "body": "โฮสต์ที่รัน repository นี้หลุดการเชื่อมต่อ Orca จึงรีเฟรชสถานะ {{reviewLabel}} ไม่ได้"
+                    "title": "host หลุดการเชื่อมต่อ",
+                    "body": "host ที่รัน repository นี้หลุดการเชื่อมต่อ Orca จึงรีเฟรชสถานะ {{reviewLabel}} ไม่ได้"
                   },
                   "bare": {
                     "title": "bare repository",
@@ -16572,8 +16572,8 @@
                     "body": "repository นี้ถูกเก็บถาวร Orca จึงไม่รีเฟรชสถานะ {{reviewLabel}}"
                   },
                   "host_off": {
-                    "title": "โฮสต์ WSL ปิดอยู่",
-                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ผ่านโฮสต์ WSL ของโปรเจกต์นี้ซึ่งปิดอยู่ เชื่อมต่อใหม่เพื่อรีเฟรช"
+                    "title": "host WSL ปิดอยู่",
+                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ผ่าน host WSL ของโปรเจกต์นี้ซึ่งปิดอยู่ เชื่อมต่อใหม่เพื่อรีเฟรช"
                   },
                   "not_git": {
                     "title": "ไม่ใช่ repository ของ Git",
@@ -16581,7 +16581,7 @@
                   },
                   "remote": {
                     "title": "บริบทเฉพาะระยะไกล",
-                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ของบริบทระยะไกลนี้ไม่ได้ ลองอีกครั้งเมื่อโฮสต์พร้อมใช้งาน"
+                    "body": "Orca รีเฟรชสถานะ {{reviewLabel}} ของบริบทระยะไกลนี้ไม่ได้ ลองอีกครั้งเมื่อ host พร้อมใช้งาน"
                   }
                 },
                 "no_upstream": {
@@ -16739,7 +16739,7 @@
               },
               "dropdown": {
                 "items": {
-                  "7aad2c0240": "การดำเนินการ review บนโฮสต์กำลังทำงาน…",
+                  "7aad2c0240": "การดำเนินการ hosted review กำลังทำงาน…",
                   "9e779995dd": "สร้าง {{value0}}",
                   "226b85a3a7": "fetch",
                   "323bb614aa": "commit และซิงค์",
@@ -16977,14 +16977,14 @@
             }
           },
           "fileExplorerOperationOwner": {
-            "unresolved": "ระบุไม่ได้ว่าโฮสต์ใดเป็นเจ้าของ workspace นี้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
+            "unresolved": "ระบุไม่ได้ว่า host ใดเป็นเจ้าของ workspace นี้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง"
           },
           "useFileDeletion": {
             "92276aceb7": "ลบ",
-            "7fb9435c86": "การดำเนินการนี้จะลบไดเรกทอรีและเนื้อหาบนโฮสต์ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
-            "23e98f192f": "การดำเนินการนี้จะลบไฟล์บนโฮสต์ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
-            "8b8ee9d22f": "ระบุไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ ตรวจสอบการเชื่อมต่อของ workspace แล้วลองอีกครั้ง",
-            "dd029aa5cd": "การดำเนินการนี้จะลบรายการที่เลือกและเนื้อหาในไดเรกทอรีบนโฮสต์ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
+            "7fb9435c86": "การดำเนินการนี้จะลบไดเรกทอรีและเนื้อหาบน host ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
+            "23e98f192f": "การดำเนินการนี้จะลบไฟล์บน host ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
+            "8b8ee9d22f": "ระบุไม่ได้ว่า host ใดเป็นเจ้าของไฟล์นี้ ตรวจสอบการเชื่อมต่อของ workspace แล้วลองอีกครั้ง",
+            "dd029aa5cd": "การดำเนินการนี้จะลบรายการที่เลือกและเนื้อหาในไดเรกทอรีบน host ระยะไกลอย่างถาวร และย้อนกลับไม่ได้",
             "deleteFailed": "ลบ '{{name}}' ไม่สำเร็จ",
             "recycleBinFailed": "ย้าย '{{name}}' ไปที่ถังรีไซเคิลไม่สำเร็จ",
             "trashFailed": "ย้าย '{{name}}' ไปที่ถังขยะไม่สำเร็จ",
@@ -17049,7 +17049,7 @@
             "originalPaneUnavailable": "บานหน้าต่างเดิมไม่พร้อมใช้งานแล้ว",
             "worktreeUnavailable": "worktree ไม่พร้อมใช้งานแล้ว",
             "openSupportedWorkspace": "เปิด workspace ก่อนทำเซสชันต่อ",
-            "sessionHostMismatchUnsupported": "เซสชันนี้เป็นของโฮสต์อื่น เปิด workspace บนโฮสต์เดียวกันเพื่อทำต่อ",
+            "sessionHostMismatchUnsupported": "เซสชันนี้เป็นของ host อื่น เปิด workspace บน host เดียวกันเพื่อทำต่อ",
             "prepareSessionResumeFailed": "เตรียมเซสชันนี้เพื่อทำต่อไม่ได้",
             "sessionDeleted": "ลบเซสชันแล้ว",
             "sessionDeleteFailed": "ลบเซสชันไม่ได้",
@@ -17058,7 +17058,7 @@
             "resumeInChatTranscriptMissing": "โหลดประวัติของการสนทนานี้ไม่ได้ จึงทำต่อในแชตไม่ได้",
             "resumeInChatFailed": "ทำเซสชันนี้ต่อในแชตใหม่ไม่ได้",
             "resumeInNewCliUnavailable": "เปิดเซสชันนี้ใน CLI ไม่ได้",
-            "resumeInNewCliHostTooOld": "อัปเดต Orca บนโฮสต์ที่รันแชตนี้เพื่อทำต่อใน CLI ใหม่",
+            "resumeInNewCliHostTooOld": "อัปเดต Orca บน host ที่รันแชตนี้เพื่อทำต่อใน CLI ใหม่",
             "folderWorkspaceUnavailable": "workspace แบบโฟลเดอร์ไม่พร้อมใช้งานแล้ว",
             "transcriptsSkippedCount_one": "ข้าม transcript {{count}} รายการ",
             "transcriptsSkippedCount_other": "ข้าม transcript {{count}} รายการ"
@@ -17085,7 +17085,7 @@
             "projectScope": "โปรเจกต์",
             "currentProjectLower": "โปรเจกต์ปัจจุบัน",
             "project": "โปรเจกต์",
-            "hostScopeAriaLabel": "โฮสต์ของประวัติเซสชัน: {{value0}}",
+            "hostScopeAriaLabel": "host ของประวัติเซสชัน: {{value0}}",
             "host": "host",
             "viewOptionsChangedAriaLabel": "ตัวเลือกมุมมองประวัติเซสชัน (เปลี่ยนจากค่าเริ่มต้น {{count}} รายการ)",
             "viewOptionsChanged": "ตัวเลือกมุมมอง (เปลี่ยน {{count}} รายการ)"
@@ -17194,7 +17194,7 @@
                 "fastForwardOnlyDescription": "pull เฉพาะเมื่อไม่ต้อง merge หรือ rebase",
                 "title": "pull ต้องมีนโยบาย",
                 "diverged": "แยกทางกัน",
-                "body": "branch นี้มี commit ทั้งในเครื่องและ remote รันคำสั่งหนึ่งคำสั่งใน worktree นี้หรือบนโฮสต์ SSH แล้วลอง pull หรือซิงค์อีกครั้ง",
+                "body": "branch นี้มี commit ทั้งในเครื่องและ remote รันคำสั่งหนึ่งคำสั่งใน worktree นี้หรือบน SSH host แล้วลอง pull หรือซิงค์อีกครั้ง",
                 "copyAria": "คัดลอกคำสั่งนโยบาย pull แบบ {{value0}}",
                 "copied": "คัดลอกแล้ว",
                 "copyCommand": "คัดลอกคำสั่ง"
@@ -17288,7 +17288,7 @@
           },
           "AiVaultSessionLimitMenu": {
             "historyDepth": "ความลึกของประวัติ: {{value0}}",
-            "performanceWarning": "ประวัติที่ใหญ่ขึ้นอาจทำให้แอปทั้งหมดช้าลง โดยเฉพาะบนโฮสต์ระยะไกล ไม่จำกัด จะสแกนประวัติทั้งหมดที่มี",
+            "performanceWarning": "ประวัติที่ใหญ่ขึ้นอาจทำให้แอปทั้งหมดช้าลง โดยเฉพาะบน host ระยะไกล ไม่จำกัด จะสแกนประวัติทั้งหมดที่มี",
             "recommended": "แนะนำ",
             "mayBeSlower": "อาจช้าลง",
             "slowest": "ช้าที่สุด",
@@ -17373,7 +17373,7 @@
           },
           "CreatePullRequest": {
             "createInProgress": "กำลังสร้าง PR...",
-            "workspaceHostUnresolved": "ไม่ทราบโฮสต์ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง",
+            "workspaceHostUnresolved": "ไม่ทราบ host ของ workspace รีเฟรช workspace แล้วลองอีกครั้ง",
             "branchDiscoveryFailed": "ค้นหา branch ไม่สำเร็จ"
           }
         }
@@ -17857,10 +17857,10 @@
         },
         "CustomNetworkAddressDialog": {
           "title": "ที่อยู่เครือข่ายที่กำหนดเอง",
-          "description": "ประกาศที่อยู่ที่โทรศัพท์เข้าถึงได้ เช่น ชื่อโฮสต์ Tailscale ที่อยู่ IP หรือ URL ของ reverse proxy",
+          "description": "ประกาศที่อยู่ที่โทรศัพท์เข้าถึงได้ เช่น ชื่อ host Tailscale ที่อยู่ IP หรือ URL ของ reverse proxy",
           "label": "ที่อยู่",
           "placeholder": "home.example.com:8443 หรือ https://example.com/orca",
-          "hint": "ป้อนที่อยู่ IPv4/IPv6 ชื่อโฮสต์ หรือ URL แบบเต็มของ HTTP(S)/WebSocket จะใส่พอร์ตหรือไม่ก็ได้",
+          "hint": "ป้อนที่อยู่ IPv4/IPv6 ชื่อ host หรือ URL แบบเต็มของ HTTP(S)/WebSocket จะใส่พอร์ตหรือไม่ก็ได้",
           "cancel": "ยกเลิก",
           "use": "ใช้ที่อยู่",
           "confirmationError": "ที่อยู่นี้สร้างรหัสจับคู่ที่สแกนได้ไม่ได้ ตรวจสอบที่อยู่แล้วลองอีกครั้ง"
@@ -18352,7 +18352,7 @@
             "list_end": "และ",
             "list_pair": "และ",
             "list_mid": ",",
-            "code_host_tasks_caption": "issue ของโฮสต์โค้ดก็ใช้เป็นงานได้เช่นกัน",
+            "code_host_tasks_caption": "issue ของ code host ก็ใช้เป็นงานได้เช่นกัน",
             "review_step_title": "ดูสถานะ PR ขณะที่ agent ทำงาน",
             "review_step_description": "เชื่อมต่อผู้ให้บริการ review เพื่อให้ Orca แสดงสถานะ PR หรือ MR, check และ review ได้",
             "task_step_title": "เริ่ม agent กับงานได้โดยไม่ต้องออกจาก Orca",
@@ -18760,7 +18760,7 @@
           "759463a221": "เปิดไดเรกทอรีไม่ได้: {{value0}}",
           "docLinkAmbiguous": "ลิงก์เอกสารกำกวม",
           "docLinkNotFound": "ไม่พบเอกสาร",
-          "sshChannelUnavailable": "อุปกรณ์นี้เปิดไฟล์บนโฮสต์ SSH นั้นไม่ได้หากไม่มีเซิร์ฟเวอร์ Orca ที่เชื่อมต่ออยู่"
+          "sshChannelUnavailable": "อุปกรณ์นี้เปิดไฟล์บน SSH host นั้นไม่ได้หากไม่มีเซิร์ฟเวอร์ Orca ที่เชื่อมต่ออยู่"
         },
         "MarkdownTableOfContentsPanel": {
           "de3928b6e4": "ไม่มีหัวข้อ",
@@ -19252,7 +19252,7 @@
           "openSourceControl": "เปิดไฟล์ต้นฉบับ",
           "openExternallyControl": "เปิดด้วยแอปเริ่มต้น",
           "copyDocumentRelativePathControl": "คัดลอกพาธแบบสัมพัทธ์",
-          "openExternallyUnknownHostError": "เปิด '{{value0}}' ไม่ได้: ไม่ทราบโฮสต์ที่เป็นเจ้าของแล้ว",
+          "openExternallyUnknownHostError": "เปิด '{{value0}}' ไม่ได้: ไม่ทราบ host ที่เป็นเจ้าของแล้ว",
           "downloadBlockedNotice": "ปิดการดาวน์โหลดในตัวอย่างเอกสาร",
           "directoryAuthorizationFailed": "อนุญาตให้เข้าถึงไดเรกทอรีนี้ไม่ได้",
           "directoryAccessRequest": "ตัวอย่างนี้ต้องการอ่านไฟล์ใน {{path}}",
@@ -19316,7 +19316,7 @@
           "endConflict": "สิ้นสุดการขัดแย้ง"
         },
         "richMarkdownImageInsert": {
-          "hostUnverified": "ยืนยันไม่ได้ว่าโฮสต์ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
+          "hostUnverified": "ยืนยันไม่ได้ว่า host ใดเป็นเจ้าของไฟล์นี้ เปิดไฟล์อีกครั้งแล้วลองใหม่"
         },
         "contextualCopy": {
           "copyContextHint": "คัดลอกบริบท {{shortcut}}"
@@ -19339,7 +19339,7 @@
         "PluginBytesCustomEditorSurface": {
           "retry": "ลองอีกครั้ง",
           "tooLarge": "{{value0}} ใหญ่เกินกว่าจะเปิดใน {{value1}} ({{value2}} ขีดจำกัดคือ {{value3}})",
-          "unsupported": "{{value0}} อ่านไฟล์นี้จากที่จัดเก็บไม่ได้ อัปเดตเซิร์ฟเวอร์ Orca ที่โฮสต์ไฟล์ หรือสลับเป็น Source",
+          "unsupported": "{{value0}} อ่านไฟล์นี้จากที่จัดเก็บไม่ได้ อัปเดตเซิร์ฟเวอร์ Orca ที่ host ไฟล์ หรือสลับเป็น Source",
           "readFailed": "อ่าน {{value0}} สำหรับ {{value1}} ไม่ได้ {{value2}}"
         },
         "richMarkdownBlobImagePaste": {
@@ -19980,7 +19980,7 @@
           "2f8baf5360": "สร้างจาก",
           "578ff46987": "รันครั้งถัดไป",
           "18763ded26": "กำหนดการ",
-          "dbef8dc110": "ระบบอัตโนมัติผ่าน SSH นี้จะรันเฉพาะขณะที่ Orca ติดต่อโฮสต์ SSH ได้ หากการเชื่อมต่อใหม่ต้องใช้ข้อมูลรับรองแบบโต้ตอบ หรือโฮสต์ไม่พร้อมใช้งาน การรันจะถูกบันทึกว่าข้าม",
+          "dbef8dc110": "ระบบอัตโนมัติผ่าน SSH นี้จะรันเฉพาะขณะที่ Orca ติดต่อ SSH host ได้ หากการเชื่อมต่อใหม่ต้องใช้ข้อมูลรับรองแบบโต้ตอบ หรือ host ไม่พร้อมใช้งาน การรันจะถูกบันทึกว่าข้าม",
           "1f6026358e": "ลบระบบอัตโนมัติ",
           "2fb1605beb": "รันตอนนี้",
           "221916d93c": "สร้างระบบอัตโนมัติเพื่อเริ่มตั้งเวลางานของ agent",
@@ -20001,7 +20001,7 @@
           "precheckEnabled": "เปิดใช้งาน, {{timeout}}",
           "precheckNone": "ไม่มี",
           "migrate": "ย้าย",
-          "migrateNotice": "{{host}} ถูกอัปเกรดเป็นโฮสต์ระยะไกลใหม่ ย้ายระบบอัตโนมัตินี้เพื่อให้ทำงานต่อ",
+          "migrateNotice": "{{host}} ถูกอัปเกรดเป็น host ระยะไกลใหม่ ย้ายระบบอัตโนมัตินี้เพื่อให้ทำงานต่อ",
           "needsMigration": "ต้องย้าย",
           "repeats": "ทำซ้ำ",
           "missedRunGrace": "ช่วงผ่อนผันสำหรับการรันที่พลาด",
@@ -20050,7 +20050,7 @@
           "521f77cd58": "1 ชั่วโมง",
           "e5ad263ae5": "30 นาที",
           "529dc6c0b7": "ไม่มีช่วงผ่อนผัน",
-          "3d70c185c8": "หาก Orca หรือโฮสต์ที่รันไม่พร้อมใช้งานในเวลาที่กำหนด Orca จะรันครั้งที่พลาดหนึ่งครั้งเมื่อกลับมาพร้อมใช้งานภายในช่วงนี้ การรันที่พลาดซึ่งเก่ากว่านั้นจะถูกข้าม",
+          "3d70c185c8": "หาก Orca หรือ host ที่รันไม่พร้อมใช้งานในเวลาที่กำหนด Orca จะรันครั้งที่พลาดหนึ่งครั้งเมื่อกลับมาพร้อมใช้งานภายในช่วงนี้ การรันที่พลาดซึ่งเก่ากว่านั้นจะถูกข้าม",
           "3df53d554a": "วิธีใช้ช่วงผ่อนผันสำหรับการรันที่พลาด",
           "fc089e5fde": "ช่วงผ่อนผัน"
         },
@@ -20072,7 +20072,7 @@
           "86a248187e": "ค่าใช้จ่าย",
           "149c0b49c7": "workspace",
           "8faaa00726": "รัน",
-          "historyUnavailable": "ไม่มีประวัติการรันจากโฮสต์นี้ ซึ่งไม่ได้หมายความว่าระบบอัตโนมัติล้มเหลวหรือไม่มีการรัน"
+          "historyUnavailable": "ไม่มีประวัติการรันจาก host นี้ ซึ่งไม่ได้หมายความว่าระบบอัตโนมัติล้มเหลวหรือไม่มีการรัน"
         },
         "AutomationSchedulePicker": {
           "9e677335b0": "นาที",
@@ -20119,8 +20119,8 @@
           "2a20596d6b": "บันทึกระบบอัตโนมัติแล้ว",
           "244727e655": "อัปเดตระบบอัตโนมัติแล้ว",
           "moved": "ย้ายระบบอัตโนมัติไปที่ {{host}} แล้ว",
-          "moveOriginalKept": "สร้างบน {host} แล้ว แต่ลบต้นฉบับไม่ได้ ให้นำออกจากโฮสต์เดิม",
-          "moveOriginalUnverified": "สร้างบน {host} แล้ว แต่ยืนยันการลบต้นฉบับไม่ได้ ตรวจสอบโฮสต์เดิมก่อนลองอีกครั้ง",
+          "moveOriginalKept": "สร้างบน {host} แล้ว แต่ลบต้นฉบับไม่ได้ ให้นำออกจาก host เดิม",
+          "moveOriginalUnverified": "สร้างบน {host} แล้ว แต่ยืนยันการลบต้นฉบับไม่ได้ ตรวจสอบ host เดิมก่อนลองอีกครั้ง",
           "32534e7c9c": "เลือก workspace ที่พร้อมใช้งานก่อนบันทึก",
           "2360ffc956": "เลือก agent ที่เปิดใช้งานก่อนบันทึก",
           "64bdb2304f": "เลือกกำหนดเวลาที่รองรับก่อนบันทึก",
@@ -20142,7 +20142,7 @@
           "newAutomation": "ระบบอัตโนมัติใหม่",
           "rowActions": "การดำเนินการของระบบอัตโนมัติ",
           "tableLastRun": "รันล่าสุด",
-          "ownerChanged": "ระบบอัตโนมัตินี้เปลี่ยนโฮสต์แล้ว รีเฟรชแล้วลองอีกครั้ง",
+          "ownerChanged": "ระบบอัตโนมัตินี้เปลี่ยน host แล้ว รีเฟรชแล้วลองอีกครั้ง",
           "setupSkippedChanged": "ไม่ได้รันการตั้งค่า: branch ของการรันนี้มีคำสั่งตั้งค่าใน orca.yaml ต่างจากที่อนุมัติไว้ตอนบันทึกระบบอัตโนมัติ บันทึกระบบอัตโนมัติอีกครั้งเพื่อตรวจทานคำสั่งปัจจุบัน",
           "runUsageSummaryTokens_one": "ประมาณ {{cost}} · {{tokens}} token",
           "runUsageSummaryTokens_other": "ประมาณ {{cost}} · {{tokens}} token",
@@ -20238,7 +20238,7 @@
         "AutomationProjectCombobox": {
           "search": "ค้นหาโปรเจกต์/โฟลเดอร์...",
           "empty": "ไม่มีโปรเจกต์/โฟลเดอร์ที่ตรงกับการค้นหา",
-          "chooseHost": "เลือกโฮสต์ของระบบอัตโนมัติ",
+          "chooseHost": "เลือก host ของระบบอัตโนมัติ",
           "adding": "กำลังเพิ่มโปรเจกต์…",
           "addProject": "เพิ่มโปรเจกต์"
         },
@@ -20276,72 +20276,72 @@
         },
         "emptyState": {
           "unknownHost": "host นี้",
-          "hostLoading": "กำลังโหลดโฮสต์…",
+          "hostLoading": "กำลังโหลด host…",
           "hostLoadingDetail": "กำลังรอให้ {{hostLabel}} รายงานระบบอัตโนมัติ",
           "hostError": "โหลดระบบอัตโนมัติจาก {{hostLabel}} ไม่ได้",
-          "hostUnavailableDetail": "ติดต่อโฮสต์ไม่ได้ จึงไม่ทราบระบบอัตโนมัติของโฮสต์นี้",
-          "hostIncompatibleDetail": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตามโฮสต์",
+          "hostUnavailableDetail": "ติดต่อ host ไม่ได้ จึงไม่ทราบระบบอัตโนมัติของ host นี้",
+          "hostIncompatibleDetail": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตาม host",
           "hostStaleDetail": "การรีเฟรชครั้งล่าสุดไม่เสร็จ",
           "hostNotConnected": "{{hostLabel}} ไม่ได้เชื่อมต่อ",
-          "hostNotConnectedDetail": "เชื่อมต่อกับโฮสต์นี้เพื่อดูระบบอัตโนมัติที่เก็บไว้",
+          "hostNotConnectedDetail": "เชื่อมต่อกับ host นี้เพื่อดูระบบอัตโนมัติที่เก็บไว้",
           "hostEmpty": "ไม่มีระบบอัตโนมัติบน {{hostLabel}}",
           "searchNoMatch": "ไม่มีระบบอัตโนมัติที่ตรงกับการค้นหา",
           "filtersNoMatch": "ไม่มีระบบอัตโนมัติที่ตรงกับตัวกรอง",
-          "allHostsEmpty": "ไม่มีระบบอัตโนมัติในโฮสต์ที่โหลดแล้ว"
+          "allHostsEmpty": "ไม่มีระบบอัตโนมัติใน host ที่โหลดแล้ว"
         },
         "hostNotice": {
-          "loading": "กำลังโหลดโฮสต์…",
-          "unavailable": "ติดต่อ {{hostLabel}} ไม่ได้ แสดงระบบอัตโนมัติที่โหลดล่าสุดจากโฮสต์นี้",
+          "loading": "กำลังโหลด host…",
+          "unavailable": "ติดต่อ {{hostLabel}} ไม่ได้ แสดงระบบอัตโนมัติที่โหลดล่าสุดจาก host นี้",
           "ghost": "{{hostLabel}} ถูกนำออกแล้ว ระบบอัตโนมัติที่ยังผูกไว้ยังแสดงอยู่ในรายการ",
-          "removed": "โฮสต์ที่เลือกไม่พร้อมใช้งานแล้ว แสดงทุกโฮสต์"
+          "removed": "host ที่เลือกไม่พร้อมใช้งานแล้ว แสดงทุก host"
         },
         "hostPicker": {
           "allHosts": "host ทั้งหมด",
-          "loadingHost": "กำลังโหลดโฮสต์…"
+          "loadingHost": "กำลังโหลด host…"
         },
         "ownerConflict": {
           "dismiss": "ปิด"
         },
         "capturedOwner": {
-          "orphan": "ระบบอัตโนมัตินี้ไม่มีโฮสต์ให้รัน ลบทิ้ง หรือเพิ่มโฮสต์ที่เป็นเจ้าของกลับมา",
-          "unfenced": "Orca บนโฮสต์นี้ต้องอัปเดตก่อนจึงจะดูประวัติการรันหรือจัดการระบบอัตโนมัตินี้ได้ การรันตามกำหนดเวลาอาจยังทำงานต่อบนโฮสต์",
-          "hostReselection": "แก้ไขระบบอัตโนมัติและเลือกโฮสต์ใหม่ก่อนรัน"
+          "orphan": "ระบบอัตโนมัตินี้ไม่มี host ให้รัน ลบทิ้ง หรือเพิ่ม host ที่เป็นเจ้าของกลับมา",
+          "unfenced": "Orca บน host นี้ต้องอัปเดตก่อนจึงจะดูประวัติการรันหรือจัดการระบบอัตโนมัตินี้ได้ การรันตามกำหนดเวลาอาจยังทำงานต่อบน host",
+          "hostReselection": "แก้ไขระบบอัตโนมัติและเลือก host ใหม่ก่อนรัน"
         },
         "hostStatus": {
           "authority": {
             "loading": "กำลังโหลด",
-            "loadingDescription": "กำลังโหลดระบบอัตโนมัติจากโฮสต์นี้",
+            "loadingDescription": "กำลังโหลดระบบอัตโนมัติจาก host นี้",
             "fresh": "เป็นเวอร์ชันล่าสุดแล้ว",
-            "freshDescription": "โหลดระบบอัตโนมัติจากโฮสต์นี้แล้ว",
+            "freshDescription": "โหลดระบบอัตโนมัติจาก host นี้แล้ว",
             "refreshing": "กำลังรีเฟรช",
-            "refreshingDescription": "กำลังตรวจหาการเปลี่ยนแปลงในโฮสต์นี้",
+            "refreshingDescription": "กำลังตรวจหาการเปลี่ยนแปลงใน host นี้",
             "staleError": "ยังไม่ได้รีเฟรช",
-            "staleErrorDescription": "แสดงระบบอัตโนมัติที่โหลดล่าสุดจากโฮสต์นี้ การรีเฟรชครั้งล่าสุดไม่เสร็จ",
+            "staleErrorDescription": "แสดงระบบอัตโนมัติที่โหลดล่าสุดจาก host นี้ การรีเฟรชครั้งล่าสุดไม่เสร็จ",
             "unavailable": "เชื่อมต่อไม่ได้",
-            "unavailableDescription": "ติดต่อโฮสต์นี้ไม่ได้ จึงโหลดระบบอัตโนมัติไม่ได้",
+            "unavailableDescription": "ติดต่อ host นี้ไม่ได้ จึงโหลดระบบอัตโนมัติไม่ได้",
             "incompatible": "อัปเดตเซิร์ฟเวอร์",
-            "incompatibleDescription": "เซิร์ฟเวอร์นี้ไม่รองรับการค้นหาระบบอัตโนมัติตามโฮสต์ อัปเดตเพื่อโหลดระบบอัตโนมัติของโฮสต์นี้"
+            "incompatibleDescription": "เซิร์ฟเวอร์นี้ไม่รองรับการค้นหาระบบอัตโนมัติตาม host อัปเดตเพื่อโหลดระบบอัตโนมัติของ host นี้"
           },
           "execution": {
             "connected": "เชื่อมต่อแล้ว",
-            "connectedDescription": "โฮสต์นี้เชื่อมต่ออยู่และรันระบบอัตโนมัติได้",
+            "connectedDescription": "host นี้เชื่อมต่ออยู่และรันระบบอัตโนมัติได้",
             "connecting": "กำลังเชื่อมต่อ",
-            "connectingDescription": "กำลังเชื่อมต่อกับโฮสต์นี้",
+            "connectingDescription": "กำลังเชื่อมต่อกับ host นี้",
             "disconnected": "ยังไม่ได้เชื่อมต่อ",
-            "disconnectedDescription": "ระบบอัตโนมัติบนโฮสต์นี้จะรันไม่ได้จนกว่าการเชื่อมต่อจะกลับมา",
+            "disconnectedDescription": "ระบบอัตโนมัติบน host นี้จะรันไม่ได้จนกว่าการเชื่อมต่อจะกลับมา",
             "unavailable": "ใช้งานไม่ได้",
             "unavailableDescription": "เป้าหมายที่รันนี้ไม่พร้อมใช้งานแล้ว",
             "unknown": "ไม่ทราบสถานะการเชื่อมต่อ",
-            "unknownDescription": "ยังไม่ได้โหลดสถานะการเชื่อมต่อของโฮสต์นี้"
+            "unknownDescription": "ยังไม่ได้โหลดสถานะการเชื่อมต่อของ host นี้"
           },
           "query": {
-            "legacyUnscopedDescription": "เซิร์ฟเวอร์นี้แสดงระบบอัตโนมัติโดยไม่แยกตามโฮสต์ จึงแก้ไขหรือรันจากที่นี่ไม่ได้",
+            "legacyUnscopedDescription": "เซิร์ฟเวอร์นี้แสดงระบบอัตโนมัติโดยไม่แยกตาม host จึงแก้ไขหรือรันจากที่นี่ไม่ได้",
             "incompatible": "อัปเดตเซิร์ฟเวอร์",
-            "incompatibleDescription": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตามโฮสต์ อัปเดตเพื่อจัดการระบบอัตโนมัติที่นี่",
+            "incompatibleDescription": "เซิร์ฟเวอร์นี้เก่าเกินกว่าจะแยกระบบอัตโนมัติตาม host อัปเดตเพื่อจัดการระบบอัตโนมัติที่นี่",
             "viewOnly": "ดูอย่างเดียว",
-            "targetRemovedDescription": "โฮสต์นี้ถูกนำออกแล้ว จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้อีก",
-            "targetUnverifiedDescription": "โฮสต์นี้ยังไม่ได้รับการยืนยันตั้งแต่การเชื่อมต่อหลุด จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้",
-            "targetUnregisteredDescription": "โฮสต์นี้ไม่มีข้อมูลการลงทะเบียน จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้"
+            "targetRemovedDescription": "host นี้ถูกนำออกแล้ว จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้อีก",
+            "targetUnverifiedDescription": "host นี้ยังไม่ได้รับการยืนยันตั้งแต่การเชื่อมต่อหลุด จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้",
+            "targetUnregisteredDescription": "host นี้ไม่มีข้อมูลการลงทะเบียน จึงแก้ไขหรือรันระบบอัตโนมัติจากที่นี่ไม่ได้"
           },
           "action": {
             "retry": "ลองอีกครั้ง",
@@ -20358,24 +20358,24 @@
           "uncheckedHostActions": "การดำเนินการของ host",
           "removeNamedUncheckedHost": "นำ {{host}} ออก…",
           "removeUncheckedHost": "นำ host ออก…",
-          "uncheckedHostCount_one": "ตรวจสอบ {{count}} โฮสต์ไม่ได้",
-          "uncheckedHostCount_other": "ตรวจสอบ {{count}} โฮสต์ไม่ได้"
+          "uncheckedHostCount_one": "ตรวจสอบ {{count}} host ไม่ได้",
+          "uncheckedHostCount_other": "ตรวจสอบ {{count}} host ไม่ได้"
         },
         "enablement": {
           "paused": "หยุดชั่วคราว"
         },
         "createDestination": {
           "label": "host",
-          "placeholder": "เลือกโฮสต์",
+          "placeholder": "เลือก host",
           "storedOn": "เก็บและตั้งเวลาโดย {authority}",
-          "unselected": "เลือกโฮสต์ที่เก็บและตั้งเวลาระบบอัตโนมัตินี้",
-          "orphan": "ระบบอัตโนมัติที่ไม่มีโฮสต์รับรายการใหม่ไม่ได้ เลือกโฮสต์ที่จะสร้างระบบอัตโนมัตินี้",
-          "unavailable": "โฮสต์นั้นยังรับระบบอัตโนมัติใหม่ไม่ได้ เลือกโฮสต์อื่นเพื่อสร้าง",
-          "projectUnavailable": "เลือกโปรเจกต์ที่พร้อมใช้งานบนโฮสต์นี้ก่อนบันทึก",
+          "unselected": "เลือก host ที่เก็บและตั้งเวลาระบบอัตโนมัตินี้",
+          "orphan": "ระบบอัตโนมัติที่ไม่มี host รับรายการใหม่ไม่ได้ เลือก host ที่จะสร้างระบบอัตโนมัตินี้",
+          "unavailable": "host นั้นยังรับระบบอัตโนมัติใหม่ไม่ได้ เลือก host อื่นเพื่อสร้าง",
+          "projectUnavailable": "เลือกโปรเจกต์ที่พร้อมใช้งานบน host นี้ก่อนบันทึก",
           "stale": "{{host}} เปลี่ยนไประหว่างที่ฟอร์มนี้เปิดอยู่ เลือกอีกครั้งก่อนบันทึก",
           "projectStale": "{{host}} เปลี่ยนไประหว่างที่ฟอร์มนี้เปิดอยู่ เลือกโปรเจกต์อีกครั้งก่อนบันทึก",
-          "projectMismatch": "โปรเจกต์นั้นไม่ได้อยู่บน {host} เลือกโปรเจกต์บนโฮสต์นั้น หรือเลือกโฮสต์อื่น",
-          "noProjects": "ไม่มีโปรเจกต์ที่ตั้งค่าไว้บน {host} เพิ่มโปรเจกต์ที่นั่น หรือเลือกโฮสต์อื่น",
+          "projectMismatch": "โปรเจกต์นั้นไม่ได้อยู่บน {host} เลือกโปรเจกต์บน host นั้น หรือเลือก host อื่น",
+          "noProjects": "ไม่มีโปรเจกต์ที่ตั้งค่าไว้บน {host} เพิ่มโปรเจกต์ที่นั่น หรือเลือก host อื่น",
           "updateRequired": "อัปเดตเซิร์ฟเวอร์ Orca บน {hosts} เพื่อเก็บระบบอัตโนมัติที่นั่น",
           "move": "การบันทึกจะสร้างระบบอัตโนมัตินี้บน {host} และลบต้นฉบับพร้อมประวัติการรัน"
         },
@@ -20416,7 +20416,7 @@
           "label": "อาร์กิวเมนต์เพิ่มเติมของ agent",
           "needsFreshSession": "อาร์กิวเมนต์เพิ่มเติมต้องใช้เซสชันใหม่ทุกครั้งที่รัน",
           "useFreshSessions": "ใช้เซสชันใหม่",
-          "helper": "เพิ่มต่อจากอาร์กิวเมนต์เริ่มต้นของโฮสต์นี้สำหรับแต่ละเซสชันใหม่",
+          "helper": "เพิ่มต่อจากอาร์กิวเมนต์เริ่มต้นของ host นี้สำหรับแต่ละเซสชันใหม่",
           "detailLabel": "อาร์กิวเมนต์เพิ่มเติม"
         },
         "runHistory": {
@@ -20428,13 +20428,13 @@
           "occurrencesWithLatestCount_one": "{{count}} ครั้ง ล่าสุดเมื่อ {{date}}"
         },
         "capabilityProbe": {
-          "createIdempotencyUpdateRequired": "การย้ายระบบอัตโนมัติมาที่โฮสต์นี้ต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดต HUB แล้วลองอีกครั้ง"
+          "createIdempotencyUpdateRequired": "การย้ายระบบอัตโนมัติมาที่ host นี้ต้องใช้เซิร์ฟเวอร์ Orca ที่ใหม่กว่า อัปเดต HUB แล้วลองอีกครั้ง"
         },
         "editDraft": {
           "unsupportedSchedule": "ระบบอัตโนมัตินี้มีกำหนดเวลาที่บันทึกไว้ซึ่งไม่รองรับ เลือกกำหนดเวลาที่รองรับก่อนบันทึกการเปลี่ยนแปลง"
         },
         "hostCatalog": {
-          "orphanEntryLabel": "ระบบอัตโนมัติแบบเดิมที่ยังไม่ได้กำหนดโฮสต์"
+          "orphanEntryLabel": "ระบบอัตโนมัติแบบเดิมที่ยังไม่ได้กำหนด host"
         },
         "automationPageParts": {
           "nextRunDue": "ถึงกำหนด",
@@ -20482,18 +20482,18 @@
         },
         "externalActionDisabled": {
           "actionInProgress": "การดำเนินการระบบอัตโนมัติอื่นยังทำงานอยู่",
-          "sshConnecting": "รอให้โฮสต์ SSH นี้เชื่อมต่อเสร็จ",
-          "connectSshHost": "เชื่อมต่อโฮสต์ SSH นี้ก่อนจัดการระบบอัตโนมัติของ {{provider}}",
-          "cannotManageOnSshHost": "{{provider}} จัดการระบบอัตโนมัติบนโฮสต์ SSH นี้ไม่ได้",
+          "sshConnecting": "รอให้ SSH host นี้เชื่อมต่อเสร็จ",
+          "connectSshHost": "เชื่อมต่อ SSH host นี้ก่อนจัดการระบบอัตโนมัติของ {{provider}}",
+          "cannotManageOnSshHost": "{{provider}} จัดการระบบอัตโนมัติบน SSH host นี้ไม่ได้",
           "cannotManageLocally": "{{provider}} จัดการระบบอัตโนมัติบนเครื่องนี้ไม่ได้"
         },
         "hostSummary": {
-          "partialFailureOfHosts_one": "โหลดไม่ได้ {{failed}} จาก {{count}} โฮสต์",
-          "partialFailureOfHosts_other": "โหลดไม่ได้ {{failed}} จาก {{count}} โฮสต์"
+          "partialFailureOfHosts_one": "โหลดไม่ได้ {{failed}} จาก {{count}} host",
+          "partialFailureOfHosts_other": "โหลดไม่ได้ {{failed}} จาก {{count}} host"
         },
         "automationTargetAvailability": {
-          "hostMismatch": "โฮสต์ที่รันซึ่งบันทึกไว้ไม่ตรงกับการตั้งค่าโปรเจกต์นี้แล้ว",
-          "projectSetupNotReady": "การตั้งค่าโปรเจกต์บนโฮสต์ระบบอัตโนมัติที่เลือก: {{setupState}}",
+          "hostMismatch": "host ที่รันซึ่งบันทึกไว้ไม่ตรงกับการตั้งค่าโปรเจกต์นี้แล้ว",
+          "projectSetupNotReady": "การตั้งค่าโปรเจกต์บน host ของระบบอัตโนมัติที่เลือก: {{setupState}}",
           "missingProject": "โปรเจกต์เป้าหมายไม่พร้อมใช้งานแล้ว",
           "missingWorkspace": "workspace เป้าหมายไม่พร้อมใช้งานแล้ว",
           "connectSshHost": "เชื่อมต่อ SSH host นี้ก่อนรันด้วยตนเอง",
@@ -20511,7 +20511,7 @@
           "runTitle": "การรันนี้ไม่มีอยู่แล้ว",
           "automationTitle": "ระบบอัตโนมัตินี้ไม่มีอยู่แล้ว",
           "runDescription": "ถูกลบหรือหลุดออกจากประวัติการรันที่เก็บไว้",
-          "automationDescription": "ถูกลบ หรือโฮสต์ไม่แสดงรายการนี้แล้ว",
+          "automationDescription": "ถูกลบ หรือ host ไม่แสดงรายการนี้แล้ว",
           "goToAutomations": "ไปที่ระบบอัตโนมัติ",
           "openThisAutomation": "เปิดระบบอัตโนมัติ"
         },
@@ -20687,16 +20687,16 @@
             "e176f9d0c5": "URL ไซต์ Jira Cloud",
             "d785c42b8b": "ใช้ URL ไซต์ Jira Cloud, อีเมล Atlassian และ API token เพื่อเรียกดู issue",
             "8388bdea2b": "เชื่อมต่อไซต์ Jira",
-            "2e2b69e48e": "ใช้ URL หลักของ Jira ที่โฮสต์เอง และ personal access token เพื่อเรียกดู issue",
+            "2e2b69e48e": "ใช้ URL หลักของ Jira ที่ host เอง และ personal access token เพื่อเรียกดู issue",
             "b67e919bd5": "ประเภทอินสแตนซ์ Jira",
             "17787d6e4b": "Atlassian Cloud",
-            "bc7a831773": "โฮสต์เอง",
+            "bc7a831773": "host เอง",
             "3489e186d6": "URL ไซต์ Jira",
             "cbc27fa599": "https://jira.example.com",
             "730d973bae": "Personal access token",
             "8b9c7b9e7b": "personal access token ของ Jira",
             "ccfb086d3e": "สร้าง personal access token ในโปรไฟล์ Jira ที่ Personal Access Tokens",
-            "1d947a07ab": "ใช้ URL หลักของ Jira ที่โฮสต์เอง ชื่อผู้ใช้ และรหัสผ่านเพื่อเรียกดู issue",
+            "1d947a07ab": "ใช้ URL หลักของ Jira ที่ host เอง ชื่อผู้ใช้ และรหัสผ่านเพื่อเรียกดู issue",
             "f49708c369": "วิธียืนยันตัวตนของ Jira",
             "84a810dd0e": "ชื่อผู้ใช้และรหัสผ่าน",
             "8d1223fa5c": "ชื่อผู้ใช้",
@@ -24293,7 +24293,7 @@
       "selectAgent": "เลือก agent",
       "detectingAgents": "กำลังตรวจหา agent บน host ของ workspace นี้…",
       "detectionFailed": "ตรวจหา agent บน host ของ workspace นี้ไม่ได้",
-      "noAgents": "ไม่พบ agent ที่เปิดใช้งานบนโฮสต์ของ workspace นี้",
+      "noAgents": "ไม่พบ agent ที่เปิดใช้งานบน host ของ workspace นี้",
       "onlySourceFamilyDetected": "บน host ของ workspace นี้มีเฉพาะ agent ที่ใช้ขีดจำกัดการใช้งานร่วมกับ {{agent}} เปิดใช้หรือติดตั้ง agent ตัวอื่น",
       "context": "บริบท",
       "starting": "กำลังเริ่ม…",
@@ -25772,7 +25772,7 @@
       "rejected": "{{providerName}} ปฏิเสธ {{reviewLabel}} ตรวจ branch ฐานและสถานะ branch แล้วลองอีกครั้ง",
       "repositoryNotFound": "{{providerName}} หา repository ไม่พบ ตรวจว่าข้อมูลรับรองมีสิทธิ์เขียน repository นั้น",
       "createFailed": "{{providerName}} สร้าง {{reviewLabel}} ไม่ได้ ลองอีกครั้งในอีกสักครู่",
-      "unsupportedProvider": "การสร้าง {{reviewLabel}} ต้องมี remote ที่โฮสต์บน {{providerName}}",
+      "unsupportedProvider": "การสร้าง {{reviewLabel}} ต้องมี remote ที่ host บน {{providerName}}",
       "providerNotSupported": "ยังไม่รองรับการสร้าง review สำหรับผู้ให้บริการนี้",
       "existingReview": "branch นี้มี {{reviewLabel}} อยู่แล้ว",
       "creationUnconfirmed": "การสร้าง {{shortLabel}} อาจเสร็จแล้ว กำลังรีเฟรชสถานะ review ของ branch...",
@@ -25798,8 +25798,8 @@
       },
       "baseHeadTitleRequired": "ต้องระบุ branch ฐาน, branch head และชื่อเรื่อง",
       "baseAndTitleRequired": "ต้องระบุ base branch และชื่อ",
-      "authRequiredAzureDevOps": "Azure DevOps ยังไม่ได้ยืนยันตัวตน ขั้นตอนถัดไป: ตั้งค่า ORCA_AZURE_DEVOPS_TOKEN ในสภาพแวดล้อมนี้ (และ ORCA_AZURE_DEVOPS_API_BASE_URL สำหรับเซิร์ฟเวอร์ที่โฮสต์เอง)",
-      "signInHintAzureDevOps": "ตั้งค่า ORCA_AZURE_DEVOPS_TOKEN (และ ORCA_AZURE_DEVOPS_API_BASE_URL สำหรับเซิร์ฟเวอร์ที่โฮสต์เอง)"
+      "authRequiredAzureDevOps": "Azure DevOps ยังไม่ได้ยืนยันตัวตน ขั้นตอนถัดไป: ตั้งค่า ORCA_AZURE_DEVOPS_TOKEN ในสภาพแวดล้อมนี้ (และ ORCA_AZURE_DEVOPS_API_BASE_URL สำหรับเซิร์ฟเวอร์ที่ host เอง)",
+      "signInHintAzureDevOps": "ตั้งค่า ORCA_AZURE_DEVOPS_TOKEN (และ ORCA_AZURE_DEVOPS_API_BASE_URL สำหรับเซิร์ฟเวอร์ที่ host เอง)"
     },
     "variables": {
       "basePrompt": "prompt ในตัวของ Orca สำหรับการดำเนินการนี้ รวมถึงบริบทที่ Orca รวบรวมได้อย่างปลอดภัย",
@@ -27489,18 +27489,18 @@
     "repair": {
       "action": "ซ่อมแซม",
       "running": "กำลังซ่อม…",
-      "startFirst": "เริ่มการทำงาน แล้วเลือก ซ่อม อีกครั้ง",
+      "startFirst": "เริ่มการทำงาน แล้วเลือก ซ่อมแซม อีกครั้ง",
       "confirm": "การซ่อมจะชี้ worktree เหล่านี้ไปที่พาธ Linux ตอนนี้ ก่อนการย้าย จนกว่าโปรเจกต์นี้จะย้ายไปที่ host {{distro}} Git for Windows และ Orca บนคอมพิวเตอร์นี้จะใช้ worktree เหล่านี้ไม่ได้ และ Git for Windows อาจ prune ระเบียนของ worktree ภายหลัง ตอนนี้ยังไม่มีสิ่งใดถูกลบ",
       "confirmAction": "ซ่อมเพื่อการย้าย",
-      "gitTooOld": "อัปเดต git ใน {{distro}} เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อม อีกครั้ง",
-      "windowsGitTooOld": "อัปเดต Git for Windows เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อม อีกครั้ง",
+      "gitTooOld": "อัปเดต git ใน {{distro}} เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อมแซม อีกครั้ง",
+      "windowsGitTooOld": "อัปเดต Git for Windows เป็น 2.31 ขึ้นไป (ตอนนี้เป็น {{version}}) แล้วเลือก ซ่อมแซม อีกครั้ง",
       "blockedTitle": "การซ่อมไม่ได้เปลี่ยนแปลงสิ่งใด",
       "blockedMissing": "{{path}} (โฟลเดอร์ไม่มีแล้ว)",
       "blockedUnreadable": "{{path}} (Orca เข้าถึงโฟลเดอร์ไม่ได้)",
       "blockedOutOfReach": "{{path}} (git นี้เข้าถึงไม่ได้)",
       "blockedOtherRepo": "{{path}} (โฟลเดอร์มี worktree ของ repository อื่นอยู่แล้ว)",
-      "blockedWindowsGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์ด้วย Git for Windows สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อม อีกครั้ง",
-      "blockedWslGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์จาก WSL สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อม อีกครั้ง",
+      "blockedWindowsGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์ด้วย Git for Windows สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อมแซม อีกครั้ง",
+      "blockedWslGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์จาก WSL สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อมแซม อีกครั้ง",
       "partial": "ซ่อมลิงก์ของ worktree บางส่วนแล้ว แต่รายการเหล่านี้ยังไม่ได้ซ่อม: {{paths}} เลือก ซ่อมแซม อีกครั้ง",
       "done": "ซ่อมลิงก์ของ worktree แล้ว",
       "failed": "Orca ซ่อม worktree เหล่านี้ไม่ได้ ไม่มีสิ่งใดถูกลบ ตรวจสอบด้วย git worktree list แล้วลองอีกครั้ง",
@@ -27585,7 +27585,7 @@
       "hostUnavailable": "host {{distro}} ไม่ได้เชื่อมต่อ เชื่อมต่อในการตั้งค่าแล้วลองอีกครั้ง",
       "hostUpdateRequired": "host {{distro}} ใช้ Orca เวอร์ชันเก่ากว่า อัปเดตในการตั้งค่าแล้วลองอีกครั้ง",
       "hostLaunchUnproven": "เซิร์ฟเวอร์ Orca ใน {{distro}} ใช้ Orca เวอร์ชันนี้แต่รับโปรเจกต์เหล่านี้ไม่ได้ การอัปเดตจึงไม่ช่วย อาจถูกเริ่มนอก WSL host เช่น โดย SSH host นำ host {{distro}} ออกในการตั้งค่า แล้วเพิ่มอีกครั้ง",
-      "hostNotWslLaunched": "เซิร์ฟเวอร์ Orca ใน {{distro}} ไม่ได้เริ่มเป็น WSL host (มักเริ่มโดย SSH host ของ distro นี้) จึงรับโปรเจกต์เหล่านี้ไม่ได้ การอัปเดตไม่ช่วย เลือก รีสตาร์ตเป็น WSL host บน host {{distro}} ในการตั้งค่า แล้วลองอีกครั้ง",
+      "hostNotWslLaunched": "เซิร์ฟเวอร์ Orca ใน {{distro}} ไม่ได้เริ่มเป็น WSL host (มักเริ่มโดย SSH host ของ distro นี้) จึงรับโปรเจกต์เหล่านี้ไม่ได้ การอัปเดตไม่ช่วย เลือก รีสตาร์ตเป็น host WSL บน host {{distro}} ในการตั้งค่า แล้วลองอีกครั้ง",
       "terminalsBlocked": "terminal, agent หรือระบบอัตโนมัติบางตัวในโปรเจกต์เหล่านี้ไม่ว่าง ไม่มีสิ่งใดถูกย้าย",
       "exportIncomplete": "สถานะที่บันทึกไว้บางส่วนในโปรเจกต์เหล่านี้ยังย้ายไม่ได้ จึงไม่มีสิ่งใดถูกย้าย:",
       "exportIncompletePreview": "สถานะที่บันทึกไว้บางส่วนในโปรเจกต์เหล่านี้ยังย้ายไม่ได้:",
@@ -29463,7 +29463,7 @@
       "itemNotOwner": "งานนี้ติดตามอยู่ใน Orca ของเจ้าของ มีเพียงเจ้าของ agent ที่เปิดได้"
     },
     "chatOpen": {
-      "homeDidNotLoad": "โหลดหน้าหลักของบอตไม่ได้"
+      "homeDidNotLoad": "โหลดแชตหลักของบอตไม่ได้"
     },
     "activity": {
       "title": "กิจกรรม",
@@ -30161,10 +30161,10 @@
       "importSetupFile": "นำเข้าไฟล์",
       "hostChoice": {
         "description": "เลือกวิธีที่ {{bot}} ลงชื่อเข้าใช้ Gmail, Calendar และ Drive",
-        "orca": "Orca โฮสต์ให้",
+        "orca": "Orca host ให้",
         "soon": "เร็วๆ นี้",
         "orcaNote": "ลงชื่อเข้าใช้ด้วย Google",
-        "self": "โฮสต์เอง",
+        "self": "host เอง",
         "selfNote": "แอป Google ของตัวเอง",
         "continue": "ดำเนินการต่อ"
       },
@@ -31498,7 +31498,7 @@
       "homeDetail": "แชตหลัก: แชตหลักของบอต ความจำ ระบบอัตโนมัติ และคำขอจากผู้อื่นจะมาที่นี่",
       "sideDetail": "แชตข้างเคียง: หัวข้อแยกกับบอตนี้",
       "teammateHomeDetail": "แชตหลัก: แชตหลักกับ agent นี้ คำขอและคำตอบของ agent จะมาที่นี่",
-      "personHomeDetail": "หน้าหลักของ {{name}}: แชตหลักกับ agent นี้",
+      "personHomeDetail": "แชตหลักของ {{name}}: แชตหลักกับ agent นี้",
       "homeBanner": "เปิดหน้าของ {{name}}",
       "homeTitle": "แชตหลัก"
     },
@@ -31963,7 +31963,7 @@
       "groupBotUnavailable": "บอตนี้หยุดชั่วคราวหรือไม่พร้อมใช้งาน ไม่ได้แทนที่ด้วยบอตอื่น",
       "groupBotTwice": "เลือกบอตแต่ละตัวได้ครั้งเดียว",
       "groupBotGone": "บอตที่เลือกไว้ไม่พร้อมใช้งานแล้ว",
-      "groupLocalOnly": "ขณะนี้กลุ่มรองรับเฉพาะบอตบนโฮสต์ที่รันในเครื่องนี้",
+      "groupLocalOnly": "ขณะนี้กลุ่มรองรับเฉพาะบอตบน host ที่รันในเครื่องนี้",
       "groupChanged": "กลุ่มเปลี่ยนไป เปิดกล่องโต้ตอบนี้อีกครั้งแล้วลองใหม่",
       "groupReplierGone": "เลือกสมาชิกปัจจุบันใน การตอบกลับในห้อง",
       "groupEmptyBeforeThread": "บอตทุกตัวออกจากกลุ่มนี้แล้ว เพิ่มบอตก่อนเริ่มเธรด",
@@ -32852,7 +32852,7 @@
       "action": "ลบ",
       "groupRoom": "ลบแชตของห้องกลุ่มไม่ได้",
       "workerOwed": "ยังมีการ orchestrate ที่รอแชตนี้อยู่",
-      "home": "ลบแชตหน้าหลักของ agent ที่จัดการไม่ได้"
+      "home": "ลบแชตหลักของ agent ที่จัดการไม่ได้"
     }
   },
   "activityBar": {
