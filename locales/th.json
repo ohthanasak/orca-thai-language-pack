@@ -1084,6 +1084,15 @@
         "stoppedBySignal": "หยุดโดย {{signal}}",
         "timedOut": "หมดเวลา"
       }
+    },
+    "recoveredText": {
+      "openedTitle": "กู้คืนข้อความที่ยังไม่บันทึกจาก {{workspace}} แล้ว",
+      "openedIn": "เปิดใน {{target}} แล้ว: {{files}}",
+      "show": "แสดง",
+      "waitingTitle": "ข้อความที่ยังไม่บันทึกจาก {{project}} กำลังรอ {{host}}",
+      "opensWhenBack": "จะเปิดเองเมื่อ {{host}} กลับมา",
+      "openHere": "เปิดที่นี่",
+      "openHereFailed": "เปิดบางไฟล์ที่นี่ไม่ได้ ข้อความยังเก็บไว้อยู่"
     }
   },
   "githubChecks": {
@@ -1209,6 +1218,9 @@
         "olderHostsStopFailed": "หยุดเซสชันบน host รุ่นเก่าไม่ได้",
         "olderHostsStopped": "หยุดเซสชันทั้งหมดบน host รุ่นเก่าแล้ว",
         "stopAllOlderHosts": "หยุดทั้งหมดบน host รุ่นเก่า"
+      },
+      "windows": {
+        "wslHostNote": "หากต้องการทำงานใน WSL ให้ใช้โปรเจกต์บน host WSL"
       }
     },
     "appearance": {
@@ -1563,7 +1575,7 @@
       "defaultOpensAsChat": "แชต",
       "defaultOpensAsCli": "CLI",
       "save": "บันทึก",
-      "autoUnsupported": "อนุมัติแทนต้องใช้ Orca รุ่นใหม่กว่าบน host นี้",
+      "autoUnsupported": "Approve for me ต้องใช้ Orca รุ่นใหม่กว่าบน host นี้",
       "permissionsDescription": "ตั้งค่าสิ่งที่ agent ทำได้โดยไม่ต้องถาม อาร์กิวเมนต์การเปิดแบบกำหนดเองยังคงอยู่",
       "permissionsAutoDescription": "<agents>agent ที่รองรับ</agents> จะอนุมัติการดำเนินการที่ปลอดภัยเอง",
       "permissionsMixed": "agent ส่วนใหญ่ใช้ {{mode}} การเลือกโหมดจะรีเซ็ตข้อยกเว้นที่ทำเครื่องหมายไว้ ยกเว้นอาร์กิวเมนต์ที่กำหนดเอง",
@@ -1635,7 +1647,8 @@
       "reasoningEffort": "ระดับการใช้เหตุผล",
       "search": {
         "duration": "duration ระยะเวลา"
-      }
+      },
+      "runtimeWhere": "เลือกตำแหน่งที่ Orca ค้นหาและเริ่ม agent"
     },
     "followSymlinkedDirectoriesKeywords": {
       "symlink": "symlink",
@@ -1975,7 +1988,8 @@
       "iconPickErrors": {
         "notPng": "ไอคอน repo ต้องเป็นไฟล์ PNG",
         "tooLarge": "รูปไอคอน repo ต้องมีขนาดไม่เกิน 256KB"
-      }
+      },
+      "projectRuntimeWhere": "เลือกตำแหน่งที่ terminal และ agent ของโปรเจกต์นี้ทำงาน"
     },
     "editor": {
       "remoteJsonSchemas": "ดาวน์โหลด JSON schema",
@@ -1993,7 +2007,7 @@
       "fileChangedOnDisk": "{{file}} เปลี่ยนแปลงบนดิสก์",
       "pictureCurrent": "รูปปัจจุบัน",
       "agent": "agent",
-      "agentModelDescription": "ใช้กับแชตของบอตและระบบอัตโนมัติ แชตหลักที่มีอยู่จะอัปเดตเมื่อส่งข้อความถัดไป",
+      "agentModelDescription": "ใช้กับแชตของบอตและระบบอัตโนมัติ แชตหลักและกลุ่มที่มีอยู่จะอัปเดตเมื่อส่งข้อความถัดไป",
       "permissions": "สิทธิ์",
       "permissionsDescription": "ใช้กับแชตใหม่และ Home Chat ที่มีอยู่",
       "active": "ใช้งานอยู่",
@@ -2240,8 +2254,6 @@
         "undoTip": "คืน MEMORY.md เป็นสถานะก่อนการจัดระเบียบนี้ สำเนาในไฟล์หัวข้อและ archive ยังคงอยู่",
         "undoAction": "เลิกทำ",
         "showAll": "แสดงทั้งหมด ({{count}})",
-        "everyDayAfterLine": "ทุกวันหลัง {{time}}",
-        "everySevenDaysAfterLine": "ทุก 7 วันหลัง {{time}}",
         "everyDay": "ทุกวัน",
         "everySevenDays": "ทุก 7 วัน",
         "subtitle": "จัดระเบียบความจำเมื่อมีแชตใหม่",
@@ -2859,7 +2871,8 @@
       "unlinkNoteWorkspace": "บอตที่แชร์ให้จะไม่รู้ตัวตนของผู้ใช้ใน workspace นั้น",
       "unlinkNote": "บอตที่แชร์ให้จะไม่รู้ตัวตนของผู้ใช้บน {{service}}",
       "slackOff": "ยังลิงก์ Slack ไม่ได้",
-      "unlinkTitleIn": "เลิกลิงก์ {{name}} ใน {{workspace}} หรือไม่"
+      "unlinkTitleIn": "เลิกลิงก์ {{name}} ใน {{workspace}} หรือไม่",
+      "description": "ช่วยให้บอตที่แชร์มารู้ว่าเป็นคนเดียวกันในแต่ละบริการ"
     },
     "integrations": {
       "gitea": {
@@ -3158,6 +3171,16 @@
           "noRoute": "no route to host",
           "terminal": "terminal"
         }
+      },
+      "shallowCloneRepack": {
+        "title": "จัดระเบียบพื้นที่จัดเก็บของ git ใน shallow clone",
+        "description": "รวม pack file ของ git เมื่อ clone ที่มีประวัติบางส่วนสะสมไฟล์ไว้มากเกินไป เพื่อให้ git ทำงานเร็วอยู่เสมอ Orca ทำเช่นนี้กับ clone แบบเต็มอยู่แล้ว ต้องใช้ Git 2.56 ขึ้นไป",
+        "kw": {
+          "git": "git",
+          "repack": "repack",
+          "maintenance": "maintenance บำรุงรักษา",
+          "disk": "disk ดิสก์"
+        }
       }
     },
     "recoverServer": {
@@ -3214,12 +3237,14 @@
       "appearance": "ลักษณะที่ปรากฏ",
       "notifications": "การแจ้งเตือน",
       "keyboardShortcuts": "ปุ่มลัด",
-      "privacySecurity": "ความเป็นส่วนตัวและความปลอดภัย",
-      "usageAccounts": "การใช้งานและบัญชี"
+      "privacySecurity": "ความเป็นส่วนตัวและความปลอดภัย"
     },
     "openIn": {
       "labelRequired": "ป้อนป้ายเมนูเพื่อบันทึกแอปนี้",
       "commandRequired": "ป้อนคำสั่ง terminal เพื่อบันทึกแอปนี้"
+    },
+    "orcaAccount": {
+      "optional": "(ไม่บังคับ)"
     }
   },
   "menu": {
@@ -3763,7 +3788,8 @@
       "ensure": {
         "simulator": {
           "tab": {
-            "372d21d428": "อีมูเลเตอร์มือถือ"
+            "372d21d428": "อีมูเลเตอร์มือถือ",
+            "shuttingDown": "กำลังปิดเครื่อง…"
           }
         }
       },
@@ -4517,7 +4543,6 @@
     "hooks": {
       "useComposerState": {
         "b2ead86962": "หา base ของ PR ไม่สำเร็จ",
-        "3db83fc58a": "ไม่มีพาธโปรเจกต์บน host นี้สำหรับไฟล์แนบ",
         "ba6cb77082": "เชื่อมต่อโปรเจกต์ไม่สำเร็จ",
         "chooseOrAddProjectBeforeWorkspace": "เลือกหรือเพิ่มโปรเจกต์ก่อนสร้าง workspace",
         "folderWorkspaceCreateFailedTitle": "สร้าง workspace แบบโฟลเดอร์ไม่สำเร็จ",
@@ -4526,11 +4551,7 @@
         "githubLinkUnresolvedForProject": "โหลด {{repository}}#{{number}} ไม่ได้ ตรวจสอบว่ามีอยู่จริง เข้าถึงได้ และอยู่ใน repository origin หรือ upstream ของโปรเจกต์ที่เลือก",
         "githubItemUnresolved": "หารายการ GitHub ก่อนสร้าง workspace ไม่ได้",
         "5f3d2c8a1b": "หา base ของ MR ไม่สำเร็จ",
-        "dropPartiallyAttached_one": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
-        "dropPartiallyAttached_other": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
-        "dropPartiallyAttached": "แนบไม่ได้ {{failureCount}} จาก {{count}} รายการ",
         "folderSetupSupportCheckFailed": "ยืนยันไม่ได้ว่า host นี้รันสคริปต์ setup ของโฟลเดอร์หรือไม่ ลองอีกครั้ง",
-        "addAttachmentFailed": "เพิ่มไฟล์แนบไม่สำเร็จ",
         "sparseError": {
           "emptyDirectories": "ป้อนไดเรกทอรีแบบสัมพัทธ์กับ repo อย่างน้อยหนึ่งรายการ",
           "invalidDirectories": "ใช้ไดเรกทอรีแบบสัมพัทธ์กับ repo ไม่ใช่พาธ root หรือพาธแม่",
@@ -4557,7 +4578,8 @@
         "nativeDropUnresolvedPaths": "Orca อ่านพาธของไฟล์ที่วางไม่ได้",
         "nativeDropTempCopyFailed_one": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้",
         "nativeDropTempCopyFailed_other": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้",
-        "nativeDropTempCopyFailed": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้"
+        "nativeDropTempCopyFailed": "Orca คัดลอกไฟล์ที่วาง {{count}} ไฟล์ไม่ได้",
+        "osDropOpenFailed": "เปิด {{fileName}} ไม่ได้ ตรวจสอบว่าไฟล์ยังมีอยู่และ host ของไฟล์เชื่อมต่ออยู่ แล้ววางอีกครั้ง"
       },
       "useIpcEvents": {
         "0e3cf53060": "ไม่พบแท็บเบราว์เซอร์ {{value0}}",
@@ -4661,12 +4683,12 @@
         "unreadableSkillSource": "โฟลเดอร์ skill หนึ่งไม่ตอบสนอง สถานะนี้จึงอาจไม่ครบ"
       },
       "useMacosTccPromptNotice": {
-        "titleOne": "macOS เพิ่งแสดงคำขอเข้าถึงไฟล์",
         "titleMany": "macOS แสดงคำขอเข้าถึงไฟล์ {{count}} ครั้ง",
-        "subtitle": "Full Disk Access จะหยุดคำขอเหล่านี้",
+        "subtitle": "Full Disk Access ช่วยลดคำขอเหล่านี้ได้",
         "enable": "เปิด Full Disk Access",
         "close": "ปิด",
-        "dismiss": "ไม่ต้องแสดงอีก"
+        "dismiss": "ไม่ต้องแสดงอีก",
+        "fileAccessTitle": "macOS ขอสิทธิ์เข้าถึงไฟล์"
       },
       "useMacTccAttributionSeveredNotice": {
         "title": "สิทธิ์ของ macOS อาจไปไม่ถึง terminal ของ Orca",
@@ -5227,7 +5249,8 @@
         "rebaseTitle": "rebase และ merge PR #{{number}} หรือไม่",
         "reopenTitle": "เปิด PR #{{number}} อีกครั้งหรือไม่",
         "squashLabel": "squash แล้ว merge",
-        "squashTitle": "squash และ merge PR #{{number}} หรือไม่"
+        "squashTitle": "squash และ merge PR #{{number}} หรือไม่",
+        "addedToMergeQueue": "เพิ่ม pull request เข้า merge queue แล้ว"
       },
       "PullRequestPage": {
         "2560588245": "ขอผู้ review ไม่สำเร็จ",
@@ -6533,16 +6556,14 @@
             "wslBridgeDistroMissing": "ไฟล์ของโปรเจกต์นี้อยู่ใน distro นั้น หากนำออกไปแล้ว ให้ติดตั้งใหม่หรือนำเข้า หรือนำโปรเจกต์ออกจาก Orca",
             "ownerUnaskedDaemon": "บริการ terminal รุ่นเก่าอาจยังเรียกใช้ terminal นี้อยู่ Orca จึงไม่เริ่มสำเนาที่สอง ออกจาก Orca แล้วเปิดใหม่เพื่อลองเชื่อมต่ออีกครั้ง",
             "retryStillHeld": "ยังถูกถือครองอยู่ ออกจาก Orca แล้วเปิดใหม่",
-            "retryRunningElsewhere": "เซสชัน agent นี้กำลังทำงานอยู่ในแท็บอื่นแล้ว"
+            "retryRunningElsewhere": "เซสชัน agent นี้กำลังทำงานอยู่ในแท็บอื่นแล้ว",
+            "wslStartRetryHint": "WSL ใช้เวลาตอบสนองนานเกินไป เมื่อ WSL พร้อมแล้ว ลองอีกครั้ง จะเริ่ม terminal นี้ใหม่และรันคำสั่งที่ยังรออยู่"
           },
           "TerminalProcessExitOverlay": {
             "capacityTitle": "ถึงขีดจำกัดคอนโซลของ Git Bash",
             "capacityDetail": "Git Bash ถึงขีดจำกัด 128 คอนโซลแล้ว ปิด terminal Git Bash ที่ไม่ได้ใช้ แล้วเริ่ม terminal นี้ใหม่",
             "failedTitle": "terminal ปิดแล้ว",
             "endedDetail": "terminal ไม่ได้ทำงานแล้ว",
-            "inputClosedTitle": "terminal หยุดรับอินพุต",
-            "inputClosedDetail": "โปรแกรมอาจยังทำงานอยู่ แต่การพิมพ์ไปไม่ถึงแล้ว การรีสตาร์ตจะปิดโปรแกรมนั้นและเปิด terminal ใหม่ที่นี่",
-            "dismiss": "ปิด",
             "close": "ปิด",
             "restart": "รีสตาร์ต"
           },
@@ -7971,7 +7992,8 @@
               "33d38e2177": "ผลลัพธ์",
               "c2d7b23d57": "อินพุต",
               "9d166247ee": "เขียน cache",
-              "cc28cb965e": "อ่าน cache"
+              "cc28cb965e": "อ่าน cache",
+              "throughDate": "ถึง {{date}}"
             }
           }
         },
@@ -8161,7 +8183,7 @@
           "upToDate_one": "skill {{count}} รายการเป็นปัจจุบันแล้ว"
         },
         "SkillUpdateRow": {
-          "replaceWithOrca": "แทนที่ด้วยสำเนาของ Orca (เก็บสำรองไว้)"
+          "replaceWithOrca": "แทนที่ด้วยสำเนาของ Orca เวอร์ชันนี้ (เก็บสำรองไว้)"
         },
         "SkillFreshnessStatusPill": {
           "updateAvailable": "มีอัปเดต",
@@ -8430,7 +8452,8 @@
         },
         "SkillSharedLinksView": {
           "loading": "กำลังโหลดลิงก์ที่แชร์…",
-          "noMatches": "ไม่มีลิงก์ที่ตรงกับการค้นหานี้"
+          "noMatches": "ไม่มีลิงก์ที่ตรงกับการค้นหานี้",
+          "refreshFailed": "รีเฟรชลิงก์ไม่ได้"
         },
         "managedInstall": {
           "versionLabel": "เวอร์ชัน",
@@ -9800,7 +9823,8 @@
           "noWsl2Title": "ไม่พบ distro WSL 2",
           "noWsl2Install": "ติดตั้งจาก terminal ของ Windows ด้วย {{command}} แล้วเลือกรีเฟรช",
           "unverifiable": "ไม่ทราบ",
-          "unverifiableHint": "WSL ไม่ได้แจ้งว่า {{value0}} กำลังทำงานหรือไม่ การเพิ่มจะเริ่มการทำงานหากจำเป็น"
+          "unverifiableHint": "WSL ไม่ได้แจ้งว่า {{value0}} กำลังทำงานหรือไม่ การเพิ่มจะเริ่มการทำงานหากจำเป็น",
+          "descriptionOffline": "git ไฟล์ และ terminal ทำงานบน Linux โดยตรง โปรเจกต์ WSL ที่เปิดจาก Windows จะออฟไลน์จนกว่าจะเลือก ย้ายไปที่ host … ในเมนูโปรเจกต์"
         },
         "wslHostRowStatus": {
           "connecting": "กำลังเริ่ม",
@@ -9822,7 +9846,8 @@
         "addRepoWslHostFolderPicker": {
           "otherDistro": "โฟลเดอร์นั้นอยู่ใน {{value0}} ไม่ใช่ {{value1}}",
           "outsideDistro": "เลือกโฟลเดอร์ภายใน {{value0}}",
-          "underDistro": "host นี้เพิ่มได้เฉพาะโฟลเดอร์ใต้ \\\\wsl.localhost\\{{value0}}"
+          "underDistro": "host นี้เพิ่มได้เฉพาะโฟลเดอร์ใต้ \\\\wsl.localhost\\{{value0}}",
+          "typedPath": "ป้อนพาธ Linux หรือพาธใต้ \\\\wsl.localhost\\{{value0}}"
         },
         "RemoteFileBrowserEntryList": {
           "pathEmpty": "{{path}} ว่างเปล่า"
@@ -11214,7 +11239,6 @@
           "hostSetupCheckingCapability": "กำลังตรวจสอบความสามารถของ host",
           "cloneFromUrl": "clone จาก URL",
           "existingFolder": "โฟลเดอร์ที่มีอยู่",
-          "projectRuntimeDescription": "เลือกว่าโปรเจกต์นี้จะทำงานบน Windows หรือ WSL",
           "nestedHostLabel": "{{value0}} ผ่าน {{value1}}",
           "externalWorktrees": "worktree ภายนอก",
           "externalWorktreesDescription": "แทนที่การแสดง worktree ที่สร้างนอก Orca สำหรับโปรเจกต์นี้",
@@ -12180,7 +12204,6 @@
             "8a17fd6026": "stable คงที่",
             "a79d266f71": "session เซสชัน",
             "afbf35be68": "stable session เซสชันคงที่",
-            "agentRuntimeDescription": "เลือก Windows หรือ WSL สำหรับการตรวจหาและเปิด agent",
             "runtime": "runtime",
             "agentLocation": "agent location ตำแหน่ง agent",
             "installedAgentsWsl": "installed agents in wsl agent ที่ติดตั้งใน wsl",
@@ -13391,7 +13414,6 @@
             "883aad2801": "รายละเอียดการแสดงผลเฉพาะโปรเจกต์สำหรับแถบด้านข้างและแท็บ",
             "keepForkUpToDate": "อัปเดต fork ให้เป็นปัจจุบันเสมอ",
             "keepForkUpToDateDescription": "fast-forward fork นี้จาก upstream อย่างปลอดภัย",
-            "projectRuntimeDescription": "เลือกว่าโปรเจกต์นี้จะทำงานบน Windows หรือ WSL",
             "githubAccountDescription": "ผูกการลงชื่อเข้าใช้ gh ใน keyring สำหรับการเรียก GitHub API ของโปรเจกต์นี้",
             "githubAccountKeyword": "github account บัญชี github",
             "ghAccount": "gh account บัญชี gh",
@@ -14725,11 +14747,11 @@
           "reportingDisclosure": "มุมมอง Devices แสดงเวอร์ชัน Orca ช่องทางรุ่น ชื่ออุปกรณ์ แพลตฟอร์ม สถานะการอัปเดต plugin ที่จำเป็นซึ่ง Orca ติดตั้งไม่ได้ และเวลาที่อุปกรณ์รายงานล่าสุด",
           "benefitsTitle": "รวมอยู่ในบัญชี",
           "artifactsTitle": "การแชร์ artifact",
-          "artifactsDescription": "เผยแพร่ไฟล์ HTML และ Markdown แล้วจัดการลิงก์ที่แชร์ทั้งหมดจาก Orca",
+          "artifactsDescription": "เผยแพร่ไฟล์ HTML และ Markdown เป็นลิงก์ที่ทุกคนเปิดได้",
           "relayTitle": "Orca Relay",
-          "relayDescription": "เชื่อมต่อ Orca Mobile กับเดสก์ท็อปนี้ผ่านเครือข่ายมือถือหรือ Wi-Fi ใดก็ได้",
+          "relayDescription": "เข้าถึงเดสก์ท็อปนี้จากโทรศัพท์ได้บนทุกเครือข่าย",
           "skillsTitle": "การแชร์ skill",
-          "skillsDescription": "แชร์ skill ผ่านลิงก์ที่ไม่เปิดเผย แล้วติดตั้งบนอุปกรณ์อื่น",
+          "skillsDescription": "ส่ง skill ผ่านลิงก์ แล้วติดตั้งบนอุปกรณ์อื่น",
           "keywordAccount": "account บัญชี",
           "keywordLogin": "login ลงชื่อเข้าใช้",
           "keywordLogout": "logout ออกจากระบบ",
@@ -14876,8 +14898,8 @@
           "updateServerDefaults": "อัปเดตเซิร์ฟเวอร์นี้เพื่อกำหนดค่าเริ่มต้นการแสดงผล"
         },
         "EphemeralVmCleanupStopDialog": {
-          "title": "หยุดการล้างข้อมูลไหม",
-          "description": "VM อาจยังทำงานอยู่และมีค่าใช้จ่าย ลองล้างข้อมูลอีกครั้งได้ภายหลัง",
+          "title": "หยุดการล้างข้อมูล {{name}} หรือไม่",
+          "description": "VM อาจทำงานต่อและมีค่าใช้จ่าย ลองอีกครั้งได้ภายหลัง",
           "cancel": "ล้างข้อมูลต่อ",
           "stopping": "กำลังหยุด…",
           "confirm": "หยุดการล้างข้อมูล"
@@ -15108,7 +15130,8 @@
           "windowsNoExtractor": "host Windows นี้ไม่มีทั้ง tar.exe และ Expand-Archive ของ PowerShell Orca จึงแตกไฟล์เซิร์ฟเวอร์ที่นั่นไม่ได้ ติดตั้ง Windows PowerShell 5.1 บน host แล้วเชื่อมต่ออีกครั้ง",
           "linkedProjects": "เซิร์ฟเวอร์ Orca ของ host นี้มี {{paths}} อยู่แล้ว เดสก์ท็อปนี้จึงใช้สำเนาของเซิร์ฟเวอร์ แท็บของเดสก์ท็อปนี้และระบบอัตโนมัติ {{count}} รายการที่นั่นไม่ได้ย้าย และ worktree ที่สร้างไว้ที่นั่นจะแสดงเป็น worktree ภายนอก",
           "olderTerminals": "terminal {{count}} รายการที่ Orca เวอร์ชันเก่าเริ่มไว้ยังทำงานอยู่บน host นี้และไม่หยุดเอง ปิดใน Orca เวอร์ชันนั้นหรือสิ้นสุดบน host แล้วเชื่อมต่อใหม่",
-          "runtimeMissingLibrary": "host นี้ไม่มีไลบรารีระบบที่เซิร์ฟเวอร์ Orca ต้องใช้ ซึ่งมักเป็น libstdc++ ติดตั้งบน host (Alpine: apk add libstdc++; Debian หรือ Ubuntu: apt install libstdc++6) แล้วเชื่อมต่ออีกครั้ง"
+          "runtimeMissingLibrary": "host นี้ไม่มีไลบรารีระบบที่เซิร์ฟเวอร์ Orca ต้องใช้ ซึ่งมักเป็น libstdc++ ติดตั้งบน host (Alpine: apk add libstdc++; Debian หรือ Ubuntu: apt install libstdc++6) แล้วเชื่อมต่ออีกครั้ง",
+          "unsavedEditsAfterRestart": "การแก้ไขที่ยังไม่บันทึกในโปรเจกต์ที่ย้ายแล้วจะแสดงหลังจากรีสตาร์ต Orca"
         },
         "ZcodeCliSetupSection": {
           "title": "ใช้ GLM กับ ZCode",
@@ -15186,7 +15209,8 @@
             "repository": "repository {{name}}",
             "folder": "โฟลเดอร์ {{name}}",
             "group": "กลุ่มโปรเจกต์ {{name}}"
-          }
+          },
+          "pathConflict": "ไม่มีสิ่งใดถูกย้าย: {{path}} อยู่บนเซิร์ฟเวอร์ Orca ของ host นี้แล้วในฐานะโปรเจกต์อื่น หากต้องการใช้โปรเจกต์ของเซิร์ฟเวอร์ ให้ปิดหน้านี้แล้วเลือก “คงเวอร์ชันของเซิร์ฟเวอร์…” จากเมนูของ host"
         },
         "keepServer": {
           "action": "คงเวอร์ชันของเซิร์ฟเวอร์…",
@@ -15239,7 +15263,8 @@
           "restartAsWslHost": {
             "button": "รีสตาร์ตเป็น host WSL"
           },
-          "settingDescription": "รัน Git และ terminal และเข้าถึงไฟล์ภายใน WSL 2 การปิดจะบล็อก host ใหม่และการย้ายโปรเจกต์ host ที่มีอยู่ยังทำงานต่อ"
+          "settingDescription": "รัน Git และ terminal และเข้าถึงไฟล์ภายใน WSL 2 การปิดจะบล็อก host ใหม่และการย้ายโปรเจกต์ host ที่มีอยู่ยังทำงานต่อ",
+          "distroIdUnproven": "เซิร์ฟเวอร์นี้เริ่มโดยไม่มี ID ที่ Windows กำหนดให้ distro นี้ จึงย้ายโปรเจกต์มาที่นี่ไม่ได้ รีสตาร์ตเซิร์ฟเวอร์เพื่อแก้ไข"
         },
         "restartServer": {
           "action": "รีสตาร์ตเซิร์ฟเวอร์ Orca…",
@@ -15312,7 +15337,10 @@
           "title": "กู้คืน host ที่นำออกไหม",
           "description": "คืน host ใน ~/.ssh/config ที่นำออกไปในการตั้งค่าและตัวเลือก host ทั้งหมด",
           "none": "ไม่มี host จาก ~/.ssh/config ที่นำออก",
-          "confirm": "คืนขนาด"
+          "confirm": "คืนขนาด",
+          "showHosts": "แสดง host",
+          "titleCount_one": "กู้คืน host ที่นำออก {{count}} รายการหรือไม่",
+          "titleCount_other": "กู้คืน host ที่นำออก {{count}} รายการหรือไม่"
         },
         "SshTargetList": {
           "addedInOrca": "เพิ่มใน Orca",
@@ -16193,7 +16221,9 @@
               "03d238218c": "รายละเอียด",
               "a9bf7c171a": "push ล้มเหลว",
               "834cb3f23d": "แก้ด้วย AI",
-              "783a808870": "ปิด"
+              "783a808870": "ปิด",
+              "kindLint": "lint",
+              "kindHook": "hook"
             },
             "97e7124eac": "รีเฟรช source control ไม่ได้ ลองอีกครั้ง",
             "b8c2e1a904": "{{value0}} → {{value1}}",
@@ -16452,7 +16482,12 @@
                   "rebase": "rebase",
                   "merge": "merge",
                   "cherryPick": "cherry-pick"
-                }
+                },
+                "commentLaunchStillFinishing": "การเริ่มจากความคิดเห็นครั้งก่อนยังไม่เสร็จ",
+                "commentsStillLoading": "ยังโหลดความคิดเห็นอยู่",
+                "openReviewBeforeAiAction": "เปิด PR หรือ MR ก่อนเริ่มการดำเนินการ AI",
+                "openGitHubPrBeforeResolvingComments": "เปิด PR ของ GitHub ก่อนแก้ตามความคิดเห็น",
+                "openGitLabMrBeforeResolvingComments": "เปิด MR ของ GitLab ก่อนแก้ตามความคิดเห็น"
               },
               "empty": {
                 "state": {
@@ -16870,7 +16905,6 @@
                 "line": {
                   "total": {
                     "chip": {
-                      "daa8e8e59b": "เพิ่ม {{value0}} บรรทัด ลบ {{value1}} บรรทัด",
                       "8a9b97b666": "เพิ่ม {{value0}} บรรทัด",
                       "52c366d88d": "ลบ {{value0}} บรรทัด",
                       "4c1f70ba92": "{{value0}} — โค้ดเทสต์: เพิ่ม {{value1}} บรรทัด ลบ {{value2}} บรรทัด",
@@ -16881,7 +16915,12 @@
                       "b2c3d4e5f6": "จำนวนบรรทัดโค้ด",
                       "7f3e1a9c24": "{{value0}} — สร้างอัตโนมัติ: เพิ่ม {{value1}} บรรทัด ลบ {{value2}} บรรทัด",
                       "c8d5b21e07": "แหล่งที่มา",
-                      "7a04c6f8b3": "สร้างอัตโนมัติ"
+                      "7a04c6f8b3": "สร้างอัตโนมัติ",
+                      "additions_one": "เพิ่ม {{count}} บรรทัด",
+                      "additions_other": "เพิ่ม {{count}} บรรทัด",
+                      "deletions_one": "ลบ {{count}} บรรทัด",
+                      "deletions_other": "ลบ {{count}} บรรทัด",
+                      "countsJoin": "{{value0}}, {{value1}}"
                     }
                   }
                 }
@@ -17661,7 +17700,8 @@
             "listLabel": "โปรเจกต์",
             "noProjects": "ยังไม่มีโปรเจกต์",
             "projectDetail": "โปรเจกต์",
-            "manageProjects": "จัดการโปรเจกต์"
+            "manageProjects": "จัดการโปรเจกต์",
+            "hostsConfigured": "ตั้งค่าไว้ {{count}} host"
           },
           "RunTargetCombobox": {
             "listLabel": "เป้าหมายการรัน",
@@ -18445,7 +18485,7 @@
             "pane": {
               "toolbar": {
                 "06e10d7356": "ปิดอีมูเลเตอร์",
-                "e7a0d1897e": "แชตหลัก",
+                "e7a0d1897e": "หน้าหลัก",
                 "6bd8dff42a": "หมุน",
                 "81b3571a07": "เชื่อมต่อ",
                 "868c0f2938": "กำลังทำงาน…",
@@ -19221,7 +19261,11 @@
           "directoryAccessRequestOverflow": "{{folders}} และอีก {{count}} รายการ",
           "directoryAccessRequestMultiple": "ตัวอย่างนี้ต้องการอ่านไฟล์ใน {{folders}}",
           "allowDirectories": "อนุญาต {{count}} โฟลเดอร์",
-          "editAddressControl": "แก้ไขที่อยู่"
+          "editAddressControl": "แก้ไขที่อยู่",
+          "networkBlockedHostsOverflow": "{{hosts}} และอีก {{count}} รายการ",
+          "networkBlockedNotice_one": "บล็อกคำขอไปยัง {{hosts}} แล้ว {{count}} รายการ ตัวอย่างโหลดเฉพาะไฟล์ใน workspace บางส่วนของหน้านี้จึงอาจไม่ทำงาน",
+          "networkBlockedNotice_other": "บล็อกคำขอไปยัง {{hosts}} แล้ว {{count}} รายการ ตัวอย่างโหลดเฉพาะไฟล์ใน workspace บางส่วนของหน้านี้จึงอาจไม่ทำงาน",
+          "openInSystemBrowser": "เปิดในเบราว์เซอร์ของระบบ"
         },
         "LargeDiffLoadPrompt": {
           "a0af0198aa": "diff ขนาดใหญ่จะไม่แสดงผลตามค่าเริ่มต้น",
@@ -20101,7 +20145,8 @@
           "ownerChanged": "ระบบอัตโนมัตินี้เปลี่ยนโฮสต์แล้ว รีเฟรชแล้วลองอีกครั้ง",
           "setupSkippedChanged": "ไม่ได้รันการตั้งค่า: branch ของการรันนี้มีคำสั่งตั้งค่าใน orca.yaml ต่างจากที่อนุมัติไว้ตอนบันทึกระบบอัตโนมัติ บันทึกระบบอัตโนมัติอีกครั้งเพื่อตรวจทานคำสั่งปัจจุบัน",
           "runUsageSummaryTokens_one": "ประมาณ {{cost}} · {{tokens}} token",
-          "runUsageSummaryTokens_other": "ประมาณ {{cost}} · {{tokens}} token"
+          "runUsageSummaryTokens_other": "ประมาณ {{cost}} · {{tokens}} token",
+          "cd8397cc32": "workspace ใหม่ทุกครั้งที่รัน"
         },
         "AutomationsPageSkeleton": {
           "55527b7bcf": "กำลังโหลดระบบอัตโนมัติ"
@@ -20448,7 +20493,14 @@
         },
         "automationTargetAvailability": {
           "hostMismatch": "โฮสต์ที่รันซึ่งบันทึกไว้ไม่ตรงกับการตั้งค่าโปรเจกต์นี้แล้ว",
-          "projectSetupNotReady": "การตั้งค่าโปรเจกต์บนโฮสต์ระบบอัตโนมัติที่เลือก: {{setupState}}"
+          "projectSetupNotReady": "การตั้งค่าโปรเจกต์บนโฮสต์ระบบอัตโนมัติที่เลือก: {{setupState}}",
+          "missingProject": "โปรเจกต์เป้าหมายไม่พร้อมใช้งานแล้ว",
+          "missingWorkspace": "workspace เป้าหมายไม่พร้อมใช้งานแล้ว",
+          "connectSshHost": "เชื่อมต่อ SSH host นี้ก่อนรันด้วยตนเอง",
+          "sshHostConnecting": "SSH host นี้ยังเชื่อมต่อไม่เสร็จ",
+          "checkingRemoteServer": "กำลังตรวจสอบเซิร์ฟเวอร์ระยะไกลที่เลือกก่อนรันด้วยตนเอง",
+          "reconnectRemoteServer": "เชื่อมต่อเซิร์ฟเวอร์ระยะไกลนี้ใหม่ก่อนรันด้วยตนเอง",
+          "remoteServerNotReady": "เซิร์ฟเวอร์ระยะไกลที่เลือกยังไม่พร้อมรันระบบอัตโนมัติ"
         },
         "launchSettings": {
           "needsFreshSession": "การตั้งค่าการเปิด agent ต้องใช้เซสชันใหม่ทุกครั้งที่รัน"
@@ -21398,47 +21450,27 @@
       "NativeChatResumeToast": {
         "resuming_one": "กำลังดำเนินการ agent ต่อ {{count}} ตัว…",
         "resuming_other": "กำลังดำเนินการ agent ต่อ {{count}} ตัว…",
-        "stoppedOn_one": "agent {{count}} ตัวหยุดทำงานบน {{machine}}",
-        "stoppedOn_other": "agent {{count}} ตัวหยุดทำงานบน {{machine}}",
-        "didntResumeOn_one": "agent {{count}} ตัวไม่ได้ทำงานต่อบน {{machine}}",
-        "didntResumeOn_other": "agent {{count}} ตัวไม่ได้ทำงานต่อบน {{machine}}",
-        "stoppedUpdate_one": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca อัปเดต",
-        "stoppedUpdate_other": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca อัปเดต",
-        "stoppedRestart_one": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca ปิด",
-        "stoppedRestart_other": "agent {{count}} ตัวหยุดทำงานเมื่อ Orca ปิด",
-        "promptsNotResent": "การดำเนินการต่อจะไม่ส่ง prompt ซ้ำ",
         "resume": "ทำต่อ",
-        "details": "รายละเอียด",
         "close": "ปิด",
         "listLabel": "agent",
         "untitled": "agent ไม่มีชื่อ",
-        "resumedAutomatically": "ดำเนินการต่ออัตโนมัติแล้ว",
-        "changeInSettings": "เปลี่ยนในการตั้งค่า",
         "dismissAll": "ปิดทั้งหมด",
-        "open": "เปิด",
-        "dismiss": "ปิด",
         "retry": "ลองอีกครั้ง",
-        "stateResumed": "ดำเนินการต่อแล้ว",
-        "stateNeedsYou": "รอการตอบกลับ",
-        "stateResuming": "กำลังดำเนินการต่อ",
         "stateStopped": "หยุดทำงาน",
         "resumingOne": "กำลังดำเนินการ {{name}} ต่อ…",
         "failedOne": "ดำเนินการ {{name}} ต่อไม่ได้",
-        "failedSome_one": "ดำเนินการต่อไม่สำเร็จ: {{count}}/{{total}}",
-        "failedSome_other": "ดำเนินการต่อไม่สำเร็จ: {{count}}/{{total}}",
         "resumedOne": "ดำเนินการ {{name}} ต่อแล้ว",
-        "resumedMany_one": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
-        "resumedMany_other": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
         "needYou_one": "{{count}} รายการรอการตอบกลับ",
         "needYou_other": "{{count}} รายการรอการตอบกลับ",
-        "resumedCount_one": "ดำเนินการต่อแล้ว {{count}}",
-        "resumedCount_other": "ดำเนินการต่อแล้ว {{count}}",
-        "groupNeedsYou_one": "รอการตอบกลับ · {{count}}",
-        "groupNeedsYou_other": "รอการตอบกลับ · {{count}}",
-        "groupResuming_one": "กำลังดำเนินการต่อ · {{count}}",
-        "groupResuming_other": "กำลังดำเนินการต่อ · {{count}}",
-        "groupStopped_one": "หยุดแล้ว · {{count}}",
-        "groupStopped_other": "หยุดแล้ว · {{count}}"
+        "stopped_one": "agent หยุดแล้ว {{count}} ตัว",
+        "stopped_other": "agent หยุดแล้ว {{count}} ตัว",
+        "agentsResumed_one": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
+        "agentsResumed_other": "ดำเนินการ agent ต่อแล้ว {{count}} ตัว",
+        "showAll": "แสดงทั้งหมด {{total}} รายการ",
+        "waitingApproval_one": "รออนุมัติ {{count}} ตัว",
+        "waitingApproval_other": "รออนุมัติ {{count}} ตัว",
+        "failedCount_one": "ดำเนินการ agent ต่อไม่ได้ {{count}} ตัว",
+        "failedCount_other": "ดำเนินการ agent ต่อไม่ได้ {{count}} ตัว"
       },
       "RunTargetCombobox": {
         "noWslDistros": "ไม่พบ WSL distro",
@@ -21715,6 +21747,10 @@
         "userMessage": "แก้ test การอัปโหลดที่ไม่เสถียร",
         "agentMessage": "เจอแล้ว ตัวจับเวลาการลองใหม่ไม่ได้ถูก mock",
         "cliReady": "CLI ของ {{agent}} พร้อมแล้ว"
+      },
+      "wslHost": {
+        "title": "ทำงานใน WSL อยู่ใช่ไหม",
+        "description": "เพิ่ม distro เป็น host แล้ว git ไฟล์ และ terminal จะทำงานภายใน distro"
       }
     },
     "jiraIssueAssigneeField": {
@@ -22081,7 +22117,8 @@
         "changedAt": "เปลี่ยนแล้ว · {{when}}",
         "compactionTokens": "{{before}} → {{after}} token",
         "compactionTokensBefore": "จาก {{before}} token",
-        "compactionTokensAfter": "ตอนนี้ {{after}} token"
+        "compactionTokensAfter": "ตอนนี้ {{after}} token",
+        "forkedFromSchedules": "งานที่ตั้งเวลาไว้ยังอยู่กับแชตเดิม"
       },
       "composer": {
         "send": "ส่ง",
@@ -22597,7 +22634,6 @@
         "prompt": "prompt",
         "result": "ผลลัพธ์",
         "close": "ปิด",
-        "needsYou": "รอการตอบกลับ",
         "agentNeedsYou": "{{name}} ต้องการการตอบกลับ",
         "mainNeedsYou": "agent หลักต้องการการตอบกลับ",
         "show": "แสดง",
@@ -22607,7 +22643,9 @@
         },
         "loadingSteps": "กำลังโหลดขั้นตอน…",
         "earlierSteps": "ไม่แสดงขั้นตอนก่อนหน้า",
-        "stepsUnread": "อ่านขั้นตอนไม่ได้"
+        "stepsUnread": "อ่านขั้นตอนไม่ได้",
+        "readOnly": "อ่านอย่างเดียว",
+        "readOnlyReason": "ส่งข้อความถึง subagent ไม่ได้"
       },
       "rewind": {
         "unsupported": "แชตนี้ย้อนกลับไปยังข้อความก่อนหน้าไม่ได้",
@@ -22644,7 +22682,12 @@
         "unavailableNoCheckpoint": "ไม่มี snapshot ของไฟล์ที่บันทึกไว้สำหรับข้อความนี้",
         "unavailableExpired": "snapshot ของไฟล์สำหรับข้อความนี้ไม่มีแล้ว",
         "filesRestoreFailedAfterRewind": "ย้อนกลับแชตแล้ว แต่กู้คืนไฟล์ใน workspace ไม่ได้ การเปลี่ยนแปลงไฟล์บนดิสก์ยังอยู่",
-        "filesRestorePartialAfterRewind": "ย้อนกลับแชตแล้ว แต่การกู้คืนและการย้อนไฟล์ใน workspace ไม่เสร็จสมบูรณ์ เก็บสำรองไฟล์ก่อนหน้าไว้บนดิสก์แล้ว"
+        "filesRestorePartialAfterRewind": "ย้อนกลับแชตแล้ว แต่การกู้คืนและการย้อนไฟล์ใน workspace ไม่เสร็จสมบูรณ์ เก็บสำรองไฟล์ก่อนหน้าไว้บนดิสก์แล้ว",
+        "folderUnverified": "Orca ตรวจสอบไม่ได้ว่าไดรฟ์นี้ชี้ไปที่ใด ไม่มีอะไรเปลี่ยนแปลง ลองอีกครั้ง หากยังเป็นอยู่ ให้รีสตาร์ตหรืออัปเดต Orca",
+        "folderChanged": "Orca ยืนยันไม่ได้ว่าอักษรไดรฟ์นี้ยังชี้ไปที่โฟลเดอร์ที่ใช้บันทึก snapshot ไม่มีอะไรเปลี่ยนแปลง",
+        "unavailableFolderUnverified": "Orca ตรวจสอบไม่ได้ว่าไดรฟ์นี้ชี้ไปที่ใด ลองอีกครั้ง หากยังเป็นอยู่ ให้รีสตาร์ตหรืออัปเดต Orca",
+        "unavailableFolderChanged": "Orca ยืนยันไม่ได้ว่าอักษรไดรฟ์นี้ยังชี้ไปที่โฟลเดอร์ที่ใช้บันทึก snapshot",
+        "filesPartlyRestored": "ย้อนแชตแล้ว แต่ไฟล์ใน {{folder}} อาจกู้คืนได้เพียงบางส่วน เก็บสำรองไฟล์ก่อนหน้าไว้ใน {{backupDir}} แล้ว"
       },
       "drop": {
         "messageTitle": "วางเพื่อแนบกับข้อความนี้",
@@ -22741,7 +22784,8 @@
         "unverifiable": "ตรวจ {{value0}} ไม่ได้: {{value1}}",
         "unresolved": "หา {{value0}} ใน workspace นี้ไม่พบ",
         "folderUnavailable": "คอมพิวเตอร์นี้เปิดโฟลเดอร์ {{value0}} ไม่ได้",
-        "orcaBrowserFailed": "เปิด {{value0}} ใน Orca Browser ไม่ได้"
+        "orcaBrowserFailed": "เปิด {{value0}} ใน Orca Browser ไม่ได้",
+        "movedProjectUnavailable": "ย้าย {{project}} ไปที่ {{distro}} แล้ว แต่ Orca หาไม่พบที่นั่น"
       },
       "contextUsage": {
         "label": "บริบท {{used}} จาก {{window}} token ใช้ไป {{percent}}%",
@@ -22837,7 +22881,15 @@
         "moreRows": "+{{value0}} รายการ",
         "tooLongToSave": "ยาวเกินกว่าจะบันทึก ย่อให้สั้นลง",
         "tooLongToSaveQuoted": "ยาวเกินกว่าจะบันทึก ย่อให้สั้นลงหรือนำคำอ้างอิงออก",
-        "switchesTo": "สลับไปใช้ {{agent}}"
+        "switchesTo": "สลับไปใช้ {{agent}}",
+        "autoResumes": "ทำต่ออัตโนมัติ",
+        "waitsForLimit": "รอขีดจำกัดรีเซ็ต",
+        "pausedStopped": "หยุดแล้ว",
+        "pausedFailed": "ล้มเหลว",
+        "stopCommands": "หยุดคำสั่งทั้งหมดเพื่อสลับ harness เป็น {{agent}}",
+        "stopCommandsTitle": "หยุดคำสั่งเบื้องหลังทั้งหมดของ {{from}} เพื่อให้แชตนี้สลับ harness เป็น {{agent}} หรือไม่",
+        "stopCommandsWarning": "รวมถึงทุกคำสั่งที่กำลังทำงานเมื่อ Codex ดำเนินการตามคำขอ แม้จะเริ่มหลังจากยืนยันแล้ว dev server อาจหยุดและจะไม่เริ่มใหม่เอง ข้อความยังอยู่ในคิว",
+        "stopCommandsConfirm": "หยุดคำสั่งทั้งหมด"
       },
       "thought": "คิดแล้ว",
       "thoughtForDuration": "คิดนาน {{duration}}",
@@ -22863,7 +22915,10 @@
         "startFailed": "เริ่ม {{distro}} ไม่ได้ ตรวจที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล",
         "unverifiable": "Orca ตรวจไม่ได้ว่า {{distro}} ทำงานอยู่หรือไม่",
         "startToSend": "เริ่ม {{distro}} เพื่อส่ง",
-        "startDistro": "เริ่ม {{distro}}"
+        "startDistro": "เริ่ม {{distro}}",
+        "startFailedTitle": "เริ่ม {{distro}} ไม่ได้",
+        "startFailedNext": "ตรวจที่ การตั้งค่า → เซิร์ฟเวอร์ Orca ระยะไกล",
+        "startToLoad": "เริ่ม {{distro}} เพื่อโหลด"
       },
       "interruptedContinue": {
         "continue": "ดำเนินการต่อ",
@@ -24053,6 +24108,10 @@
         "phaseTitle": "ระยะที่ {{index}}",
         "phasePosition": "ระยะที่ {{position}}/{{phases}}",
         "notListed": "ไม่ได้แสดงอีก {{count}} รายการ"
+      },
+      "movedProjectChat": {
+        "text": "โปรเจกต์นี้ย้ายไปที่ host {{distro}} แล้ว แชตใหม่จึงเริ่มที่นั่น",
+        "open": "แชตใหม่ที่นั่น"
       }
     },
     "tab": {
@@ -24165,7 +24224,8 @@
           "uncommittedFiles_one": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
           "uncommittedFiles_other": "ไฟล์ที่ยังไม่ commit {{count}} ไฟล์",
           "couldntCheck": "ตรวจหาการเปลี่ยนแปลงไม่ได้",
-          "wslStopped": "ตรวจสถานะ Git ไม่ได้ขณะที่ WSL distro ใช้ไม่ได้"
+          "wslStopped": "ตรวจสถานะ Git ไม่ได้ขณะที่ WSL distro ใช้ไม่ได้",
+          "wslNotRunning": "{{distro}} ไม่ได้ทำงานอยู่ จึงไม่ได้ตรวจสถานะ git"
         },
         "selectAll": {
           "all": "เลือกทั้งหมด {{count}} รายการ"
@@ -24213,7 +24273,11 @@
           "closedToast_one": "ปิดไฟล์ที่มีการแก้ไขที่ยังไม่บันทึก {{count}} ไฟล์จาก {{workspace}} แล้ว",
           "closedToast_other": "ปิดไฟล์ที่มีการแก้ไขที่ยังไม่บันทึก {{count}} ไฟล์จาก {{workspace}} แล้ว",
           "reopen": "เปิดอีกครั้ง",
-          "reopenFailed": "เปิดไฟล์บางไฟล์อีกครั้งไม่ได้ เปิด workspace แล้วลองเปิดอีกครั้ง"
+          "reopenFailed": "เปิดไฟล์บางไฟล์อีกครั้งไม่ได้ เปิด workspace แล้วลองเปิดอีกครั้ง",
+          "discardedWithServer_one": "การแก้ไขที่ยังไม่บันทึกใน {{count}} ไฟล์บน host นี้จะถูกทิ้ง",
+          "discardedWithServer_other": "การแก้ไขที่ยังไม่บันทึกใน {{count}} ไฟล์บน host นี้จะถูกทิ้ง",
+          "tooLargeToKeep_one": "มี {{count}} ไฟล์ที่ใหญ่เกินกว่าจะเก็บไว้หลังปิดข้อความนี้ เปิดอีกครั้งตอนนี้",
+          "tooLargeToKeep_other": "มี {{count}} ไฟล์ที่ใหญ่เกินกว่าจะเก็บไว้หลังปิดข้อความนี้ เปิดอีกครั้งตอนนี้"
         }
       },
       "atRiskLocalFiles": {
@@ -24799,7 +24863,8 @@
           "botWorkActive": "งานของบอตยังทำอยู่",
           "botWorkspaceShared": "บอตยังต้องใช้",
           "botStorageUnverified": "ตรวจสถานะบอตไม่ได้",
-          "openPr": "pull request ยังเปิดอยู่"
+          "openPr": "pull request ยังเปิดอยู่",
+          "wslStopped": "distro ของ WSL ไม่ได้ทำงานอยู่"
         },
         "trigger": {
           "startup": "เมื่อเริ่มแอป",
@@ -25940,7 +26005,9 @@
       },
       "authenticationFailed": "ยืนยันตัวตนไม่สำเร็จ ตรวจข้อมูลรับรองของ remote",
       "divergedTwinsPull": "{{upstream}} มี commit นี้อีกเวอร์ชันหนึ่ง pull เพื่อ merge ทั้งสอง หรือ force push เพื่อเก็บเวอร์ชันในเครื่องไว้",
-      "divergedTwinsForcePush": "force push เพื่ออัปเดต {{upstream}} หลัง rebase"
+      "divergedTwinsForcePush": "force push เพื่ออัปเดต {{upstream}} หลัง rebase",
+      "networkError": "ข้อผิดพลาดเครือข่าย ตรวจสอบการเชื่อมต่อ",
+      "noUpstream": "branch ไม่มี upstream เผยแพร่ branch ก่อน"
     },
     "submodule": {
       "worktreeOnlyLabel": "stage ภายใน submodule",
@@ -27410,7 +27477,8 @@
       "projectMenu": "ย้ายไปที่ host {{distro}}…",
       "hostRowOffer_one": "มี {{count}} โปรเจกต์ที่เปิดไฟล์ของ distro นี้จาก Windows",
       "hostRowOffer_other": "มี {{count}} โปรเจกต์ที่เปิดไฟล์ของ distro นี้จาก Windows",
-      "hostRowOfferMove": "ย้ายโปรเจกต์…"
+      "hostRowOfferMove": "ย้ายโปรเจกต์…",
+      "seeWhyNot": "ดูสาเหตุที่ย้ายไม่ได้…"
     },
     "blockers": {
       "title": "ก่อนที่จะย้ายโปรเจกต์เหล่านี้ได้",
@@ -27435,7 +27503,8 @@
       "blockedWslGit": "worktree ทุกตัวต้องซ่อมได้ แต่รายการเหล่านี้ซ่อมไม่ได้: {{list}} สำหรับรายการที่โฟลเดอร์ไม่มีแล้ว ให้รัน git worktree remove --force ตามด้วยพาธของรายการนั้นในโปรเจกต์จาก WSL สำหรับรายการอื่น ให้ตรวจสอบ git worktree list ที่นั่น แล้วเลือก ซ่อม อีกครั้ง",
       "partial": "ซ่อมลิงก์ของ worktree บางส่วนแล้ว แต่รายการเหล่านี้ยังไม่ได้ซ่อม: {{paths}} เลือก ซ่อมแซม อีกครั้ง",
       "done": "ซ่อมลิงก์ของ worktree แล้ว",
-      "failed": "Orca ซ่อม worktree เหล่านี้ไม่ได้ ไม่มีสิ่งใดถูกลบ ตรวจสอบด้วย git worktree list แล้วลองอีกครั้ง"
+      "failed": "Orca ซ่อม worktree เหล่านี้ไม่ได้ ไม่มีสิ่งใดถูกลบ ตรวจสอบด้วย git worktree list แล้วลองอีกครั้ง",
+      "recordsUnreadable": "Orca อ่านระเบียน worktree ของ repository นี้ที่ {{path}} ไม่ได้ ตรวจสอบว่าเข้าถึงโฟลเดอร์ได้ แล้วเลือก ซ่อมแซม อีกครั้ง"
     },
     "title": "ย้ายโปรเจกต์ไปที่ host {{distro}}",
     "loading": "กำลังตรวจสอบโปรเจกต์ใน {{distro}}…",
@@ -27455,7 +27524,8 @@
       "changed": "ย้ายไปก่อนหน้านี้ แล้วถูกเปลี่ยนที่นี่โดย Orca เวอร์ชันเก่ากว่า จึงไม่ย้ายอีก",
       "chatsStay": "แชตที่มีอยู่จะอยู่บนคอมพิวเตอร์นี้ แชตใหม่ในโปรเจกต์นี้จะเริ่มบน WSL host",
       "browserLoginsConflict": "การลงชื่อเข้าใช้ในเบราว์เซอร์จะไม่ย้ายตามไป เพราะโปรไฟล์เบราว์เซอร์ของ host ถูกใช้งานอยู่ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host หลังการย้าย",
-      "browserLoginsNotCarried": "การลงชื่อเข้าใช้ในเบราว์เซอร์จะไม่ย้ายไปที่ host นี้ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host หลังการย้าย"
+      "browserLoginsNotCarried": "การลงชื่อเข้าใช้ในเบราว์เซอร์จะไม่ย้ายไปที่ host นี้ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host หลังการย้าย",
+      "relayedPhones": "โทรศัพท์ที่เชื่อมต่อผ่านคอมพิวเตอร์เครื่องอื่นจะไม่เห็นโปรเจกต์เหล่านี้หลังการย้าย"
     },
     "cancel": "ยกเลิก",
     "progress": {
@@ -27490,7 +27560,8 @@
       "browserLoginsHostUnknown": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ เพราะ Orca ระบุโปรไฟล์เบราว์เซอร์ของ host ไม่ได้ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
       "browserLoginsConflict": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ เพราะโปรไฟล์เบราว์เซอร์ของ host ถูกใช้งานอยู่ ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
       "browserLoginsNotCopied": "ไม่ได้คัดลอกการลงชื่อเข้าใช้ในเบราว์เซอร์ไปที่ host ลงชื่อเข้าใช้อีกครั้งในแท็บเบราว์เซอร์ของ host",
-      "droppedForMappedDrives": "ไม่ได้ย้าย เพราะอักษรไดรฟ์ไม่ได้ชี้ไปที่ {{distro}} แล้ว: {{names}} ตรวจสอบไดรฟ์แล้วย้ายอีกครั้ง"
+      "droppedForMappedDrives": "ไม่ได้ย้าย เพราะอักษรไดรฟ์ไม่ได้ชี้ไปที่ {{distro}} แล้ว: {{names}} ตรวจสอบไดรฟ์แล้วย้ายอีกครั้ง",
+      "resetHostNotProven": "เซิร์ฟเวอร์ Orca ใน {{distro}} ยืนยันไม่ได้ว่าทำงานอยู่ใน distro นี้ ออกจาก Orca แล้วเปิดใหม่ จากนั้นเชื่อมต่อ host {{distro}} ในการตั้งค่า หาก host มีตัวเลือก รีสตาร์ตเป็น host WSL ให้เลือกตัวเลือกนั้น แล้วลองอีกครั้ง"
     },
     "runtime": {
       "label": "runtime ของโปรเจกต์",
@@ -27535,8 +27606,14 @@
       "finishedEarlierMove": "Orca ทำการย้ายเข้า {{distro}} ครั้งก่อนให้เสร็จก่อน โหลดหน้าต่างใหม่ แล้วเริ่มการย้ายนี้อีกครั้ง",
       "mappedDriveUnverifiable": "Orca ตรวจสอบอักษรไดรฟ์ที่บางโปรเจกต์บันทึกไว้ไม่ได้ ตรวจสอบว่าไดรฟ์เชื่อมต่ออยู่ แล้วลองอีกครั้ง",
       "nothingMovable": "ยังไม่มีโปรเจกต์ใดย้ายไปที่ host {{distro}} ได้ แต่ละรายการบอกสาเหตุไว้",
-      "unsavedTextNotKept": "ไม่มีสิ่งใดถูกย้าย เพราะการย้ายเก็บการเปลี่ยนแปลงที่ยังไม่บันทึกในไฟล์เหล่านี้ไว้ไม่ได้ บันทึกหรือปิดไฟล์ แล้วลองอีกครั้ง:",
-      "windowNotSaved": "ไม่มีสิ่งใดถูกย้าย เพราะหน้าต่าง Orca หน้าต่างหนึ่งบันทึกข้อความที่ยังไม่บันทึกไม่ทันเวลา ลองอีกครั้ง"
+      "unsavedTextNotKept": "ไม่มีสิ่งใดถูกย้าย เพราะการย้ายเก็บการเปลี่ยนแปลงที่ยังไม่บันทึกในไฟล์ด้านล่างไว้ไม่ได้ บันทึกหรือเลิกทำการเปลี่ยนแปลงเหล่านั้น แล้วลองอีกครั้ง หากไฟล์ไม่ได้เปิดอยู่ ให้เปิดมุมมองการเปลี่ยนแปลงที่ใช้แก้ไขไฟล์นั้นอีกครั้ง เช่น การเปลี่ยนแปลงทั้งหมด การรีสตาร์ต Orca ก็ทำให้การย้ายเริ่มได้เช่นกัน แต่อาจทิ้งการเปลี่ยนแปลงเหล่านี้",
+      "windowNotSaved": "ไม่มีสิ่งใดถูกย้าย เพราะหน้าต่าง Orca หน้าต่างหนึ่งบันทึกข้อความที่ยังไม่บันทึกไม่ทันเวลา ลองอีกครั้ง",
+      "hostDistroIdUnproven": "เซิร์ฟเวอร์ Orca ใน {{distro}} เริ่มโดยไม่มี ID ที่ Windows กำหนดให้ distro นี้ จึงรับโปรเจกต์เหล่านี้ไม่ได้ เลือก รีสตาร์ตเป็น host WSL บน host {{distro}} ในการตั้งค่า แล้วลองอีกครั้ง",
+      "earlierMoveWaitsForText": "การย้ายนี้ไม่ได้เริ่ม Orca ยังทำการย้ายเข้า {{distro}} ครั้งก่อนไม่เสร็จ ซึ่งรอการเปลี่ยนแปลงที่ยังไม่บันทึกในไฟล์ด้านล่าง บันทึกหรือเลิกทำการเปลี่ยนแปลงเหล่านั้น แล้วลองอีกครั้ง หากไฟล์ไม่ได้เปิดอยู่ ให้เปิดมุมมองการเปลี่ยนแปลงที่ใช้แก้ไขไฟล์นั้นอีกครั้ง เช่น การเปลี่ยนแปลงทั้งหมด การรีสตาร์ต Orca ก็ทำให้การย้ายครั้งก่อนเสร็จได้เช่นกัน แต่อาจทิ้งการเปลี่ยนแปลงเหล่านี้",
+      "cancelledAfterPause": "ยกเลิกการย้ายแล้ว ไม่มีสิ่งใดถูกย้าย terminal ที่หยุดชั่วคราวจะเริ่มอีกครั้งเมื่อเปิด",
+      "windowNotPaused": "ไม่มีสิ่งใดถูกย้าย เพราะ Orca หยุดหน้าต่าง “{{window}}” ชั่วคราวไม่ได้ ลองอีกครั้ง หากยังเป็นอยู่ ให้ปิดหน้าต่างนั้นก่อน",
+      "distroReplaced": "{{distro}} ถูกแทนที่ กู้คืน หรือนำเข้าอีกครั้งหลังจากที่ Orca ใช้งานครั้งล่าสุด จึงไม่มีสิ่งใดถูกย้าย หากต้องการใช้ต่อตามสภาพปัจจุบัน ให้เลือก ย้ายไปที่ host บน host {{distro}} ในการตั้งค่า",
+      "distroUnverified": "Orca ตรวจสอบกับ Windows ไม่ได้ว่า {{distro}} ยังเป็น distro เดิมหรือไม่ จึงไม่มีสิ่งใดถูกย้าย ลองอีกครั้ง"
     },
     "step": {
       "preparing": "กำลังเตรียม",
@@ -27587,7 +27664,11 @@
       "hostPathConflict": "โฟลเดอร์ของโปรเจกต์นี้เป็นโปรเจกต์อื่นบน host WSL อยู่แล้ว จึงยังอยู่บนคอมพิวเตอร์เครื่องนี้ นำรายการใดรายการหนึ่งออก แล้วเลือก ตรวจสอบอีกครั้ง",
       "movePathDuplicate": "โปรเจกต์อื่นในการย้ายครั้งนี้ใช้โฟลเดอร์เดียวกัน จึงยังอยู่บนคอมพิวเตอร์เครื่องนี้ นำรายการใดรายการหนึ่งออก แล้วเลือก ตรวจสอบอีกครั้ง",
       "outsideWorkspaceTabsMore": "โปรเจกต์นี้มีแท็บที่เปิดอยู่ในโฟลเดอร์ที่ distro นี้เข้าถึงไม่ได้ ({{paths}} และอีก {{more}} รายการ) เมานต์ไดรฟ์ของโฟลเดอร์เหล่านั้นใน WSL หรือปิด terminal ไฟล์ และแท็บเบราว์เซอร์ใน workspace เหล่านั้น แล้วเลือก ตรวจสอบอีกครั้ง แชตเปิดค้างไว้ได้",
-      "outsideWorkspaceTabs": "โปรเจกต์นี้มีแท็บที่เปิดอยู่ในโฟลเดอร์ที่ distro นี้เข้าถึงไม่ได้ ({{paths}}) เมานต์ไดรฟ์ของโฟลเดอร์นั้นใน WSL หรือปิด terminal ไฟล์ และแท็บเบราว์เซอร์ที่นั่น แล้วเลือก ตรวจสอบอีกครั้ง แชตเปิดค้างไว้ได้"
+      "outsideWorkspaceTabs": "โปรเจกต์นี้มีแท็บที่เปิดอยู่ในตำแหน่งที่ distro นี้เข้าถึงไม่ได้ ({{paths}}) สำหรับแต่ละโฟลเดอร์ ให้เมานต์ไดรฟ์ของโฟลเดอร์นั้นใน WSL หรือปิด terminal ไฟล์ และแท็บเบราว์เซอร์ที่นั่น แล้วเลือก ตรวจสอบอีกครั้ง แชตเปิดค้างไว้ได้",
+      "savedStateBlocked": "Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนของโปรเจกต์นี้ไม่ได้ จึงอยู่บนคอมพิวเตอร์นี้",
+      "sharedAutomationBlocked": "โปรเจกต์นี้ใช้ระบบอัตโนมัติร่วมกับโปรเจกต์อื่น และ Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนของโปรเจกต์เหล่านี้ไม่ได้ จึงอยู่บนคอมพิวเตอร์นี้",
+      "savedStateClash": "ข้อมูลที่บันทึกไว้ขัดแย้งกับโปรเจกต์อื่นในการย้ายนี้ จึงอยู่บนคอมพิวเตอร์นี้",
+      "folderNotInDistro": "โฟลเดอร์ไม่ได้อยู่ใน distro นี้ จึงอยู่บนคอมพิวเตอร์นี้"
     },
     "reloadToast": {
       "title": "โหลดใหม่เพื่อทำการย้ายให้เสร็จ"
@@ -27602,7 +27683,6 @@
       "moveToHost": "ย้ายไปที่ host",
       "removeHost": "นำ host ออก…",
       "distroGone": "ไม่ได้ติดตั้ง {{distro}} แล้ว โปรเจกต์ที่ย้ายไปที่ host ของ distro นี้จึงเปิดไม่ได้ นำ host ออกเพื่อนำโปรเจกต์ออกจาก Orca หรือติดตั้ง {{distro}} อีกครั้งเพื่อย้ายไปที่ host ใหม่",
-      "distroReplaced": "{{distro}} ถูกแทนที่หรือกู้คืนหลังจากย้ายโปรเจกต์ไปแล้ว ย้ายโปรเจกต์ไปที่ host ของ distro นี้ หรือนำ host ออกจาก Orca ไม่มีสิ่งใดใน distro ถูกลบ",
       "distroReplacedConnectFailed": "เชื่อมต่อ host {{distro}} ไม่ได้: {{error}}",
       "distroReplacedUnreachable": "เชื่อมต่อ {{distro}} ไม่ได้ เริ่มการทำงาน แล้วเลือก ย้ายไปที่ host อีกครั้ง",
       "distroReplacedFoldersUnreadable": "ตรวจสอบไม่ได้ว่าโฟลเดอร์โปรเจกต์ใดอยู่ใน {{distro}} จึงไม่มีสิ่งใดถูกย้าย ลอง ย้ายไปที่ host อีกครั้ง",
@@ -27639,7 +27719,21 @@
       "autoMovedNoticeSkippedNamesMore": "{{names}} และอีก {{others}} รายการ",
       "autoMovedNoticeOk": "ตกลง",
       "autoStoppedNotice": "Orca หยุดย้ายโปรเจกต์ {{distro}} โดยอัตโนมัติแล้ว",
-      "autoStoppedNoticeDetail": "ตรวจสอบ host {{distro}} ในการตั้งค่า แล้วเลือก ตรวจสอบอีกครั้ง"
+      "autoStoppedNoticeDetail": "ตรวจสอบ host {{distro}} ในการตั้งค่า แล้วเลือก ตรวจสอบอีกครั้ง",
+      "autoMovedNoticeBlockedNamed_one": "โปรเจกต์ {{count}} รายการยังอยู่บนคอมพิวเตอร์เครื่องนี้ เพราะ Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนไม่ได้: {{names}} ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "autoMovedNoticeBlockedNamed_other": "โปรเจกต์ {{count}} รายการยังอยู่บนคอมพิวเตอร์เครื่องนี้ เพราะ Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนไม่ได้: {{names}} ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "autoMovedNoticeBlocked_one": "โปรเจกต์ {{count}} รายการยังอยู่บนคอมพิวเตอร์เครื่องนี้ เพราะ Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนไม่ได้ ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "autoMovedNoticeBlocked_other": "โปรเจกต์ {{count}} รายการยังอยู่บนคอมพิวเตอร์เครื่องนี้ เพราะ Orca ยังย้ายข้อมูลที่บันทึกไว้บางส่วนไม่ได้ ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "autoMovedNoticeUnlisted_one": "มีโปรเจกต์อีก {{count}} รายการที่ยังอยู่บนคอมพิวเตอร์เครื่องนี้ ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "autoMovedNoticeUnlisted_other": "มีโปรเจกต์อีก {{count}} รายการที่ยังอยู่บนคอมพิวเตอร์เครื่องนี้ ดูสาเหตุได้ที่ ย้ายโปรเจกต์ บน host {{distro}} ในการตั้งค่า",
+      "pausedStep": {
+        "exportIncomplete": "หากต้องการดูว่าอะไรทำให้โปรเจกต์ยังอยู่ที่นี่ ให้เลือก ย้ายโปรเจกต์จาก distro นี้ ในเมนูของ host {{distro}} ในการตั้งค่า",
+        "manifestTooLarge": "ปิดแท็บที่ไม่ต้องใช้ หรือย้ายโปรเจกต์ครั้งละน้อยลง: เลือก ย้ายโปรเจกต์จาก distro นี้ ในเมนูของ host {{distro}} ในการตั้งค่า"
+      },
+      "earlierMoveWaitsForText": "การย้ายไปที่ host {{distro}} ครั้งก่อนกำลังรอการเปลี่ยนแปลงที่ยังไม่บันทึก บันทึกหรือเลิกทำการเปลี่ยนแปลงที่ยังไม่บันทึก หากไฟล์ไม่ได้เปิดอยู่ ให้เปิดมุมมองการเปลี่ยนแปลงที่ใช้แก้ไขไฟล์นั้นอีกครั้ง เช่น การเปลี่ยนแปลงทั้งหมด",
+      "unsavedTextNotKept": "ไม่มีสิ่งใดถูกย้าย เพราะการย้ายเก็บการเปลี่ยนแปลงที่ยังไม่บันทึกบางส่วนไว้ไม่ได้ บันทึกหรือเลิกทำการเปลี่ยนแปลงที่ยังไม่บันทึก หากไฟล์ไม่ได้เปิดอยู่ ให้เปิดมุมมองการเปลี่ยนแปลงที่ใช้แก้ไขไฟล์นั้นอีกครั้ง เช่น การเปลี่ยนแปลงทั้งหมด",
+      "finishedEarlierMove": "Orca ทำการย้ายไปที่ host {{distro}} ครั้งก่อนเสร็จแล้ว เลือก ตรวจสอบอีกครั้ง เพื่อย้ายโปรเจกต์ที่เหลือตอนนี้",
+      "distroReplacedOrImported": "{{distro}} ถูกแทนที่ กู้คืน หรือนำเข้าอีกครั้งหลังจากที่ Orca ใช้งานครั้งล่าสุด หากเป็น distro ที่ต้องการ ให้เลือก ย้ายไปที่ host แล้วโปรเจกต์จะทำงานต่อที่นั่น หากไม่ใช่ ให้นำ host ออกจาก Orca ไม่มีสิ่งใดใน distro ถูกลบ"
     },
     "bridgePrompt": {
       "label": "ย้ายโปรเจกต์ไปที่ host {{distro}}",
@@ -27680,7 +27774,7 @@
       "move": "ย้ายไปที่ host {{distro}}…",
       "openOnDrive": "เปิดที่ {{drivePath}}…",
       "remove": "นำออกจาก Orca…",
-      "refusal": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca",
+      "refusal": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca หาก {{distro}} ใช้ WSL 1 ให้แปลงก่อน: {{command}}",
       "driveRefusal": "โปรเจกต์บนไดรฟ์ Windows ที่เปิดผ่าน {{distro}} ออฟไลน์อยู่ เปิดที่ path ไดรฟ์ Windows ของโปรเจกต์ หรือนำออกจาก Orca",
       "driveProjectRefusal": "workspace นี้อยู่ใน {{distro}} ซึ่ง Orca ไม่เปิดจาก Windows อีกแล้ว นำออกจาก Orca (ไฟล์ยังอยู่ใน {{distro}}) หรือเปิดจาก terminal ของ WSL",
       "hostRefusal": "Orca บนคอมพิวเตอร์ host เปิด workspace นี้ไม่ได้ขณะที่ {{distro}} ออฟไลน์อยู่บนเครื่องนั้น นำออกจาก Orca บนคอมพิวเตอร์เครื่องนั้น",
@@ -27697,12 +27791,65 @@
       "restart": "รีสตาร์ต Orca",
       "openSettings": "เปิดการตั้งค่า host WSL",
       "driveNoPathWhy": "Orca ไม่เปิดโปรเจกต์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และโปรเจกต์นี้ไม่มี path ไดรฟ์ Windows ที่ Orca เปิดได้ นำออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
-      "folderDriveNoPathWhy": "Orca ไม่เปิดโฟลเดอร์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และโฟลเดอร์เหล่านี้ไม่มี path ไดรฟ์ Windows ที่ Orca เปิดได้ นำ workspace แบบโฟลเดอร์เหล่านี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม"
+      "folderDriveNoPathWhy": "Orca ไม่เปิดโฟลเดอร์บนไดรฟ์ Windows ผ่าน WSL อีกแล้ว และโฟลเดอร์เหล่านี้ไม่มี path ไดรฟ์ Windows ที่ Orca เปิดได้ นำ workspace แบบโฟลเดอร์เหล่านี้ออกจาก Orca ได้ ไฟล์อยู่ที่เดิม",
+      "noLongerOpens": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกแล้ว ไฟล์อยู่ที่เดิม",
+      "finishRemoval": "Orca นำ host {{distro}} ออกไม่เสร็จ นำออกอีกครั้งในการตั้งค่า host WSL แล้วย้ายโปรเจกต์นี้",
+      "wsl1CannotMove": "{{distro}} ใช้ WSL 1 ซึ่งรัน host ของ Orca ไม่ได้ แปลงด้วย {{command}} แล้วเปิดเมนูนี้อีกครั้งเพื่อดูวิธีใช้โปรเจกต์นี้บน host หรือนำออกจาก Orca",
+      "cannotMoveWhy": "Orca ไม่เปิดโปรเจกต์ WSL จาก Windows อีกแล้ว และโปรเจกต์นี้ยังย้ายไปที่ host {{distro}} ตามสภาพปัจจุบันไม่ได้ ดูสาเหตุและสิ่งที่ทำได้ หรือนำออกจาก Orca ไฟล์อยู่ที่เดิม",
+      "triesFailed": "การลองย้ายโปรเจกต์ไปที่ host {{distro}} ครั้งล่าสุดไม่สำเร็จ"
     },
     "typingLock": {
       "title": "กำลังย้ายโปรเจกต์ให้เสร็จ…",
       "giveBackTitle": "กำลังเตรียมโปรเจกต์ให้พร้อมย้ายอีกครั้ง…",
       "description": "ข้อความที่ยังไม่บันทึกจะถูกเก็บไว้ พิมพ์ต่อได้ในอีกสักครู่ terminal และแชตยังทำงานต่อ"
+    },
+    "keptEdits": {
+      "answerNotSaved": "Orca บันทึกตัวเลือกไม่ได้ การแจ้งนี้จึงยังอยู่ ลองอีกครั้ง",
+      "openFailed": "เปิดการแก้ไขบางรายการไม่ได้ เปิด workspace แล้วลองอีกครั้ง",
+      "label": "การแก้ไขที่ยังไม่บันทึกจากก่อนย้ายไปที่ WSL",
+      "title_one": "พบการแก้ไขที่ยังไม่บันทึก {{count}} รายการ",
+      "title_other": "พบการแก้ไขที่ยังไม่บันทึก {{count}} รายการ",
+      "fromProjects": "จากก่อนย้ายไปที่ WSL: {{projects}} การเปิดจะเพิ่มแต่ละรายการเป็นไฟล์ใหม่ใน workspace ของรายการนั้น หรือใน workspace ปัจจุบันหากไม่พร้อมใช้งาน โดยตั้งชื่อตามต้นฉบับ ไฟล์ที่บันทึกไว้จะไม่เปลี่ยน",
+      "fromMove": "จากก่อนย้ายไปที่ WSL การเปิดจะเพิ่มแต่ละรายการเป็นไฟล์ใหม่ใน workspace ของรายการนั้น หรือใน workspace ปัจจุบันหากไม่พร้อมใช้งาน โดยตั้งชื่อตามต้นฉบับ ไฟล์ที่บันทึกไว้จะไม่เปลี่ยน",
+      "openSome": "เปิด {{n}} รายการ",
+      "open": "เปิด",
+      "later": "ภายหลัง",
+      "hide": "ไม่ต้องแสดงอีก",
+      "handedOver_one": "การแก้ไข {{count}} รายการอยู่ใน workspace ของตัวเองบน host WSL แล้ว หากไม่เห็นที่นั่น ให้รีสตาร์ต Orca",
+      "handedOver_other": "การแก้ไข {{count}} รายการอยู่ใน workspace ของตัวเองบน host WSL แล้ว หากไม่เห็นที่นั่น ให้รีสตาร์ต Orca"
+    },
+    "leftOut": {
+      "remove": "นำออกจากคอมพิวเตอร์นี้",
+      "nowOnHost": "โฟลเดอร์นี้เป็นโปรเจกต์บน host {{distro}} แล้ว",
+      "adding": "กำลังเพิ่ม…",
+      "openChats_one": "แชตที่เปิดอยู่ {{count}} รายการในโปรเจกต์นี้จะถูกปิด",
+      "openChats_other": "แชตที่เปิดอยู่ {{count}} รายการในโปรเจกต์นี้จะถูกปิด",
+      "openTerminals_one": "terminal ที่เปิดอยู่ {{count}} รายการในโปรเจกต์นี้จะถูกปิด",
+      "openTerminals_other": "terminal ที่เปิดอยู่ {{count}} รายการในโปรเจกต์นี้จะถูกปิด",
+      "addConfirm": "การดำเนินการนี้จะเปิดโฟลเดอร์เดียวกันเป็นโปรเจกต์ใหม่บน host {{distro}} และเริ่ม {{distro}} หากหยุดอยู่ แชต ประวัติ และระบบอัตโนมัติจะอยู่บนคอมพิวเตอร์นี้และไม่ย้ายตามไป สำเนาที่นี่จะยังอยู่จนกว่าจะนำออก แต่จะย้ายไปที่ host ไม่ได้อีก",
+      "addFolderConfirm": "การดำเนินการนี้จะเปิดโฟลเดอร์เดียวกันเป็นโปรเจกต์โฟลเดอร์ใหม่บน host {{distro}} นอกกลุ่มที่อยู่ที่นี่ และเริ่ม {{distro}} หากหยุดอยู่ แชต ประวัติ และระบบอัตโนมัติจะอยู่บนคอมพิวเตอร์นี้และไม่ย้ายตามไป สำเนาที่นี่จะยังอยู่จนกว่าจะนำออก",
+      "removeFailed": "นำ {{name}} ออกจาก Orca ไม่ได้",
+      "removeLeavesHistory": "ไม่มีอะไรเปลี่ยนแปลงบน host {{distro}} แท็บและประวัติ terminal ของสำเนานี้จะถูกนำออกจาก Orca และแชตจะไม่แสดงใต้โปรเจกต์อีก ระบบอัตโนมัติยังอยู่ในรายการแต่จะหยุดทำงาน ไม่มีสิ่งใดในนี้ย้ายไปที่ host",
+      "nowInHostProject": "บน host {{distro}} โฟลเดอร์นี้เปิดในโปรเจกต์ที่ {{path}}",
+      "outsideFoldersStay": "โฟลเดอร์ที่อยู่นอก {{distro}} จะไม่ย้ายตามไปเช่นกัน Orca จะไม่แตะต้องโฟลเดอร์เหล่านั้นบนดิสก์"
+    },
+    "outside": {
+      "worktreeLocation": "{{folder}} (การตั้งค่าตำแหน่ง worktree ของโปรเจกต์)",
+      "more": "และอีก {{count}} รายการ",
+      "changeSettingToo": "การเปลี่ยนตำแหน่ง worktree อย่างเดียวไม่พอ: โฟลเดอร์อื่นด้านบนก็อยู่นอก {{distro}} ด้วย",
+      "changeSetting": "เปลี่ยนตำแหน่ง worktree ในการตั้งค่าของโปรเจกต์เป็นโฟลเดอร์ภายใน {{distro}} หรือล้างค่า แล้วตรวจสอบอีกครั้ง",
+      "openSettings": "เปิดการตั้งค่าโปรเจกต์"
+    },
+    "stayedWorkspace": {
+      "folderMissingWithText": "แท็บและการแก้ไขที่ยังไม่บันทึกบางส่วนเก็บไว้บนคอมพิวเตอร์นี้ และจะกลับมาเมื่อโฟลเดอร์นี้พร้อมใช้งาน",
+      "folderMissing": "แท็บบางส่วนเก็บไว้บนคอมพิวเตอร์นี้ และจะกลับมาเมื่อโฟลเดอร์นี้พร้อมใช้งาน",
+      "hostOutdated": "แท็บบางส่วนเก็บไว้บนคอมพิวเตอร์นี้จนกว่าจะอัปเดต host {{distro}}",
+      "notTaken": "แท็บบางส่วนเก็บไว้บนคอมพิวเตอร์นี้",
+      "textAtNextStart": "การแก้ไขที่ยังไม่บันทึกใน workspace นี้จะเปิดเมื่อ Orca เริ่มครั้งถัดไป",
+      "outputKept": "แท็บ terminal จะเปิดด้วย shell ใหม่ เอาต์พุตก่อนหน้าจะอยู่บนคอมพิวเตอร์นี้",
+      "chatsKept": "แชตอยู่ในแถบด้านข้าง ใต้ ย้ายไปยัง host WSL แล้ว",
+      "close": "ปิด",
+      "hostHasTabs": "แท็บบางส่วนเก็บไว้บนคอมพิวเตอร์นี้ เพราะ workspace นี้มีแท็บของตัวเองอยู่แล้ว หากต้องการนำแท็บ terminal และเบราว์เซอร์มาด้วย ให้ปิดแท็บทั้งหมดที่นี่แล้วรีสตาร์ต Orca"
     }
   },
   "onboarding": {
@@ -28051,7 +28198,8 @@
       "notWindowsDrive": "มีโฟลเดอร์ของโปรเจกต์นี้ที่ไม่ได้อยู่บนไดรฟ์ Windows",
       "gitMissing": "ยังไม่ได้ติดตั้ง Git for Windows ติดตั้งจาก git-scm.com แล้วลองอีกครั้ง",
       "wslWorktrees": "WSL Git สร้าง workspace เหล่านี้ และ Git for Windows อ่านไม่ได้: {{paths}} เลือก ซ่อม เพื่อชี้ไปยัง path ของ Windows (git ใน terminal ของ WSL จะใช้ไม่ได้ เช่นเดียวกับ workspace ที่ Git for Windows สร้าง) นำออก หรือคงโปรเจกต์นี้ไว้กับ WSL Git",
-      "worktreeFolder": "workspace ใหม่ของโปรเจกต์นี้ตั้งให้อยู่ใน WSL ให้เลือกโฟลเดอร์บนไดรฟ์ Windows ในการตั้งค่าของโปรเจกต์นี้ก่อน"
+      "worktreeFolder": "workspace ใหม่ของโปรเจกต์นี้ตั้งให้อยู่ใน WSL ให้เลือกโฟลเดอร์บนไดรฟ์ Windows ในการตั้งค่าของโปรเจกต์นี้ก่อน",
+      "worktreeLinksUnreadable": "Orca อ่านระเบียน worktree ของ repository นี้ที่ {{path}} ไม่ได้ จึงไม่ได้แปลง ตรวจสอบว่าเข้าถึงโฟลเดอร์ได้ แล้วลองอีกครั้ง"
     }
   },
   "wslDriveRuntimeAsk": {
@@ -28060,11 +28208,11 @@
     "global": {
       "title": "รันโปรเจกต์ใหม่บนไดรฟ์ Windows บน Windows",
       "why": "โปรเจกต์ใหม่ที่เพิ่มบนไดรฟ์ Windows (เช่น C:\\) จะรันใน WSL โดยค่าเริ่มต้น Orca กำลังยุติการรองรับนี้ ใช้ Windows จะทำให้โปรเจกต์ใหม่บนไดรฟ์ Windows รันบน Windows ซึ่ง agent อาจต้องลงชื่อเข้าใช้อีกครั้ง",
-      "unaffected": "โปรเจกต์ที่มีอยู่ยังใช้ runtime เดิม โปรเจกต์ใน WSL (\\\\wsl.localhost) ไม่ได้รับผลกระทบ",
       "useWindows": "ใช้ Windows",
       "dontAskAgain": "ไม่ต้องถามอีก",
       "movedWorkspace": "agent ใน workspace ของ {{name}} ใน {{from}} จะเริ่มด้วยการตั้งค่าของ {{to}} ส่วน terminal ยังเริ่มใน {{from}}",
-      "movedWorkspaceFix": "หากไม่ต้องการเช่นนั้น ให้ตั้งโปรเจกต์เป็น Windows หรือ distro ของตัวเองในการตั้งค่าก่อน"
+      "movedWorkspaceFix": "หากไม่ต้องการเช่นนั้น ให้ตั้งโปรเจกต์เป็น Windows หรือ distro ของตัวเองในการตั้งค่าก่อน",
+      "existingKeep": "โปรเจกต์ที่มีอยู่จะใช้ runtime เดิมต่อไป"
     },
     "project": {
       "title": "รัน {{name}} บน Windows",
@@ -28445,7 +28593,7 @@
       "agentInterrupted": "agent ถูกขัดจังหวะก่อนการรันนี้จะเสร็จ",
       "watchTimedOut": "Orca หยุดติดตามการรันนี้หลังผ่านไป 6 ชั่วโมงโดยไม่มีสัญญาณว่าเสร็จ",
       "wslDistroStopped": "WSL distro {{distro}} หยุดอยู่ การรันตามกำหนดเวลานี้จึงไม่ได้เริ่ม distro เริ่ม distro หรือใช้ รันตอนนี้ การรันครั้งต่อไปจะทำงานเมื่อ distro ทำงานอยู่",
-      "wslBridgeOffline": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca",
+      "wslBridgeOffline": "โปรเจกต์ใน {{distro}} ที่เปิดจาก Windows ออฟไลน์อยู่ ย้ายไปที่ host {{distro}} หรือนำออกจาก Orca หาก {{distro}} ใช้ WSL 1 ให้แปลงก่อน: {{command}}",
       "wslBridgeOfflineDrive": "โปรเจกต์บนไดรฟ์ Windows ที่เปิดผ่าน {{distro}} ออฟไลน์อยู่ เปิดที่ path ไดรฟ์ Windows ของโปรเจกต์ หรือนำออกจาก Orca",
       "projectSetupState": {
         "notSetUp": "โปรเจกต์ไม่ได้ตั้งค่าบน host ของระบบอัตโนมัติที่เลือก",
@@ -28992,7 +29140,8 @@
       "resumeExited": "การทำงานต่อออกด้วยรหัส {{exitCode}}",
       "resumeExitedWithoutCode": "การทำงานต่อออกด้วยรหัสที่ไม่ทราบ",
       "recipeTimedOut": "ขั้นตอน {{mode}} ของ recipe ไม่เสร็จภายใน {{timeout}} Orca จึงหยุดไว้ ตรวจสอบเอาต์พุตของ recipe หรือเพิ่ม timeoutSeconds ใน orca.yaml หากต้องใช้เวลานานกว่านี้",
-      "provisionInterrupted": "Orca หยุดขณะกำลังสร้าง VM นี้ ทำลาย VM เพื่อคืนทรัพยากรของผู้ให้บริการ"
+      "provisionInterrupted": "Orca หยุดขณะกำลังสร้าง VM นี้ ทำลาย VM เพื่อคืนทรัพยากรของผู้ให้บริการ",
+      "recipeTrustMismatch": "สูตร {{recipeId}} ใน orca.yaml มีการเปลี่ยนแปลง และต้องได้รับอนุมัติก่อนรัน"
     }
   },
   "pet": {
@@ -31631,7 +31780,10 @@
         "lastItem": "รายการสุดท้าย",
         "deleted": "รายการนี้ถูกลบแล้ว",
         "moreLinks": "อีก {{count}} ลิงก์",
-        "loading": "กำลังโหลดรายการ…"
+        "loading": "กำลังโหลดรายการ…",
+        "earlierFailed": "แสดงรายการก่อนหน้าไม่ได้",
+        "readFailed": "อ่านรายการนี้ไม่ได้",
+        "activityFailed": "อ่านไม่ได้"
       },
       "loading": "กำลังโหลดรายการ…",
       "readFailed": "อ่านรายการไม่ได้",
@@ -32156,7 +32308,8 @@
     "homeAgentSwitch": {
       "title": "สลับ {{name}} ไปใช้ {{agent}} หรือไม่",
       "action": "สลับไปใช้ {{agent}}",
-      "body": "แชตหลัก แชตใหม่ และระบบอัตโนมัติจะใช้ {{agent}} แชตอื่นและเธรด Slack จะไม่เปลี่ยน"
+      "body": "แชตหลัก แชตใหม่ และระบบอัตโนมัติจะใช้ {{agent}} กลุ่มก็จะสลับด้วย แชตอื่นและเธรด Slack จะไม่เปลี่ยน",
+      "titleWithModel": "สลับ {{name}} เป็น {{agent}} · {{model}} หรือไม่"
     },
     "chatAgentSwitch": {
       "thisChatOnly": "เฉพาะแชตนี้",
@@ -32196,7 +32349,6 @@
       "add": "เพิ่มบอตหรือแชตกลุ่ม",
       "delete": "ลบโฟลเดอร์",
       "keep": "ลบ “{{name}}” หรือไม่ บอตและแชตกลุ่มจะกลับไปอยู่ระดับบนสุด บทสนทนาทั้งหมดยังอยู่",
-      "destination": "ย้ายไปไว้ใน",
       "moveInto": "ย้ายรายการที่เลือกไปไว้ใน “{{name}}”",
       "moveCount": "ย้ายรายการที่เลือกไปยังโฟลเดอร์ใหม่ ({{count}})",
       "explain": "เก็บบอตและแชตกลุ่มที่เกี่ยวข้องไว้ด้วยกันในแถบด้านข้าง",
@@ -32216,7 +32368,6 @@
       "imageError": "โหลดรูปภาพนี้ไม่ได้ ลองใช้ไฟล์อื่น",
       "formats": "PNG, JPEG หรือ WebP ขนาดไม่เกิน 10 MB",
       "local": "คอมพิวเตอร์เครื่องนี้",
-      "find": "ค้นหาบอตและแชตกลุ่ม",
       "noMore": "ไม่มีบอตหรือแชตกลุ่มอื่นให้เพิ่ม",
       "move": "ย้ายไปยังโฟลเดอร์",
       "up": "ย้ายขึ้น",
@@ -32236,7 +32387,18 @@
       "last": "เรื่องที่ต้องตัดสินใจรายการสุดท้ายในโฟลเดอร์นี้",
       "unavailable": "ไม่มีเรื่องที่รอตัดสินใจ",
       "activity": "ดูกิจกรรม",
-      "loadFailed": "โหลดเรื่องที่รอตัดสินใจไม่ได้"
+      "loadFailed": "โหลดเรื่องที่รอตัดสินใจไม่ได้",
+      "addTo": "เพิ่มไปยัง {{name}}",
+      "fromFolder": "จาก {{name}}"
+    },
+    "sendTask": {
+      "menu": "ส่งให้บอต…",
+      "title": "ส่งให้บอตในแชตใหม่",
+      "note": "ให้บอตทำอะไร",
+      "send": "ส่ง",
+      "moreWorkspaceActions": "การดำเนินการเพิ่มเติมของ workspace",
+      "notSent": "ส่งรายการนี้ให้ {{bot}} ไม่ได้ ลองอีกครั้ง",
+      "unavailable": "{{bot}} รับงานนี้ตอนนี้ไม่ได้ เลือกบอตอื่น"
     }
   },
   "plugins": {
@@ -32719,7 +32881,7 @@
     "accessRequest": "{{name}} ขอสิทธิ์เข้าถึง",
     "accessContext": "คำขอสิทธิ์เข้าถึง · {{source}}",
     "caughtUp": "ไม่มีรายการค้างแล้ว",
-    "caughtUpDetail": "agent ที่รออยู่ บอตที่มีงานให้ และงานที่เสร็จแล้วจะแสดงที่นี่ agent ที่กำลังทำงานจะอยู่บนการ์ด workspace",
+    "caughtUpDetail": "การแจ้งเตือนของ agent จะแสดงที่นี่",
     "itemNeedsYou": "รอการตอบกลับ",
     "itemNoLongerNeedsYou": "ไม่ต้องการความสนใจแล้ว",
     "accessContextExpires": "คำขอสิทธิ์เข้าถึง · {{source}} · หมดอายุใน {{left}}",
@@ -33165,7 +33327,9 @@
       "runsOnTargetHost": "การ clone ทำงานแบบไม่โต้ตอบ (BatchMode=yes) บนเครื่องที่จะเก็บ repository โดยใช้ SSH key และ agent บนเครื่องนั้น ไม่ใช่ของคอมพิวเตอร์เครื่องนี้",
       "sshPassphrase": "key ที่มี passphrase ป้องกันจะถามรหัสที่นั่นไม่ได้ จึงต้องโหลดเข้า agent บนเครื่องนั้น (ssh-add) แล้วลองอีกครั้ง",
       "untrustedHostKey": "เครื่องนั้นยังไม่เชื่อถือ host key นี้ — เชื่อมต่อหนึ่งครั้งจาก shell บนเครื่องนั้นเพื่อบันทึกลงใน known_hosts",
-      "httpsSignIn": "การ clone นี้ขอให้ลงชื่อเข้าใช้ไม่ได้ Git จึงต้องมีข้อมูลรับรองที่บันทึกไว้สำหรับ host นี้บนเครื่องที่ clone (สำหรับ GitHub ให้ลงชื่อเข้าใช้ด้วย gh auth login แล้วรัน gh auth setup-git) หากบันทึกไว้หลายบัญชี ให้ใส่บัญชีที่จะใช้ใน URL: https://<username>@<host>/<owner>/<repo>.git"
+      "httpsSignIn": "การ clone นี้ขอให้ลงชื่อเข้าใช้ไม่ได้ Git จึงต้องมีข้อมูลรับรองที่บันทึกไว้สำหรับ host นี้บนเครื่องที่ clone (สำหรับ GitHub ให้ลงชื่อเข้าใช้ด้วย gh auth login แล้วรัน gh auth setup-git) หากบันทึกไว้หลายบัญชี ให้ใส่บัญชีที่จะใช้ใน URL: https://<username>@<host>/<owner>/<repo>.git",
+      "destinationNotEmpty": "ปลายทางมีอยู่แล้วและไม่ว่างเปล่า clone ลงในโฟลเดอร์ชื่ออื่น ลบโฟลเดอร์ที่มีอยู่ หรือเพิ่ม repository ที่มีอยู่แทน",
+      "destinationNotEmptyAtPath": "ปลายทางมีอยู่แล้วและไม่ว่างเปล่า: {{path}} clone ลงในโฟลเดอร์ชื่ออื่น ลบโฟลเดอร์ที่มีอยู่ หรือเพิ่ม repository ที่มีอยู่แทน"
     }
   },
   "resetUndo": {
