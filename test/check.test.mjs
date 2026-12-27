@@ -194,3 +194,20 @@ test('latin-bot: Latin "bot" in Thai text fails, except placeholders, handles, U
   const clean = runCheck({ en: enBots, pack: { bots: { create: 'สร้างบอต' } }, glossary })
   assert.deepEqual(rules(clean.errors).filter((r) => r.startsWith('style:latin-bot')), [])
 })
+
+test('thai-host: "โฮสต์" in Thai text fails, except search-keyword keys', () => {
+  const key = '19e10a12bb'
+  const enHosts = {
+    host: { remote: 'Remote Host' },
+    settings: { search: { selfHosted: 'self-hosted' } },
+    auto: { components: { settings: { CommitMessageAiPane: { [key]: 'hosted review' } } } }
+  }
+  const keywords = {
+    settings: { search: { selfHosted: 'self-hosted โฮสต์เอง' } },
+    auto: { components: { settings: { CommitMessageAiPane: { [key]: 'hosted review review บนโฮสต์' } } } }
+  }
+  const thaiHost = (pack) =>
+    rules(runCheck({ en: enHosts, pack, glossary }).errors).filter((r) => r.startsWith('style:thai-host'))
+  assert.deepEqual(thaiHost({ host: { remote: 'โฮสต์ระยะไกล' }, ...keywords }), ['style:thai-host host.remote'])
+  assert.deepEqual(thaiHost({ host: { remote: 'host ระยะไกล' }, ...keywords }), [])
+})
