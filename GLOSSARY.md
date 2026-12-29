@@ -23,6 +23,8 @@ All term choices below are decided (owner decision, phase 2). `npm run check` en
 - Thai sentences do not end with a period. Drop the English final `.`; keep `?` / `!` only when needed. (check: warn)
 - Arabic digits only (`1 2 3`), never Thai digits (`๑ ๒ ๓`).
 - Thai has no letter case. English terms stay lowercase as common nouns (`worktree`, `branch`, `commit`) even at the start of a label (`worktree ใหม่`, not `Worktree ใหม่`); acronyms and product names stay as written (`PR`, `SSH`, `GitHub`). (check: warn on capitalized terms)
+- Keep a leading or trailing space of the English: such strings are joined to other text. When the English starts with `, `, a plain space is enough (`, and ` → ` และ `). (check: `edge-space` error)
+- Product names stay in English even when they are ordinary words: the agents and editors `Cursor` and `Continue`. The text cursor is `เคอร์เซอร์`, the button Continue `ดำเนินการต่อ`. (check: `product-name` error, by the key list `productNameKeys` in `glossary/terms.json`)
 - Quotes in prose: `“…”`. Keep backticks and code quoting as in the source.
 - Thai strings are often shorter than English but wrap badly (no spaces to break on). Prefer short wording in buttons, tabs and badges. Orca rejects any translation longer than max(64, 4× English).
 - Plurals: Thai has only the `other` category, but Orca counts `_one` keys toward coverage. Always fill both `_one` and `_other`, with the same text. Keep `{{count}}` and add a classifier when it reads better: `{{count}} รายการ`, `{{count}} ไฟล์`. (check: error when one of the pair is missing)
@@ -36,7 +38,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | worktree                     | worktree                                | Never `เวิร์กทรี`. Distinct from workspace.                          |
 | workspace                    | workspace                               | Never `เวิร์กสเปซ`. A workspace may be a worktree or a plain folder. |
 | repository / repo            | repository / repo                       | Never `รีโพ`, `ที่เก็บโค้ด`.                                          |
-| branch / base branch         | branch / base branch                    | Never `แบรนช์`.                                                      |
+| branch / base branch         | branch / base branch                    | Never `แบรนช์`, `branch ฐาน`; likewise base ref, not `ref ฐาน`. (check: `style:old-base-ref` error)                                                      |
 | commit                       | commit; verb `commit`                   | `commit การเปลี่ยนแปลง`. Never `คอมมิต`.                            |
 | pull request / PR            | pull request / PR                       | `merge request` (GitLab) stays `merge request`.                      |
 | merge, rebase, diff, stash   | merge, rebase, diff, stash              | Same word as verb: `merge แล้ว`, `rebase ไปยัง main`.                |
@@ -69,7 +71,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | dashboard                    | แดชบอร์ด                                 |                                                                      |
 | settings                     | การตั้งค่า                               | Short label or verb: `ตั้งค่า`.                                       |
 | shortcut / keybinding        | ปุ่มลัด / การกำหนดปุ่ม                   | Never `คีย์ลัด`, `ช็อตคัต`.                                            |
-| sign in / sign out           | ลงชื่อเข้าใช้ / ออกจากระบบ               | Never `เข้าสู่ระบบ`, `ล็อกอิน`.                                        |
+| sign in / sign out           | ลงชื่อเข้าใช้ / ออกจากระบบ               | Never `เข้าสู่ระบบ`, `ล็อกอิน`; sign out is never `ลงชื่อออก`. (check: `style:old-sign-out` error)                                        |
 | account / provider / model   | บัญชี / ผู้ให้บริการ / โมเดล               |                                                                      |
 | usage / quota / rate limit   | การใช้งาน / โควตา / ขีดจำกัดอัตรา        |                                                                      |
 | credits / balance            | เครดิต / ยอดคงเหลือ                       |                                                                      |
@@ -79,6 +81,10 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | pin / unread / archive       | ปักหมุด / ยังไม่อ่าน / เก็บถาวร            |                                                                      |
 | environment / sandbox        | สภาพแวดล้อม / sandbox                    |                                                                      |
 | dictation                    | การพิมพ์ด้วยเสียง                         | Never `ดิกเทชัน`.                                                    |
+| path / cookie                | path / cookie                           | Never `พาธ`, `คุกกี้`; they stay only in search keywords. Space around both: `คัดลอก path`, `path ไฟล์`. (check: `style:thai-path`, `style:thai-cookie` error) |
+| note (on code, pages, images) | โน้ต                                    | `เพิ่มโน้ต`, `โน้ต review`. `บันทึก` is the button Save, and stays for release notes (`บันทึกประจำรุ่น`) and a bot's own records. |
+| input / output (token usage) | อินพุต / เอาต์พุต                       | Cached input: `อินพุตที่ cache ไว้`. Output of a command, tool or check stays `ผลลัพธ์`. |
+| sync / snapshot              | ซิงก์ / snapshot                        | Never `ซิงค์`, `สแนปช็อต`. (check: `style:old-sync`, `style:old-snapshot` error) |
 | clipboard                    | คลิปบอร์ด                                 |                                                                      |
 | port forwarding              | การส่งต่อพอร์ต                            |                                                                      |
 

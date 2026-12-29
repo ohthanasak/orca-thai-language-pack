@@ -114,6 +114,18 @@ export function intendedEnglishReason(path, english, keepRe) {
 }
 
 /**
+ * Which edge spaces of the English the translation lost, or null. Such strings are joined to other text,
+ * so a lost space runs words together. An English leading ", " may become a plain space in Thai.
+ */
+export function lostEdgeSpace(english, translation) {
+  const lost = []
+  const leadingOk = english.startsWith(', ') ? /^[\s,]/ : /^\s/
+  if (/^(?:\s|, )/.test(english) && !leadingOk.test(translation)) lost.push('leading')
+  if (/\s$/.test(english) && !/\s$/.test(translation)) lost.push('trailing')
+  return lost.length > 0 ? lost.join(' and ') : null
+}
+
+/**
  * Runs every check. Inputs are parsed JSON objects so tests can pass fixtures.
  * Returns { errors, warnings, coverage } where findings are { path, rule, message }.
  */
@@ -132,6 +144,7 @@ export function runCheck({ en, pack, protectedCopy = { keys: [], prefixes: [] },
   const lookup = englishLookup(enFlat)
   const isProtected = protectedPathPredicate(protectedCopy, chrome)
   const compiled = { terms: compileTerms(glossary.terms), style: compileStyle(glossary.style) }
+  const productNameKeys = new Set(glossary.productNameKeys ?? [])
 
   for (const [path, value] of packFlat) {
     if (!enFlat.has(path)) {
@@ -156,6 +169,11 @@ export function runCheck({ en, pack, protectedCopy = { keys: [], prefixes: [] },
       if (missing.length > 0) parts.push(`missing ${missing.join(' ')}`)
       if (extra.length > 0) parts.push(`extra ${extra.join(' ')}`)
       add('error', path, 'placeholders', `${parts.join('; ')} (English: ${JSON.stringify(english)})`)
+    }
+    const lostSpace = lostEdgeSpace(english, value)
+    if (lostSpace) add('error', path, 'edge-space', `lost the ${lostSpace} space of the English ${JSON.stringify(english)}`)
+    if (productNameKeys.has(path) && value !== english) {
+      add('error', path, 'product-name', `${JSON.stringify(english)} is a product name here; keep it in English`)
     }
     for (const finding of glossaryFindings(english, value, compiled, path)) {
       add(finding.level, path, finding.rule, finding.message)

@@ -1,5 +1,5 @@
 {
-  "$comment": "Read by scripts/check.mjs. Human-readable rules live in GLOSSARY.md; keep both in step. Matching ignores case and runs after placeholders/markup are stripped. `en`: regex on the English text that makes the term apply. `required`: the translation must contain one of these (level error|warn). `forbidden`: never allowed anywhere (always error). `avoid`: flagged only when the term applies (level). `unlessEn`: regex on English that switches the term off.",
+  "$comment": "Read by scripts/check.mjs. Human-readable rules live in GLOSSARY.md; keep both in step. Matching ignores case and runs after placeholders/markup are stripped. `en`: regex on the English text that makes the term apply. `required`: the translation must contain one of these (level error|warn). `forbidden`: never allowed anywhere (always error). `avoid`: flagged only when the term applies (level). `unlessEn`: regex on English that switches the term off. `productNameKeys`: keys whose English (Cursor, Continue) is a product name, so the translation must equal the English (always error).",
   "terms": [
     {
       "id": "worktree",
@@ -604,7 +604,55 @@
       "pattern": "(?<![\\w-])hosts? (?:SSH|WSL|\\{\\{distro\\}\\})(?!\\w)",
       "unlessEnglish": "^(?![\\s\\S]*(?:SSH|WSL|\\{\\{distro\\}\\}) [Hh]osts?\\b)",
       "message": "keep the English word order: SSH host, WSL host, {{distro}} host (not host SSH)"
+    },
+    {
+      "id": "old-sign-out",
+      "level": "error",
+      "pattern": "ลงชื่อออก",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"sign out\" as ออกจากระบบ, not ลงชื่อออก"
+    },
+    {
+      "id": "old-sync",
+      "level": "error",
+      "pattern": "ซิงค์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"sync\" as ซิงก์, not ซิงค์"
+    },
+    {
+      "id": "old-snapshot",
+      "level": "error",
+      "pattern": "สแนปช็อต",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"snapshot\" in Latin, not สแนปช็อต"
+    },
+    {
+      "id": "old-base-ref",
+      "level": "error",
+      "pattern": "(?:branch|ref) ?ฐาน",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write base branch / base ref, not branch ฐาน / ref ฐาน"
+    },
+    {
+      "id": "thai-path",
+      "level": "error",
+      "pattern": "พาธ",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"path\" in Latin, not พาธ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-cookie",
+      "level": "error",
+      "pattern": "คุกกี้",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"cookie\" in Latin, not คุกกี้ (kept only in search keywords)"
     }
+  ],
+  "productNameKeys": [
+    "auto.lib.agent.catalog.667c104cff",
+    "auto.lib.agent.catalog.9e2a9bb87b",
+    "auto.lib.open.in.app.catalog.d62b12e98a",
+    "auto.components.settings.CursorAccountsSection.title"
   ],
   "keepEnglish": {
     "$comment": "Words that may stay in Latin script. check.mjs reports a translation identical to its English only when something besides these words, placeholders, numbers, paths and punctuation is left. Matching ignores case; multi-word entries match as phrases. Search keyword keys (*.search.*, *Keyword*, *SearchX*, *Kw) are reported separately because English keywords are kept so English queries still match.",

@@ -1,7 +1,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { runCheck, glossaryFindings } from '../scripts/check.mjs'
+import { runCheck, glossaryFindings, lostEdgeSpace } from '../scripts/check.mjs'
 import { computeDelta } from '../scripts/delta.mjs'
 import { parseTranslatableChrome } from '../scripts/sync-en.mjs'
 import { placeholders } from '../scripts/lib/catalog.mjs'
@@ -236,4 +236,50 @@ test('host-order: "host SSH" fails when the English says "SSH host"; other uses 
     }),
     []
   )
+})
+
+test('edge-space: a lost leading or trailing space fails; a leading ", " may become a space', () => {
+  assert.equal(lostEdgeSpace(' and ', ' และ '), null)
+  assert.equal(lostEdgeSpace(' and ', 'และ'), 'leading and trailing')
+  assert.equal(lostEdgeSpace('App: ', 'แอป:'), 'trailing')
+  assert.equal(lostEdgeSpace(', and ', ' และ '), null)
+  assert.equal(lostEdgeSpace(', and ', 'และ '), 'leading')
+  assert.equal(lostEdgeSpace(', ', ', '), null)
+  assert.equal(lostEdgeSpace(', ', ','), 'trailing')
+  assert.equal(lostEdgeSpace('Save', 'บันทึก'), null)
+  const result = runCheck({ en: { sep: ' · ', save: 'Save' }, pack: { sep: '·', save: 'บันทึก' }, glossary })
+  assert.deepEqual(rules(result.errors), ['edge-space sep'])
+})
+
+test('old spellings, พาธ and คุกกี้ fail, except in search keywords', () => {
+  const cases = {
+    'old-sign-out': ['Sign out', 'ลงชื่อออก', 'ออกจากระบบ'],
+    'old-sync': ['Sync first', 'ซิงค์ก่อน', 'ซิงก์ก่อน'],
+    'old-snapshot': ['Snapshot', 'สแนปช็อต', 'snapshot'],
+    'old-base-ref': ['Base branch', 'branch ฐาน', 'base branch'],
+    'thai-path': ['Copy path', 'คัดลอกพาธ', 'คัดลอก path'],
+    'thai-cookie': ['Import cookies', 'นำเข้าคุกกี้', 'นำเข้า cookie']
+  }
+  for (const [id, [english, bad, good]] of Object.entries(cases)) {
+    const enFixture = { label: english, settings: { search: { kw: english } } }
+    const errors = (label) =>
+      rules(runCheck({ en: enFixture, pack: { label, settings: { search: { kw: bad } } }, glossary }).errors)
+        .filter((r) => r.startsWith(`style:${id}`))
+    assert.deepEqual(errors(bad), [`style:${id} label`])
+    assert.deepEqual(errors(good), [])
+  }
+  const ref = runCheck({ en: { ref: 'Base ref' }, pack: { ref: 'ref ฐาน' }, glossary })
+  assert.deepEqual(rules(ref.errors), ['style:old-base-ref ref'])
+})
+
+test('product-name: Cursor and Continue stay English only where they name a product', () => {
+  const nest = (path, value) => path.split('.').reduceRight((inner, part) => ({ [part]: inner }), value)
+  for (const path of glossary.productNameKeys) {
+    const english = path.endsWith('9e2a9bb87b') ? 'Continue' : 'Cursor'
+    const errors = (value) => rules(runCheck({ en: nest(path, english), pack: nest(path, value), glossary }).errors)
+    assert.deepEqual(errors(english), [])
+    assert.deepEqual(errors(english === 'Cursor' ? 'เคอร์เซอร์' : 'ดำเนินการต่อ'), [`product-name ${path}`])
+  }
+  const button = runCheck({ en: { go: 'Continue', caret: 'Cursor' }, pack: { go: 'ดำเนินการต่อ', caret: 'เคอร์เซอร์' }, glossary })
+  assert.deepEqual(button.errors, [])
 })
