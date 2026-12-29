@@ -77,7 +77,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | credits / balance            | เครดิต / ยอดคงเหลือ                       |                                                                      |
 | notification                 | การแจ้งเตือน                             |                                                                      |
 | delete / remove              | ลบ / นำออก                               | Keep distinct. `ลบ` destroys data; `นำออก` takes something out of a list or out of Orca and keeps it on disk. check warns when `ลบ` translates "remove". |
-| enable / disable / default   | เปิดใช้ / ปิดใช้ / ค่าเริ่มต้น              |                                                                      |
+| enable / disable / default   | เปิดใช้ / ปิดใช้ / ค่าเริ่มต้น              | Not `เปิดใช้งาน` / `ปิดใช้งาน`. "Enable agents to …" may be `ให้ agent …`. (check: `style:old-enable` error) |
 | pin / unread / archive       | ปักหมุด / ยังไม่อ่าน / เก็บถาวร            |                                                                      |
 | environment / sandbox        | สภาพแวดล้อม / sandbox                    |                                                                      |
 | dictation                    | การพิมพ์ด้วยเสียง                         | Never `ดิกเทชัน`.                                                    |
@@ -85,6 +85,41 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | note (on code, pages, images) | โน้ต                                    | `เพิ่มโน้ต`, `โน้ต review`. `บันทึก` is the button Save, and stays for release notes (`บันทึกประจำรุ่น`) and a bot's own records. |
 | input / output (token usage) | อินพุต / เอาต์พุต                       | Cached input: `อินพุตที่ cache ไว้`. Output of a command, tool or check stays `ผลลัพธ์`. |
 | sync / snapshot              | ซิงก์ / snapshot                        | Never `ซิงค์`, `สแนปช็อต`. (check: `style:old-sync`, `style:old-snapshot` error) |
+| app rail / Activity Center   | แถบแอป / ศูนย์กิจกรรม                   |  |
+| Quick Commands               | คำสั่งด่วน                              |  |
+| emulator                     | emulator                                | `mobile emulator` keeps the English order. Never `อีมูเลเตอร์`. (check: `style:thai-emulator` error) |
+| Explorer (sidebar panel)     | ไฟล์ / แผงไฟล์                          | `ไฟล์` as a label, `แผงไฟล์` inside a sentence or beside another `ไฟล์` label. Windows File Explorer stays English. (check: `style:old-file-explorer` error) |
+| source (file view)           | ซอร์ส                                   | The view toggle beside `ตัวอย่าง`: `โหมดซอร์ส`. |
+| Source Control               | Source Control                          | The panel name, always with capitals. (check: `style:source-control-case` error) |
+| System Settings (macOS)      | System Settings                         |  |
+| recipe (VM)                  | recipe                                  | Source Control AI and chat-name recipes are still `สูตร`. |
+| client / web client          | client / web client                     | `Orca client`, `client เดสก์ท็อป`. Never `ไคลเอนต์`. (check: `style:thai-client` error) |
+| workflow / job (CI)          | workflow / job                          | Never `เวิร์กโฟลว์`. (check: `style:thai-workflow` error) |
+| cache / cached               | cache / ที่ cache ไว้                   | Never `แคช`. (check: `style:thai-cache` error) |
+| telemetry                    | telemetry                               |  |
+| channel                      | channel                                 | Slack and Discord. A release channel is `ช่องทาง`. |
+| ticket (Linear)              | ticket                                  |  |
+| roadmap (GitHub view)        | แผนงาน                                  |  |
+| WSL distro                   | WSL distro                              | `WSL 2 distro`, not `distro WSL`. (check: `style:wsl-distro-order` error) |
+| AI agent                     | AI agent                                | Not `agent AI`. (check: `style:ai-agent-order` error) |
+| effort / reasoning effort    | ระดับการคิด                             |  |
+| run                          | รัน                                     | Buttons say `รัน`. Older sentences with `เรียกใช้` may stay. |
+| floating workspace / terminal | workspace แบบลอย / terminal แบบลอย      | (check: `style:old-floating` error) |
+| task sources                 | แหล่งที่มาของงาน                        | (check: `style:old-task-sources` error) |
+| needs you                    | รอการตอบกลับ                            | "Needs attention" is a different state. |
+| conflict (Git)               | conflict                                | `แก้ conflict`, `ไฟล์ที่มี conflict`. Shortcuts and options that clash are `ขัดแย้ง`. |
+| disconnect                   | ตัดการเชื่อมต่อ                         | Not `ยกเลิกการเชื่อมต่อ`. (check: `style:old-disconnect` error) |
+| asleep / sleeping            | พักอยู่                                 | (check: `style:old-asleep` error) |
+| suspended (VM)               | หยุดชั่วคราว                            | `หยุด VM ชั่วคราว`. `ระงับ` is for a plugin panel that Orca blocked. |
+| keep computer awake          | ป้องกันการพักเครื่อง                    |  |
+| annotation / annotate        | โน้ต / เพิ่มโน้ต                        | On web pages. A CI check annotation is `annotation`. |
+| local network                | เครือข่ายภายใน                          | The macOS setting name stays `Local Network`. (check: `style:old-local-network` error) |
+| memory (bot or agent)        | ความจำ                                  | RAM is `หน่วยความจำ`. |
+| unlink (account)             | ยกเลิกลิงก์                             |  |
+| orchestration                | การประสานงาน                            | `การประสานงานระหว่าง agent` only when English says agent orchestration. The skill name stays `Orchestration`. |
+| schedule (noun)              | กำหนดเวลา                               |  |
+| review file (diagnostics)    | ไฟล์สำหรับตรวจทาน                       |  |
+| Session ID                   | Session ID                              | (check: `style:old-session-id` error) |
 | clipboard                    | คลิปบอร์ด                                 |                                                                      |
 | port forwarding              | การส่งต่อพอร์ต                            |                                                                      |
 
@@ -106,7 +141,7 @@ Do not translate placeholders (`{{value0}}`, `{{count, number}}`, `{host}`), nes
 | `glossary:project` | a placeholder value (`my-project`) or an English UI path | `my-project` |
 | `glossary:prompt` | an operating-system permission dialog, not an LLM prompt | `ข้อความถามจาก macOS` |
 | `glossary:remove` | remove words from dictated text (`ตัด`), not take an item out of a list | `ตัดคำเติม` |
-| `glossary:session` | an English UI path or identifier (`Manage Sessions`, `Session ID`) | `คัดลอก Session ID` |
+| `glossary:session` | an English UI path or identifier (`Manage Sessions`) | `Manage Sessions` |
 | `glossary:settings` | another product's UI name (`System Settings`), or wording that reads better without it | `System Settings` |
 | `glossary:shortcut` | a launcher or entry point (`ทางลัด`), not a keyboard shortcut (`ปุ่มลัด`) | `ทางลัด Orca Mobile` |
 | `style:lowercase-terms` | a product name, sentence start or another app's UI (`Terminal`, `Issue Type`) | `เรียกใช้ใน Terminal` |
@@ -124,7 +159,7 @@ English reuses one word for an action and a state. Thai needs different words:
 | Archive / Archived  | เก็บถาวร         | เก็บถาวรแล้ว             |
 | Draft               | บันทึกร่าง       | ฉบับร่าง                 |
 | Merge / Merged      | merge           | merge แล้ว               |
-| Run / Running       | เรียกใช้          | กำลังทำงาน               |
+| Run / Running       | รัน              | กำลังทำงาน               |
 | Stop / Stopped      | หยุด             | หยุดแล้ว                 |
 | Connect / Connected | เชื่อมต่อ          | เชื่อมต่อแล้ว             |
 | Pending             | —               | รอดำเนินการ              |

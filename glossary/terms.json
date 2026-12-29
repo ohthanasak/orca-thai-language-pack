@@ -401,7 +401,8 @@
       "id": "session",
       "en": "\\bsessions?\\b",
       "required": [
-        "เซสชัน"
+        "เซสชัน",
+        "Session ID"
       ],
       "level": "warn",
       "forbidden": [
@@ -646,6 +647,117 @@
       "pattern": "คุกกี้",
       "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
       "message": "write \"cookie\" in Latin, not คุกกี้ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-emulator",
+      "level": "error",
+      "pattern": "อีมูเลเตอร์",
+      "allowPaths": [
+        "auto.components.tab.bar.tab.create.menu.options.3784b83bd4"
+      ],
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"emulator\" in Latin, not อีมูเลเตอร์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-client",
+      "level": "error",
+      "pattern": "ไคลเอนต์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"client\" in Latin, not ไคลเอนต์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-workflow",
+      "level": "error",
+      "pattern": "เวิร์กโฟลว์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"workflow\" in Latin, not เวิร์กโฟลว์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-cache",
+      "level": "error",
+      "pattern": "แคช",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"cache\" in Latin, not แคช (kept only in search keywords)"
+    },
+    {
+      "id": "old-file-explorer",
+      "level": "error",
+      "pattern": "ตัวสำรวจไฟล์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write the Explorer panel as ไฟล์ (label) or แผงไฟล์ (in a sentence), not ตัวสำรวจไฟล์"
+    },
+    {
+      "id": "source-control-case",
+      "level": "error",
+      "pattern": "source control",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"Source Control\" with capitals: it is the name of the panel"
+    },
+    {
+      "id": "wsl-distro-order",
+      "level": "error",
+      "pattern": "distro (?:ของ )?WSL(?! host)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the English word order: WSL distro (not distro WSL)"
+    },
+    {
+      "id": "ai-agent-order",
+      "level": "error",
+      "pattern": "agent AI(?!\\w)",
+      "unlessEnglish": "^(?![\\s\\S]*\\bAI agents?\\b)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the English word order: AI agent (not agent AI)"
+    },
+    {
+      "id": "old-enable",
+      "level": "error",
+      "pattern": "(?:เปิด|ปิด)ใช้งาน",
+      "unlessEnglish": "^(?![\\s\\S]*\\b(?:[Ee]n|[Dd]is)abl)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"enable\" / \"disable\" as เปิดใช้ / ปิดใช้, not เปิดใช้งาน / ปิดใช้งาน"
+    },
+    {
+      "id": "old-disconnect",
+      "level": "error",
+      "pattern": "ยกเลิกการเชื่อมต่อ",
+      "unlessEnglish": "^(?![\\s\\S]*\\b[Dd]isconnect)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"disconnect\" as ตัดการเชื่อมต่อ, not ยกเลิกการเชื่อมต่อ"
+    },
+    {
+      "id": "old-asleep",
+      "level": "error",
+      "pattern": "หลับอยู่",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"asleep\" / \"sleeping\" as พักอยู่, not หลับอยู่"
+    },
+    {
+      "id": "old-floating",
+      "level": "error",
+      "pattern": "(?:workspace|terminal) ลอย",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write floating workspace / terminal as workspace แบบลอย / terminal แบบลอย"
+    },
+    {
+      "id": "old-task-sources",
+      "level": "error",
+      "pattern": "แหล่งงาน",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"task sources\" as แหล่งที่มาของงาน, not แหล่งงาน"
+    },
+    {
+      "id": "old-local-network",
+      "level": "error",
+      "pattern": "เครือข่ายท้องถิ่น",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"local network\" as เครือข่ายภายใน, not เครือข่ายท้องถิ่น"
+    },
+    {
+      "id": "old-session-id",
+      "level": "error",
+      "pattern": "ID เซสชัน",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the label \"Session ID\" in English, not ID เซสชัน"
     }
   ],
   "productNameKeys": [

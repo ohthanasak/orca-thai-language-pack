@@ -283,3 +283,46 @@ test('product-name: Cursor and Continue stay English only where they name a prod
   const button = runCheck({ en: { go: 'Continue', caret: 'Cursor' }, pack: { go: 'ดำเนินการต่อ', caret: 'เคอร์เซอร์' }, glossary })
   assert.deepEqual(button.errors, [])
 })
+
+test('one wording per term: replaced wordings fail, except in search keywords', () => {
+  const cases = {
+    'thai-emulator': ['Mobile emulator', 'อีมูเลเตอร์มือถือ', 'mobile emulator'],
+    'thai-client': ['Web client', 'เว็บไคลเอนต์', 'web client'],
+    'thai-workflow': ['Workflows', 'เวิร์กโฟลว์', 'workflow'],
+    'thai-cache': ['Cached usage', 'การใช้งานที่แคชไว้', 'การใช้งานที่ cache ไว้'],
+    'old-file-explorer': ['File explorer', 'ตัวสำรวจไฟล์', 'แผงไฟล์'],
+    'source-control-case': ['Show source control', 'แสดง source control', 'แสดง Source Control'],
+    'wsl-distro-order': ['Add WSL distro', 'เพิ่ม distro ของ WSL', 'เพิ่ม WSL distro'],
+    'ai-agent-order': ['Manage AI agents', 'จัดการ agent AI', 'จัดการ AI agent'],
+    'old-enable': ['Disable Plugin', 'ปิดใช้งาน plugin', 'ปิดใช้ plugin'],
+    'old-disconnect': ['Disconnect', 'ยกเลิกการเชื่อมต่อ', 'ตัดการเชื่อมต่อ'],
+    'old-asleep': ['asleep', 'หลับอยู่', 'พักอยู่'],
+    'old-floating': ['Floating workspace', 'workspace ลอย', 'workspace แบบลอย'],
+    'old-task-sources': ['Task sources', 'แหล่งงาน', 'แหล่งที่มาของงาน'],
+    'old-local-network': ['Local network', 'เครือข่ายท้องถิ่น', 'เครือข่ายภายใน'],
+    'old-session-id': ['Copy session ID', 'คัดลอก ID เซสชัน', 'คัดลอก Session ID']
+  }
+  for (const [id, [english, bad, good]] of Object.entries(cases)) {
+    const enFixture = { label: english, settings: { search: { kw: english } } }
+    const errors = (label) =>
+      rules(runCheck({ en: enFixture, pack: { label, settings: { search: { kw: bad } } }, glossary }).errors)
+    assert.deepEqual(errors(bad), [`style:${id} label`])
+    assert.deepEqual(errors(good), [])
+  }
+})
+
+test('one wording per term: the same words in another sense pass', () => {
+  const enFixture = {
+    active: 'Activate',
+    abort: 'Cancel connecting',
+    host: 'The distro WSL host is stopped.',
+    ai: 'Pick an agent in Source Control AI.'
+  }
+  const pack = {
+    active: 'เปิดใช้งาน',
+    abort: 'ยกเลิกการเชื่อมต่อ',
+    host: 'distro WSL host หยุดทำงานอยู่',
+    ai: 'เลือก agent AI ของ Source Control'
+  }
+  assert.deepEqual(runCheck({ en: enFixture, pack, glossary }).errors, [])
+})
