@@ -597,6 +597,13 @@
         "auto.components.settings.CommitMessageAiPane.19e10a12bb"
       ],
       "message": "write \"host\" in Latin, not โฮสต์ (kept only in search keywords)"
+    },
+    {
+      "id": "host-order",
+      "level": "error",
+      "pattern": "(?<![\\w-])hosts? (?:SSH|WSL|\\{\\{distro\\}\\})(?!\\w)",
+      "unlessEnglish": "^(?![\\s\\S]*(?:SSH|WSL|\\{\\{distro\\}\\}) [Hh]osts?\\b)",
+      "message": "keep the English word order: SSH host, WSL host, {{distro}} host (not host SSH)"
     }
   ],
   "keepEnglish": {
