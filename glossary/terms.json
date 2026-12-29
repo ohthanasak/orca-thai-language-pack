@@ -223,6 +223,7 @@
     {
       "id": "review",
       "en": "\\breview(s|ed|ing|er|ers)?\\b",
+      "unlessEn": "\\bhosted[- ]reviews?\\b",
       "required": [
         "review",
         "ตรวจทาน"
@@ -231,6 +232,16 @@
       "forbidden": [
         "รีวิว"
       ]
+    },
+    {
+      "id": "hosted-review",
+      "en": "\\bhosted[- ]reviews?\\b",
+      "required": [
+        "PR หรือ MR",
+        "hosted review"
+      ],
+      "level": "error",
+      "forbidden": []
     },
     {
       "id": "hook",
@@ -401,7 +412,8 @@
       "id": "session",
       "en": "\\bsessions?\\b",
       "required": [
-        "เซสชัน"
+        "เซสชัน",
+        "Session ID"
       ],
       "level": "warn",
       "forbidden": [
@@ -565,7 +577,7 @@
     {
       "id": "thai-final-period",
       "level": "warn",
-      "pattern": "[\\u0E01-\\u0E4E]\\.$",
+      "pattern": "[\\u0E01-\\u0E4E](?<!ชม)\\.$",
       "message": "Thai sentences do not end with a period"
     },
     {
@@ -646,6 +658,174 @@
       "pattern": "คุกกี้",
       "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
       "message": "write \"cookie\" in Latin, not คุกกี้ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-emulator",
+      "level": "error",
+      "pattern": "อีมูเลเตอร์",
+      "allowPaths": [
+        "auto.components.tab.bar.tab.create.menu.options.3784b83bd4"
+      ],
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"emulator\" in Latin, not อีมูเลเตอร์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-client",
+      "level": "error",
+      "pattern": "ไคลเอนต์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"client\" in Latin, not ไคลเอนต์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-workflow",
+      "level": "error",
+      "pattern": "เวิร์กโฟลว์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"workflow\" in Latin, not เวิร์กโฟลว์ (kept only in search keywords)"
+    },
+    {
+      "id": "thai-cache",
+      "level": "error",
+      "pattern": "แคช",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"cache\" in Latin, not แคช (kept only in search keywords)"
+    },
+    {
+      "id": "old-file-explorer",
+      "level": "error",
+      "pattern": "ตัวสำรวจไฟล์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write the Explorer panel as ไฟล์ (label) or แผงไฟล์ (in a sentence), not ตัวสำรวจไฟล์"
+    },
+    {
+      "id": "source-control-case",
+      "level": "error",
+      "pattern": "source control",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"Source Control\" with capitals: it is the name of the panel"
+    },
+    {
+      "id": "wsl-distro-order",
+      "level": "error",
+      "pattern": "distro (?:ของ )?WSL(?! host)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the English word order: WSL distro (not distro WSL)"
+    },
+    {
+      "id": "ai-agent-order",
+      "level": "error",
+      "pattern": "agent AI(?!\\w)",
+      "unlessEnglish": "^(?![\\s\\S]*\\bAI agents?\\b)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the English word order: AI agent (not agent AI)"
+    },
+    {
+      "id": "old-enable",
+      "level": "error",
+      "pattern": "(?:เปิด|ปิด)ใช้งาน",
+      "unlessEnglish": "^(?![\\s\\S]*\\b(?:[Ee]n|[Dd]is)abl)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"enable\" / \"disable\" as เปิดใช้ / ปิดใช้, not เปิดใช้งาน / ปิดใช้งาน"
+    },
+    {
+      "id": "old-disconnect",
+      "level": "error",
+      "pattern": "ยกเลิกการเชื่อมต่อ",
+      "unlessEnglish": "^(?![\\s\\S]*\\b[Dd]isconnect)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"disconnect\" as ตัดการเชื่อมต่อ, not ยกเลิกการเชื่อมต่อ"
+    },
+    {
+      "id": "old-asleep",
+      "level": "error",
+      "pattern": "หลับอยู่",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"asleep\" / \"sleeping\" as พักอยู่, not หลับอยู่"
+    },
+    {
+      "id": "old-floating",
+      "level": "error",
+      "pattern": "(?:workspace|terminal) ลอย",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write floating workspace / terminal as workspace แบบลอย / terminal แบบลอย"
+    },
+    {
+      "id": "old-task-sources",
+      "level": "error",
+      "pattern": "แหล่งงาน",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"task sources\" as แหล่งที่มาของงาน, not แหล่งงาน"
+    },
+    {
+      "id": "old-local-network",
+      "level": "error",
+      "pattern": "เครือข่ายท้องถิ่น",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"local network\" as เครือข่ายภายใน, not เครือข่ายท้องถิ่น"
+    },
+    {
+      "id": "old-session-id",
+      "level": "error",
+      "pattern": "ID เซสชัน",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "keep the label \"Session ID\" in English, not ID เซสชัน"
+    },
+    {
+      "id": "old-hosted-review",
+      "level": "error",
+      "flags": "iu",
+      "pattern": "hosted[- ]reviews?",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "allowPaths": [
+        "auto.components.settings.CommitMessageAiPane.19e10a12bb"
+      ],
+      "message": "write \"hosted review\" as PR หรือ MR (kept only in search keywords)"
+    },
+    {
+      "id": "old-recipe",
+      "level": "error",
+      "pattern": "สูตร",
+      "unlessEnglish": "^(?![\\s\\S]*\\b[Rr]ecipe)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"recipe\" in Latin, not สูตร (kept only in search keywords)"
+    },
+    {
+      "id": "old-side-chat",
+      "level": "error",
+      "pattern": "แชตข้างเคียง",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"side chat\" as แชตแยก, not แชตข้างเคียง"
+    },
+    {
+      "id": "latin-steer",
+      "level": "error",
+      "flags": "iu",
+      "pattern": "(?<![\\w-])steer(?!\\w)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"steer\" as ส่งระหว่างทำงาน (Latin steer is kept only in search keywords)"
+    },
+    {
+      "id": "old-unlink",
+      "level": "error",
+      "pattern": "ยกเลิกการลิงก์",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"unlink\" as ยกเลิกลิงก์, not ยกเลิกการลิงก์"
+    },
+    {
+      "id": "old-inline-diff",
+      "level": "error",
+      "pattern": "ในบรรทัด",
+      "unlessEnglish": "^(?![\\s\\S]*\\b[Ii]nline diff)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"inline diff\" as diff แบบคอลัมน์เดียว, not diff แบบในบรรทัด"
+    },
+    {
+      "id": "old-modifier",
+      "level": "error",
+      "pattern": "ปุ่มปรับ",
+      "unlessEnglish": "^(?![\\s\\S]*\\b[Mm]odifier)",
+      "allowPathPattern": "\\.search\\.|[Ss]earch(?:[A-Z]|Keywords?\\b)|[Kk]eywords?(?:[A-Z.]|$)|Kw$|\\.kw\\.",
+      "message": "write \"modifier key\" as ปุ่ม modifier, not ปุ่มปรับ"
     }
   ],
   "productNameKeys": [
