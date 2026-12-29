@@ -24,6 +24,7 @@ Tags are immutable. Never move, delete or re-push a published tag; a fix is alwa
 - **Glossary.** Follow [GLOSSARY.md](GLOSSARY.md) and [glossary/terms.json](glossary/terms.json):
   - use the first-listed form in a term's `required` list;
   - developer terms are transliterated or kept as the glossary says (e.g. worktree, workspace, pull request);
+  - "host" stays in Latin and keeps the word order of the English in the same string (`SSH host`, `WSL host`, `{{distro}} host`, not `host SSH`); a string that quotes such a label uses the label's exact wording;
   - "review" as a noun stays English (`review`); as a verb it is ตรวจทาน.
 - **Shared keys.** When one key is used both as a button (action) and as a status (state), check the wording on the real screens before choosing; `npm run shared-keys` lists such keys.
 

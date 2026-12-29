@@ -211,3 +211,29 @@ test('thai-host: "โฮสต์" in Thai text fails, except search-keyword key
   assert.deepEqual(thaiHost({ host: { remote: 'โฮสต์ระยะไกล' }, ...keywords }), ['style:thai-host host.remote'])
   assert.deepEqual(thaiHost({ host: { remote: 'host ระยะไกล' }, ...keywords }), [])
 })
+
+test('host-order: "host SSH" fails when the English says "SSH host"; other uses of host pass', () => {
+  const enHosts = {
+    add: 'Add SSH Host',
+    restart: 'Restart as WSL host',
+    move: 'Move to {{distro}} host…',
+    config: 'SSH config hosts',
+    stopped: 'Connect the host. {{distro}} is stopped.'
+  }
+  const hostOrder = (pack) =>
+    rules(runCheck({ en: enHosts, pack, glossary }).errors).filter((r) => r.startsWith('style:host-order'))
+  assert.deepEqual(
+    hostOrder({ add: 'เพิ่ม host SSH', restart: 'รีสตาร์ตเป็น host WSL', move: 'ย้ายไปที่ host {{distro}}…' }),
+    ['style:host-order add', 'style:host-order restart', 'style:host-order move']
+  )
+  assert.deepEqual(
+    hostOrder({
+      add: 'เพิ่ม SSH host',
+      restart: 'รีสตาร์ตเป็น WSL host',
+      move: 'ย้ายไปที่ {{distro}} host…',
+      config: 'host ใน SSH config',
+      stopped: 'เชื่อมต่อ host {{distro}} หยุดทำงานอยู่'
+    }),
+    []
+  )
+})

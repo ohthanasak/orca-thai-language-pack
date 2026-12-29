@@ -1,6 +1,6 @@
 # Strings the Thai pack cannot translate
 
-Generated against stablyai/orca **v1.4.324** (`d785a30f152398afcc3be6f59f7c3c41b3a38d4c`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
+Generated against stablyai/orca **v1.4.326** (`27524a42ce82a97ec55cf1ea27f0c7c4179a1dd2`). Everything else in `source/en.json` is translated: coverage of translatable paths is 100%.
 
 There are two reasons English can still appear in the Thai UI:
 
@@ -9,9 +9,9 @@ There are two reasons English can still appear in the Thai UI:
 
 | reason | count |
 | --- | --- |
-| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2666 |
+| Protected copy (catalog keys, incl. 1 prefix rule: `bots.access.`) | 2703 |
 | Not in catalog (hardcoded in Orca source, heuristic scan at v1.4.309) | 503 |
-| **Total** | **3169** |
+| **Total** | **3206** |
 
 ## Owner's examples: why they were English
 
@@ -26,7 +26,7 @@ There are two reasons English can still appear in the Thai UI:
 
 None of the examples came from a catalog/version mismatch: after syncing `en.json` to v1.4.309 the pack matches the installed Orca.
 
-## 1. Protected copy (2666 keys)
+## 1. Protected copy (2703 keys)
 
 Counted per key group. The full list is `source/protected-copy-keys.json`; `node scripts/check.mjs` excludes these keys from coverage.
 
@@ -34,19 +34,19 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | --- | --- |
 | `auto.components.settings` | 383 |
 | `bots.slack` | 146 |
-| `auto.components.sidebar` | 125 |
-| `components.native-chat` | 116 |
+| `auto.components.sidebar` | 127 |
+| `components.native-chat` | 117 |
 | `components.settings` | 105 |
 | `bots.access` | 87 |
+| `bots.lark` | 86 |
 | `bots.google` | 85 |
-| `bots.lark` | 85 |
 | `bots.imessage` | 72 |
 | `auto.components.editor` | 69 |
 | `settings.browser` | 68 |
 | `bots.share` | 66 |
 | `bots.github` | 62 |
 | `bots.discord` | 51 |
-| `worktree.delete` | 48 |
+| `worktree.delete` | 49 |
 | `settings.deleteAccount` | 43 |
 | `components.workspace` | 42 |
 | `bots.linear` | 39 |
@@ -63,11 +63,11 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `auto.components.right` | 22 |
 | `auto.components.ManagedSignInGate` | 22 |
 | `browserExtensions.permission` | 20 |
-| `auto.components.shared` | 18 |
 | `updates.installBlock` | 18 |
 | `plugins.actionConfirmation` | 18 |
+| `auto.components.shared` | 17 |
+| `components.shared` | 17 |
 | `perfNotices.orcaChatHistory` | 17 |
-| `components.shared` | 16 |
 | `terminal.codexSharedServerBanner` | 16 |
 | `auto.components.TaskPageJiraSavedFilters` | 15 |
 | `components.newWorkspace` | 15 |
@@ -85,11 +85,11 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `sourceControl.discard` | 9 |
 | `wslMove.orchestrator` | 9 |
 | `bots.connectorBrowser` | 9 |
+| `worktree.nestedRemoval` | 8 |
 | `updates.teamRequired` | 8 |
 | `auto.components.automations` | 7 |
 | `auto.components.agent-workspace-trust-decision` | 7 |
 | `components.terminal` | 7 |
-| `worktree.nestedRemoval` | 7 |
 | `orcaProfiles.managedPolicy` | 7 |
 | `auto.components.status` | 6 |
 | `components.sidebar` | 6 |
@@ -105,6 +105,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `profileState.writeFailure` | 5 |
 | `shell.uncConfirm` | 5 |
 | `auto.components.NewWorkspaceComposerCard` | 4 |
+| `terminal.unkeptTerminalsBanner` | 4 |
 | `updates.installOnQuit` | 4 |
 | `resourceManager.pty` | 4 |
 | `browserExtensions.permissions` | 4 |
@@ -114,6 +115,7 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `orcaProfiles.reopenNotice` | 4 |
 | `browser.extensions` | 3 |
 | `auto.store.slices` | 3 |
+| `auto.lib.agent` | 3 |
 | `auto.components.workspace` | 3 |
 | `fileExplorer.trashFailed` | 3 |
 | `jira.savedFilters` | 3 |
@@ -122,7 +124,6 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `sidebar.workspaceDelete` | 2 |
 | `settings.accounts` | 2 |
 | `auto.store.pluginAutoUpdates` | 2 |
-| `auto.lib.agent` | 2 |
 | `auto.components.ui` | 2 |
 | `components.notes` | 2 |
 | `terminal.close` | 2 |
@@ -141,6 +142,9 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `auto.components.browser` | 1 |
 | `auto.components.confirmation` | 1 |
 | `auto.components.pluginCatalog` | 1 |
+| `rendererRecovery.restart` | 1 |
+| `rendererRecovery.restartDetail` | 1 |
+| `rendererRecovery.restartFailed` | 1 |
 | `rendererRecovery.reload` | 1 |
 | `rendererRecovery.copyCommands` | 1 |
 | `rendererRecovery.quit` | 1 |
@@ -170,6 +174,12 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `workspaceDeletion.moreBranchActions` | 1 |
 | `workspaceDeletion.alwaysForceDeleteBranches` | 1 |
 | `workspaceDeletion.alwaysForceDeleteBranchesDescription` | 1 |
+| `workspaceDeletion.reviewKeptBranches` | 1 |
+| `workspaceDeletion.reviewKeptBranchesWarning` | 1 |
+| `workspaceDeletion.protectedBranchLabel` | 1 |
+| `workspaceDeletion.unverifiedBranchLabel` | 1 |
+| `workspaceDeletion.protectedBranchDescription` | 1 |
+| `workspaceDeletion.unverifiedBranchDescription` | 1 |
 | `workspaceDeletion.preservedBranchDescription` | 1 |
 | `workspaceDeletion.detachedCommitsWorkspaceTitle` | 1 |
 | `workspaceDeletion.detachedCommitsWorktreeTitle` | 1 |
@@ -233,6 +243,23 @@ Counted per key group. The full list is `source/protected-copy-keys.json`; `node
 | `hostCopy.orcaAccountCertificateFailed` | 1 |
 | `hostCopy.orcaAccountOrgPolicyInvalid` | 1 |
 | `hostCopy.orcaAccountOrgNotApproved` | 1 |
+| `hostCopy.claudeLoginAlreadyUsed` | 1 |
+| `hostCopy.claudeLoginMismatch` | 1 |
+| `hostCopy.claudeAccountAlreadyAdded` | 1 |
+| `hostCopy.codexCliNotFound` | 1 |
+| `hostCopy.codexCliCannotRun` | 1 |
+| `hostCopy.codexLoginExited` | 1 |
+| `hostCopy.codexLoginExitedWithoutCode` | 1 |
+| `hostCopy.codexAppServerTimedOut` | 1 |
+| `hostCopy.codexNoSignInLink` | 1 |
+| `hostCopy.codexLoginWithoutEmail` | 1 |
+| `hostCopy.codexCustomProviderPinned` | 1 |
+| `hostCopy.claudeCommandExited` | 1 |
+| `hostCopy.claudeCommandExitedWithoutCode` | 1 |
+| `hostCopy.claudeSignInDenied` | 1 |
+| `hostCopy.claudeSignInTimedOut` | 1 |
+| `hostCopy.claudePastedCodeRejected` | 1 |
+| `hostCopy.claudeLoginWithoutEmail` | 1 |
 | `hostCopy.googleSignInNetwork` | 1 |
 | `hostCopy.googleSignInInvalidClient` | 1 |
 | `hostCopy.googleSignInInvalidGrant` | 1 |

@@ -64,7 +64,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | command palette / quick open | แผงคำสั่ง / เปิดด่วน                      |                                                                      |
 | file / folder / directory    | ไฟล์ / โฟลเดอร์ / ไดเรกทอรี              | Never `แฟ้ม`.                                                        |
 | project                      | โปรเจกต์                                 | Never `โครงการ`, `โปรเจค`, `โปรเจ็กต์`.                                |
-| host / server                | host / เซิร์ฟเวอร์                       | Never `โฮสต์`; space around `host` (`บน host นี้`). Verb and "self-hosted": `host เอง`. `โฮสต์` stays only in search keywords. (check: `style:thai-host` error) |
+| host / server                | host / เซิร์ฟเวอร์                       | Never `โฮสต์`; space around `host` (`บน host นี้`). Verb and "self-hosted": `host เอง`. `โฮสต์` stays only in search keywords. (check: `style:thai-host` error) Word order follows the English of the same string: `SSH host`, `WSL host`, `Orca host`, `{{distro}} host`, not `host SSH`. (check: `style:host-order` error for SSH, WSL and `{{distro}}`) |
 | automation / task            | ระบบอัตโนมัติ / งาน                      | Never `ออโตเมชัน`.                                                    |
 | dashboard                    | แดชบอร์ด                                 |                                                                      |
 | settings                     | การตั้งค่า                               | Short label or verb: `ตั้งค่า`.                                       |
