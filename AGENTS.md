@@ -27,7 +27,10 @@ Tags are immutable. Never move, delete or re-push a published tag; a fix is alwa
   - "host" stays in Latin and keeps the word order of the English in the same string (`SSH host`, `WSL host`, `{{distro}} host`, not `host SSH`); a string that quotes such a label uses the label's exact wording;
   - each term has one wording across the pack (the Terms table); a string that quotes a label must match that label exactly;
   - "run" is รัน and a Done button is เสร็จสิ้น (the status is เสร็จแล้ว);
-  - "review" as a noun stays English (`review`); as a verb it is ตรวจทาน.
+  - "review" as a noun stays English (`review`); as a verb it is ตรวจทาน. Exception: "hosted review" is PR หรือ MR;
+  - "recipe" is recipe everywhere, VM cleanup is ลบ VM, the disk Space view is พื้นที่ดิสก์, a side chat is แชตแยก, "steer" is ส่งระหว่างทำงาน;
+  - "unlink" is ยกเลิกลิงก์; an inline or unified diff is คอลัมน์เดียว and a side-by-side or split diff is เคียงข้างกัน; a modifier key is ปุ่ม modifier;
+  - a button that opens or closes a page is เปิดหน้า… / ปิดหน้า…, and ending a session or process is ยุติ, not ปิด.
 - **Shared keys.** When one key is used both as a button (action) and as a status (state), check the wording on the real screens before choosing; `npm run shared-keys` lists such keys.
 
 ## Runbook: when Orca ships a new version

@@ -300,7 +300,13 @@ test('one wording per term: replaced wordings fail, except in search keywords', 
     'old-floating': ['Floating workspace', 'workspace ลอย', 'workspace แบบลอย'],
     'old-task-sources': ['Task sources', 'แหล่งงาน', 'แหล่งที่มาของงาน'],
     'old-local-network': ['Local network', 'เครือข่ายท้องถิ่น', 'เครือข่ายภายใน'],
-    'old-session-id': ['Copy session ID', 'คัดลอก ID เซสชัน', 'คัดลอก Session ID']
+    'old-session-id': ['Copy session ID', 'คัดลอก ID เซสชัน', 'คัดลอก Session ID'],
+    'old-recipe': ['Save recipe', 'บันทึกสูตร', 'บันทึก recipe'],
+    'old-side-chat': ['Side chat', 'แชตข้างเคียง', 'แชตแยก'],
+    'latin-steer': ['Steer', 'steer', 'ส่งระหว่างทำงาน'],
+    'old-unlink': ['Unlink', 'ยกเลิกการลิงก์', 'ยกเลิกลิงก์'],
+    'old-inline-diff': ['Inline diffs', 'diff แบบในบรรทัด', 'diff แบบคอลัมน์เดียว'],
+    'old-modifier': ['Press a modifier', 'กดปุ่มปรับ', 'กดปุ่ม modifier']
   }
   for (const [id, [english, bad, good]] of Object.entries(cases)) {
     const enFixture = { label: english, settings: { search: { kw: english } } }
@@ -325,4 +331,24 @@ test('one wording per term: the same words in another sense pass', () => {
     ai: 'เลือก agent AI ของ Source Control'
   }
   assert.deepEqual(runCheck({ en: enFixture, pack, glossary }).errors, [])
+})
+
+test('hosted review: PR หรือ MR passes without the word review; Latin and other wordings fail', () => {
+  const check = (translation) => {
+    const result = runCheck({ en: { label: 'Open hosted review' }, pack: { label: translation }, glossary })
+    return { errors: rules(result.errors), warnings: rules(result.warnings).filter((r) => r.startsWith('glossary:')) }
+  }
+  assert.deepEqual(check('เปิด PR หรือ MR'), { errors: [], warnings: [] })
+  assert.deepEqual(check('เปิด hosted review').errors, ['style:old-hosted-review label'])
+  assert.deepEqual(check('เปิด review').errors, ['glossary:hosted-review label'])
+  const plain = runCheck({ en: { label: 'Open review' }, pack: { label: 'เปิด PR หรือ MR' }, glossary })
+  assert.ok(rules(plain.warnings).includes('glossary:review label'))
+})
+
+test('recipe, inline and modifier rules leave other senses alone; ชม. may end with its period', () => {
+  const enFixture = { formula: 'Formula', review: 'Inline review', tune: 'Adjust button', hours: 'h', done: 'Done' }
+  const pack = { formula: 'สูตร', review: 'review ในบรรทัด', tune: 'ปุ่มปรับ', hours: 'ชม.', done: 'เสร็จ.' }
+  const result = runCheck({ en: enFixture, pack, glossary })
+  assert.deepEqual(result.errors, [])
+  assert.deepEqual(rules(result.warnings).filter((r) => r.startsWith('style:')), ['style:thai-final-period done'])
 })

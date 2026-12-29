@@ -92,7 +92,7 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | source (file view)           | ซอร์ส                                   | The view toggle beside `ตัวอย่าง`: `โหมดซอร์ส`. |
 | Source Control               | Source Control                          | The panel name, always with capitals. (check: `style:source-control-case` error) |
 | System Settings (macOS)      | System Settings                         |  |
-| recipe (VM)                  | recipe                                  | Source Control AI and chat-name recipes are still `สูตร`. |
+| recipe                       | recipe                                  | Everywhere: VM, Source Control AI and chat-name recipes. Never `สูตร`. (check: `style:old-recipe` error) |
 | client / web client          | client / web client                     | `Orca client`, `client เดสก์ท็อป`. Never `ไคลเอนต์`. (check: `style:thai-client` error) |
 | workflow / job (CI)          | workflow / job                          | Never `เวิร์กโฟลว์`. (check: `style:thai-workflow` error) |
 | cache / cached               | cache / ที่ cache ไว้                   | Never `แคช`. (check: `style:thai-cache` error) |
@@ -115,7 +115,19 @@ Keep Git and developer terms that Thai developers use in English, in lowercase L
 | annotation / annotate        | โน้ต / เพิ่มโน้ต                        | On web pages. A CI check annotation is `annotation`. |
 | local network                | เครือข่ายภายใน                          | The macOS setting name stays `Local Network`. (check: `style:old-local-network` error) |
 | memory (bot or agent)        | ความจำ                                  | RAM is `หน่วยความจำ`. |
-| unlink (account)             | ยกเลิกลิงก์                             |  |
+| unlink                       | ยกเลิกลิงก์                             | Accounts, pull requests, issues, workspaces. Not `ยกเลิกการลิงก์`. (check: `style:old-unlink` error) The SSH button is `เลิกใช้ SSH`. |
+| hosted review                | PR หรือ MR                              | Orca's internal name for a PR or MR. **Exception to the review rule:** the Thai does not contain `review`. (check: `glossary:hosted-review`, `style:old-hosted-review` error) |
+| cleanup (VM)                 | ลบ VM                                   | It destroys the VM, so never `ล้างข้อมูล`. Workspace cleanup is `การล้าง workspace`; dictation cleanup is `การเกลา`. |
+| Space (disk space view)      | พื้นที่ดิสก์                             | The `Space` key on the keyboard stays `Space`. |
+| side chat                    | แชตแยก                                  | Not `แชตข้างเคียง`. (check: `style:old-side-chat` error) |
+| steer                        | ส่งระหว่างทำงาน                         | Send a message to an agent while it works. (check: `style:latin-steer` error) |
+| inline / unified diff        | คอลัมน์เดียว                            | `diff แบบคอลัมน์เดียว`. (check: `style:old-inline-diff` error) |
+| split / side-by-side diff    | เคียงข้างกัน                            | `diff แบบเคียงข้างกัน`. A split pane or tab is `แยก`. |
+| modifier key                 | ปุ่ม modifier                           | Not `ปุ่มปรับ`. (check: `style:old-modifier` error) |
+| open / close + page name     | เปิดหน้า… / ปิดหน้า…                    | `เปิดหน้า skill`; `เปิด skill` reads as turning it on. |
+| kill / end (session, process) | ยุติ                                   | `ปิด` only closes a view. |
+| owner (of a workspace, worktree, file) | host                          | `เจ้าของ` is only a person. |
+| unlisted (link)              | ไม่แสดงในรายการ                         | Not `ไม่เปิดเผย`, which reads as private. |
 | orchestration                | การประสานงาน                            | `การประสานงานระหว่าง agent` only when English says agent orchestration. The skill name stays `Orchestration`. |
 | schedule (noun)              | กำหนดเวลา                               |  |
 | review file (diagnostics)    | ไฟล์สำหรับตรวจทาน                       |  |
@@ -133,14 +145,14 @@ Do not translate placeholders (`{{value0}}`, `{{count, number}}`, `{host}`), nes
 | ---- | -------------------------------- | ------- |
 | `glossary:automation` | a generic "automation tool" or the macOS Automation permission, not Orca automations | `เครื่องมืออัตโนมัติ` |
 | `glossary:delete` | a quoted UI label or telemetry event name kept in English (`Force Delete`) | `คลิก Force Delete แล้ว` |
-| `glossary:fetch` | download data from the web or a secret manager, not `git fetch` | `ดึง schema` |
+| `glossary:fetch` | load or download data (issues, usage, a web page, a secret), not `git fetch` | `โหลดเพิ่ม`, `ดึง schema` |
 | `glossary:file` | the verb "file a request", or a product name | `ส่งคำขอฟีเจอร์` |
 | `glossary:folder` | the product name `Task Folder` | `Task Folder` |
 | `glossary:issue` | a problem, not a GitHub/Linear issue | `ปัญหาเครือข่าย` |
-| `glossary:label` | a UI text label, not an issue/PR label | `ป้ายเมนู` |
+| `glossary:label` | a UI text label or a display name, not an issue/PR label | `ป้ายเมนู`, `ชื่อที่แสดง` |
 | `glossary:project` | a placeholder value (`my-project`) or an English UI path | `my-project` |
-| `glossary:prompt` | an operating-system permission dialog, not an LLM prompt | `ข้อความถามจาก macOS` |
-| `glossary:remove` | remove words from dictated text (`ตัด`), not take an item out of a list | `ตัดคำเติม` |
+| `glossary:prompt` | a permission dialog, a notice or an input field, not an LLM prompt | `ข้อความถามจาก macOS` |
+| `glossary:remove` | remove words from dictated text (`ตัด`) or undo a state (unpin), not take an item out of a list | `ตัดคำเติม`, `เลิกปักหมุด` |
 | `glossary:session` | an English UI path or identifier (`Manage Sessions`) | `Manage Sessions` |
 | `glossary:settings` | another product's UI name (`System Settings`), or wording that reads better without it | `System Settings` |
 | `glossary:shortcut` | a launcher or entry point (`ทางลัด`), not a keyboard shortcut (`ปุ่มลัด`) | `ทางลัด Orca Mobile` |
